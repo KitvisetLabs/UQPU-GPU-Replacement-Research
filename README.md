@@ -1,3 +1,11 @@
+## Latest integrated architecture update — 2026-12-14 — Batch 148
+
+- [Data-centre AI capability to smartphone-class AI: integrated photonic, quantum-photonic, neuromorphic and memory-centric architecture](docs/architecture/2026-12-14-data-center-ai-capability-to-smartphone-integrated-photonic-quantum-neuromorphic.md)
+- [Batch 148 research synchronization](docs/BATCH_148_SMARTPHONE_AI_INTEGRATED_PHOTONIC_QUANTUM_ARCHITECTURE_2026-12-14.md)
+- Adds quantum-photonic evidence from Nature/Nature Photonics/npj Quantum Information and a 2026 review; connects it to classical photonic AI, neuromorphic, digital NPU/GPU, memory-centric compute and heterogeneous runtime.
+- North-star: compress useful data-centre AI capabilities into offline-first smartphone-class systems. This is not a claim that a phone can literally match a hyperscale data centre's aggregate compute, storage, concurrency or reliability.
+- Quantum photonics is a specialized research coprocessor candidate, not presumed to accelerate general LLMs. All benefits require matched end-to-end quality, latency, energy and cost tests.
+
 ## Latest photonics research update — 2026-12-14 — Russian optical AI accelerators
 
 - [Russian photonic computing literature watch](docs/literature_watch/2026-12-14-russian-photonic-computing-sarov-sber-samara.md) — Sarov/NCPM hybrid photonic coprocessor, Sber optoelectronic tensor processor, and Samara analog photonic vision system; includes evidence classes, matched-benchmark plan, energy boundary and cross-lane integration.
