@@ -1,3 +1,9 @@
+## 2026-12-14 — Batch 148: integrated quantum-photonic smartphone AI architecture
+
+Added a cross-technology architecture and literature record for quantum photonics, classical photonic AI, neuromorphic computing, digital accelerators, memory-centric compute and heterogeneous runtime. Sources include Nature 2025 manufacturable photonic quantum platform; 2025 logical quantum photonic neural-network proposal; 2026 programmable quantum photonics and integrated quantum photonics reviews; 2025 photonic quantum-kernel ML experiment; Nature 2025 photonic AI acceleration; and 2026 integrated photonic tensor processor.
+
+Set the north-star as compressing useful data-centre AI capabilities into offline-first smartphone-class hardware. Explicitly distinguished this from physically matching a hyperscale data centre's aggregate compute, storage, concurrency or reliability. Quantum photonics is a specialized coprocessor research candidate, not assumed to accelerate general LLM inference. Added matched end-to-end gates for quality, latency, joules/task, thermal behavior, conversion, memory, shots/readout and BOM. No hardware build, procurement or physical quantum experiment is claimed.
+
 ## 2026-12-14 — Batch 147: Russian photonic computing surveillance
 
 Added a literature watch covering the Sarov/NCPM photonic coprocessor, Sber optoelectronic tensor processor, Samara University's analog photonic vision system, and the separate Altai neuromorphic comparator. Classified the evidence as mixed and not reproduced by UQPU. Explicitly rejected a universal 100× NVIDIA/GPU-replacement conclusion because operation definitions, precision, workload, accuracy and system boundaries are not matched. Added cross-lane follow-up for workload equivalence, memory/conversion overhead, device characterization, full energy accounting, economics and manufacturing. No hardware experiment or procurement was performed.
