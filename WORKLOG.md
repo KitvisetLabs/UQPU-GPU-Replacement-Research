@@ -1,3 +1,7 @@
+## 2026-12-14 — Batch 147: Russian photonic computing surveillance
+
+Added a literature watch covering the Sarov/NCPM photonic coprocessor, Sber optoelectronic tensor processor, Samara University's analog photonic vision system, and the separate Altai neuromorphic comparator. Classified the evidence as mixed and not reproduced by UQPU. Explicitly rejected a universal 100× NVIDIA/GPU-replacement conclusion because operation definitions, precision, workload, accuracy and system boundaries are not matched. Added cross-lane follow-up for workload equivalence, memory/conversion overhead, device characterization, full energy accounting, economics and manufacturing. No hardware experiment or procurement was performed.
+
 # UQPU Work Log
 
 ## 2026-09-09
