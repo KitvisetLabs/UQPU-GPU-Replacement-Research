@@ -1,3 +1,15 @@
+## RG-014 — Integrated quantum-photonic / neuromorphic / digital architecture for smartphone-class AI
+**Status:** RESEARCH_TARGET / LITERATURE_AND_ARCHITECTURE_ONLY  
+**Objective:** Compress useful data-centre AI capabilities into offline-first smartphone-class devices through model compression, sparse/adaptive compute, memory-centric design and heterogeneous classical/photonic/quantum-photonic/neuromorphic hardware.  
+**Evidence:** Integrated silicon photonic quantum-computing building blocks (Nature 2025); proposed logical quantum photonic neural-network processor (npj Quantum Information 2025); programmable quantum photonics review (Nature Photonics 2026); integrated quantum photonic computation/QML review (npj Nanophotonics 2026); photonic quantum-kernel ML experiment (Nature Photonics 2025); classical photonic AI acceleration (Nature 2025); integrated photonic tensor processor for DNN inference (2026).  
+**Core distinction:** classical photonic tensor acceleration and quantum photonic computation are different technologies and require separate benchmarks/error models.  
+**Blockers:** photon loss, heralding, state preparation, detectors, control, optical/electrical conversion, cryogenic requirements in some platforms, precision, calibration, data movement, memory, packaging, power and cost. General LLM acceleration/quantum advantage is not established.  
+**Smartphone constraints:** sustained power/thermal envelope, RAM/flash, bandwidth, battery, die area, package, retail BOM and offline reliability.  
+**Approach:** CPU/NPU/GPU orchestration + classical photonic linear algebra offload + quantum photonic specialized subroutines only where advantage is demonstrated + neuromorphic always-on sensing + memory-centric compute + quantized/distilled/sparse models and RAG.  
+**Acceptance:** frozen representative offline tasks; compare quality, sustained latency/tokens/s, joules/task, battery/thermal behavior, memory, conversion/host overhead and BOM. Quantum subroutines additionally require best-classical baselines, data-loading cost, shot count, readout and post-processing.  
+**Falsifier:** if full-system overhead erases benefit or smartphone workload quality/latency misses targets, narrow the task and do not claim data-centre equivalence.  
+**Next milestone:** establish offline smartphone baseline and software-only compression before custom optical/quantum hardware.
+
 ## RG-013 — Photonic accelerator end-to-end advantage and Russian prototype claims
 **Status:** NOT_YET_DEMONSTRATED / LITERATURE_ONLY_FOR_UQPU
 **Objective:** Determine whether Russian and other photonic/optical accelerators provide reproducible workload-level throughput, energy and cost advantages over tuned electronic GPU/CPU/NPU baselines.
