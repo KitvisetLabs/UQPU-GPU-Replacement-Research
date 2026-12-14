@@ -1,3 +1,15 @@
+## RG-013 — Photonic accelerator end-to-end advantage and Russian prototype claims
+**Status:** NOT_YET_DEMONSTRATED / LITERATURE_ONLY_FOR_UQPU
+**Objective:** Determine whether Russian and other photonic/optical accelerators provide reproducible workload-level throughput, energy and cost advantages over tuned electronic GPU/CPU/NPU baselines.
+**Evidence:** 2026 reports describe a Sarov/NCPM hybrid photonic coprocessor (>10^17 reported operations/s without sufficiently specified operation/precision basis), a Sber optoelectronic tensor-processor prototype (reported up to 1 TOPS), and a Samara analog photonic image/video system. A peer-reviewed 2026 task-specific paper reports an order-of-magnitude lower power for its evaluated high-dimensional image/video recognition comparison. These figures are not interchangeable and do not establish universal 100× NVIDIA superiority or general LLM acceleration.
+**Blockers:** incomplete operation/precision definitions; no matched end-to-end benchmark; optical source and conversion overhead; detector/readout, ADC/DAC, host/memory, calibration, drift, cooling, yield and lifecycle cost; limited generalization evidence.
+**Current alternative:** hybrid photonic backend for narrowly specified matrix/image/video workloads, with conventional digital control and memory.
+**Unlock criteria:** independent reproduction on a frozen useful workload; equal accuracy and input/output contract; sustained throughput and p50/p95 latency; full wall-plug joules and total cost per accepted task; held-out devices/scenes/wavelengths; uncertainty intervals.
+**Next work:** reproduce the 2026 Samara peer-reviewed video/image comparison, then evaluate transformer-relevant matrix kernels only after matched precision and end-to-end measurement.
+**Dependencies:** Lane A workload contract; Lane C memory/I/O model; Lane D device characterization; Lane E energy/cooling; Lane F matched benchmark/economics; Lane G fabrication/yield.
+**Safety/legal constraints:** professional optical/laser laboratory controls; no unsafe experimental operation outside qualified facilities.
+**Next review trigger:** primary technical disclosures, source datasets/code, or independently reproducible benchmark results.
+
 # UQCS Living Research Gaps
 
 This file is a permanent backlog for limitations, failed paths, unsupported claims and resource/tool/data blockers. A blocked idea is not discarded; it becomes a falsifiable future research target.
