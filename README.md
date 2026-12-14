@@ -1,3 +1,9 @@
+## Latest photonics research update — 2026-12-14 — Russian optical AI accelerators
+
+- [Russian photonic computing literature watch](docs/literature_watch/2026-12-14-russian-photonic-computing-sarov-sber-samara.md) — Sarov/NCPM hybrid photonic coprocessor, Sber optoelectronic tensor processor, and Samara analog photonic vision system; includes evidence classes, matched-benchmark plan, energy boundary and cross-lane integration.
+- **Finding:** promising specialized optical/photonic acceleration, not proven general GPU replacement. The Sarov 10^17 operations/s headline lacks a sufficiently specified operation/precision basis for comparison with NVIDIA FLOPS; Sber's reported 1 TOPS is a prototype claim; Samara's peer-reviewed 2026 result is task-specific video/image processing and reports an order-of-magnitude lower power in its evaluated comparison, not universal 100× NVIDIA superiority.
+- Existing INSPIRE and photonic end-to-end acceptance gates remain authoritative; this is a literature delta, not a claim of UQPU reproduction or measured advantage.
+
 ## Latest execution-contract tranche — 2026-11-27 — Batch 146
 
 - [Batch 146: EXP-00/01 execution contracts and first EXP-05 matrix workload](docs/BATCH_146_QGR_EXP001_EXECUTION_CONTRACTS.md) · [machine-readable contract](benchmarks/manifests/qgr-exp-001-batch146-execution-contracts-2026-11-27.json).
