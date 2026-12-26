@@ -1,0 +1,34 @@
+# KitvisetLabs Open Knowledge & Community Protection Statement
+
+## Our principle
+
+KitvisetLabs supports open collaboration: people should be able to inspect, learn from, improve, adapt, and share project materials under the applicable repository license. We welcome respectful participation across backgrounds, tools, organizations, and viewpoints.
+
+Openness is reciprocal in the ethical sense: a party that benefits from community work should respect authorship, preserve notices, comply with the applicable license, disclose material changes where required, and avoid using legal or technical power to misrepresent or suppress the contributions of others.
+
+We oppose conduct that undermines those principles, including:
+- removing or falsifying copyright, authorship, provenance, or license notices;
+- presenting community work as exclusively one's own;
+- redistributing material contrary to its actual license;
+- using access to infrastructure or services to retaliate against contributors or suppress lawful forks;
+- knowingly misrepresenting the project's license or the rights of contributors.
+
+## Fair and evidence-based enforcement
+
+A person's criticism of open source, choice of software, AI assistant, employer, affiliation, or viewpoint is not by itself proof of misconduct. Reports must identify observable conduct and relevant evidence. Maintainers must assess reports consistently, give affected parties a reasonable opportunity to respond where appropriate, protect reporter privacy, and document decisions and appeals.
+
+This statement expresses project values and community expectations. It does not silently amend the root LICENSE, create a new copyright grant, or remove rights already granted under another applicable license. Enforceable restrictions are only those contained in the applicable license, contracts, platform terms, or law.
+
+## License transparency
+
+The root LICENSE and LICENSE-MIGRATION-PROPOSAL.md govern the repository's licensing status and history. Where the repository uses the custom MITNC-1.1 text, it is a restricted, source-available license (SPDX: LicenseRef-MITNC-1.1), not the standard MIT License and not an OSI-approved Open Source license. Do not describe it as OSI-certified or OSI-compliant.
+
+Third-party components, datasets, model weights, external contributions, and previously granted rights retain their own applicable terms. No repository statement can relicense material that KitvisetLabs does not own or control.
+
+## Community commitment
+
+We aim to make project work auditable, attributable, reproducible, and fork-friendly to the extent permitted by each component's license. We will prefer transparent documentation, interoperable formats, public issue tracking, and proportionate remedies over opaque exclusion or retaliation.
+
+## Reporting
+
+To report suspected license or attribution violations, open a private security report using the repository's Security tab where available, or contact the maintainers through the repository's published contact channel. Include the affected paths, commit or release references, the relevant license clause, and evidence. Do not publish personal data or credentials in a public issue.
