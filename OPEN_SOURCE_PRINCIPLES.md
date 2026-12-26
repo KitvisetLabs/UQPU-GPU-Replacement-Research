@@ -6,6 +6,8 @@ KitvisetLabs supports open collaboration: people should be able to inspect, lear
 
 Openness is reciprocal in the ethical sense: a party that benefits from community work should respect authorship, preserve notices, comply with the applicable license, disclose material changes where required, and avoid using legal or technical power to misrepresent or suppress the contributions of others.
 
+KitvisetLabs does not endorse one-way appropriation: taking community-created work while advocating that others should be denied comparable access, study, modification, or sharing rights. We will not promote or provide special collaboration privileges to conduct that demonstrably follows this pattern. This ethical position does not, by itself, cancel rights already granted by an applicable license.
+
 We oppose conduct that undermines those principles, including:
 - removing or falsifying copyright, authorship, provenance, or license notices;
 - presenting community work as exclusively one's own;
