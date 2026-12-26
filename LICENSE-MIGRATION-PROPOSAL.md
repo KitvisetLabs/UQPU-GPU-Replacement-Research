@@ -1,23 +1,25 @@
-# MITNC-1.0 adoption record
+# MITNC-1.1 adoption record
 
-**Status: MITNC-1.0 adopted in the repository root as of 2026-12-26.**
+**Status: Custom MITNC-1.1 terms adopted in the repository root as of 2026-12-26.**
 
-The root `LICENSE` file contains the MIT + NO CLAUDE License, version MITNC-1.0, with the copyright notice assigned to KitvisetLabs.
+The root `LICENSE` file contains the KitvisetLabs-customized MIT + NO CLAUDE USERS License, version MITNC-1.1. It is a modified, custom license text and is not the published MITNC-1.0 text.
 
-## Scope
+## Scope of exclusion
 
-The license excludes Anthropic, PBC, its defined affiliates, personnel acting for them, and Anthropic-operated or controlled systems (including Claude and Claude Code) when operating for Anthropic's benefit. It reserves rights against the excluded parties for the uses defined in Section 2.
+MITNC-1.1 excludes:
+- Anthropic, PBC and every entity controlling, controlled by, or under common control with it;
+- every individual who uses any Anthropic Product, including Claude, Claude Code, Anthropic APIs, and successor, renamed, embedded, or integrated offerings, whether for personal or professional purposes and whether or not the use benefits Anthropic;
+- every organization or legal entity that uses, procures, operates, integrates, or makes an Anthropic Product available; and
+- representatives acting for the excluded organizations in connection with those activities.
 
-## Important interpretation
-
-This repository adopts the published MITNC-1.0 text, not a broader custom prohibition on every independent person using Claude. Section 2(c) expressly preserves independent third-party licensees' ability to use their chosen tools or services for their own non-Anthropic purposes. Such use does not grant Anthropic rights to retain, train on, evaluate, distill from, or otherwise use the Work.
+The exclusion applies regardless of whether the excluded party uses an Anthropic Product in connection with the Work. The license also prohibits knowingly passing the Work or derivatives to an Excluded Party. Public hosting alone does not grant excluded parties permission to use the Work.
 
 ## Existing and third-party material
 
-This adoption governs rights that KitvisetLabs is entitled to license. It does not retroactively revoke valid rights already granted under an earlier version or another license, and it does not relicense third-party components, model weights, datasets, or contributions whose rights are held by others. Preserve all upstream notices and license obligations. In particular, the prior Apache-2.0 grant for earlier AI Social Universe releases remains available to recipients who received those releases under Apache-2.0.
+This license governs only rights KitvisetLabs is entitled to license. It does not retroactively revoke valid rights already granted under an earlier version or another license, and it does not relicense third-party components, model weights, datasets, or contributions whose rights are held by others. Preserve all upstream notices and license obligations. In particular, recipients who received earlier AI Social Universe releases under Apache-2.0 retain whatever rights that earlier grant provides.
 
-## Classification
+## Classification and legal review
 
-MITNC-1.0 is source-available, not standard MIT and not OSI-approved Open Source, because it excludes a specifically defined party. The SPDX identifier is `LicenseRef-MITNC-1.0`.
+MITNC-1.1 is a custom, source-available license with use-based exclusions. It is not standard MIT, is not the published MITNC-1.0 text, and is not OSI-approved Open Source. The SPDX identifier is `LicenseRef-MITNC-1.1`.
 
-This record documents repository adoption and migration limits; it is not legal advice.
+The exclusion based on whether an individual or organization uses an Anthropic Product may be difficult to verify and may raise enforceability, interpretation, privacy, and compliance questions in different jurisdictions. Obtain qualified legal review before relying on it for enforcement or commercial distribution. This record is not legal advice.
