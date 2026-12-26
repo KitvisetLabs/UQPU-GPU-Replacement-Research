@@ -23,6 +23,14 @@ The concern is objectively verifiable conduct such as:
 
 A conclusion requires reliable evidence of conduct, context, applicable rights, and the relevant license terms. Maintainers should provide a fair opportunity to respond, protect privacy, record reasons, and allow an appeal where practicable. This policy does not authorize harassment, public accusation without evidence, retaliation, or automated guilt determinations.
 
+### Confirmed definition of "opposition to Open Source"
+
+For this project's community policy, "opposition to Open Source" means the objectively evidenced conduct of taking or benefiting from Open Source work while deliberately blocking other people from accessing, studying, modifying, or sharing those people's work. The focus is on conduct and evidence, not merely a person's stated beliefs, criticism, identity, affiliation, employer, or choice of tools.
+
+### Founder's personal viewpoint
+
+The creator of these repositories expresses strong personal disapproval of people who behave in this way, especially where they benefit from work intended for public benefit but act selfishly to deny comparable freedoms to others. The creator regards such conduct as narrow-minded and contrary to the public interest. This is an attributed personal opinion and statement of values; it is not a finding about any named person and does not independently determine license eligibility, infringement, or legal liability. Enforcement remains evidence-based and governed by the applicable license and law.
+
 ## 4. Copying and legally permitted uses
 
 KitvisetLabs does not authorize infringement of materials for which it controls the relevant rights. Unauthorized copying of a protected and substantial part may constitute infringement depending on the material, license, jurisdiction, and circumstances.
