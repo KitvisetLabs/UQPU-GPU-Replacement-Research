@@ -977,3 +977,13 @@ Migration policy: destination copies are not considered a history-preserving tra
 
 ## Cross-repository integration: Quantum Gravity ↔ Propulsion
 UQPU's AI, simulation, optimization and reproducibility tools support both [Quantum Gravity Research](https://github.com/KitvisetLabs/Quantum-Gravity-Research) and [Contactless Propulsion Research](https://github.com/KitvisetLabs/Contactless-Propulsion-Research). Their research is bidirectionally integrated through [the shared bridge](integration/QUANTUM_GRAVITY_PROPULSION_BRIDGE.md), with explicit evidence classes, commit-level provenance, conventional baselines and safety gates. This is a research program, not a claim of demonstrated quantum-gravity propulsion.
+
+## Open-source governance and protection
+
+- [Open Source Principles & Community Statement](OPEN_SOURCE_PRINCIPLES.md)
+- [Open Source Protection System — Technical Blueprint](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md)
+- [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
+- [Provenance register](PROVENANCE.yml)
+- Automated records check: `.github/workflows/open-source-records.yml`
+
+The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
