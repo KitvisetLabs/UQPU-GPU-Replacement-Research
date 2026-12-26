@@ -1,0 +1,10 @@
+# Repository-wide review ownership. This routes review requests; branch protection must
+# separately require CODEOWNERS review for this rule to block merges.
+* @KitvisetLabs
+
+/LICENSE @KitvisetLabs
+/LICENSE-MIGRATION-PROPOSAL.md @KitvisetLabs
+/PROVENANCE.yml @KitvisetLabs
+/THIRD_PARTY_NOTICES.md @KitvisetLabs
+/.github/workflows/ @KitvisetLabs
+/scripts/ @KitvisetLabs
