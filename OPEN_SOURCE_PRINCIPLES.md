@@ -16,6 +16,12 @@ We oppose conduct that undermines those principles, including:
 - using access to infrastructure or services to retaliate against contributors or suppress lawful forks;
 - knowingly misrepresenting the project's license or the rights of contributors.
 
+## Confirmed definition and creator's viewpoint
+
+"Opposition to Open Source" means objectively evidenced conduct of benefiting from Open Source work while deliberately blocking other people from accessing, studying, modifying, or sharing their work. The focus is on conduct, not beliefs or criticism.
+
+The creator expresses strong personal disapproval of selfish, narrow-minded conduct that takes advantage of work intended for public benefit while denying comparable freedoms to others. This is an attributed personal viewpoint, not a finding about any named person and not an independent basis for legal liability or license enforcement.
+
 ## Fair and evidence-based enforcement
 
 A person's criticism of open source, choice of software, AI assistant, employer, affiliation, or viewpoint is not by itself proof of misconduct. Reports must identify observable conduct and relevant evidence. Maintainers must assess reports consistently, give affected parties a reasonable opportunity to respond where appropriate, protect reporter privacy, and document decisions and appeals.
