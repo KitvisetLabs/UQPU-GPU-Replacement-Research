@@ -1,0 +1,31 @@
+schema_version: 1
+repository: "KitvisetLabs/UQPU-GPU-Replacement-Research"
+audit_status: "template_only_not_yet_audited"
+last_reviewed: null
+maintainers:
+  - role: "repository-maintainer"
+    contact: "REPLACE_WITH_PUBLIC_CONTACT_OR_GITHUB_TEAM"
+project_owned_material:
+  # Add paths or directories, ownership basis, and relevant commit/release references.
+  - path: "REPLACE_WITH_PATH"
+    ownership_basis: "REPLACE_WITH_CONFIRMED_BASIS"
+    evidence: "REPLACE_WITH_COMMIT_OR_DOCUMENT_URL"
+third_party_material:
+  # Mirror the detailed inventory in THIRD_PARTY_NOTICES.md.
+  - name: "REPLACE_WITH_COMPONENT"
+    version_or_commit: "REPLACE_WITH_VERSION"
+    source_url: "REPLACE_WITH_UPSTREAM_URL"
+    license: "REPLACE_WITH_EXACT_LICENSE_IDENTIFIER"
+    local_changes: "none_or_describe"
+    notices_preserved: false
+datasets_and_models:
+  # Record dataset/model name, version, source, rights, and use/redistribution terms.
+  - name: "REPLACE_WITH_NAME"
+    version: "REPLACE_WITH_VERSION"
+    source_url: "REPLACE_WITH_SOURCE"
+    terms_url: "REPLACE_WITH_TERMS"
+    redistribution_allowed: "unknown_until_verified"
+exceptions:
+  # Document approved exceptions with reviewer, rationale, scope, and expiry.
+  - id: "none"
+    rationale: "No exceptions recorded in this template."
