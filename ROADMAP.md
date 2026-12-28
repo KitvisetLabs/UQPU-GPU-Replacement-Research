@@ -47,6 +47,19 @@ Because the necessary breakthroughs are unknown, this roadmap is **evidence-gate
 - [ ] Measure quality, p50/p95 end-to-end latency, memory, energy, thermal behavior and external dependencies
 - [ ] Publish task-specific Pareto frontiers and independently reproducible results
 
+## Phase 2C — Universal AI affordability and full-stack efficiency (UACE-001)
+- [ ] Establish workload catalogue and full-stack cost-per-accepted-task ledger (T01)
+- [ ] Build hardware utilization, roofline and bottleneck profiler (T02)
+- [ ] Benchmark source-to-binary, dependency, compiler and runtime footprint reductions (T03)
+- [ ] Build cache/memory hierarchy and lossless/lossy compression experiments (T04)
+- [ ] Run algorithm/model efficiency matrix including non-AI substitutions (T05)
+- [ ] Benchmark serving, routing, batching, speculative decoding and adaptive inference (T06)
+- [ ] Measure data movement, network compression, edge/cloud split and distributed execution (T07)
+- [ ] Compare hardware/software co-design options on common workloads (T08)
+- [ ] Measure energy, thermal and lifecycle economics (T09)
+- [ ] Model end-user affordability and price pass-through separately from infrastructure cost (T10)
+- [ ] Publish reusable artifacts and verify independent human/agent replication (T11)
+
 ## Phase 2B — Universal AI research, JEPA, world models and open agents\n- [ ] Publish and maintain the all-fields AI taxonomy\n- [ ] Inventory and cross-link existing AI research tracks across A–H\n- [ ] Build JEPA/predictive-representation literature and baseline matrix\n- [ ] Define world-model prediction, action-conditioning, rollout and transfer benchmarks\n- [ ] Audit agent, multi-agent, robotics, multimodal and scientific-AI research artifacts\n- [ ] Publish reusable task, literature, experiment and agent-capability templates\n- [ ] Verify cold-start onboarding for an independent human contributor and an independent AI agent\n- [ ] Add practical CI checks for metadata, internal links and reproducibility\n\n## Phase 3 — First quantum-native mappings
 - [ ] search
 - [ ] Monte Carlo / amplitude estimation
