@@ -165,3 +165,28 @@ Contributors can independently lead a track:
 - UQPU-Data-Center-to-Phone Integration
 
 Pull Requests that improve or challenge this roadmap are welcome.
+
+
+## Phase 2D — Open processor and semiconductor architecture universe (UQPU-CHIP-001)
+
+Canonical program: [docs/UQPU_CHIP_ARCHITECTURE_RESEARCH_UNIVERSE.md](docs/UQPU_CHIP_ARCHITECTURE_RESEARCH_UNIVERSE.md). This phase is an open research taxonomy and contribution program; checklist completion means documentation or experiment artifact exists, not that silicon has been fabricated or a performance claim has been proven.
+
+- [ ] CHIP-T01: Build cited architecture atlas, maturity matrix and missing-family review.
+- [ ] CHIP-T02: Establish CPU/RISC-V/custom-ISA baselines and vector extensions.
+- [ ] CHIP-T03: Compare GPU/TPU/tensor/systolic/dataflow architectures.
+- [ ] CHIP-T04: Prototype FPGA/CGRA/reconfigurable designs using accessible open tools.
+- [ ] CHIP-T05: Model PIM/CIM across SRAM, DRAM and NVM, including peripheral overhead.
+- [ ] CHIP-T06: Evaluate neuromorphic and event-driven workloads.
+- [ ] CHIP-T07: Evaluate analog/mixed-signal/stochastic compute and precision limits.
+- [ ] CHIP-T08: Model photonic/optical compute and electro-optic overhead.
+- [ ] CHIP-T09: Survey and model spintronic, memristive and ferroelectric devices.
+- [ ] CHIP-T10: Test quantum/quantum-inspired claims against strongest classical baselines.
+- [ ] CHIP-T11: Compare emerging CMOS and beyond-CMOS device/process paths.
+- [ ] CHIP-T12: Compare memory technologies and hierarchy.
+- [ ] CHIP-T13: Explore NoC, chiplets, 2.5D/3D, optical interconnect and wafer-scale systems.
+- [ ] CHIP-T14: Establish reproducible RTL, EDA, formal verification and open-silicon flow.
+- [ ] CHIP-T15: Co-design AI models, compiler, runtime and heterogeneous processors.
+- [ ] CHIP-T16: Model fabrication, packaging, yield, NRE, lifecycle and unit economics.
+- [ ] CHIP-T17: Independent reproduction and critical review of published results.
+
+Initial priority: literature atlas and accessible simulation/RTL/FPGA experiments before proposing expensive fabrication. Use UACE-001 T01/T02 for shared workload and cost baselines.
