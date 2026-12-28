@@ -47,7 +47,7 @@ Because the necessary breakthroughs are unknown, this roadmap is **evidence-gate
 - [ ] Measure quality, p50/p95 end-to-end latency, memory, energy, thermal behavior and external dependencies
 - [ ] Publish task-specific Pareto frontiers and independently reproducible results
 
-## Phase 3 — First quantum-native mappings
+## Phase 2B — Universal AI research, JEPA, world models and open agents\n- [ ] Publish and maintain the all-fields AI taxonomy\n- [ ] Inventory and cross-link existing AI research tracks across A–H\n- [ ] Build JEPA/predictive-representation literature and baseline matrix\n- [ ] Define world-model prediction, action-conditioning, rollout and transfer benchmarks\n- [ ] Audit agent, multi-agent, robotics, multimodal and scientific-AI research artifacts\n- [ ] Publish reusable task, literature, experiment and agent-capability templates\n- [ ] Verify cold-start onboarding for an independent human contributor and an independent AI agent\n- [ ] Add practical CI checks for metadata, internal links and reproducibility\n\n## Phase 3 — First quantum-native mappings
 - [ ] search
 - [ ] Monte Carlo / amplitude estimation
 - [ ] optimization
