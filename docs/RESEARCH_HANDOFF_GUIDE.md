@@ -88,3 +88,12 @@ Instructions for the next contributor:
 ## 8. Definition of a successful handoff
 
 A handoff succeeds only when a new contributor with repository access—but no access to the prior chat—can identify the project goal, current state, evidence, unfinished work, exact next step and how to reproduce the preceding result.
+
+
+## 9. Open AI research and agent continuation
+
+The canonical all-fields program is `docs/AI_RESEARCH_UNIVERSE_JEPA_WORLD_MODELS_AND_OPEN_AGENTS.md`. Every incoming human or AI agent should read it after the root README and before selecting AI-related work. It defines the living taxonomy, including JEPA, predictive representation learning, world models, planning, agents, scientific AI, multimodal AI, edge AI, safety and evaluation.
+
+Before claiming or beginning a task, contributors must inspect existing task IDs, issues, PRs, gaps and worklog entries to avoid duplicate work. Use a unique task ID, state baseline/hypothesis/falsifier, list source and data provenance, specify exact artifacts and acceptance metrics, and record model/tool/environment versions. Agents must declare only verified capabilities and respect least-privilege permissions; public repository visibility does not authorize private data access, spending, destructive changes or external publication.
+
+All continuation work should use focused branches and reviewable PRs. The handoff must record commit/PR, files changed, source versions, commands and exact test outcomes, evidence class, limitations, work not performed, blockers and a concrete next action. Preserve negative results and competing hypotheses. A new contributor with repository access but no prior chat history must be able to reproduce or challenge the preceding work.
