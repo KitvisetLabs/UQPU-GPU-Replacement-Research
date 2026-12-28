@@ -1,3 +1,8 @@
+## New priority research direction — 2026-12-28 — Small, fast software and AI models
+
+- [Small, Fast Software and AI Model Compression — SFSC-001](research_lanes/A_quantum_programming_runtime/SMALL_FAST_SOFTWARE_AI_MODEL_COMPRESSION_RESEARCH_2026-12-28.md) — develop dramatically smaller software/models while preserving task quality and reducing end-to-end latency, memory, energy and dependencies. Covers distillation, pruning, quantization, sparse/conditional architectures, algorithmic simplification, compiler/runtime optimization, context/KV-cache efficiency and phone-class benchmarking.
+- Primary owner: Lane A; integrated with Lanes C, D, E, F and G. Claims must use matched workload quality + end-to-end latency measurements; no universal large-model equivalence is assumed.
+
 ## Latest integrated architecture update — 2026-12-14 — Batch 148
 
 - [Data-centre AI capability to smartphone-class AI: integrated photonic, quantum-photonic, neuromorphic and memory-centric architecture](docs/architecture/2026-12-14-data-center-ai-capability-to-smartphone-integrated-photonic-quantum-neuromorphic.md)
