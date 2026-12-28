@@ -1,0 +1,555 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/main/schemas/uace-experiment.schema.json",
+  "title": "UACE-001 Experiment Record",
+  "description": "Common record for reproducible full-stack AI affordability experiments. Unknown values must be null or explicitly unavailable; never infer hardware or costs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "experiment_id",
+    "work_package",
+    "status",
+    "hypothesis",
+    "workload",
+    "baseline",
+    "environment",
+    "method",
+    "metrics",
+    "quality_gates",
+    "evidence",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "experiment_id": {
+      "type": "string",
+      "pattern": "^UACE-[A-Z0-9]+-[0-9]{3,}$"
+    },
+    "work_package": {
+      "type": "string",
+      "pattern": "^UACE-001-T(01|02|03|04|05|06|07|08|09|10|11)$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "running",
+        "completed",
+        "blocked",
+        "rejected"
+      ]
+    },
+    "hypothesis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "falsifier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "owner": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contributors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_utc": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "updated_utc": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "workload": {
+      "type": "object",
+      "required": [
+        "workload_id",
+        "task_description",
+        "dataset_or_trace",
+        "input_profile",
+        "output_acceptance"
+      ],
+      "properties": {
+        "workload_id": {
+          "type": "string"
+        },
+        "task_description": {
+          "type": "string"
+        },
+        "dataset_or_trace": {
+          "type": "string"
+        },
+        "dataset_version_or_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_and_provenance": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "privacy_classification": {
+          "enum": [
+            "public",
+            "synthetic",
+            "private_authorized",
+            "restricted",
+            "unknown"
+          ]
+        },
+        "input_profile": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "output_acceptance": {
+          "type": "string"
+        },
+        "test_split_and_contamination_controls": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "baseline": {
+      "type": "object",
+      "required": [
+        "baseline_id",
+        "configuration",
+        "measurement_boundary"
+      ],
+      "properties": {
+        "baseline_id": {
+          "type": "string"
+        },
+        "configuration": {
+          "type": "string"
+        },
+        "measurement_boundary": {
+          "type": "string"
+        },
+        "baseline_artifact_or_commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "environment": {
+      "type": "object",
+      "required": [
+        "hardware",
+        "software",
+        "power_and_thermal_telemetry"
+      ],
+      "properties": {
+        "hardware": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "software": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "power_and_thermal_telemetry": {
+          "enum": [
+            "measured",
+            "estimated",
+            "unavailable"
+          ]
+        },
+        "ambient_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "network_and_storage": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "method": {
+      "type": "object",
+      "required": [
+        "steps",
+        "variables_changed",
+        "repetitions"
+      ],
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "variables_changed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "repetitions": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "warmup_runs": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cache_state": {
+          "enum": [
+            "cold",
+            "warm",
+            "mixed",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "load_profile": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "commands": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "metrics": {
+      "type": "object",
+      "description": "Null means not measured; do not silently substitute estimates.",
+      "properties": {
+        "accepted_tasks": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "failed_tasks": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "quality_score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "quality_metric_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "latency_ms_p50": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "latency_ms_p95": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "latency_ms_p99": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "time_to_first_token_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "tokens_per_second": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "throughput_tasks_per_second": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "peak_ram_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "peak_vram_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "artifact_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "source_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "binary_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cache_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cache_hit_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "bytes_read": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "bytes_written": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "bytes_transferred": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "energy_joules_per_accepted_task": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "average_power_watts": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "peak_temperature_celsius": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "thermal_throttling": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "total_cost_per_accepted_task": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cost_currency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cost_boundary_and_amortization": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "quality_gates": {
+      "type": "object",
+      "required": [
+        "criteria",
+        "passed"
+      ],
+      "properties": {
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "passed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "regressions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "safety_privacy_reliability_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "results": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": true
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "class",
+        "artifacts"
+      ],
+      "properties": {
+        "class": {
+          "enum": [
+            "IDEA",
+            "LITERATURE_ONLY",
+            "MODEL_ONLY",
+            "SIMULATION",
+            "SOFTWARE_TEST",
+            "PROTOTYPE_MEASURED",
+            "PUBLISHED_EXPERIMENT",
+            "PRODUCTION_MEASURED"
+          ]
+        },
+        "artifacts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "independent_reproduction": {
+          "enum": [
+            "not_attempted",
+            "passed",
+            "failed",
+            "partial"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
