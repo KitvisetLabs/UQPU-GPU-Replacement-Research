@@ -1,3 +1,13 @@
+## RG-015 — Small, fast software and AI models with large-model task capability
+**Status:** RESEARCH_TARGET / BENCHMARKS_REQUIRED  
+**Objective:** Determine how far software and AI model size, memory footprint, compute, latency and energy can be reduced while retaining the accepted task capability and responsiveness of larger systems, enabling offline-first phone-class execution.  
+**Candidate methods:** distillation; structured/unstructured pruning; quantization and mixed precision; low-rank/tensor factorization; sparse and conditional computation; compact specialist models and routing; algorithmic simplification; graph/compiler/kernel optimization; caching and recomputation; KV-cache/context compression; retrieval and adaptive inference.  
+**Blockers:** quality loss, long-tail/generalization failures, multilingual and long-context regressions, memory bandwidth, actual sparse-kernel support, runtime overhead, energy/thermal throttling, retrieval/network dependence, licensing and reproducibility.  
+**Acceptance:** matched task/input/output contracts against a strong larger-model baseline; report task quality and p50/p95 end-to-end latency together with model size, peak/steady memory, startup, throughput, joules/task, sustained thermals and all external dependencies. Report Pareto trade-offs and uncertainty.  
+**Falsifier:** a compact candidate that misses the predeclared quality threshold, fails held-out tasks, or loses its latency/energy advantage after full-system overhead is included does not pass for that workload.  
+**Next work:** establish representative task suite, strong baselines and phone-class measurement harness; run controlled compression/algorithm/runtime ablations.  
+**Dependencies:** Lanes A, C, D, E, F and G; canonical program: `research_lanes/A_quantum_programming_runtime/SMALL_FAST_SOFTWARE_AI_MODEL_COMPRESSION_RESEARCH_2026-12-28.md`.
+
 ## RG-014 — Integrated quantum-photonic / neuromorphic / digital architecture for smartphone-class AI
 **Status:** RESEARCH_TARGET / LITERATURE_AND_ARCHITECTURE_ONLY  
 **Objective:** Compress useful data-centre AI capabilities into offline-first smartphone-class devices through model compression, sparse/adaptive compute, memory-centric design and heterogeneous classical/photonic/quantum-photonic/neuromorphic hardware.  
