@@ -37,6 +37,16 @@ Because the necessary breakthroughs are unknown, this roadmap is **evidence-gate
 - [ ] benchmark harness
 - [ ] subsystem-elimination/materialization-avoidance optimizer
 
+## Phase 2A — Small and fast software / AI model compression
+- [ ] Freeze representative workload and accepted-output contracts
+- [ ] Establish strong large-model and optimized software baselines
+- [ ] Benchmark compact models on phone-class hardware
+- [ ] Test distillation, quantization, pruning, low-rank and sparse/conditional computation
+- [ ] Test algorithmic simplification, graph/compiler/kernel optimization and memory-aware runtime
+- [ ] Test context/KV-cache compression, retrieval, caching and adaptive inference
+- [ ] Measure quality, p50/p95 end-to-end latency, memory, energy, thermal behavior and external dependencies
+- [ ] Publish task-specific Pareto frontiers and independently reproducible results
+
 ## Phase 3 — First quantum-native mappings
 - [ ] search
 - [ ] Monte Carlo / amplitude estimation
@@ -48,6 +58,9 @@ Because the necessary breakthroughs are unknown, this roadmap is **evidence-gate
 
 ## Phase 4 — AI / NPU replacement research
 - [ ] inference microbenchmarks
+- [ ] compact-model capability/latency parity experiments
+- [ ] distillation, quantization, pruning and conditional-compute experiments
+- [ ] software/runtime footprint and energy optimization
 - [ ] attention experiments
 - [ ] quantum model representations
 - [ ] whole-graph compilation
