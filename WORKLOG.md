@@ -2523,3 +2523,14 @@ Research-Sync: main
 - **Evidence boundary:** schemas and protocols only. No actual hardware inventory, profiler trace, source-code change, cache benchmark, energy measurement or cost reduction was produced in this update.
 
 Research-Sync: main
+
+
+## 2026-12-28 — UQPU-CHIP-001 open processor and semiconductor architecture universe
+
+- Created `docs/UQPU_CHIP_ARCHITECTURE_RESEARCH_UNIVERSE.md`, a cross-layer taxonomy spanning instruction-driven CPUs/custom ISAs, GPU/TPU/tensor/dataflow, FPGA/CGRA, memory-centric PIM/CIM, neuromorphic, analog/mixed-signal/stochastic, photonic/optical, spintronic/memristive/ferroelectric, superconducting, quantum/quantum-inspired, emerging CMOS/beyond-CMOS devices, memory hierarchy, interconnect, chiplets, 2.5D/3D and wafer-scale integration, EDA/RTL/formal verification, AI/compiler/runtime co-design and manufacturing economics.
+- Defined 17 open research tracks (CHIP-T01…T17), cold-start contribution requirements, R0–R7 evidence maturity classes, full-system PPA/cost boundaries and independent reproduction expectations.
+- Integrated the new program into README, UACE-001 canonical program, ROADMAP Phase 2D, RESEARCH_GAPS (RG-018), handoff guide and research operating system.
+- Initial strategy: build cited architecture atlas and start with accessible simulation/RTL/FPGA paths before considering expensive fabrication. Compare hybrid systems and workload-specific performance, not only peak TOPS/FLOPS.
+- **Evidence boundary:** documentation/taxonomy only. No RTL design, chip layout, tape-out, FPGA mapping, silicon measurement, verified PPA, quantum advantage or cost reduction was produced in this update. Literature findings require original-source review and independent reproduction.
+ 
+Research-Sync: main
