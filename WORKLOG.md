@@ -2488,3 +2488,14 @@ Research-Sync: main
 - Updated the root README, North Star, ROADMAP and RESEARCH_GAPS (RG-015). This is a research-program/documentation update; no model benchmark, training run or device measurement was performed in this commit.
 
 Research-Sync: main
+
+
+## 2026-12-28 — AIR-001 — Universal AI research, JEPA/world models and open agent collaboration
+
+- Added canonical program `docs/AI_RESEARCH_UNIVERSE_JEPA_WORLD_MODELS_AND_OPEN_AGENTS.md`, covering AI foundations, symbolic/neuro-symbolic AI, machine/deep learning, generative/foundation models, JEPA and predictive representation learning, world models, RL/planning, agents/multi-agent systems, multimodal AI, robotics, scientific/domain AI, edge/distributed AI, interpretability, safety and evaluation.
+- Added explicit JEPA/world-model research questions and evaluation contracts for representation quality, action-conditioned prediction, uncertainty, rollout stability, planning, transfer, data/compute and real-world validation.
+- Defined repository-first onboarding and continuation rules for independent humans and AI agents: task IDs, capability declarations, provenance, model/tool versions, duplicate checks, least-privilege access, focused branches, reviewable PRs, reproducible handoffs and preservation of negative results.
+- Updated README, ROADMAP, RESEARCH_GAPS (RG-016), RESEARCH_HANDOFF_GUIDE and RESEARCH_OPERATING_SYSTEM.
+- This is a research-program and governance documentation update. No JEPA/world-model experiment, literature replication, agent interoperability test or independent cold-start test was performed in this update.
+
+Research-Sync: main
