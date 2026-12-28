@@ -48,10 +48,12 @@ Because the necessary breakthroughs are unknown, this roadmap is **evidence-gate
 - [ ] Publish task-specific Pareto frontiers and independently reproducible results
 
 ## Phase 2C — Universal AI affordability and full-stack efficiency (UACE-001)
-- [ ] Establish workload catalogue and full-stack cost-per-accepted-task ledger (T01)
-- [ ] Build hardware utilization, roofline and bottleneck profiler (T02)
-- [ ] Benchmark source-to-binary, dependency, compiler and runtime footprint reductions (T03)
-- [ ] Build cache/memory hierarchy and lossless/lossy compression experiments (T04)
+
+Protocol drafting for T01–T04 is complete; checked items below mean the protocol artifact exists, not that measurement or implementation is complete. See docs/benchmarks and schemas/uace-experiment.schema.json.
+- [x] Draft T01 workload catalogue and cost-ledger protocol; populate with measured baselines (still open)
+- [x] Draft T02 hardware profiling protocol; run profiler and collect traces (still open)
+- [x] Draft T03 source-to-binary protocol; execute controlled ablations (still open)
+- [x] Draft T04 cache/memory protocol; execute cache and compression experiments (still open)
 - [ ] Run algorithm/model efficiency matrix including non-AI substitutions (T05)
 - [ ] Benchmark serving, routing, batching, speculative decoding and adaptive inference (T06)
 - [ ] Measure data movement, network compression, edge/cloud split and distributed execution (T07)
