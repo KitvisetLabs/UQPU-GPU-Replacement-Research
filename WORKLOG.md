@@ -2512,3 +2512,14 @@ Research-Sync: main
 - **Evidence boundary:** documentation/program update only. No new source-code, cache, model, hardware, energy or cost benchmark was run; no cost reduction is claimed.
 
 Research-Sync: main
+
+
+## 2026-12-28 — UACE-001 execution starter kit (T01–T04)
+
+- Added machine-readable experiment schema at schemas/uace-experiment.schema.json, including workload, baseline, hardware/software environment, method, quality gates, latency, memory, cache, data movement, energy, thermal and cost fields.
+- Added T01 baseline workload and full cost-ledger protocol; T02 hardware utilization/bottleneck profiling protocol; T03 source-to-binary/runtime optimization protocol; and T04 cache/memory/compression laboratory protocol.
+- Linked the starter kit from README and the UACE-001 canonical program; marked protocol drafting as complete in ROADMAP while explicitly keeping actual inventories, profiling and experiments open.
+- Designed the first sequence as T01 baseline -> T02 bottleneck diagnosis -> T03/T04 controlled ablations. Hardware is not assumed; unknown values remain unknown. Each experiment must record provenance and evidence class.
+- **Evidence boundary:** schemas and protocols only. No actual hardware inventory, profiler trace, source-code change, cache benchmark, energy measurement or cost reduction was produced in this update.
+
+Research-Sync: main
