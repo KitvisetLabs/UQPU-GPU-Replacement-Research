@@ -78,6 +78,10 @@ Reduce the complete required physical system—compute/state/storage/control/int
 ### Gate 8 — Affordable end-user economics
 Target a device price in the tens of thousands of Thai baht while preserving required useful capability, reliability and lifecycle economics.
 
+## Software and model compression is a first-class path
+
+The North Star explicitly includes a software-first route: develop much smaller software systems and AI models that preserve the useful capability and responsiveness of larger systems for defined workloads. Research must optimize algorithms, representations, model architecture, parameter/activation/KV-cache footprint, compiler/runtime, memory movement and energy together. A smaller artifact alone is not sufficient; accepted task quality and end-to-end latency must be measured on the same declared hardware boundary. This is a workload-by-workload hypothesis, not a claim of universal equivalence. The canonical program is `research_lanes/A_quantum_programming_runtime/SMALL_FAST_SOFTWARE_AI_MODEL_COMPRESSION_RESEARCH_2026-12-28.md`.
+
 ## Relation to the Eight-Lane research system
 
 Every lane contributes to this North Star:
