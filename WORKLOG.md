@@ -2477,3 +2477,14 @@ Research-Sync: main
 - Destination files are working copies; original source files have NOT been deleted or moved. Git history has not been transferred. Preserve provenance and validate internal links before any cleanup.
 - No physics result, levitation capability, antigravity effect, fusion propulsion, or experimental performance is claimed as demonstrated.
 - Next: verify every destination file, add canonical source/destination manifest, inventory remaining cross-links and artifacts, then create a history-preserving migration or PR if needed.
+
+
+## 2026-12-28 — SFSC-001 — Small, fast software and AI model compression direction
+
+- Added canonical research program `research_lanes/A_quantum_programming_runtime/SMALL_FAST_SOFTWARE_AI_MODEL_COMPRESSION_RESEARCH_2026-12-28.md`.
+- Made compact, fast software and AI models a first-class route toward the Data Center to One Phone North Star. Scope includes model compression and knowledge transfer, smaller/conditional architectures, algorithmic simplification, compiler/runtime optimization, inference/context efficiency and on-device system co-design.
+- Assigned primary ownership to Lane A and explicit integration with Lanes C/D/E/F/G.
+- Added matched benchmark requirements: task quality and end-to-end p50/p95 latency together with model size, memory, energy, sustained thermals, startup and external dependencies. No universal large-model equivalence or phone/data-centre equivalence is claimed.
+- Updated the root README, North Star, ROADMAP and RESEARCH_GAPS (RG-015). This is a research-program/documentation update; no model benchmark, training run or device measurement was performed in this commit.
+
+Research-Sync: main
