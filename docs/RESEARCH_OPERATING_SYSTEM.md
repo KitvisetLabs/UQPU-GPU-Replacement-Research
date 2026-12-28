@@ -226,3 +226,10 @@ Lane H must continually deepen the plan with evidence, feasibility gates, econom
 
 ### A–H daily invariant
 Every research cycle explicitly inspects A, B, C, D, E, F, G and H. Lane A receives Priority #1 emphasis. B–H continue in parallel. Lane H must create or advance strategic-plan research/publication work rather than serving only as a static archive.
+
+
+## Cross-cutting AI research universe and agent collaboration
+
+The canonical living taxonomy and collaboration protocol are in `docs/AI_RESEARCH_UNIVERSE_JEPA_WORLD_MODELS_AND_OPEN_AGENTS.md`. AI research is not restricted to LLMs: it spans foundations, symbolic/neuro-symbolic AI, statistical and deep learning, generative/foundation models, JEPA and predictive representations, world models, RL/planning, agents/multi-agent systems, multimodal perception, robotics/embodied intelligence, scientific/domain AI, edge/distributed learning, interpretability, safety and evaluation.
+
+AIR-001 feeds all eight lanes. A lane may own a specific experiment, but all work uses the shared task/evidence/handoff contract. Every new AI agent or human contributor cold-starts from README, project charter/invariants, this operating system, handoff guide, AI Research Universe, relevant lane docs, RESEARCH_GAPS, DECISIONS and recent WORKLOG. Contributors check for duplicates, declare verified capabilities and limitations, use least-privilege access, work in focused branches, submit reviewable PRs and record model/tool versions, provenance, exact tests, negative results and the next reproducible action. No contributor is assumed to have access or permission not explicitly granted.
