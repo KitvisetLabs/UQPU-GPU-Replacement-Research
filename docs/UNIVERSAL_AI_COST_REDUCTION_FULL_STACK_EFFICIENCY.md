@@ -227,6 +227,20 @@ These sources are a starting bibliography. Each contributor must verify publicat
 7. Publish a cross-layer scorecard and independent reproduction guide.
 8. Add each work package to the shared issue/task system and assign independent human/agent contributors.
 
-## 10. Current evidence boundary
+
+
+## 11. First implementation package — T01 through T04
+
+The first execution-ready protocols and shared record schema have been added:
+
+- Experiment schema: [schemas/uace-experiment.schema.json](../schemas/uace-experiment.schema.json)
+- [T01 baseline workload and cost ledger](benchmarks/UACE-001_T01_BASELINE_AND_COST_LEDGER.md)
+- [T02 hardware utilization and bottleneck profiling](benchmarks/UACE-001_T02_HARDWARE_PROFILING_PROTOCOL.md)
+- [T03 source-to-binary and runtime optimization](benchmarks/UACE-001_T03_SOURCE_TO_BINARY_OPTIMIZATION_PROTOCOL.md)
+- [T04 cache, memory hierarchy and compression laboratory](benchmarks/UACE-001_T04_CACHE_MEMORY_COMPRESSION_PROTOCOL.md)
+
+These protocols are ready for contributors to populate with real platform inventories, workload traces and measurements. They do not imply that a device has been inspected or a benchmark has run. T01 establishes shared workload/cost baselines; T02 diagnoses bottlenecks; T03 and T04 then run controlled, one-factor-at-a-time ablations. All results must use the schema and preserve unknown/unmeasured values as such.
+
+## 12. Current evidence boundary
 
 This document creates a research program, taxonomy, work packages and measurement contract. No new hardware benchmark, source-code compression experiment, cache experiment, model training run, inference measurement, energy measurement or cost reduction was performed by this documentation change.
