@@ -241,6 +241,12 @@ The first execution-ready protocols and shared record schema have been added:
 
 These protocols are ready for contributors to populate with real platform inventories, workload traces and measurements. They do not imply that a device has been inspected or a benchmark has run. T01 establishes shared workload/cost baselines; T02 diagnoses bottlenecks; T03 and T04 then run controlled, one-factor-at-a-time ablations. All results must use the schema and preserve unknown/unmeasured values as such.
 
-## 12. Current evidence boundary
+## 12. Processor and semiconductor architecture expansion — UQPU-CHIP-001
 
-This document creates a research program, taxonomy, work packages and measurement contract. No new hardware benchmark, source-code compression experiment, cache experiment, model training run, inference measurement, energy measurement or cost reduction was performed by this documentation change.
+The hardware research scope is expanded into a dedicated, open architecture program: [UQPU Semiconductor & Processor Architecture Research Universe](UQPU_CHIP_ARCHITECTURE_RESEARCH_UNIVERSE.md). It covers general-purpose and custom-ISA processors; GPU/tensor/systolic/dataflow/CGRA/FPGA; memory-centric PIM/CIM; neuromorphic; analog/mixed-signal/stochastic; photonic/optical; spintronic/memristive/ferroelectric; superconducting; quantum and quantum-inspired; emerging CMOS and beyond-CMOS devices; memory technologies; interconnects, chiplets, 2.5D/3D and wafer-scale integration; EDA/RTL/formal/open silicon; AI/compiler/runtime co-design; and manufacturing economics.
+
+The architecture program defines 17 open research tracks (CHIP-T01…T17), an R0–R7 evidence maturity ladder, common PPA and full-system cost criteria, contributor cold-start instructions and required reproducibility artifacts. Tracks must compare against strong classical and practical baselines, include peripheral/memory/packaging/software costs, and distinguish simulation, FPGA, measured silicon and vendor claims.
+
+## 13. Current evidence boundary
+
+This document creates a research program, taxonomy, work packages and measurement contract. The linked CHIP-001 document adds architecture taxonomy and contributor pathways, not a fabricated or measured chip. No new hardware benchmark, source-code compression experiment, cache experiment, model training run, inference measurement, energy measurement or cost reduction was performed by this documentation change.
