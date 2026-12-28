@@ -2499,3 +2499,16 @@ Research-Sync: main
 - This is a research-program and governance documentation update. No JEPA/world-model experiment, literature replication, agent interoperability test or independent cold-start test was performed in this update.
 
 Research-Sync: main
+
+
+## 2026-12-28 — UACE-001 — Universal AI affordability and full-stack efficiency research program
+
+- Added canonical program `docs/UNIVERSAL_AI_COST_REDUCTION_FULL_STACK_EFFICIENCY.md`.
+- Expanded the project mission from model compression alone to minimizing total cost per accepted useful AI task while preserving declared quality, safety, privacy, latency, reliability and freshness.
+- Added cross-stack research coverage: algorithmic reduction and non-AI substitutions; model/data/training efficiency; source-code, binary, dependency and runtime compression; compiler/kernel optimization; hardware utilization and heterogeneous scheduling; cache/memory/KV/prefix/result/embedding compression; storage/retrieval; serving and adaptive routing; network/data movement; energy/cooling; lifecycle and end-user economics; and quantum/photonic/analog/neuromorphic candidates under matched evidence gates.
+- Defined 11 work packages UACE-001-T01…T11, shared benchmark/cost contract, A–H lane ownership, evidence classes, falsifiers and open-agent continuation rules.
+- Updated README, ROADMAP, RESEARCH_GAPS (RG-017) and North Star to make affordability/full-stack optimization a cross-cutting mission.
+- Literature starting points include 2025–2026 surveys and papers on inference systems, compression-aware memory controllers, on-device model/system optimization, I/O bottlenecks, deployment-stack optimization and energy-aware hardware selection. These are literature pointers, not UQPU replications.
+- **Evidence boundary:** documentation/program update only. No new source-code, cache, model, hardware, energy or cost benchmark was run; no cost reduction is claimed.
+
+Research-Sync: main
