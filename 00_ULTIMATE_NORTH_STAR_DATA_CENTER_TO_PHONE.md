@@ -14,6 +14,12 @@ The US$10T–US$100T number is a **user-defined ambition/scale proxy**. It is **
 
 Likewise, a future phone-class implementation is a target, not a claim about present quantum hardware. Current cloud QPUs, cryogenic systems, classical controls, networking and data-center infrastructure are not phone-class systems.
 
+## Cross-cutting affordability mission
+
+Every phase must also pursue **the lowest defensible total cost per accepted useful AI task**. This is a whole-stack objective, not a model-size-only target. The canonical program is `docs/UNIVERSAL_AI_COST_REDUCTION_FULL_STACK_EFFICIENCY.md` (UACE-001), covering algorithmic work reduction, source/binary/runtime footprint, compiler and kernel optimization, hardware utilization, heterogeneous scheduling, cache and memory hierarchy, KV/prefix/result/embedding caches, storage, networking, distributed serving, energy/cooling, lifecycle cost and end-user affordability.
+
+A proposed optimization counts only when it passes the same workload's quality/safety/reliability requirements and its end-to-end benefit remains after including decompression, recomputation, cache misses, host/device transfers, network, cooling, operations, retries and amortization. Source-code length, parameter count, peak TOPS/FLOPS and cache compression ratio are not substitutes for measured cost per accepted task.
+
 ## What must be compressed
 
 A credible path must progressively replace, eliminate, transform or semantically absorb the useful roles of the conventional stack, including:
