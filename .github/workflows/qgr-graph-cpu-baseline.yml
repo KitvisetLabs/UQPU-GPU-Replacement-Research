@@ -11,6 +11,7 @@ on:
       - "benchmarks/experiments/qgr_graph_cycle_syndrome_dp.py"
       - "benchmarks/experiments/qgr_graph_cycle_rank_scaling.py"
       - "benchmarks/experiments/qgr_graph_single_witness_dp.py"
+      - "benchmarks/experiments/qgr_graph_signed_consistency.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -24,6 +25,7 @@ on:
       - "benchmarks/experiments/qgr_graph_cycle_syndrome_dp.py"
       - "benchmarks/experiments/qgr_graph_cycle_rank_scaling.py"
       - "benchmarks/experiments/qgr_graph_single_witness_dp.py"
+      - "benchmarks/experiments/qgr_graph_signed_consistency.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -58,6 +60,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_cycle_rank_scaling.py
       - name: Run exact one-witness versus full-output DP control
         run: python benchmarks/experiments/qgr_graph_single_witness_dp.py
+      - name: Run signed preference consistency and high-rank controls
+        run: python benchmarks/experiments/qgr_graph_signed_consistency.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

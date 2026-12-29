@@ -251,3 +251,5 @@ Observed actual 52513761130 separate synthetic rank scaling 8/8, state/output gr
 [One exact witness DP](QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged; not full argmax, no hardware comparison.
 
 Observed 52514857125 actual 15 one-witness/full-output cases, separate output work, no hardware/heldout.
+
+[Signed preference consistency](QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; separate synthetic high-rank satisfiable/one flip conflict, frozen split unchanged.

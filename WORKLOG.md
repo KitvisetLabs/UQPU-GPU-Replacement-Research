@@ -2783,3 +2783,5 @@ Research-Sync: main
 - 18:50 TH [single-witness versus all-optima DP](docs/QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged; actual timing pending.
 
 - 18:53 TH actual 52514857125 one-witness/full-output 15 exact controls; r6 synthetic 1458 optima full6.98ms vs one0.191ms, unequal output scopes; no hardware.
+
+- 18:55 TH [signed preference consistency](docs/QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; actual host controls pending.
