@@ -230,3 +230,5 @@ Observed actual52524778294 eight graph consumed-byte controls; normal and mutate
 
 ## 20:00 TH
 [Indexed graph chunks](QGR_EXP00_INDEXED_CHUNK_COMMITMENT_2026-12-29.md) staged R05 trusted fixture and whole coverage, no hardware or heldout.
+
+Observed actual52526085472 13 indexed chunk cases; [private staging](QGR_EXP00_CHUNK_STAGING_RECEIPT_2026-12-29.md) staged final receipt and independent quota, no hardware.
