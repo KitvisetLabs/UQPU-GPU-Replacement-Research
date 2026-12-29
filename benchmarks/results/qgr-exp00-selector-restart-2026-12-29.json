@@ -1,0 +1,42 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_SELECTOR_RESTART",
+  "rows": [
+    {
+      "case": "current-fresh-approved-before-revoke",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "captured-before-revoke",
+      "status": "blocked-final-permit",
+      "visible": false
+    },
+    {
+      "case": "restart-lost-revocation-reused-nonce",
+      "status": "blocked-final-permit",
+      "visible": false
+    },
+    {
+      "case": "fresh-nonce-old-state",
+      "status": "blocked-head",
+      "visible": false
+    },
+    {
+      "case": "unknown-independent-expected-head",
+      "status": "blocked-unknown-independent-head",
+      "visible": false
+    },
+    {
+      "case": "co-rollback-old-service-and-expected-head",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    }
+  ],
+  "restarted_volatile_selector_accepted_reused_nonce": true,
+  "fresh_nonce_not_current_state_proof": true,
+  "co_rollback_service_and_expected_head_resumed": true,
+  "actual_host_process_restart": true,
+  "secure_monotonic_selector": false,
+  "actual_production_authority": false,
+  "native_devices": 0
+}

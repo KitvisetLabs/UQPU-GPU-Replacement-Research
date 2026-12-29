@@ -267,3 +267,5 @@ Observed actual52533391278 four sealed head cases, mask15, six write/grow/shrink
 [Local selector IPC](QGR_EXP00_LOCAL_SELECTOR_CHALLENGE_2026-12-29.md) staged R10 actual separate host process fixture, evidence never authority; no physical proof.
 
 Observed actual52534914918 eight local selector controls. [Selector restart](QGR_EXP00_SELECTOR_RESTART_REVOCATION_2026-12-29.md) staged actual process restart and separate final permit, no physical proof.
+
+Observed corrected actual52535443510 six restart/receipt cases. Positive executes before fixture revoke, later captured reply and restarted reused nonce blocked by final permit; fresh nonce on old service fails current independent head, unknown expected head denies; co-rollback service+expected head with fixture permit resumes host output (adverse). Actual spawned process restart not protected selector, native or production authority.
