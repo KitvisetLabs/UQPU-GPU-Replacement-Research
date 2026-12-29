@@ -1,0 +1,177 @@
+{
+  "evidence_class": "ACTUAL_HOST_END_TO_END_QUERY_ROUTES",
+  "rows": [
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 1,
+      "exchange_bytes": 1506,
+      "joint_median_ns": {
+        "direct": 1698636,
+        "sparse": 867666,
+        "prefix": 2553167,
+        "full": 4435633
+      },
+      "error": 1.2097142377860733e-20,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 4,
+      "exchange_bytes": 1543,
+      "joint_median_ns": {
+        "direct": 5549994,
+        "sparse": 2260327,
+        "prefix": 2557440,
+        "full": 4391552
+      },
+      "error": 2.4157603494798953e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 16,
+      "exchange_bytes": 1685,
+      "joint_median_ns": {
+        "direct": 20413666,
+        "sparse": 7552527,
+        "prefix": 2609036,
+        "full": 4417683
+      },
+      "error": 2.4157603494798953e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 1,
+      "exchange_bytes": 4198,
+      "joint_median_ns": {
+        "direct": 3298189,
+        "sparse": 3264640,
+        "prefix": 4598358,
+        "full": 6986928
+      },
+      "error": 2.1203227245223016e-20,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 4,
+      "exchange_bytes": 4235,
+      "joint_median_ns": {
+        "direct": 8593654,
+        "sparse": 8541539,
+        "prefix": 4598863,
+        "full": 7010613
+      },
+      "error": 2.5547319615963103e-19,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 16,
+      "exchange_bytes": 4377,
+      "joint_median_ns": {
+        "direct": 29966715,
+        "sparse": 29996772,
+        "prefix": 4760786,
+        "full": 7038403
+      },
+      "error": 8.062890496110368e-19,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 1,
+      "exchange_bytes": 2531,
+      "joint_median_ns": {
+        "direct": 3238065,
+        "sparse": 1711423,
+        "prefix": 5070551,
+        "full": 8799308
+      },
+      "error": 5.2160105299388255e-21,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 4,
+      "exchange_bytes": 2568,
+      "joint_median_ns": {
+        "direct": 10821734,
+        "sparse": 4391010,
+        "prefix": 5725494,
+        "full": 8883084
+      },
+      "error": 2.606032423886378e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 16,
+      "exchange_bytes": 2712,
+      "joint_median_ns": {
+        "direct": 40966005,
+        "sparse": 15161510,
+        "prefix": 5187221,
+        "full": 8759240
+      },
+      "error": 6.508535477874453e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 1,
+      "exchange_bytes": 7911,
+      "joint_median_ns": {
+        "direct": 6569229,
+        "sparse": 6591877,
+        "prefix": 9137032,
+        "full": 13869530
+      },
+      "error": 1.2174510624268571e-20,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 4,
+      "exchange_bytes": 7948,
+      "joint_median_ns": {
+        "direct": 17387335,
+        "sparse": 17471415,
+        "prefix": 9098241,
+        "full": 14272305
+      },
+      "error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 16,
+      "exchange_bytes": 8092,
+      "joint_median_ns": {
+        "direct": 60505208,
+        "sparse": 60366019,
+        "prefix": 9240859,
+        "full": 14017320
+      },
+      "error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    }
+  ],
+  "trials": 3,
+  "public_fixture_key": true,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}

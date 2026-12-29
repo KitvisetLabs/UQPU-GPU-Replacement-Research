@@ -1,0 +1,121 @@
+{
+  "evidence_class": "ACTUAL_HOST_QUERY_MEMORY_BUDGET",
+  "rows": [
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 1,
+      "traced_peak_bytes": {
+        "direct": 23567,
+        "sparse": 31511,
+        "prefix": 135519,
+        "full": 207096
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 1040,
+      "receipt_output_bytes": 245
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 16,
+      "traced_peak_bytes": {
+        "direct": 26434,
+        "sparse": 26686,
+        "prefix": 137698,
+        "full": 207096
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 1040,
+      "receipt_output_bytes": 367
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 1,
+      "traced_peak_bytes": {
+        "direct": 73327,
+        "sparse": 106131,
+        "prefix": 217587,
+        "full": 288996
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 3728,
+      "receipt_output_bytes": 245
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 16,
+      "traced_peak_bytes": {
+        "direct": 75546,
+        "sparse": 86846,
+        "prefix": 219846,
+        "full": 288996
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 3728,
+      "receipt_output_bytes": 367
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 1,
+      "traced_peak_bytes": {
+        "direct": 44631,
+        "sparse": 53911,
+        "prefix": 271043,
+        "full": 420560
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 2064,
+      "receipt_output_bytes": 245
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 16,
+      "traced_peak_bytes": {
+        "direct": 46942,
+        "sparse": 56158,
+        "prefix": 273326,
+        "full": 420560
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 2064,
+      "receipt_output_bytes": 367
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 1,
+      "traced_peak_bytes": {
+        "direct": 145555,
+        "sparse": 204503,
+        "prefix": 434091,
+        "full": 580732
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 7440,
+      "receipt_output_bytes": 245
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 16,
+      "traced_peak_bytes": {
+        "direct": 147814,
+        "sparse": 178090,
+        "prefix": 436350,
+        "full": 580732
+      },
+      "same_output_and_receipt": true,
+      "input_wire_bytes": 7440,
+      "receipt_output_bytes": 367
+    }
+  ],
+  "python_traced_allocations_only": true,
+  "process_rss": null,
+  "native_memory": null,
+  "qpu_runs": 0
+}
