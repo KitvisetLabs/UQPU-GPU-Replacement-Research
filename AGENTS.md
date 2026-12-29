@@ -19,3 +19,6 @@ Read [the full policy](integration/MAIN_COMMIT_SYNC_POLICY_2026-10-16.md) **befo
 source repo/branch/full SHA; timestamp; agent; lane/work ID; goal; files changed; methods; baseline; actual results/negative results; evidence tier; tests/CI; cross-lane impact; open blockers; next step; PR; main SHA/status.
 
 **Important:** This file establishes agent instructions, not a running automatic watcher. A webhook/Actions reconciler must be implemented and verified separately. If missing access to a branch/fork, report it rather than claiming complete coverage.
+
+## Abhidhamma-informed research method
+Read [the source-pinned research bridge](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md). Apply independent evidence/dependency and converse tests plus responsible research conduct to A–H and specialized tracks; state no empirical link where appropriate. This does not change canonical scientific or authorization gates, does not assert doctrine as physical evidence, and requires no religious belief.

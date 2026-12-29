@@ -1023,3 +1023,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP-05 Poisson scalar classical reference](docs/QGR_EXP05_POISSON_REFERENCE_2026-12-29.md): 7 frozen sizes, exact/binary64 diagnostic; no timed or quantum result.
 
 - [Archived ER6 B/D/G target geometry audit](docs/ER6_ARCHIVED_TARGET_GEOMETRY_2026-12-29.md) — derived topology/route consistency only, no new simulation or hardware.
+
+- [Abhidhamma-informed research bridge / พระอภิธรรม](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md) — textual source distinctions, all lanes and executed dependency audit; doctrine is not scientific evidence.

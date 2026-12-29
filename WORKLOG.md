@@ -2559,3 +2559,9 @@ Research-Sync: main
 [ER6 geometry audit](docs/ER6_ARCHIVED_TARGET_GEOMETRY_2026-12-29.md): 156 archived target vertices / 352 directed edges, 10 active / 18 induced edges; graph diameters 32 and 9, historical route counts checked, 5 corrupt archive controls rejected; no circuit execution, hardware, cost, energy or EXP00 completion.
 
 Research-Sync: main
+
+
+## 2026-12-29 15:10 TH — Abhidhamma cross-lane research bridge
+[Source-pinned bridge](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md) for A–H, FND/EQN/BIO/FUS/FIN and specialized tracks; distinction between doctrinal text and engineering evidence. Actual source-dependent audit of 3 current JSON packets blocks 5 unsupported promotions and rejects 6 deliberate false controls; no new QPU/simulation/hardware. Next SDK EXP00, physical comparison EXP01, access model EXP05.
+
+Research-Sync: main

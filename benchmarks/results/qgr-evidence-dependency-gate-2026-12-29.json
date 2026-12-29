@@ -1,0 +1,69 @@
+{
+  "evidence_class": "SNAPSHOT_EVIDENCE_DEPENDENCY_SOFTWARE_TEST",
+  "source_sha256": {
+    "benchmarks/results/qgr-exp00-exact-packet-2026-12-29.json": "09afa52eaa02e37c81176dbc4e220fcb8d3c9b0a82ba948acefed6fc87a696a8",
+    "benchmarks/results/qgr-exp05-poisson-reference-2026-12-29.json": "50c3031ab0374e7c437cec7edaf01ff95e24dddd982089fb22beb081379a08a1",
+    "benchmarks/results/er6-archived-target-geometry-2026-12-29.json": "e61a3bcfeee7dacec0e66f0ca6960d37651bb5d6f839c7a6a73e6d1adbecddcd"
+  },
+  "grounded_snapshot": {
+    "exp00_exact_software_controls": true,
+    "exp05_classical_reference": true,
+    "er6_archived_topology": true,
+    "exp00_actual_sdk_qaoa": false,
+    "exp01_matched_physical_baseline": false,
+    "exp05_verified_quantum_access_model": false,
+    "fresh_target_calibration": false,
+    "measured_accepted_quantum_task": false,
+    "measured_full_energy_cost": false,
+    "verified_physical_compression": false
+  },
+  "claims": {
+    "complete_exp00": {
+      "ready": false,
+      "missing": [
+        "exp00_actual_sdk_qaoa"
+      ]
+    },
+    "poisson_quantum_comparison": {
+      "ready": false,
+      "missing": [
+        "exp05_verified_quantum_access_model",
+        "exp01_matched_physical_baseline",
+        "measured_accepted_quantum_task"
+      ]
+    },
+    "current_provider_ready": {
+      "ready": false,
+      "missing": [
+        "fresh_target_calibration",
+        "exp00_actual_sdk_qaoa"
+      ]
+    },
+    "quantum_cost_advantage": {
+      "ready": false,
+      "missing": [
+        "exp01_matched_physical_baseline",
+        "measured_accepted_quantum_task",
+        "measured_full_energy_cost"
+      ]
+    },
+    "phone_replacement": {
+      "ready": false,
+      "missing": [
+        "verified_physical_compression",
+        "measured_accepted_quantum_task",
+        "measured_full_energy_cost"
+      ]
+    }
+  },
+  "negative_controls_rejected": [
+    "EXP00 full falsely promoted",
+    "EXP00 performance falsely promoted",
+    "Poisson zero fabricated cost",
+    "Poisson GPU run falsely counted",
+    "archive promoted to hardware",
+    "archive energy fabricated"
+  ],
+  "new_hardware_runs": 0,
+  "new_simulations": 0
+}

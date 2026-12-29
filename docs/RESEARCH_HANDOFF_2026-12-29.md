@@ -30,3 +30,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [EXP-05 classical reference packet](QGR_EXP05_POISSON_REFERENCE_2026-12-29.md) seven exact/binary64 scalar sizes, six negative controls, condition-spectrum model and explicit quantum accounting nulls. [Integration](../integration/INT-20261229-EXP05-POISSON-REFERENCE.json) records A–H, FND/EQN, 28 pairs and blockers. Next actual pinned SDK decoder/QAOA energy EXP00, matched GPU EXP01, and frozen precision/access model for EXP05. No paid job, hardware or quantum advantage.
 
 [Supplemental ER6 B/D/G audit](ER6_ARCHIVED_TARGET_GEOMETRY_2026-12-29.md) independently checks archived target hash, route/probe consistency and induced reachability (5 tamper controls). Historical only; EXP00/01 and Poisson quantum resources remain blocked. E/H unknown energy/cost.
+
+## 15:10 TH owner scope addition — พระอภิธรรม
+[Source-pinned bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): Dhammasaṅgaṇī, Paṭṭhāna, Yamaka original Pāli; ethics and explicit evidence/dependency/converse gates applied lane-by-lane, not physical law or AI consciousness. [Executed snapshot test](../benchmarks/results/qgr-evidence-dependency-gate-2026-12-29.json) 5 claim promotions blocked, 6 negative controls. Existing next tasks remain and source-specific limits must be maintained.
