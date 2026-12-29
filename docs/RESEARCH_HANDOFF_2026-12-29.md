@@ -185,3 +185,6 @@ Observed actual 52514857125 one-witness/full-output comparison, 15 exact witness
 [Signed preference consistency](QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; actual seven train/validation and high-rank synthetic controls. Workload rank/frustration/output separate, strict inverse/physical gates unchanged.
 
 Observed actual 52515372686 signed preference filter and high-rank easy vs conflict controls, exact raw retained. Rank alone insufficient hardness; preregister graph strata by frustration/rank/size/output rather than choose easy examples; strict inverse and physical gates open.
+
+## 19:00 TH
+[Exact branch-bound comparator](QGR_EXP00_BRANCH_BOUND_2026-12-29.md) staged, actual CI pending; all physical gates and strict inverse unchanged.
