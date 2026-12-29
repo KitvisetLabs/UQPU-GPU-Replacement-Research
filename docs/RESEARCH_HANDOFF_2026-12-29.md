@@ -131,3 +131,6 @@ Observed actual 52503881970 SDK independent label products B² 16 correct, naive
 Observed actual 52505095876 SDK success, raw retained, 16 normalized cubic controls +32 adverse sign/scale; next spectral residual inverse counterexample, measured EXP01 and QSVT phases open.
 
 [Cubic inverse residual counterexample](QGR_EXP05_CUBIC_INVERSE_RESIDUAL_2026-12-29.md) actual 2032 spectral enumeration, minimax residual near1 even scalar rescaling; pursue inverse-specific polynomial/phase feasibility, not cubic as solver; EXP01 measured baseline and hardware open.
+
+## 18:00 TH
+[Observable cutoff](QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) staged to distinguish strict target and relaxed sensitivity, actual diagnostic logs required. EXP01 measured baseline and QSVT phase open.

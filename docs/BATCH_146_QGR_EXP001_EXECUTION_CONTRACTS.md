@@ -207,3 +207,5 @@ Observed 52503881970 SDK B² control all16 independent labels correct, all16 rep
 Observed actual 52505095876 normalized cubic p(B)/2 all16 correct; missing sign/unscaled all16 defects each; no QSVT/native/inverse solver claim.
 
 [Cubic inverse residual counterexample](QGR_EXP05_CUBIC_INVERSE_RESIDUAL_2026-12-29.md) actual minimax residual near1, correct cubic not useful uniform inverse; no phase/hardware.
+
+[Observable-specific cutoff budget](QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) staged, strict .001 unchanged; no phase/native claim.

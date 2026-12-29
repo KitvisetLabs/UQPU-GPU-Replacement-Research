@@ -2739,3 +2739,5 @@ Research-Sync: main
 - 17:54 TH actual EXP05 52505095876 success, 16 normalized cubic columns and16+16 sign/scale defects. Not inverse/QSVT/native.
 
 - 17:55 TH cubic inverse counterexample actual V8 kernel 2032 eigenvalues /28 endpoint+scale checks; N1024 optimum residual ~.999999999983454.
+
+- 18:00 TH [observable cutoff](docs/QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) staged; actual diagnostics pending.
