@@ -49,6 +49,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp00_equal_width_topology.py
       - name: Run archived static topology CZ subset control
         run: python benchmarks/experiments/qgr_exp00_archived_cz_topology.py
+      - name: Run archive initial placement sensitivity control
+        run: python benchmarks/experiments/qgr_exp00_archived_placement.py
       - name: Verify clean tracked checkout
         run: |
           git diff --exit-code
