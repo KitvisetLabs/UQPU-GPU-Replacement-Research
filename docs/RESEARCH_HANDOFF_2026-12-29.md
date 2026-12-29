@@ -102,3 +102,5 @@ Observed 52499132358 actual SDK success, raw JSON retained. Matching allocated w
 
 ## 17:20 TH
 [Archived static CZ induced topology](QGR_EXP00_ARCHIVED_CZ_TOPOLOGY_2026-12-29.md) staged; actual logs required before reporting counts and controls. No heldout/provider jobs; EXP01 measured baseline and full target open.
+
+Observed actual archive-induced static CZ run 52500060698 success, 14 equivalence/padding, 14 missing SX and 7 illegal edge defects. Adverse star routed CZ all7; next placement sensitivity same archive. Measured EXP01 baseline open.

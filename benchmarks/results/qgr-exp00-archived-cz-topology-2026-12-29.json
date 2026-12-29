@@ -1,0 +1,1090 @@
+{
+  "evidence_class": "PINNED_SDK_ARCHIVED_STATIC_CZ_SUBSET_ONLY",
+  "qiskit_version": "2.5.2",
+  "archive_sha256": "06fa59ffd50202a3b6846ae1beb0fdacf6a81fcf129af01765e5ade3ad685612",
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "basis": [
+    "rz",
+    "sx",
+    "x",
+    "cz"
+  ],
+  "start_snapshot_node": 3,
+  "rows": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0
+      ],
+      "induced_directed_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "ordinary": {
+        "input_width": 4,
+        "routed_counts": {
+          "rz": 24,
+          "sx": 12
+        },
+        "routed_depth": 9,
+        "unrouted_counts": {
+          "rz": 24,
+          "sx": 12
+        },
+        "unrouted_depth": 9,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "star": {
+        "input_width": 8,
+        "routed_counts": {
+          "sx": 114,
+          "rz": 105,
+          "cz": 47
+        },
+        "routed_depth": 97,
+        "unrouted_counts": {
+          "rz": 105,
+          "sx": 48,
+          "cz": 14
+        },
+        "unrouted_depth": 53,
+        "final_index_layout": [
+          7,
+          5,
+          6,
+          4,
+          0,
+          2,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23
+      ],
+      "induced_directed_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "ordinary": {
+        "input_width": 4,
+        "routed_counts": {
+          "rz": 49,
+          "sx": 36,
+          "cz": 12
+        },
+        "routed_depth": 57,
+        "unrouted_counts": {
+          "rz": 49,
+          "sx": 24,
+          "cz": 6
+        },
+        "unrouted_depth": 40,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "star": {
+        "input_width": 7,
+        "routed_counts": {
+          "sx": 139,
+          "rz": 118,
+          "cz": 60
+        },
+        "routed_depth": 177,
+        "unrouted_counts": {
+          "rz": 118,
+          "sx": 55,
+          "cz": 18
+        },
+        "unrouted_depth": 100,
+        "final_index_layout": [
+          5,
+          6,
+          4,
+          1,
+          3,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22
+      ],
+      "induced_directed_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "ordinary": {
+        "input_width": 5,
+        "routed_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "routed_depth": 9,
+        "unrouted_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "unrouted_depth": 9,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "star": {
+        "input_width": 10,
+        "routed_counts": {
+          "sx": 311,
+          "rz": 189,
+          "cz": 143
+        },
+        "routed_depth": 291,
+        "unrouted_counts": {
+          "rz": 189,
+          "sx": 89,
+          "cz": 32
+        },
+        "unrouted_depth": 130,
+        "final_index_layout": [
+          7,
+          4,
+          8,
+          9,
+          1,
+          5,
+          2,
+          0,
+          6,
+          3
+        ]
+      }
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22
+      ],
+      "induced_directed_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "ordinary": {
+        "input_width": 5,
+        "routed_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "routed_depth": 9,
+        "unrouted_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "unrouted_depth": 9,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "star": {
+        "input_width": 10,
+        "routed_counts": {
+          "sx": 247,
+          "rz": 157,
+          "cz": 111
+        },
+        "routed_depth": 172,
+        "unrouted_counts": {
+          "rz": 157,
+          "sx": 73,
+          "cz": 24
+        },
+        "unrouted_depth": 68,
+        "final_index_layout": [
+          8,
+          9,
+          5,
+          2,
+          7,
+          0,
+          1,
+          3,
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22,
+        24,
+        7,
+        21,
+        25,
+        8,
+        17,
+        20
+      ],
+      "induced_directed_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          12
+        ]
+      ],
+      "ordinary": {
+        "input_width": 10,
+        "routed_counts": {
+          "sx": 138,
+          "rz": 135,
+          "cz": 54
+        },
+        "routed_depth": 164,
+        "unrouted_counts": {
+          "rz": 135,
+          "sx": 66,
+          "cz": 18
+        },
+        "unrouted_depth": 94,
+        "final_index_layout": [
+          3,
+          8,
+          4,
+          2,
+          1,
+          0,
+          6,
+          7,
+          5,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "star": {
+        "input_width": 17,
+        "routed_counts": {
+          "sx": 889,
+          "cz": 421,
+          "rz": 344
+        },
+        "routed_depth": 506,
+        "unrouted_counts": {
+          "rz": 344,
+          "sx": 163,
+          "cz": 58
+        },
+        "unrouted_depth": 142,
+        "final_index_layout": [
+          13,
+          16,
+          15,
+          1,
+          7,
+          4,
+          10,
+          12,
+          14,
+          0,
+          8,
+          9,
+          5,
+          6,
+          11,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22,
+        24,
+        7,
+        21,
+        25
+      ],
+      "induced_directed_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "ordinary": {
+        "input_width": 9,
+        "routed_counts": {
+          "sx": 213,
+          "rz": 154,
+          "cz": 93
+        },
+        "routed_depth": 231,
+        "unrouted_counts": {
+          "rz": 154,
+          "sx": 75,
+          "cz": 24
+        },
+        "unrouted_depth": 124,
+        "final_index_layout": [
+          1,
+          0,
+          7,
+          3,
+          2,
+          5,
+          6,
+          4,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "star": {
+        "input_width": 14,
+        "routed_counts": {
+          "sx": 583,
+          "rz": 281,
+          "cz": 271
+        },
+        "routed_depth": 417,
+        "unrouted_counts": {
+          "rz": 281,
+          "sx": 133,
+          "cz": 46
+        },
+        "unrouted_depth": 130,
+        "final_index_layout": [
+          11,
+          13,
+          7,
+          5,
+          12,
+          8,
+          0,
+          4,
+          3,
+          1,
+          6,
+          2,
+          10,
+          9
+        ]
+      }
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22
+      ],
+      "induced_directed_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "ordinary": {
+        "input_width": 6,
+        "routed_counts": {
+          "rz": 86,
+          "sx": 72,
+          "cz": 27
+        },
+        "routed_depth": 103,
+        "unrouted_counts": {
+          "rz": 86,
+          "sx": 42,
+          "cz": 12
+        },
+        "unrouted_depth": 65,
+        "final_index_layout": [
+          1,
+          3,
+          0,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "star": {
+        "input_width": 10,
+        "routed_counts": {
+          "sx": 240,
+          "rz": 179,
+          "cz": 106
+        },
+        "routed_depth": 185,
+        "unrouted_counts": {
+          "rz": 179,
+          "sx": 84,
+          "cz": 28
+        },
+        "unrouted_depth": 66,
+        "final_index_layout": [
+          7,
+          4,
+          8,
+          9,
+          2,
+          5,
+          3,
+          0,
+          1,
+          6
+        ]
+      }
+    }
+  ],
+  "equivalence_padding_checks": 14,
+  "missing_sx_defects": 14,
+  "illegal_cz_defects": 7,
+  "physical_target": null,
+  "provider_jobs": 0,
+  "qpu_runs": 0,
+  "test_split_touched": false
+}

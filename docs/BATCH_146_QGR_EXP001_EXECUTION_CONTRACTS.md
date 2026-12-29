@@ -181,3 +181,5 @@ Observed 52498434153 SDK success; 14 equivalences, all star fixed-angle syntheti
 Observed equal allocated width SDK control 52499132358 passed, adverse star CX all7 line/ring, added connectivity not uniform improvement; real target and EXP01 pending.
 
 [Archive-induced static CZ topology](QGR_EXP00_ARCHIVED_CZ_TOPOLOGY_2026-12-29.md) staged; no live target or physical execution.
+
+Observed 52500060698 pinned SDK archived topology success; all7 star routed CZ larger at fixed angles, raw JSON retained, no live target/physical result.

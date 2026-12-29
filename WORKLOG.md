@@ -2713,3 +2713,5 @@ Research-Sync: main
 - 17:17 TH actual SDK 52499132358 success, 28 equivalences/clean padding, ring increased star CX in 1/7 despite added edge; no real hardware.
 
 - 17:20 TH [archive-induced static CZ topology](docs/QGR_EXP00_ARCHIVED_CZ_TOPOLOGY_2026-12-29.md) staged, SDK results pending.
+
+- 17:24 TH actual run 52500060698 SDK success: 14 equivalence/padding, 14 omitted SX and 7 illegal CZ, adverse star CZ all seven. Archived induced topology not native hardware.
