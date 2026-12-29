@@ -1,0 +1,185 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCOPED_SCALAR_ENVELOPE",
+  "rows": [
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "index": 0,
+      "input_bytes": 866,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 1126,
+      "scalar_error": 1.7508014502611582e-12,
+      "scalar_pass_1e12": false
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "index": 256,
+      "input_bytes": 868,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 1128,
+      "scalar_error": 2.6920280253946456e-10,
+      "scalar_pass_1e12": false
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "index": 0,
+      "input_bytes": 1250,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 1510,
+      "scalar_error": 1.2097142377860733e-20,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "index": 256,
+      "input_bytes": 1252,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 1512,
+      "scalar_error": 2.4157603494798953e-17,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "bits": 32,
+      "index": 0,
+      "input_bytes": 2406,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 2666,
+      "scalar_error": 9.368564739562831e-13,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "bits": 32,
+      "index": 256,
+      "input_bytes": 2408,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 2668,
+      "scalar_error": 2.1031473913788556e-12,
+      "scalar_pass_1e12": false
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "bits": 56,
+      "index": 0,
+      "input_bytes": 3942,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 4202,
+      "scalar_error": 2.1203227245223016e-20,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "bits": 56,
+      "index": 256,
+      "input_bytes": 3944,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 4204,
+      "scalar_error": 1.258728576381215e-19,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "index": 0,
+      "input_bytes": 1507,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 1767,
+      "scalar_error": 8.138277326228798e-13,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "index": 512,
+      "input_bytes": 1509,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 1769,
+      "scalar_error": 6.159207246336884e-11,
+      "scalar_pass_1e12": false
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "index": 0,
+      "input_bytes": 2275,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 2535,
+      "scalar_error": 5.2160105299388255e-21,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "index": 512,
+      "input_bytes": 2277,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 2537,
+      "scalar_error": 7.681634112304811e-18,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "bits": 32,
+      "index": 0,
+      "input_bytes": 4583,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 4843,
+      "scalar_error": 9.313908273420872e-13,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "bits": 32,
+      "index": 512,
+      "input_bytes": 4585,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 4845,
+      "scalar_error": 2.803740970970581e-12,
+      "scalar_pass_1e12": false
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "bits": 56,
+      "index": 0,
+      "input_bytes": 7655,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 7915,
+      "scalar_error": 1.2174510624268571e-20,
+      "scalar_pass_1e12": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "bits": 56,
+      "index": 512,
+      "input_bytes": 7657,
+      "output_and_receipt_bytes": 260,
+      "exchange_bytes": 7917,
+      "scalar_error": 6.429065052695178e-19,
+      "scalar_pass_1e12": true
+    }
+  ],
+  "public_fixture_key": true,
+  "production_auth": false,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
