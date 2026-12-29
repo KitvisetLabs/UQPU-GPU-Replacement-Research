@@ -1,0 +1,137 @@
+{
+  "evidence_class": "ABSTRACT_COMPOSED_STAR_PREP_PHASE_MIXER_CONTROL",
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "cases": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "logical_scratch_width": 4,
+      "edge_width": 4,
+      "logical_phase_mixer_gate_counts": {
+        "h": 16,
+        "rz": 9,
+        "cx": 6
+      },
+      "logical_prep_gate_counts": {
+        "h": 4,
+        "cx": 8
+      },
+      "max_amplitude_discrepancy": 4.518280359883027e-16,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "logical_scratch_width": 3,
+      "edge_width": 4,
+      "logical_phase_mixer_gate_counts": {
+        "h": 16,
+        "rz": 8,
+        "cx": 8
+      },
+      "logical_prep_gate_counts": {
+        "h": 3,
+        "cx": 10
+      },
+      "max_amplitude_discrepancy": 4.652682298944613e-16,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "logical_scratch_width": 5,
+      "edge_width": 5,
+      "logical_phase_mixer_gate_counts": {
+        "h": 20,
+        "rz": 11,
+        "cx": 8
+      },
+      "logical_prep_gate_counts": {
+        "h": 5,
+        "cx": 24
+      },
+      "max_amplitude_discrepancy": 5.552849575635886e-16,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "logical_scratch_width": 5,
+      "edge_width": 5,
+      "logical_phase_mixer_gate_counts": {
+        "h": 20,
+        "rz": 11,
+        "cx": 8
+      },
+      "logical_prep_gate_counts": {
+        "h": 5,
+        "cx": 16
+      },
+      "max_amplitude_discrepancy": 5.757191532588119e-16,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "logical_scratch_width": 7,
+      "edge_width": 10,
+      "logical_phase_mixer_gate_counts": {
+        "h": 40,
+        "rz": 18,
+        "cx": 24
+      },
+      "logical_prep_gate_counts": {
+        "h": 7,
+        "cx": 34
+      },
+      "max_amplitude_discrepancy": 5.003707553108401e-16,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "logical_scratch_width": 5,
+      "edge_width": 9,
+      "logical_phase_mixer_gate_counts": {
+        "h": 36,
+        "rz": 15,
+        "cx": 24
+      },
+      "logical_prep_gate_counts": {
+        "h": 5,
+        "cx": 22
+      },
+      "max_amplitude_discrepancy": 8.777083671441752e-16,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "logical_scratch_width": 4,
+      "edge_width": 6,
+      "logical_phase_mixer_gate_counts": {
+        "h": 24,
+        "rz": 11,
+        "cx": 14
+      },
+      "logical_prep_gate_counts": {
+        "h": 4,
+        "cx": 14
+      },
+      "max_amplitude_discrepancy": 6.849851696944542e-16,
+      "native_gate_count": null,
+      "physical_qubits": null
+    }
+  ],
+  "missing_inverse_defects_detected": 7,
+  "test_split_touched": false,
+  "sdk_runs": 0,
+  "qpu_runs": 0,
+  "performance_claim": false
+}

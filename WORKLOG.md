@@ -2637,3 +2637,9 @@ Research-Sync: main
 [Explicit gauge-fixed forest CNOT construction](docs/QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md), 264 basis columns/inverse and all feasible supports, 7 omitted-uncompute defects, actual abstract H/CNOT counts. Native stage missing, test untouched.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental composition
+[Clean prep + signed phase + X-star gadget](docs/QGR_EXP00_COMPOSED_STAR_GADGETS_2026-12-29.md) seven actual abstract statevector checks, 7 missing-inverse controls; explicit logical gate lists and clean feasible support. SDK/native/optimizer/physical still open.
+
+Research-Sync: main

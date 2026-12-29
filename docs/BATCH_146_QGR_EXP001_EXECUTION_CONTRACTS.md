@@ -157,3 +157,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Abstract feasible star mixer control](QGR_EXP00_STAR_MIXER_CONTROL_2026-12-29.md) demonstrates quotient support conditional on feasible initial preparation; actual target SDK, prep/compilation cost and optimized comparison still open.
 
 [Explicit clean parity prep](QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md) verifies abstract gauge-fixed H/CNOT preparation and logical scratch uncompute, no SDK hardware or measured comparison.
+
+[Composed abstract H/RZ/CX star circuit](QGR_EXP00_COMPOSED_STAR_GADGETS_2026-12-29.md) verifies full modeled prep/phase/mixer and actual logical gate-list counts, without SDK/native/physical claim or test tuning.
