@@ -1,0 +1,58 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_CHECKPOINT_FRESHNESS",
+  "rows": [
+    {
+      "case": "current",
+      "head_gate": "head-matched-fixture",
+      "resume": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "unknown-head",
+      "head_gate": "blocked-unknown-head",
+      "resume": "not-started",
+      "visible": false
+    },
+    {
+      "case": "old-current-head",
+      "head_gate": "blocked-freshness",
+      "resume": "not-started",
+      "visible": false
+    },
+    {
+      "case": "same-index-other-attempt",
+      "head_gate": "blocked-checkpoint-identity",
+      "resume": "not-started",
+      "visible": false
+    },
+    {
+      "case": "same-index-different-digest",
+      "head_gate": "blocked-checkpoint-identity",
+      "resume": "not-started",
+      "visible": false
+    },
+    {
+      "case": "bad-mac",
+      "head_gate": "blocked-mac",
+      "resume": "not-started",
+      "visible": false
+    },
+    {
+      "case": "co-rollback-old-head",
+      "head_gate": "head-matched-fixture",
+      "resume": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "current-final-revoked",
+      "head_gate": "head-matched-fixture",
+      "resume": "blocked-final-permit",
+      "visible": false
+    }
+  ],
+  "co_rollback_old_head_and_checkpoint_resumed": true,
+  "secure_monotonic_head": false,
+  "actual_production_authority": false,
+  "native_devices": 0,
+  "actual_crash_durability": false
+}

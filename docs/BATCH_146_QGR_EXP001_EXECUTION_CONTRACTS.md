@@ -271,3 +271,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Indexed output chunk commitment](QGR_EXP00_INDEXED_CHUNK_COMMITMENT_2026-12-29.md) actual52526085472 and [private staged whole receipt](QGR_EXP00_CHUNK_STAGING_RECEIPT_2026-12-29.md) actual52526414121, host-only method, no peak/full EXP01/heldout/hardware.
 
 [Independent manifest provenance](QGR_EXP00_MANIFEST_PROVENANCE_2026-12-29.md) actual52527816820 and [scoped resume](QGR_EXP00_SCOPED_CHECKPOINT_RESUME_2026-12-29.md) actual52528166237; host fixture only, no trusted production publisher, hardware, heldout or full EXP01.
+
+[Resumed sync uncertainty](QGR_EXP00_RESUMED_PUBLICATION_SYNC_2026-12-29.md) actual52529570550 and [checkpoint freshness](QGR_EXP00_CHECKPOINT_FRESHNESS_BOUNDARY_2026-12-29.md) actual52529877626; no production trust/actual crash/physical or heldout/full EXP01.

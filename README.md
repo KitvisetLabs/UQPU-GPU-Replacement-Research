@@ -1123,3 +1123,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Indexed chunks and private whole-output receipt](docs/QGR_EXP00_CHUNK_STAGING_RECEIPT_2026-12-29.md): actual host partial coverage and late fault controls, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
 
 - [Manifest provenance and scoped checkpoint resume](docs/QGR_EXP00_SCOPED_CHECKPOINT_RESUME_2026-12-29.md): actual host synthetic trust and preserved prefix, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
+
+- [Resumed publication sync and checkpoint freshness](docs/QGR_EXP00_CHECKPOINT_FRESHNESS_BOUNDARY_2026-12-29.md): actual host post-link uncertainty and co-rollback counterexample, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
