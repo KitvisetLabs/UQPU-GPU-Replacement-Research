@@ -16,6 +16,7 @@ on:
       - "benchmarks/experiments/qgr_graph_clique_structure.py"
       - "benchmarks/experiments/qgr_graph_nonuniform_strata.py"
       - "benchmarks/experiments/qgr_graph_output_budget.py"
+      - "benchmarks/experiments/qgr_graph_accepted_output.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -34,6 +35,7 @@ on:
       - "benchmarks/experiments/qgr_graph_clique_structure.py"
       - "benchmarks/experiments/qgr_graph_nonuniform_strata.py"
       - "benchmarks/experiments/qgr_graph_output_budget.py"
+      - "benchmarks/experiments/qgr_graph_accepted_output.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -78,6 +80,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_nonuniform_strata.py
       - name: Run explicit graph output resource budget controls
         run: python benchmarks/experiments/qgr_graph_output_budget.py
+      - name: Run exact accepted output and graph binding controls
+        run: python benchmarks/experiments/qgr_graph_accepted_output.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
