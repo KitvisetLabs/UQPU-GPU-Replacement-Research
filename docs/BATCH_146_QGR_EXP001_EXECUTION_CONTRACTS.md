@@ -195,3 +195,5 @@ Observed 52501880091 archive-grid SDK success, CZ1/5/10 star higher24/22/17 of28
 [Archive cap sensitivity](QGR_EXP00_ARCHIVED_CAP_SENSITIVITY_2026-12-29.md) actual derived 336 comparisons, no universal win; no target/heldout.
 
 [EXP05 bounded ideal block SDK control](QGR_EXP05_PINNED_SDK_BLOCK_2026-12-29.md) staged, no QSVT or physical claim.
+
+Observed EXP05 52503523619 SDK success; 22 projected columns, four negative and two selected decomposition checks; QSVT phase and physical baseline pending.

@@ -1,0 +1,82 @@
+{
+  "evidence_class": "PINNED_SDK_IDEAL_EXP05_BLOCK_CONTROL",
+  "qiskit_version": "2.5.2",
+  "rows": [
+    {
+      "N": 16,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "logical_width": 13,
+      "clean_ancillas": 6,
+      "max_projected_error": 3.885780586188048e-16,
+      "max_dirty_scratch_probability": 0.0,
+      "abstract_counts": {
+        "ccx": 136,
+        "x": 54,
+        "h": 6,
+        "z": 6,
+        "ch": 4
+      },
+      "synthetic_unrouted_basis_counts": {
+        "rz": 1546,
+        "cx": 820,
+        "sx": 286,
+        "x": 54
+      },
+      "synthetic_unrouted_depth": 1613
+    },
+    {
+      "N": 32,
+      "columns": [
+        0,
+        1,
+        15,
+        16,
+        30,
+        31
+      ],
+      "logical_width": 15,
+      "clean_ancillas": 7,
+      "max_projected_error": 3.885780586188048e-16,
+      "max_dirty_scratch_probability": 0.0,
+      "abstract_counts": {
+        "ccx": 184,
+        "x": 64,
+        "h": 6,
+        "z": 6,
+        "ch": 4
+      },
+      "synthetic_unrouted_basis_counts": {
+        "rz": 2074,
+        "cx": 1108,
+        "sx": 382,
+        "x": 64
+      },
+      "synthetic_unrouted_depth": 2153
+    }
+  ],
+  "projected_columns_checked": 22,
+  "negative_controls": 4,
+  "selected_decomposition_equivalence": 2,
+  "physical_target": null,
+  "native_cost_claim": false,
+  "qsvt_phase_sequence": null,
+  "provider_jobs": 0,
+  "qpu_runs": 0
+}

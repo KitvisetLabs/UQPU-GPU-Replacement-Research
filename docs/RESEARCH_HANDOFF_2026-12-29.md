@@ -118,3 +118,5 @@ Observed actual archive grid 52501880091 success, raw JSON retained; star higher
 
 ## 17:40 TH
 [EXP05 ideal block SDK control](QGR_EXP05_PINNED_SDK_BLOCK_2026-12-29.md) staged; verify exact SDK logs before claims. EXP00 cost and freeze constraints unchanged; measured EXP01 pending.
+
+Observed actual EXP05 SDK 52503523619 success; 22 bounded projected checks, 4 negatives, synthetic basis counts actual, no physical/QSVT result. Next independent label block multiplication and naive repeat negative. EXP00 caveats, EXP01 measured baseline open.
