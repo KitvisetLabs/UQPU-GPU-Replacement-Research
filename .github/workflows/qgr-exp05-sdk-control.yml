@@ -34,6 +34,8 @@ jobs:
           python -m pip check
       - name: Execute bounded EXP05 ideal block and negative controls
         run: python benchmarks/experiments/qgr_exp05_pinned_sdk_block.py
+      - name: Run independent label block product controls
+        run: python benchmarks/experiments/qgr_exp05_independent_label_product.py
       - name: Verify clean tracked checkout
         run: |
           git diff --exit-code

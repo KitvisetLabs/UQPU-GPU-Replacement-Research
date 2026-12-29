@@ -1077,3 +1077,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP00 archived cap coverage sensitivity](docs/QGR_EXP00_ARCHIVED_CAP_SENSITIVITY_2026-12-29.md) actual derived 336 comparisons, no hardware/heldout.
 
 [EXP05 pinned SDK ideal block](docs/QGR_EXP05_PINNED_SDK_BLOCK_2026-12-29.md) actual 22 bounded SDK projected block checks; no QSVT/native claim.
+
+[EXP05 independent label product](docs/QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) staged; SDK results pending.

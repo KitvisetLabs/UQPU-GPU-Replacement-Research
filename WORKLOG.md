@@ -2729,3 +2729,5 @@ Research-Sync: main
 - 17:40 TH [EXP05 ideal block SDK control](docs/QGR_EXP05_PINNED_SDK_BLOCK_2026-12-29.md) staged, real CI required.
 
 - 17:44 TH actual EXP05 SDK 52503523619 success, 22 projected columns/4 negative/2 selected decomposition checks; scratch zero, synthetic counts high; no QSVT/native.
+
+- 17:45 TH [independent label product](docs/QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) staged; actual SDK pending.
