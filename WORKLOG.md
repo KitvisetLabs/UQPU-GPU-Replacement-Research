@@ -1,3 +1,7 @@
+## 2026-12-29 — Canonical research scope reconciliation (documentation only)
+
+[Scope re-audit](docs/RESEARCH_SCOPE_AUDIT_2026-12-29.md) grounds the owner-defined mission in exact source paths, preserves A–H and permanent directives, distinguishes supporting W01 correctness from the primary quantum-cloud execution and full integration cycle, and records the next Batch 146 EXP-00 gate. Earlier W01 all-lane integration/scoreboard reconciliation remains open. No new scientific experiment, measurement, cost claim or deployment in this scope correction.
+
 ## 2026-12-29 — UACE-W01-001 synthetic correctness baseline
 
 Lane A: [experiment record and reproduction](research_lanes/A_quantum_programming_runtime/uace_w01/README.md); actual 60/60 cases accepted over five deterministic repetitions. Negative schema mutations rejected. Evidence SOFTWARE_TEST; no hardware/model/performance/cost test. Next: authorized device inventory, independent holdout and matched baseline. Root commitments and other lanes unchanged.

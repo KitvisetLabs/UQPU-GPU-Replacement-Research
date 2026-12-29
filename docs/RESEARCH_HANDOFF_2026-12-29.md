@@ -8,7 +8,7 @@
 - Reproduce: from repository root, run `python scripts/open_source_guard.py --self-test`; expected positive baseline plus deliberate missing-record/marker, tampered-license and wrong-NOTICE tests. Review GitHub Actions for this particular commit. The guard is only a documentation-integrity gate; passing does not certify ownership, legal compliance, or full provenance. Historical records are linked by SHA; this handoff's own main SHA is obtained with `git log -1 --format=%H -- docs/RESEARCH_HANDOFF_2026-12-29.md`.
 - Open blocker: complete component/source inventory and rights review before any release claims; preserve unknown values and third-party terms.
 
-## Next independent research task (Lane A: UACE-001-T01)
+## Historical selected prerequisite (Lane A: UACE-001-T01 — W01 fixture completed; T01 full cost still open)
 - Start at [the first principle](../00_AUTONOMOUS_RESEARCH_HANDOFF_FIRST_PRINCIPLE.md), [AGENTS.md](../AGENTS.md), [T01 protocol](benchmarks/UACE-001_T01_BASELINE_AND_COST_LEDGER.md), [T02 hardware protocol](benchmarks/UACE-001_T02_HARDWARE_PROFILING_PROTOCOL.md), and [experiment schema](../schemas/uace-experiment.schema.json).
 - Hypothesis: a deterministic implementation of W01 (conversion, arithmetic and parsing) achieves exact accepted outputs at lower resource use than a model for equivalent outputs. Do not assume the result; compare only permitted, matching-workload runs.
 - Next action: freeze a public/synthetic W01 task manifest, exact-output acceptance fixtures, and a device inventory of actually inspected hardware. Benchmark cold and warm separately, with at least five independent runs, recording wall time, accepted tasks, failure rate, cost assumptions, memory and energy only when telemetry exists. Compare against model baseline only when an accessible authorized runtime exists; absent telemetry is unknown, not zero.
@@ -17,3 +17,7 @@
 
 ## Continuation instructions
 A new contributor/AI agent should fetch current main, read README and linked canonical entrypoints, inspect CI and prior work, choose the bounded next task, record the actual method and result with provenance and limits, then publish a small traceable commit with explicit next action. Do not treat unexecuted protocols, synthetic examples or passing policy CI as empirical findings.
+
+
+## Scope re-audit and corrected next action — 2026-12-29
+See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The W01 correctness fixture was completed ([actual result](../research_lanes/A_quantum_programming_runtime/uace_w01/README.md)) but no model/hardware/cost evaluation or full A–H integration cycle took place. The independent W01 priority above was only a supporting task; primary execution remains provider-neutral software on current quantum-cloud QPUs, starting with Batch 146 EXP-00 (reuse frozen signed-Max-Cut fixtures, independently accept/reject semantics), then EXP-01 and EXP-05, while reviewing all eight lanes and 28-pair/multi-lane integration. No additional experiment was performed in this documentation-only audit. See main synchronization and integration policies before next commit; mark reconciliation of the prior W01 all-lane record open rather than retroactively completed.
