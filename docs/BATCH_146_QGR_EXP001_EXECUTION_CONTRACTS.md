@@ -217,3 +217,5 @@ Observed actual 52506577643 observable cutoff strict .001 q0 all7, no degree ben
 Observed 52507227069 actual host EXP05 CPU scalar diagnostic, seven sizes/resident+accepted scopes, raw timing and correctness; full EXP01 GPU remains DATA_BLOCKED.
 
 [Conditional iid readout vs CPU budget](QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) staged; no universal query bound or actual QPU throughput.
+
+Observed actual 52508357615 conditional iid CPU budget arithmetic, N1024 Cheby >3.18e19 trials/s zero overhead; not hardware comparison; strict target unchanged.

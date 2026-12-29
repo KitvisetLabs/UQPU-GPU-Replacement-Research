@@ -1088,4 +1088,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP05 shared CPU scalar diagnostic](docs/QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) actual shared CPU timing with accepted scope and structured analytic reference; no GPU/QPU.
 
-[EXP05 conditional iid readout CPU budget](docs/QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) staged; no actual QPU throughput claim.
+[EXP05 conditional iid readout CPU budget](docs/QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) actual conditional CPU rate boundary, no actual QPU throughput claim.

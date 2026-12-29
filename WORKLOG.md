@@ -2749,3 +2749,5 @@ Research-Sync: main
 - 18:07 TH actual shared CPU scalar 52507227069 success seven sizes, resident vs accepted Thomas and analytic scalar timing; all raw repetitions, no GPU/phone/QPU/full EXP01.
 
 - 18:10 TH [conditional iid readout CPU budget](docs/QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) staged, actual arithmetic pending.
+
+- 18:13 TH actual 52508357615 success, 56 exact rate ceilings/14 half-rate negatives; N1024 Chebyshev conditional necessary >3.18e19 aggregate trials/s to fit CPU accepted median; no hardware.
