@@ -244,3 +244,5 @@ Observed actual52528166237 thirteen checkpoint cases. Normal384-byte prefix +184
 
 ## 20:20 TH
 [Resumed publication sync](QGR_EXP00_RESUMED_PUBLICATION_SYNC_2026-12-29.md) staged prior resume correction and scoped reconcile, R07, no physical claim.
+
+Observed actual52529570550 resume sync correction and scoped reconcile. [Checkpoint freshness](QGR_EXP00_CHECKPOINT_FRESHNESS_BOUNDARY_2026-12-29.md) staged co-rollback false freshness, no hardware.

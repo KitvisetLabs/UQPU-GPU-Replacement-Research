@@ -1,0 +1,54 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_RESUMED_PUBLICATION_SYNC",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "resumed-whole-host-receipt",
+      "visible": true,
+      "host_receipt": true
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope",
+      "visible": false,
+      "host_receipt": false
+    },
+    {
+      "case": "revoke",
+      "status": "blocked-final-permit",
+      "visible": false,
+      "host_receipt": false
+    },
+    {
+      "case": "post-link-fault",
+      "status": "visible-durability-unconfirmed",
+      "visible": true,
+      "host_receipt": false,
+      "retry": "existing-unresolved",
+      "reconcile": [
+        {
+          "case": "wrong-scope",
+          "status": "blocked-scope"
+        },
+        {
+          "case": "revoked",
+          "status": "blocked-final-permit"
+        },
+        {
+          "case": "sync-failure",
+          "status": "visible-durability-unconfirmed"
+        },
+        {
+          "case": "proper",
+          "status": "reconciled-host-sync"
+        }
+      ]
+    }
+  ],
+  "prefix_bytes": 384,
+  "whole_bytes": 1848,
+  "actual_power_loss": false,
+  "injected_sync_failure": true,
+  "real_owner_authorization": false,
+  "native_devices": 0
+}
