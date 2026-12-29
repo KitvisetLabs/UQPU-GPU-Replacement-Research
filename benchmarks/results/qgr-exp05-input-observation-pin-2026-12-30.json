@@ -1,0 +1,140 @@
+{
+  "evidence_class": "ACTUAL_HOST_INPUT_OBSERVATION_PIN",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "n": 1024,
+      "indices": [
+        0,
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512,
+        576,
+        640,
+        704,
+        768,
+        832,
+        896,
+        960
+      ],
+      "retained_synthetic_bytes": 0,
+      "wire_sha256": "1eaf3b66f7c67f41ff7a8718d6dbbdc2cca6ab57a308952bde09e6af66ad2d22",
+      "manifest_sha256": "c20656155ac01e52448ad3c1db0ecaf0ce47da585a4b2aa3658c8b4f862c0dbf",
+      "wire_bytes": 2064,
+      "diagnostic_ceiling": 54350,
+      "observed_traced_peaks": [
+        46246,
+        46158,
+        46158
+      ],
+      "strict_error": 6.508535477874453e-17
+    },
+    {
+      "shape": "mixed-quarter",
+      "n": 1024,
+      "indices": [
+        0,
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512,
+        576,
+        640,
+        704,
+        768,
+        832,
+        896,
+        960
+      ],
+      "retained_synthetic_bytes": 262144,
+      "wire_sha256": "1eaf3b66f7c67f41ff7a8718d6dbbdc2cca6ab57a308952bde09e6af66ad2d22",
+      "manifest_sha256": "c20656155ac01e52448ad3c1db0ecaf0ce47da585a4b2aa3658c8b4f862c0dbf",
+      "wire_bytes": 2064,
+      "diagnostic_ceiling": 316495,
+      "observed_traced_peaks": [
+        308303,
+        308303,
+        308303
+      ],
+      "strict_error": 6.508535477874453e-17
+    },
+    {
+      "shape": "dense-alternating",
+      "n": 1024,
+      "indices": [
+        0,
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512,
+        576,
+        640,
+        704,
+        768,
+        832,
+        896,
+        960
+      ],
+      "retained_synthetic_bytes": 0,
+      "wire_sha256": "7c67811d95b8cb695090ffe02ff7ab4a8ced5b5ce70f0d23e3b34067574a8e0a",
+      "manifest_sha256": "b1242ae14c12ed900b6582b36c54c0bd1783125da60181bc5b8fbb1868c2cc56",
+      "wire_bytes": 7440,
+      "diagnostic_ceiling": 155754,
+      "observed_traced_peaks": [
+        147162,
+        147162,
+        147162
+      ],
+      "strict_error": 6.459501329255849e-19
+    },
+    {
+      "shape": "dense-alternating",
+      "n": 1024,
+      "indices": [
+        0,
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512,
+        576,
+        640,
+        704,
+        768,
+        832,
+        896,
+        960
+      ],
+      "retained_synthetic_bytes": 262144,
+      "wire_sha256": "7c67811d95b8cb695090ffe02ff7ab4a8ced5b5ce70f0d23e3b34067574a8e0a",
+      "manifest_sha256": "b1242ae14c12ed900b6582b36c54c0bd1783125da60181bc5b8fbb1868c2cc56",
+      "wire_bytes": 7440,
+      "diagnostic_ceiling": 417499,
+      "observed_traced_peaks": [
+        409307,
+        409307,
+        409307
+      ],
+      "strict_error": 6.459501329255849e-19
+    }
+  ],
+  "physical_enforcement": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
