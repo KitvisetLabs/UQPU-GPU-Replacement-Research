@@ -1039,3 +1039,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP05 bounded odd inverse negative feasibility](docs/QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md): 7 spectral sizes/14 defects; geometric family impractical degree, no QSVT realization.
 
 - [Revised EXP05 bounded odd Chebyshev candidate](docs/QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md): lower mathematical degree than weak geometric candidate; still no realized QSVT or hardware result.
+
+- [EXP05 conditional independent readout bound](docs/QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md): 14 model cases and 28 counterexamples, not actual shots or universal lower bound.

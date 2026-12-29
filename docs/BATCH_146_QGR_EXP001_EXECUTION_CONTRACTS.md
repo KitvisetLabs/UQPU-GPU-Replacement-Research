@@ -147,3 +147,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Bounded odd inverse family](QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md) satisfies parity and analytic bound but severe candidate degree/scale, negative feasibility retained. No realized QSVT degree or physical result.
 
 [Revised bounded odd Chebyshev family](QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md) improves candidate degree relative to geometric negative finding; analytic bound, 7 diagnostic sizes and 14 defects; no realized QSVT or hardware comparison.
+
+[Conditional readout budget](QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md) derives conservative sufficient independent-binary trials for two prior scales; not measured shots, actual estimator or universal lower bound.

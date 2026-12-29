@@ -2607,3 +2607,9 @@ Research-Sync: main
 [Revised candidate](docs/QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md) global normalization via derivative bound, 7 spectra, 14 endpoint/scale defects; candidate degree 893..3,236,483 versus geometric 190,607..2.50486e12, not QSVT speedup. Still severe readout/degree, no phase/native/physical claim.
 
 Research-Sync: main
+
+
+## 2026-12-29 15:50 TH — conditional readout budget
+[Ideal independent binary model](docs/QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md): 14 source cases, 28 half-count/bias defect checks, high sufficient sample count for this estimator only. Reprioritize readout scaling and coherent estimator research; actual cost/timing/shot count null.
+
+Research-Sync: main

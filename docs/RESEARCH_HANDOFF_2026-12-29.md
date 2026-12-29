@@ -50,3 +50,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [Bounded odd inverse diagnostic](QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md): 7 sizes/14 defects, explicitly revise priority away from geometric candidate due degree and scale. Abhidhamma dependency/converse/non-harm as method; math independent. Next efficient bounded approximant/phase certificate, EXP00 SDK, EXP01 baseline; no hardware.
 
 [Supplemental revised bounded odd approximation](QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md) compares pinned geometric adverse candidate, obtains lower mathematical degree but still high and small output; 7 cases/14 defects; phases and native/measurement unresolved, EXP00 SDK/EXP01 physical open.
+
+## 15:50 TH cycle
+[Conditional readout model](QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md) 14 prior cases, 28 insufficiency/bias controls. Revise priority to readout scaling and coherent estimation with independent error certification; no actual shot or QPU resource count, EXP00 SDK and EXP01 physical baseline open.
