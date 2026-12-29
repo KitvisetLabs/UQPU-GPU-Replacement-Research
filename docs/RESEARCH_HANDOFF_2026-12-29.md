@@ -122,3 +122,5 @@ Observed actual archive grid 52501880091 success, raw JSON retained; star higher
 Observed actual EXP05 SDK 52503523619 success; 22 bounded projected checks, 4 negatives, synthetic basis counts actual, no physical/QSVT result. Next independent label block multiplication and naive repeat negative. EXP00 caveats, EXP01 measured baseline open.
 
 [EXP05 independent label product](QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) staged; actual CI required, no physical/QSVT claim.
+
+Observed actual 52503881970 SDK independent label products B² 16 correct, naive reused labels 16 defects, raw retained. Next bounded polynomial projection semantics, no QSVT phase/gate synthesis or physical result, EXP01 actual baseline pending.

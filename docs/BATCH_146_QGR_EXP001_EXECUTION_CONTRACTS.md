@@ -199,3 +199,5 @@ Observed 52501880091 archive-grid SDK success, CZ1/5/10 star higher24/22/17 of28
 Observed EXP05 52503523619 SDK success; 22 projected columns, four negative and two selected decomposition checks; QSVT phase and physical baseline pending.
 
 [Independent label product](QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) staged; no QSVT or native synthesis.
+
+Observed 52503881970 SDK B² control all16 independent labels correct, all16 repeated shared labels incorrect. Dense representation not gate synthesis or QSVT.
