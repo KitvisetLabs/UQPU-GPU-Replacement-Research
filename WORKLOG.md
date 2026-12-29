@@ -2773,3 +2773,5 @@ Research-Sync: main
 - 18:38 TH actual 52512425147 signed-tree exact CPU 3/3, four non-tree rejects and zero/triangle controls; no heldout/hardware.
 
 - 18:40 TH [cycle-syndrome exact CPU DP](docs/QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) staged; actual CI pending.
+
+- 18:43 TH actual 52513186608 cycle-syndrome DP success,7 exact argmax/four chord negatives and zero/triangle controls, rank0–4 actual states; no holdout/physical.

@@ -241,3 +241,5 @@ Observed 52511937758 exact greedy basins, 528 starts and 896 prior seed checks, 
 Observed 52512425147 actual three-tree exact CPU, four non-tree controls; structure-specific accepted output baseline, no GPU/QPU.
 
 [Cycle-syndrome exact DP](QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) staged; complexity cycle rank/output, no heldout/hardware.
+
+Observed 52513186608 exact cycle-syndrome CPU comparator 7/7, actual states/timing, four invalid chord controls; no GPU/QPU or full EXP01.

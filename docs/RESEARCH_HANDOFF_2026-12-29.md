@@ -170,3 +170,5 @@ Observed actual 52512425147 signed-tree exact CPU 3/3, four non-tree rejects, ze
 
 ## 18:40 TH
 [Cycle-syndrome DP](QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) staged, exact full argmax and rank state controls; no hardware/heldout. Common corpus map and strict inverse unchanged.
+
+Observed actual 52513186608 cycle syndrome DP seven exact optimum/full argmax, rank0–4, 4 invalid chord and two synthetic controls. Next rank/output scaling separate synthetic control; low-rank strong classical baseline. Strict inverse and physical gates unchanged.
