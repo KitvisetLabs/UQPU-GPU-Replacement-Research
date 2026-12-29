@@ -68,3 +68,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 16:20 TH round
 [Pinned SDK control](QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) staged dedicated read-only Actions, actual result pending. Inspect exact SHA run logs before recording observed controls. No paid provider/SDK result claimed until run. EXP01 physical baseline independent.
+
+[Observed 16:23 SDK result](QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) exact source run 52490437749/job 162386936611 verified Qiskit 2.5.2, seven cases/14 negative controls, raw JSON retained. Actual ideal SDK increment; no provider or measured hardware, test untouched. Next contrast ordinary parity SDK and equal-budget method selection on training/validation; EXP01 physical pending.

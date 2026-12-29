@@ -2649,3 +2649,9 @@ Research-Sync: main
 [Executable Qiskit test](docs/QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) syntax checked; local SDK unavailable, dedicated isolated CI uses existing pinned requirements. No actual result until run passes. Prior abstract checks preserved.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:23 TH — actual pinned SDK result
+Qiskit 2.5.2 [exact SDK control](docs/QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) run 52490437749/job 162386936611 SUCCESS, seven train/validation, 14 negative controls, max SDK component error 3.342e−16, dirty/infeasible roundoff max 3.957e−32. [Raw log JSON](benchmarks/results/qgr-exp00-qiskit-crosscheck-2026-12-29.json). No physical/target/provider result, test split untouched.
+
+Research-Sync: main

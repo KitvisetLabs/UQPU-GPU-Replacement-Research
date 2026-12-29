@@ -1,0 +1,76 @@
+{
+  "evidence_class": "PINNED_QISKIT_IDEAL_STATEVECTOR_CONTROL_ONLY",
+  "qiskit_version": "2.5.2",
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "cases": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "logical_register_width": 8,
+      "amplitude_max_abs_error": 3.3422138886441676e-16,
+      "infeasible_or_dirty_probability": 0.0,
+      "actual_sdk_probability_keys": 16,
+      "qubit0_basis_key": "00000001"
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "logical_register_width": 7,
+      "amplitude_max_abs_error": 2.3714374201337736e-16,
+      "infeasible_or_dirty_probability": 1.4417811779412544e-32,
+      "actual_sdk_probability_keys": 16,
+      "qubit0_basis_key": "0000001"
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "logical_register_width": 10,
+      "amplitude_max_abs_error": 2.227212004505268e-16,
+      "infeasible_or_dirty_probability": 0.0,
+      "actual_sdk_probability_keys": 32,
+      "qubit0_basis_key": "0000000001"
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "logical_register_width": 10,
+      "amplitude_max_abs_error": 1.507912809346807e-16,
+      "infeasible_or_dirty_probability": 0.0,
+      "actual_sdk_probability_keys": 32,
+      "qubit0_basis_key": "0000000001"
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "logical_register_width": 17,
+      "amplitude_max_abs_error": 1.8875832159447664e-16,
+      "infeasible_or_dirty_probability": 3.9566688895674833e-32,
+      "actual_sdk_probability_keys": 1024,
+      "qubit0_basis_key": "00000000000000001"
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "logical_register_width": 14,
+      "amplitude_max_abs_error": 2.830524433501838e-16,
+      "infeasible_or_dirty_probability": 2.847184455446179e-32,
+      "actual_sdk_probability_keys": 512,
+      "qubit0_basis_key": "00000000000001"
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "logical_register_width": 10,
+      "amplitude_max_abs_error": 2.306595211858756e-16,
+      "infeasible_or_dirty_probability": 1.801470256021454e-32,
+      "actual_sdk_probability_keys": 64,
+      "qubit0_basis_key": "0000000001"
+    }
+  ],
+  "negative_controls_detected": 14,
+  "test_split_touched": false,
+  "qpu_runs": 0,
+  "provider_jobs": 0,
+  "physical_measurements": 0,
+  "performance_claim": false
+}

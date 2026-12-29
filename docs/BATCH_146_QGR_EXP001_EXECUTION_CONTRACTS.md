@@ -159,3 +159,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Explicit clean parity prep](QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md) verifies abstract gauge-fixed H/CNOT preparation and logical scratch uncompute, no SDK hardware or measured comparison.
 
 [Composed abstract H/RZ/CX star circuit](QGR_EXP00_COMPOSED_STAR_GADGETS_2026-12-29.md) verifies full modeled prep/phase/mixer and actual logical gate-list counts, without SDK/native/physical claim or test tuning.
+
+[Actual pinned Qiskit ideal control](QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) run 52490437749 PASS; seven train/validation composed fixtures and 14 key/inverse defects. SDK ideal evidence, not physical target or full heldout EXP00 completion.
