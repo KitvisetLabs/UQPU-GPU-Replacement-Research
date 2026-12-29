@@ -272,3 +272,5 @@ Observed corrected actual52535443510 six restart/receipt cases. Positive execute
 
 ## 21:00 TH
 [Persistent selector ledger](QGR_EXP00_PERSISTENT_SELECTOR_LEDGER_2026-12-29.md) staged R11 actual process+SQLite restart/rollback, no hardware.
+
+Observed actual52536872176 six selector ledger controls. [Independent final permit ledger](QGR_EXP00_INDEPENDENT_FINAL_PERMIT_LEDGER_2026-12-29.md) staged selector-only vs full rollback, no native/QPU.

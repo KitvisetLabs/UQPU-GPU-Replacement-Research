@@ -1,0 +1,41 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_PERSISTENT_SELECTOR_LEDGER",
+  "rows": [
+    {
+      "case": "first",
+      "status": "selector-evidence-only",
+      "task_authorized": false
+    },
+    {
+      "case": "replay-after-restart",
+      "status": "blocked-replay",
+      "task_authorized": false
+    },
+    {
+      "case": "new-nonce-after-restart",
+      "status": "selector-evidence-only",
+      "task_authorized": false
+    },
+    {
+      "case": "revoked-after-restart",
+      "status": "blocked-revoked",
+      "task_authorized": false
+    },
+    {
+      "case": "rolled-back-ledger-reused-nonce",
+      "status": "selector-evidence-only",
+      "task_authorized": false
+    },
+    {
+      "case": "missing-ledger",
+      "status": "blocked-unavailable",
+      "task_authorized": false
+    }
+  ],
+  "actual_sqlite_version": "3.46.1",
+  "actual_process_restart": true,
+  "ordinary_ledger_rollback_revives_selector_evidence": true,
+  "production_peer_authenticated": false,
+  "secure_monotonic_state": false,
+  "native_devices": 0
+}
