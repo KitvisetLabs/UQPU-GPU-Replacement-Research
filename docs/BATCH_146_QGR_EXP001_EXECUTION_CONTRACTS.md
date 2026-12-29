@@ -193,3 +193,5 @@ Observed actual 52500532174 archive placement success, 42 exact controls and adv
 Observed 52501880091 archive-grid SDK success, CZ1/5/10 star higher24/22/17 of28, eight no evaluation at CZ10. No native target or execution.
 
 [Archive cap sensitivity](QGR_EXP00_ARCHIVED_CAP_SENSITIVITY_2026-12-29.md) actual derived 336 comparisons, no universal win; no target/heldout.
+
+[EXP05 bounded ideal block SDK control](QGR_EXP05_PINNED_SDK_BLOCK_2026-12-29.md) staged, no QSVT or physical claim.

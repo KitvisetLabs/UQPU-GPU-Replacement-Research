@@ -1075,3 +1075,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP00 archive static CZ all-grid proxy](docs/QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md) actual SDK 448 archive-grid translations; universal star preference refuted under proxy.
 
 [EXP00 archived cap coverage sensitivity](docs/QGR_EXP00_ARCHIVED_CAP_SENSITIVITY_2026-12-29.md) actual derived 336 comparisons, no hardware/heldout.
+
+[EXP05 pinned SDK ideal block](docs/QGR_EXP05_PINNED_SDK_BLOCK_2026-12-29.md) staged; actual SDK results pending.
