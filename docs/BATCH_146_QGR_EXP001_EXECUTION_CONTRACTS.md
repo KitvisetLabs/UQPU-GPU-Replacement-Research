@@ -225,3 +225,5 @@ Observed actual 52508357615 conditional iid CPU budget arithmetic, N1024 Cheby >
 Observed 52509023971 actual shared CPU graph exact comparator seven train/validation; full EXP01 GPU remains blocked, no quantum comparison.
 
 [Sample acceptance vs full optimum coverage](QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) staged; no physical samples, complete argmax distinct.
+
+Observed 52510005857 sample acceptance/optimum/coverage diagnostic; complete exact argmax distinct; no physical sample or heldout.

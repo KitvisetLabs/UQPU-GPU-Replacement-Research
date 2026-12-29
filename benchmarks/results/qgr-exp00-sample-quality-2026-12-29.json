@@ -1,0 +1,303 @@
+{
+  "evidence_class": "EXACT_LOGICAL_AND_STORED_IDEAL_SAMPLE_QUALITY_ONLY",
+  "rows": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "full_argmax_count": 2,
+      "exact_uniform_logical_accepted_count": 2,
+      "exact_uniform_logical_optimum_count": 2,
+      "uniform_logical": {
+        "accepted_probability": 0.0625,
+        "optimal_probability": 0.0625,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 47,
+        "ideal_independent_draws95_one_optimum": 47,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "actual_cpu_exact_full_argmax_median_ns": 16625.25,
+      "ordinary_stored_grid_best_accepted": {
+        "angle_index": 3,
+        "gamma": 0.0,
+        "beta": 1.1780972450961724,
+        "accepted_probability": 0.06250000000000003,
+        "optimal_probability": 0.06250000000000003,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 47,
+        "ideal_independent_draws95_one_optimum": 47,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "star_stored_grid_best_accepted": {
+        "angle_index": 26,
+        "gamma": 0.75,
+        "beta": 0.7853981633974483,
+        "accepted_probability": 0.37282392814768456,
+        "optimal_probability": 0.37282392814768456,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 7,
+        "ideal_independent_draws95_one_optimum": 7,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      }
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "full_argmax_count": 2,
+      "exact_uniform_logical_accepted_count": 2,
+      "exact_uniform_logical_optimum_count": 2,
+      "uniform_logical": {
+        "accepted_probability": 0.125,
+        "optimal_probability": 0.125,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 23,
+        "ideal_independent_draws95_one_optimum": 23,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "actual_cpu_exact_full_argmax_median_ns": 15221.1,
+      "ordinary_stored_grid_best_accepted": {
+        "angle_index": 30,
+        "gamma": 0.875,
+        "beta": 0.7853981633974483,
+        "accepted_probability": 0.2459583699318891,
+        "optimal_probability": 0.2459583699318891,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 11,
+        "ideal_independent_draws95_one_optimum": 11,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "star_stored_grid_best_accepted": {
+        "angle_index": 23,
+        "gamma": 0.625,
+        "beta": 1.1780972450961724,
+        "accepted_probability": 0.3531148765284133,
+        "optimal_probability": 0.3531148765284133,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 7,
+        "ideal_independent_draws95_one_optimum": 7,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      }
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "full_argmax_count": 2,
+      "exact_uniform_logical_accepted_count": 2,
+      "exact_uniform_logical_optimum_count": 2,
+      "uniform_logical": {
+        "accepted_probability": 0.03125,
+        "optimal_probability": 0.03125,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 95,
+        "ideal_independent_draws95_one_optimum": 95,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "actual_cpu_exact_full_argmax_median_ns": 23158.45,
+      "ordinary_stored_grid_best_accepted": {
+        "angle_index": 8,
+        "gamma": 0.25,
+        "beta": 0.0,
+        "accepted_probability": 0.03125000000000001,
+        "optimal_probability": 0.03125000000000001,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 95,
+        "ideal_independent_draws95_one_optimum": 95,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "star_stored_grid_best_accepted": {
+        "angle_index": 19,
+        "gamma": 0.5,
+        "beta": 1.1780972450961724,
+        "accepted_probability": 0.21789924103969505,
+        "optimal_probability": 0.21789924103969505,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 13,
+        "ideal_independent_draws95_one_optimum": 13,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      }
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "full_argmax_count": 2,
+      "exact_uniform_logical_accepted_count": 2,
+      "exact_uniform_logical_optimum_count": 2,
+      "uniform_logical": {
+        "accepted_probability": 0.03125,
+        "optimal_probability": 0.03125,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 95,
+        "ideal_independent_draws95_one_optimum": 95,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "actual_cpu_exact_full_argmax_median_ns": 24584.0,
+      "ordinary_stored_grid_best_accepted": {
+        "angle_index": 4,
+        "gamma": 0.125,
+        "beta": 0.0,
+        "accepted_probability": 0.03125000000000001,
+        "optimal_probability": 0.03125000000000001,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 95,
+        "ideal_independent_draws95_one_optimum": 95,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "star_stored_grid_best_accepted": {
+        "angle_index": 31,
+        "gamma": 0.875,
+        "beta": 1.1780972450961724,
+        "accepted_probability": 0.20481477265304798,
+        "optimal_probability": 0.20481477265304798,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 14,
+        "ideal_independent_draws95_one_optimum": 14,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      }
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "full_argmax_count": 2,
+      "exact_uniform_logical_accepted_count": 10,
+      "exact_uniform_logical_optimum_count": 2,
+      "uniform_logical": {
+        "accepted_probability": 0.0390625,
+        "optimal_probability": 0.0078125,
+        "accepted_nonoptimal_mass": 0.03125,
+        "ideal_independent_draws95_one_accepted": 76,
+        "ideal_independent_draws95_one_optimum": 382,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "actual_cpu_exact_full_argmax_median_ns": 63631.05,
+      "ordinary_stored_grid_best_accepted": {
+        "angle_index": 30,
+        "gamma": 0.875,
+        "beta": 0.7853981633974483,
+        "accepted_probability": 0.04985773399462171,
+        "optimal_probability": 0.04880241619098469,
+        "accepted_nonoptimal_mass": 0.001055317803637025,
+        "ideal_independent_draws95_one_accepted": 59,
+        "ideal_independent_draws95_one_optimum": 60,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "star_stored_grid_best_accepted": {
+        "angle_index": 23,
+        "gamma": 0.625,
+        "beta": 1.1780972450961724,
+        "accepted_probability": 0.3325020468601514,
+        "optimal_probability": 0.08122299406082074,
+        "accepted_nonoptimal_mass": 0.25127905279933066,
+        "ideal_independent_draws95_one_accepted": 8,
+        "ideal_independent_draws95_one_optimum": 36,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      }
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "full_argmax_count": 2,
+      "exact_uniform_logical_accepted_count": 4,
+      "exact_uniform_logical_optimum_count": 2,
+      "uniform_logical": {
+        "accepted_probability": 0.0625,
+        "optimal_probability": 0.03125,
+        "accepted_nonoptimal_mass": 0.03125,
+        "ideal_independent_draws95_one_accepted": 47,
+        "ideal_independent_draws95_one_optimum": 95,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "actual_cpu_exact_full_argmax_median_ns": 33541.35,
+      "ordinary_stored_grid_best_accepted": {
+        "angle_index": 6,
+        "gamma": 0.125,
+        "beta": 0.7853981633974483,
+        "accepted_probability": 0.005502998561922113,
+        "optimal_probability": 0.002370133636386268,
+        "accepted_nonoptimal_mass": 0.0031328649255358454,
+        "ideal_independent_draws95_one_accepted": 543,
+        "ideal_independent_draws95_one_optimum": 1263,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 0.999999996388637
+      },
+      "star_stored_grid_best_accepted": {
+        "angle_index": 19,
+        "gamma": 0.5,
+        "beta": 1.1780972450961724,
+        "accepted_probability": 0.37491189892900206,
+        "optimal_probability": 0.19833835065226618,
+        "accepted_nonoptimal_mass": 0.17657354827673588,
+        "ideal_independent_draws95_one_accepted": 7,
+        "ideal_independent_draws95_one_optimum": 14,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      }
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "full_argmax_count": 4,
+      "exact_uniform_logical_accepted_count": 4,
+      "exact_uniform_logical_optimum_count": 4,
+      "uniform_logical": {
+        "accepted_probability": 0.125,
+        "optimal_probability": 0.125,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 23,
+        "ideal_independent_draws95_one_optimum": 23,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "actual_cpu_exact_full_argmax_median_ns": 23488.4,
+      "ordinary_stored_grid_best_accepted": {
+        "angle_index": 9,
+        "gamma": 0.25,
+        "beta": 0.39269908169872414,
+        "accepted_probability": 0.05863103706742233,
+        "optimal_probability": 0.05863103706742233,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 50,
+        "ideal_independent_draws95_one_optimum": 50,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      },
+      "star_stored_grid_best_accepted": {
+        "angle_index": 23,
+        "gamma": 0.625,
+        "beta": 1.1780972450961724,
+        "accepted_probability": 0.45780434044717755,
+        "optimal_probability": 0.45780434044717755,
+        "accepted_nonoptimal_mass": 0.0,
+        "ideal_independent_draws95_one_accepted": 5,
+        "ideal_independent_draws95_one_optimum": 5,
+        "ideal_8192_draws_one_accepted_probability": 1.0,
+        "ideal_8192_draws_one_optimum_probability": 1.0
+      }
+    }
+  ],
+  "aggregate_optimal_mass_two_draw_full_coverage_counterexample": {
+    "concentrated": "0",
+    "spread": "1/8",
+    "same_optimal_mass": "1/2"
+  },
+  "zero_one_probability_controls": 2,
+  "test_split_touched": false,
+  "actual_sample_runs": 0,
+  "qpu_runs": 0,
+  "hardware_speed_claim": false,
+  "full_argmax_coverage_from_aggregate_probability": false
+}
