@@ -1,0 +1,45 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_INDEPENDENT_FINAL_PERMIT_LEDGER",
+  "rows": [
+    {
+      "case": "normal-before-revoke",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "captured-after-final-revoke",
+      "status": "blocked-final-revoked",
+      "visible": false
+    },
+    {
+      "case": "both-revoked",
+      "status": "blocked-revoked",
+      "visible": false
+    },
+    {
+      "case": "selector-only-rollback",
+      "status": "blocked-final-revoked",
+      "visible": false
+    },
+    {
+      "case": "missing-permit",
+      "status": "blocked-unknown-final-permit",
+      "visible": false
+    },
+    {
+      "case": "wrong-final-scope",
+      "status": "blocked-final-scope",
+      "visible": false
+    },
+    {
+      "case": "both-ledgers-rollback",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    }
+  ],
+  "actual_sqlite_version": "3.46.1",
+  "co_rollback_both_ordinary_ledgers_resumes": true,
+  "actual_production_authority": false,
+  "secure_monotonic_state": false,
+  "native_devices": 0
+}

@@ -274,3 +274,5 @@ Observed corrected actual52535443510 six restart/receipt cases. Positive execute
 [Persistent selector ledger](QGR_EXP00_PERSISTENT_SELECTOR_LEDGER_2026-12-29.md) staged R11 actual process+SQLite restart/rollback, no hardware.
 
 Observed actual52536872176 six selector ledger controls. [Independent final permit ledger](QGR_EXP00_INDEPENDENT_FINAL_PERMIT_LEDGER_2026-12-29.md) staged selector-only vs full rollback, no native/QPU.
+
+Observed actual52537229037 seven separate ledger cases: normal pre-revoke receipt, captured after final revoke denied, both revoked denied, selector-only rollback denied by retained final revoke, missing permit/wrong scope denied; full ordinary two-ledger rollback resumes whole graph host output (adverse). SQLite3.46.1, no actual protected anti-rollback/authority/native/QPU proof.

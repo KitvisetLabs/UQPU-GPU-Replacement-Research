@@ -279,3 +279,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [One-use challenge](QGR_EXP00_ONE_USE_CHALLENGE_2026-12-29.md) actual52533063198 and [sealed anchor capability](QGR_EXP00_SEALED_ANCHOR_CAPABILITY_2026-12-29.md) actual52533391278; actual host integrity versus current selector, no protected head/physical/full EXP01/heldout.
 
 [Local selector IPC](QGR_EXP00_LOCAL_SELECTOR_CHALLENGE_2026-12-29.md) actual52534914918 and [corrected selector restart](QGR_EXP00_SELECTOR_RESTART_REVOCATION_2026-12-29.md) actual52535443510; no protected selector/authority/physical/full EXP01/heldout.
+
+[Persistent selector ledger](QGR_EXP00_PERSISTENT_SELECTOR_LEDGER_2026-12-29.md) actual52536872176 and [separate final permit](QGR_EXP00_INDEPENDENT_FINAL_PERMIT_LEDGER_2026-12-29.md) actual52537229037; ordinary persistence not protected freshness, no QPU/GPU/heldout/full EXP01.

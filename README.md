@@ -1131,3 +1131,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [One-use challenge and sealed anchor capability boundary](docs/QGR_EXP00_SEALED_ANCHOR_CAPABILITY_2026-12-29.md): actual SQLite replay and Linux sealed descriptor counterexamples, reciprocal local-only evidence. Research owner: Kanutsanan Pongpanna.
 
 - [Local selector challenge and restart evidence](docs/QGR_EXP00_SELECTOR_RESTART_REVOCATION_2026-12-29.md): actual separate host process and restart/current-state counterexamples, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
+
+- [Persistent selector and independent final permit ledger](docs/QGR_EXP00_INDEPENDENT_FINAL_PERMIT_LEDGER_2026-12-29.md): actual host normal restart and correlated rollback controls, no native/physical proof. Research owner: Kanutsanan Pongpanna.
