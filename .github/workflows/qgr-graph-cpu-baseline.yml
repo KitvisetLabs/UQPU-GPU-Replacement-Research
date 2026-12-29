@@ -9,6 +9,7 @@ on:
       - "benchmarks/experiments/qgr_graph_exact_greedy_basins.py"
       - "benchmarks/experiments/qgr_graph_tree_exact.py"
       - "benchmarks/experiments/qgr_graph_cycle_syndrome_dp.py"
+      - "benchmarks/experiments/qgr_graph_cycle_rank_scaling.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -20,6 +21,7 @@ on:
       - "benchmarks/experiments/qgr_graph_exact_greedy_basins.py"
       - "benchmarks/experiments/qgr_graph_tree_exact.py"
       - "benchmarks/experiments/qgr_graph_cycle_syndrome_dp.py"
+      - "benchmarks/experiments/qgr_graph_cycle_rank_scaling.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -50,6 +52,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_tree_exact.py
       - name: Run exact cycle-syndrome CPU baseline and feasibility controls
         run: python benchmarks/experiments/qgr_graph_cycle_syndrome_dp.py
+      - name: Run controlled synthetic cycle-rank scaling
+        run: python benchmarks/experiments/qgr_graph_cycle_rank_scaling.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

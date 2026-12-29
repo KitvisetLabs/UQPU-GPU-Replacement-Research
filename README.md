@@ -1101,3 +1101,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP00 signed-tree exact comparator](docs/QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) actual exact three tree CPU baselines and four non-tree rejects; no heldout/hardware.
 
 [EXP00 exact cycle-syndrome DP](docs/QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) actual exact 7 graphs, rank0–4, four infeasible chord controls; no heldout/hardware.
+
+[Separate synthetic cycle-rank scaling](docs/QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) staged; not frozen workload/heldout.

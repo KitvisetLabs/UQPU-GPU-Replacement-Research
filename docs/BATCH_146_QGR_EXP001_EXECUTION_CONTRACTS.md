@@ -243,3 +243,5 @@ Observed 52512425147 actual three-tree exact CPU, four non-tree controls; struct
 [Cycle-syndrome exact DP](QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) staged; complexity cycle rank/output, no heldout/hardware.
 
 Observed 52513186608 exact cycle-syndrome CPU comparator 7/7, actual states/timing, four invalid chord controls; no GPU/QPU or full EXP01.
+
+[Separate synthetic cycle-rank scaling](QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) staged; no altered frozen data/heldout.
