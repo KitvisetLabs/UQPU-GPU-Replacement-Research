@@ -80,3 +80,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [Matched-grid diagnostic](QGR_EXP00_MATCHED_IDEAL_GRID_2026-12-29.md) all 448 points retained, star grid-best higher all 7 but greater logical gate list cost, prior fixed-angle unfavorable evidence retained. Next matched resource cap and independent SDK confirmation, freeze train/validation method before heldout; EXP01 physical open.
 
 [Supplemental unit logical cap replay](QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md) all 28 proxy order cases star best higher, only stored grid reanalysis. Move to target/native weighted comparison and independent freeze, no heldout or physical advantage.
+
+## 16:50 TH
+[Weighted gate proxy](QGR_EXP00_WEIGHTED_GATE_PROXY_2026-12-29.md) reversals under CX weight 5/10, no universal winner. [Synthetic Qiskit basis](QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) staged, get actual run logs before recording result. EXP01 actual physical/heldout premature.

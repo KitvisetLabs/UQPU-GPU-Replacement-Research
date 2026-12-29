@@ -2679,3 +2679,9 @@ Research-Sync: main
 [Stored grid prefix replay](docs/QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md) 7 fixtures ×4 deterministic orders; star best quality higher in all 28 conditional proxy cases despite fewer points; explicit cap/overrun and prior adverse observation retained. Not native work, no new statevectors or hardware.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:50 TH — weighted CX cap and SDK basis staging
+[Weighted proxy](docs/QGR_EXP00_WEIGHTED_GATE_PROXY_2026-12-29.md) 84 prefixes, star higher 28/28,26/28,22/28 at 1/5/10 weights. [Synthetic basis](docs/QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) syntax checked, actual CI pending; no native work claim.
+
+Research-Sync: main

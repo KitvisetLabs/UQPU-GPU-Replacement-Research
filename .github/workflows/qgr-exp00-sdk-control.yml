@@ -38,6 +38,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp00_qiskit_crosscheck.py
       - name: Run fixed-angle SDK acceptance contrast
         run: python benchmarks/experiments/qgr_exp00_qiskit_acceptance_contrast.py
+      - name: Run synthetic all-to-all basis decomposition
+        run: python benchmarks/experiments/qgr_exp00_synthetic_basis_control.py
       - name: Verify clean tracked checkout
         run: |
           git diff --exit-code

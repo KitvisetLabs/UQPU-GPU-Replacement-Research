@@ -1059,3 +1059,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP00 matched 32-point ideal grid](docs/QGR_EXP00_MATCHED_IDEAL_GRID_2026-12-29.md): 448 evaluations on train/validation, resource counts unequal; not winner claim.
 
 - [Equal unit logical gate-list cap replay](docs/QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md): 28 fixture/order cases, proxy cap only, not physical resource/method winner.
+
+- [Weighted logical CX cap sensitivity](docs/QGR_EXP00_WEIGHTED_GATE_PROXY_2026-12-29.md): universal star proxy improvement fails at higher CX weight; [synthetic SDK basis](docs/QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) pending.

@@ -1,0 +1,1608 @@
+{
+  "evidence_class": "STORED_GRID_WEIGHTED_LOGICAL_CX_PROXY_REPLAY_ONLY",
+  "source_sha256": {
+    "grid": "708ea549c586f86cc3d2557e1b0d1a1debfc4b68e775b760d95b2b7534736f4d",
+    "star": "ade48e351b2105967e3a536d7b3e9af9b3c9043c818126e97cfb6c4f6f7e1468",
+    "manifest": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d"
+  },
+  "weights": [
+    1,
+    5,
+    10
+  ],
+  "order_offsets": [
+    0,
+    7,
+    16,
+    23
+  ],
+  "cases": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "ordinary_single_other": 12,
+      "ordinary_cx": 0,
+      "star_single_other": 29,
+      "star_cx": 14,
+      "comparisons": [
+        {
+          "cx_weight": 1,
+          "offset": 0,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 344,
+            "unused": 40,
+            "best_accepted": 0.37282392814768456
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 7,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 344,
+            "unused": 40,
+            "best_accepted": 0.35123385901097487
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 16,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 344,
+            "unused": 40,
+            "best_accepted": 0.3365335413258395
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 23,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 344,
+            "unused": 40,
+            "best_accepted": 0.3365335413258395
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 0,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 297,
+            "unused": 87,
+            "best_accepted": 0.37282392814768456
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 7,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 297,
+            "unused": 87,
+            "best_accepted": 0.13219886697107444
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 16,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 297,
+            "unused": 87,
+            "best_accepted": 0.14550402038885324
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 23,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 297,
+            "unused": 87,
+            "best_accepted": 0.3365335413258395
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 0,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 338,
+            "unused": 46,
+            "best_accepted": 0.062499999999999986
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "offset": 7,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 338,
+            "unused": 46,
+            "best_accepted": 0.13219886697107444
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 16,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 338,
+            "unused": 46,
+            "best_accepted": 0.062499999999999986
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "offset": 23,
+          "cap": 384,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 384,
+            "unused": 0,
+            "best_accepted": 0.06250000000000003
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 338,
+            "unused": 46,
+            "best_accepted": 0.3365335413258395
+          },
+          "star_quality_higher": true
+        }
+      ]
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "ordinary_single_other": 13,
+      "ordinary_cx": 6,
+      "star_single_other": 27,
+      "star_cx": 18,
+      "comparisons": [
+        {
+          "cx_weight": 1,
+          "offset": 0,
+          "cap": 608,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 608,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 585,
+            "unused": 23,
+            "best_accepted": 0.33472673884807796
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 7,
+          "cap": 608,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 608,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 585,
+            "unused": 23,
+            "best_accepted": 0.33472673884807796
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 16,
+          "cap": 608,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 608,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 585,
+            "unused": 23,
+            "best_accepted": 0.3531148765284133
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 23,
+          "cap": 608,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 608,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 585,
+            "unused": 23,
+            "best_accepted": 0.3531148765284133
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 0,
+          "cap": 1376,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1376,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 1287,
+            "unused": 89,
+            "best_accepted": 0.33472673884807796
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 7,
+          "cap": 1376,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1376,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 1287,
+            "unused": 89,
+            "best_accepted": 0.33472673884807796
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 16,
+          "cap": 1376,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1376,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 1287,
+            "unused": 89,
+            "best_accepted": 0.3531148765284133
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 23,
+          "cap": 1376,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1376,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 1287,
+            "unused": 89,
+            "best_accepted": 0.3531148765284133
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 0,
+          "cap": 2336,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2336,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 2277,
+            "unused": 59,
+            "best_accepted": 0.33472673884807796
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 7,
+          "cap": 2336,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2336,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 2277,
+            "unused": 59,
+            "best_accepted": 0.33472673884807796
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 16,
+          "cap": 2336,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2336,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 2277,
+            "unused": 59,
+            "best_accepted": 0.3531148765284133
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 23,
+          "cap": 2336,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2336,
+            "unused": 0,
+            "best_accepted": 0.2459583699318891
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 2277,
+            "unused": 59,
+            "best_accepted": 0.3531148765284133
+          },
+          "star_quality_higher": true
+        }
+      ]
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "ordinary_single_other": 15,
+      "ordinary_cx": 0,
+      "star_single_other": 36,
+      "star_cx": 32,
+      "comparisons": [
+        {
+          "cx_weight": 1,
+          "offset": 0,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 7,
+            "cost": 476,
+            "unused": 4,
+            "best_accepted": 0.08118966399569572
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 7,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 7,
+            "cost": 476,
+            "unused": 4,
+            "best_accepted": 0.1536543611567717
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 16,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 7,
+            "cost": 476,
+            "unused": 4,
+            "best_accepted": 0.20099023014249653
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 23,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 7,
+            "cost": 476,
+            "unused": 4,
+            "best_accepted": 0.20099023014249653
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 0,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 392,
+            "unused": 88,
+            "best_accepted": 0.03125
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "offset": 7,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 392,
+            "unused": 88,
+            "best_accepted": 0.07798892010671392
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 16,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 392,
+            "unused": 88,
+            "best_accepted": 0.03125
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "offset": 23,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 2,
+            "cost": 392,
+            "unused": 88,
+            "best_accepted": 0.20099023014249653
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 0,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 356,
+            "unused": 124,
+            "best_accepted": 0.03125
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "offset": 7,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 356,
+            "unused": 124,
+            "best_accepted": 0.07798892010671392
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 16,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 356,
+            "unused": 124,
+            "best_accepted": 0.03125
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "offset": 23,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 356,
+            "unused": 124,
+            "best_accepted": 0.20099023014249653
+          },
+          "star_quality_higher": true
+        }
+      ]
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "ordinary_single_other": 15,
+      "ordinary_cx": 0,
+      "star_single_other": 36,
+      "star_cx": 24,
+      "comparisons": [
+        {
+          "cx_weight": 1,
+          "offset": 0,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.20386545772432627
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 7,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.20386545772432627
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 16,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.1905617788369715
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 23,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 8,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.1905617788369715
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 0,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 468,
+            "unused": 12,
+            "best_accepted": 0.1014716919509348
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 7,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 468,
+            "unused": 12,
+            "best_accepted": 0.05927162856561582
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 16,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 468,
+            "unused": 12,
+            "best_accepted": 0.045153486223369003
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 23,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 3,
+            "cost": 468,
+            "unused": 12,
+            "best_accepted": 0.1905617788369715
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 0,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 276,
+            "unused": 204,
+            "best_accepted": 0.03125
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "offset": 7,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 276,
+            "unused": 204,
+            "best_accepted": 0.05927162856561582
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 16,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 276,
+            "unused": 204,
+            "best_accepted": 0.03125
+          },
+          "star_quality_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "offset": 23,
+          "cap": 480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 480,
+            "unused": 0,
+            "best_accepted": 0.03125000000000001
+          },
+          "star": {
+            "evaluations": 1,
+            "cost": 276,
+            "unused": 204,
+            "best_accepted": 0.1905617788369715
+          },
+          "star_quality_higher": true
+        }
+      ]
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "ordinary_single_other": 33,
+      "ordinary_cx": 18,
+      "star_single_other": 65,
+      "star_cx": 58,
+      "comparisons": [
+        {
+          "cx_weight": 1,
+          "offset": 0,
+          "cap": 1632,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1632,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 1599,
+            "unused": 33,
+            "best_accepted": 0.28244978664343834
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 7,
+          "cap": 1632,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1632,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 1599,
+            "unused": 33,
+            "best_accepted": 0.28244978664343834
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 16,
+          "cap": 1632,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1632,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 1599,
+            "unused": 33,
+            "best_accepted": 0.3325020468601514
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 23,
+          "cap": 1632,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1632,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 13,
+            "cost": 1599,
+            "unused": 33,
+            "best_accepted": 0.3325020468601514
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 0,
+          "cap": 3936,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 3936,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 3905,
+            "unused": 31,
+            "best_accepted": 0.28244978664343834
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 7,
+          "cap": 3936,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 3936,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 3905,
+            "unused": 31,
+            "best_accepted": 0.28244978664343834
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 16,
+          "cap": 3936,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 3936,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 3905,
+            "unused": 31,
+            "best_accepted": 0.3325020468601514
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 23,
+          "cap": 3936,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 3936,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 11,
+            "cost": 3905,
+            "unused": 31,
+            "best_accepted": 0.3325020468601514
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 0,
+          "cap": 6816,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 6816,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 10,
+            "cost": 6450,
+            "unused": 366,
+            "best_accepted": 0.28244978664343834
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 7,
+          "cap": 6816,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 6816,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 10,
+            "cost": 6450,
+            "unused": 366,
+            "best_accepted": 0.28244978664343834
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 16,
+          "cap": 6816,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 6816,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 10,
+            "cost": 6450,
+            "unused": 366,
+            "best_accepted": 0.3325020468601514
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 23,
+          "cap": 6816,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 6816,
+            "unused": 0,
+            "best_accepted": 0.04985773399462171
+          },
+          "star": {
+            "evaluations": 10,
+            "cost": 6450,
+            "unused": 366,
+            "best_accepted": 0.3325020468601514
+          },
+          "star_quality_higher": true
+        }
+      ]
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "ordinary_single_other": 31,
+      "ordinary_cx": 24,
+      "star_single_other": 56,
+      "star_cx": 46,
+      "comparisons": [
+        {
+          "cx_weight": 1,
+          "offset": 0,
+          "cap": 1760,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1760,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 17,
+            "cost": 1734,
+            "unused": 26,
+            "best_accepted": 0.3468761057554284
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 7,
+          "cap": 1760,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1760,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 17,
+            "cost": 1734,
+            "unused": 26,
+            "best_accepted": 0.3468761057554284
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 16,
+          "cap": 1760,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1760,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 17,
+            "cost": 1734,
+            "unused": 26,
+            "best_accepted": 0.37491189892900206
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 23,
+          "cap": 1760,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1760,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 17,
+            "cost": 1734,
+            "unused": 26,
+            "best_accepted": 0.37491189892900206
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 0,
+          "cap": 4832,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4832,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 4576,
+            "unused": 256,
+            "best_accepted": 0.3468761057554284
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 7,
+          "cap": 4832,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4832,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 4576,
+            "unused": 256,
+            "best_accepted": 0.3468761057554284
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 16,
+          "cap": 4832,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4832,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 4576,
+            "unused": 256,
+            "best_accepted": 0.37491189892900206
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 23,
+          "cap": 4832,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4832,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 4576,
+            "unused": 256,
+            "best_accepted": 0.37491189892900206
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 0,
+          "cap": 8672,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 8672,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 8256,
+            "unused": 416,
+            "best_accepted": 0.3468761057554284
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 7,
+          "cap": 8672,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 8672,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 8256,
+            "unused": 416,
+            "best_accepted": 0.3468761057554284
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 16,
+          "cap": 8672,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 8672,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 8256,
+            "unused": 416,
+            "best_accepted": 0.37491189892900206
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 23,
+          "cap": 8672,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 8672,
+            "unused": 0,
+            "best_accepted": 0.005502998561922113
+          },
+          "star": {
+            "evaluations": 16,
+            "cost": 8256,
+            "unused": 416,
+            "best_accepted": 0.37491189892900206
+          },
+          "star_quality_higher": true
+        }
+      ]
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "ordinary_single_other": 20,
+      "ordinary_cx": 12,
+      "star_single_other": 39,
+      "star_cx": 28,
+      "comparisons": [
+        {
+          "cx_weight": 1,
+          "offset": 0,
+          "cap": 1024,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1024,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 15,
+            "cost": 1005,
+            "unused": 19,
+            "best_accepted": 0.4183684098714493
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 7,
+          "cap": 1024,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1024,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 15,
+            "cost": 1005,
+            "unused": 19,
+            "best_accepted": 0.4183684098714493
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 16,
+          "cap": 1024,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1024,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 15,
+            "cost": 1005,
+            "unused": 19,
+            "best_accepted": 0.45780434044717755
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 1,
+          "offset": 23,
+          "cap": 1024,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 1024,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 15,
+            "cost": 1005,
+            "unused": 19,
+            "best_accepted": 0.45780434044717755
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 0,
+          "cap": 2560,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2560,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 2506,
+            "unused": 54,
+            "best_accepted": 0.4183684098714493
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 7,
+          "cap": 2560,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2560,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 2506,
+            "unused": 54,
+            "best_accepted": 0.4183684098714493
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 16,
+          "cap": 2560,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2560,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 2506,
+            "unused": 54,
+            "best_accepted": 0.45780434044717755
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 5,
+          "offset": 23,
+          "cap": 2560,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 2560,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 2506,
+            "unused": 54,
+            "best_accepted": 0.45780434044717755
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 0,
+          "cap": 4480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4480,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 4466,
+            "unused": 14,
+            "best_accepted": 0.4183684098714493
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 7,
+          "cap": 4480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4480,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 4466,
+            "unused": 14,
+            "best_accepted": 0.4183684098714493
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 16,
+          "cap": 4480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4480,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 4466,
+            "unused": 14,
+            "best_accepted": 0.45780434044717755
+          },
+          "star_quality_higher": true
+        },
+        {
+          "cx_weight": 10,
+          "offset": 23,
+          "cap": 4480,
+          "ordinary": {
+            "evaluations": 32,
+            "cost": 4480,
+            "unused": 0,
+            "best_accepted": 0.05863103706742233
+          },
+          "star": {
+            "evaluations": 14,
+            "cost": 4466,
+            "unused": 14,
+            "best_accepted": 0.45780434044717755
+          },
+          "star_quality_higher": true
+        }
+      ]
+    }
+  ],
+  "prefix_budget_controls": 84,
+  "new_statevectors": 0,
+  "qpu_runs": 0,
+  "test_split_touched": false,
+  "native_cost_claim": false
+}
