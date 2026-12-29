@@ -23,6 +23,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_scoped_scalar_envelope.py"
       - "benchmarks/experiments/qgr_exp05_matched_scalar_sparse.py"
       - "benchmarks/experiments/qgr_exp05_multiquery_budget.py"
+      - "benchmarks/experiments/qgr_exp05_prefix_query_control.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -46,6 +47,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_scoped_scalar_envelope.py"
       - "benchmarks/experiments/qgr_exp05_matched_scalar_sparse.py"
       - "benchmarks/experiments/qgr_exp05_multiquery_budget.py"
+      - "benchmarks/experiments/qgr_exp05_prefix_query_control.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -104,6 +106,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_matched_scalar_sparse.py
       - name: Measure matched multi-coordinate query budget
         run: python benchmarks/experiments/qgr_exp05_multiquery_budget.py
+      - name: Measure exact prefix query control
+        run: python benchmarks/experiments/qgr_exp05_prefix_query_control.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

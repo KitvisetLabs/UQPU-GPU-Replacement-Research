@@ -1,0 +1,3 @@
+# Exact prefix query control — 2026-12-29
+
+Research owner: Kanutsanan Pongpanna. Same ordered batch input and exact selected outputs; prefix weighted and suffix weighted sums permit coordinate calculation with setup tracked, verify exact equality to direct row and strict reference. Three actual host component medians, no universal complexity/hardware claim. [Prior batch](QGR_EXP05_MULTIQUERY_BUDGET_2026-12-29.md), CPython/PSF3.12.16 [fractions](https://docs.python.org/3.12/library/fractions.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): PT setup/query reuse, YA low query count, DS no physical equivalence. [Runner](../benchmarks/experiments/qgr_exp05_prefix_query_control.py). Actual CI pending.
