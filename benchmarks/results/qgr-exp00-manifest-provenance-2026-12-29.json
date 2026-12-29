@@ -1,0 +1,71 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_MANIFEST_PROVENANCE_CONTROL",
+  "manifest_pin": "e16755f0a4e604bd7e6814d753f6193e831b33338d2e83ac50a72d1ed5896f50",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "verified-manifest-only",
+      "task_authorized": false
+    },
+    {
+      "case": "unknown-trust",
+      "status": "blocked-unknown-trust",
+      "task_authorized": false
+    },
+    {
+      "case": "unknown-signer",
+      "status": "blocked-signer",
+      "task_authorized": false
+    },
+    {
+      "case": "wrong-key",
+      "status": "blocked-mac",
+      "task_authorized": false
+    },
+    {
+      "case": "tampered-without-resign",
+      "status": "blocked-mac",
+      "task_authorized": false
+    },
+    {
+      "case": "resigned-altered-manifest",
+      "status": "blocked-manifest-pin",
+      "task_authorized": false
+    },
+    {
+      "case": "resigned-wrong-scope",
+      "status": "blocked-scope",
+      "task_authorized": false
+    },
+    {
+      "case": "resigned-inner-wrong-scope",
+      "status": "blocked-scope",
+      "task_authorized": false
+    },
+    {
+      "case": "valid-old-version-replay",
+      "status": "blocked-version",
+      "task_authorized": false
+    },
+    {
+      "case": "future-version",
+      "status": "blocked-version",
+      "task_authorized": false
+    },
+    {
+      "case": "boolean-version",
+      "status": "blocked-version",
+      "task_authorized": false
+    },
+    {
+      "case": "wrong-shape",
+      "status": "blocked-shape",
+      "task_authorized": false
+    }
+  ],
+  "co_rollback_old_trust_admits_manifest_only": true,
+  "production_signer_authenticated": false,
+  "secure_monotonic_trust": false,
+  "native_devices": 0,
+  "actual_model_runs": 0
+}

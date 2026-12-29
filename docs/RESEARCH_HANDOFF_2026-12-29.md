@@ -237,3 +237,5 @@ Observed actual52526414121 ten staging cases; normal1848 bytes host receipt acce
 
 ## 20:10 TH
 [Manifest provenance](QGR_EXP00_MANIFEST_PROVENANCE_2026-12-29.md) staged R06 independent scope/version/pin fixture, no authority or physical evidence.
+
+Observed actual52527816820 twelve provenance controls and co-rollback counterexample. [Scoped checkpoint resume](QGR_EXP00_SCOPED_CHECKPOINT_RESUME_2026-12-29.md) staged independent prefix/authority/quota, no physical gates.
