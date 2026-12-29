@@ -2723,3 +2723,5 @@ Research-Sync: main
 - 17:30 TH staged [archive all-grid CZ proxy](docs/QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md); actual SDK pending.
 
 - 17:34 TH actual SDK run 52501880091 success, 448 routed circuits/14 selected score/layout controls/84 prefix comparisons, star higher24/22/17 of28, eight no-evaluation CZ10; adverse retained.
+
+- 17:36 TH archive cap sensitivity actual V8 kernel, 84 baseline and168 boundary checks/336 comparisons; CZ10 half cap 12 star no evaluation, quadruple still2 ordinary higher/tie.

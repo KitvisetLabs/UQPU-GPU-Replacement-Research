@@ -113,3 +113,5 @@ Observed 52500532174 actual SDK success, raw JSON retained with 42 layout/paddin
 [Archive all-grid CZ proxy](QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md) staged; actual logs required for observed counts and matched prefix results. EXP01 actual measured baseline open.
 
 Observed actual archive grid 52501880091 success, raw JSON retained; star higher24/22/17 of28 and eight CZ10 zero-evaluation prefix cases. No universal winner. Next cap/coverage analysis and predeclared selection rule before heldout, EXP01 actual baseline pending.
+
+[Archive cap coverage sensitivity](QGR_EXP00_ARCHIVED_CAP_SENSITIVITY_2026-12-29.md) actual kernel reanalysis, 84 baseline verified/168 boundary/336 variants; no universal star. Next predeclare coverage/resource rule; measured EXP01 actual baseline open.

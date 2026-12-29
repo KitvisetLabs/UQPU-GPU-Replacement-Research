@@ -191,3 +191,5 @@ Observed actual 52500532174 archive placement success, 42 exact controls and adv
 [Archive static CZ all-grid proxy](QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md) staged; no physical cost or holdout.
 
 Observed 52501880091 archive-grid SDK success, CZ1/5/10 star higher24/22/17 of28, eight no evaluation at CZ10. No native target or execution.
+
+[Archive cap sensitivity](QGR_EXP00_ARCHIVED_CAP_SENSITIVITY_2026-12-29.md) actual derived 336 comparisons, no universal win; no target/heldout.
