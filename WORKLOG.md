@@ -2613,3 +2613,9 @@ Research-Sync: main
 [Ideal independent binary model](docs/QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md): 14 source cases, 28 half-count/bias defect checks, high sufficient sample count for this estimator only. Reprioritize readout scaling and coherent estimator research; actual cost/timing/shot count null.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental restricted iid two-point analysis
+[Conditional necessary bound](docs/QGR_EXP05_IID_READOUT_LOWER_BOUND_2026-12-29.md), 14 records and 28 counterconditions, explicit unknown-mean/iid assumption; previous sufficient JSON large ints corrected from raw Python output (binary64 intermediary rounding). No measured shots or universal quantum lower bound.
+
+Research-Sync: main

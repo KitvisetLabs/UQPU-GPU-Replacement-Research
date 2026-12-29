@@ -149,3 +149,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Revised bounded odd Chebyshev family](QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md) improves candidate degree relative to geometric negative finding; analytic bound, 7 diagnostic sizes and 14 defects; no realized QSVT or hardware comparison.
 
 [Conditional readout budget](QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md) derives conservative sufficient independent-binary trials for two prior scales; not measured shots, actual estimator or universal lower bound.
+
+[Restricted iid necessary bound](QGR_EXP05_IID_READOUT_LOWER_BOUND_2026-12-29.md) conditional on two unknown-mean hypotheses, independent binary trials; prior sufficient JSON exact integers corrected, no actual resource claim.
