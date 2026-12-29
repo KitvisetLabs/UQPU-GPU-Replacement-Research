@@ -525,3 +525,18 @@ Batch 131 does not establish a new physical law, quantum advantage, readable-mem
 | **H** | Dated DOE report watch; multilingual plan context preserved | Strategy/publication | Translate priorities into staged, falsifiable work packages |
 
 **Integration result:** no new physical law, real-QPU advantage, material substitution, accepted fuel, net fusion electricity, lower WACC or Data-Center-to-One-Phone milestone is established. FND-001–006, EQN-001–006, INV-025/026/027 and INV-029–035 remain active and evidence-gated.
+
+
+## 2026-12-29 — EXP-00 partial exact semantic controls
+| Lane | Current advance / status | Boundary / next gate |
+|---|---|---|
+| A | ADVANCED_SOFTWARE_TEST: Independent Fraction oracle compared direct/QUBO/Ising and canonical parity on 688 logical states. | Complete SDK-specific measurement and QAOA energy controls against frozen manifests. |
+| B | REVIEWED_INTERFACE_ONLY: Explicit single-register qubit0-right versus vertex0-left controls tested locally; no provider or live SDK. | Pin provider SDK adapter and target metadata; no job without consent. |
+| C | ADVANCED_SOFTWARE_TEST: 7,072 physical strings checked; 6,728 infeasible rejected, feasible decode/round-trip checked. | Record actual reconstruction/memory/I/O accounting before performance claims. |
+| D | BLOCKED_NO_DEVICE_MEASUREMENTS: No fabricated qubit or chip inference from logical/physical string counts. | Compare device demands only after target-aware circuit compilation and resource data. |
+| E | BLOCKED_NO_ENERGY_OR_MATERIAL_MEASUREMENTS: No energy, cooling, Pangola material or fuel/fusion run. | Keep BIO-001/FUS-001 independent evidence gates; telemetry before joules/task. |
+| F | ADVANCED_EVIDENCE_CONTRACT: Hashes, full argmax, exact regret, fixture split and failure controls recorded; no cost/latency. | EXP-01 matched tuned CPU/GPU calibration; update accepted-task full boundary. |
+| G | BLOCKED_NO_MANUFACTURING_DATA: No manufacturing specifications or process measurements. | D/G co-design only after device and circuit requirements; no cost/yield extrapolation. |
+| H | REVIEWED_STRATEGIC_BOUNDARY: Owner phone-class target and six-language plan retained; no financing/cost claim. | Keep FIN-001 scenario distinct; quantify cost impact after measured gate. |
+
+Full 28-pair and selected multi-lane record: [INT-20261229-EXP00-EXACT-PACKET](../integration/INT-20261229-EXP00-EXACT-PACKET.json). FND/EQN reviewed, no new physical claims. [Actual packet](QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md).

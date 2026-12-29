@@ -1,0 +1,256 @@
+{
+  "id": "INT-20261229-EXP00-EXACT-PACKET",
+  "date": "2026-12-29",
+  "source_main": "1c78a3b63e168655a32d070a362a9c6723654ecb",
+  "primary_owner": "A",
+  "integration_owner": "F",
+  "evidence_class": "SOFTWARE_CONTRACT_AND_MODEL_ONLY_EXACT_SMALL_INSTANCE_REFERENCE",
+  "source_artifacts": [
+    {
+      "path": "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json",
+      "sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d"
+    },
+    {
+      "path": "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json",
+      "sha256": "573ad3150cff7032d9325c864417b9c08f57ceda7777796f0f8d0abc9cbd52ee"
+    }
+  ],
+  "output_contract": "Same frozen signed-Max-Cut objective; exact score and full argmax; parity feasibility before decode; normalized regret <= 0.05.",
+  "baseline": "Fraction exact independent enumeration",
+  "combined": "existing repository signed Max-Cut lowering and parity encoding software",
+  "observed": {
+    "logical_assignments": 688,
+    "physical_strings": 7072,
+    "infeasible_rejected": 6728,
+    "quality_passes_among_enumerated_states": 32,
+    "positive_controls": 6,
+    "negative_controls_rejected": 7
+  },
+  "physical_measurements": null,
+  "cost": null,
+  "energy": null,
+  "lanes": [
+    {
+      "lane": "A",
+      "status": "ADVANCED_SOFTWARE_TEST",
+      "observed": "Independent Fraction oracle compared direct/QUBO/Ising and canonical parity on 688 logical states.",
+      "next": "Complete SDK-specific measurement and QAOA energy controls against frozen manifests."
+    },
+    {
+      "lane": "B",
+      "status": "REVIEWED_INTERFACE_ONLY",
+      "observed": "Explicit single-register qubit0-right versus vertex0-left controls tested locally; no provider or live SDK.",
+      "next": "Pin provider SDK adapter and target metadata; no job without consent."
+    },
+    {
+      "lane": "C",
+      "status": "ADVANCED_SOFTWARE_TEST",
+      "observed": "7,072 physical strings checked; 6,728 infeasible rejected, feasible decode/round-trip checked.",
+      "next": "Record actual reconstruction/memory/I/O accounting before performance claims."
+    },
+    {
+      "lane": "D",
+      "status": "BLOCKED_NO_DEVICE_MEASUREMENTS",
+      "observed": "No fabricated qubit or chip inference from logical/physical string counts.",
+      "next": "Compare device demands only after target-aware circuit compilation and resource data."
+    },
+    {
+      "lane": "E",
+      "status": "BLOCKED_NO_ENERGY_OR_MATERIAL_MEASUREMENTS",
+      "observed": "No energy, cooling, Pangola material or fuel/fusion run.",
+      "next": "Keep BIO-001/FUS-001 independent evidence gates; telemetry before joules/task."
+    },
+    {
+      "lane": "F",
+      "status": "ADVANCED_EVIDENCE_CONTRACT",
+      "observed": "Hashes, full argmax, exact regret, fixture split and failure controls recorded; no cost/latency.",
+      "next": "EXP-01 matched tuned CPU/GPU calibration; update accepted-task full boundary."
+    },
+    {
+      "lane": "G",
+      "status": "BLOCKED_NO_MANUFACTURING_DATA",
+      "observed": "No manufacturing specifications or process measurements.",
+      "next": "D/G co-design only after device and circuit requirements; no cost/yield extrapolation."
+    },
+    {
+      "lane": "H",
+      "status": "REVIEWED_STRATEGIC_BOUNDARY",
+      "observed": "Owner phone-class target and six-language plan retained; no financing/cost claim.",
+      "next": "Keep FIN-001 scenario distinct; quantify cost impact after measured gate."
+    }
+  ],
+  "all_pairs": [
+    {
+      "pair": "AB",
+      "status": "SOFTWARE_INTERFACE_PARTIAL",
+      "reason": "Explicit measurement-key convention; actual provider adapter/SDK/QAOA blocked."
+    },
+    {
+      "pair": "AC",
+      "status": "TESTED_SOFTWARE_CONTRACT",
+      "reason": "Independent exact objective and logical/physical encoding + reconstruction equivalence tested."
+    },
+    {
+      "pair": "AD",
+      "status": "BLOCKED",
+      "reason": "Logical encoding not device or hardware performance; require target-specific gate demand."
+    },
+    {
+      "pair": "AE",
+      "status": "BLOCKED",
+      "reason": "No accepted-task energy/cooling telemetry."
+    },
+    {
+      "pair": "AF",
+      "status": "TESTED_SOFTWARE_CONTRACT",
+      "reason": "Independent full argmax and exact normalized-regret gate verified."
+    },
+    {
+      "pair": "AG",
+      "status": "BLOCKED",
+      "reason": "No manufacturable chip/device requirements yet."
+    },
+    {
+      "pair": "AH",
+      "status": "REVIEWED",
+      "reason": "Phone-class mission maintained; no full system or financial advantage."
+    },
+    {
+      "pair": "BC",
+      "status": "BLOCKED",
+      "reason": "No provider transfer/readout telemetry."
+    },
+    {
+      "pair": "BD",
+      "status": "BLOCKED",
+      "reason": "Target hardware calibration/gate data missing."
+    },
+    {
+      "pair": "BE",
+      "status": "BLOCKED",
+      "reason": "Provider energy and cooling boundary unavailable."
+    },
+    {
+      "pair": "BF",
+      "status": "BLOCKED",
+      "reason": "No paid/live provider price or actual QPU run."
+    },
+    {
+      "pair": "BG",
+      "status": "BLOCKED",
+      "reason": "No provider-specific hardware production requirements measured."
+    },
+    {
+      "pair": "BH",
+      "status": "REVIEWED",
+      "reason": "Cloud intermediate does not satisfy eventual physical phone target."
+    },
+    {
+      "pair": "CD",
+      "status": "BLOCKED",
+      "reason": "Counts are logical space only, not measurable RAM/HBM/device requirements."
+    },
+    {
+      "pair": "CE",
+      "status": "BLOCKED",
+      "reason": "No memory/data movement energy measurement."
+    },
+    {
+      "pair": "CF",
+      "status": "TESTED_SOFTWARE_CONTRACT",
+      "reason": "Parity feasibility/roundtrip and independent accepted-output accounting."
+    },
+    {
+      "pair": "CG",
+      "status": "BLOCKED",
+      "reason": "No memory device manufacturing requirements derived."
+    },
+    {
+      "pair": "CH",
+      "status": "REVIEWED",
+      "reason": "Do not convert state-space size into strategic memory replacement claim."
+    },
+    {
+      "pair": "DE",
+      "status": "BLOCKED",
+      "reason": "No device energy/material or cooling evidence."
+    },
+    {
+      "pair": "DF",
+      "status": "BLOCKED",
+      "reason": "No physical resource and device cost data."
+    },
+    {
+      "pair": "DG",
+      "status": "BLOCKED",
+      "reason": "No target-specific process/device specs or manufacturing evidence."
+    },
+    {
+      "pair": "DH",
+      "status": "REVIEWED",
+      "reason": "No device viability or capital estimate justified."
+    },
+    {
+      "pair": "EF",
+      "status": "BLOCKED",
+      "reason": "No energy, accepted fuel/electricity or costs measured."
+    },
+    {
+      "pair": "EG",
+      "status": "BLOCKED",
+      "reason": "No material manufacturing, yield or process evidence."
+    },
+    {
+      "pair": "EH",
+      "status": "REVIEWED",
+      "reason": "BIO/FUS/FIN strategic dependencies remain; no economic result."
+    },
+    {
+      "pair": "FG",
+      "status": "BLOCKED",
+      "reason": "No manufacturing cost or lifecycle model."
+    },
+    {
+      "pair": "FH",
+      "status": "REVIEWED",
+      "reason": "No accepted-task cost or macro financing claim."
+    },
+    {
+      "pair": "GH",
+      "status": "BLOCKED",
+      "reason": "Factory investment cannot be inferred from semantic tests."
+    }
+  ],
+  "selected_multi_lane": {
+    "owners": [
+      "A",
+      "C",
+      "F"
+    ],
+    "status": "SOFTWARE_CONTRACT_ONLY",
+    "artifact": "benchmarks/results/qgr-exp00-exact-packet-2026-12-29.json",
+    "next": "Extend target/SDK-specific measurement controls B and accepted-task resource accounting before performance."
+  },
+  "FND_EQN": {
+    "status": "REVIEWED_NO_NEW_EQN_OR_PHYSICS_RESULT",
+    "notes": "Exact finite graph algebra does not establish physical law or quantum superiority; keep incumbent assumptions and falsifiers, FND-001..006/EQN-001..006 independent."
+  },
+  "pending_prs": [
+    {
+      "numbers": [
+        148,
+        149,
+        150,
+        156
+      ],
+      "note": "Inspected first-page title/file overlap: prior SDK or v2 frozen data artifacts are pending, not duplicated or merged; this packet uses canonical v1 only."
+    }
+  ],
+  "limitations": [
+    "No live SDK/provider/QAOA/actual GPU/QPU measurements or economic claims.",
+    "No full EXP00 provider-specific validation completion asserted; no physical performance or paid job.",
+    "First-page open PR review scoped to relevant IDs; remaining branch/fork debt not fully audited."
+  ],
+  "falsifier": "Any independent optimum, full argmax, encoding/decoding, parity feasibility, signed objective or regret mismatch blocks benchmark comparisons.",
+  "next": "Cross-check actual provider adapter and QAOA energy on canonical frozen assets; GPU baseline EXP-01 data blocked until measurement resources."
+}

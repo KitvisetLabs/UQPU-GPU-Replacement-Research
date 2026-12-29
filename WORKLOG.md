@@ -1,3 +1,7 @@
+## 2026-12-29 — EXP-00 exact-reference packet (software only)
+
+[Packet](docs/QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md) linked to canonical Batch 146 and frozen manifests. Independent Fraction reference and existing lowering/parity controls: 688 logical assignments, 7072 edge strings, 6728 infeasible rejected; six positive and seven negative controls. [A–H/all-pairs integration](integration/INT-20261229-EXP00-EXACT-PACKET.json) records actual A/C/F and blockers for other lanes. No SDK/QPU/GPU hardware, cost, energy or new equation claim. Next target-specific decoding/energy, then EXP-01. Pending PR files scoped, no unseen branch debt claimed.
+
 ## 2026-12-29 — Canonical research scope reconciliation (documentation only)
 
 [Scope re-audit](docs/RESEARCH_SCOPE_AUDIT_2026-12-29.md) grounds the owner-defined mission in exact source paths, preserves A–H and permanent directives, distinguishes supporting W01 correctness from the primary quantum-cloud execution and full integration cycle, and records the next Batch 146 EXP-00 gate. Earlier W01 all-lane integration/scoreboard reconciliation remains open. No new scientific experiment, measurement, cost claim or deployment in this scope correction.

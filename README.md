@@ -2,6 +2,8 @@
 
 The [scope re-audit (2026-12-29)](docs/RESEARCH_SCOPE_AUDIT_2026-12-29.md) separates the ultimate physical Data-Center-to-One-Phone mission, Priority #1 software-first existing quantum-cloud execution, eight permanent A–H lanes and enabling research tracks. Re-study canonical directives before each cycle. A completed supporting software fixture is not proof of quantum replacement or completion of the whole integrated cycle.
 
+- [EXP-00 exact-reference packet, 2026-12-29](docs/QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md) — actual finite software control results; physical and target/SDK gates open.
+
 ## New cross-cutting mission — UACE-001 — Universal AI cost reduction and full-stack efficiency
 
 - [Universal AI Cost-Reduction and Full-Stack Efficiency Research Program](docs/UNIVERSAL_AI_COST_REDUCTION_FULL_STACK_EFFICIENCY.md) — research every credible cost-reduction path across algorithms, source code/binaries, models, compilers, hardware utilization, CPU/GPU/NPU/FPGA/ASIC, cache and memory hierarchy, KV/prefix/result caches, storage, network, distributed serving, energy, cooling and economics.

@@ -1,3 +1,6 @@
+## 2026-12-29 update — QGR-EXP-001 EXP-00 partial software control packet
+[Actual exact-reference packet](docs/QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md): independent rational reference, existing objective lowerings, parity-feasibility and local explicit bit-order controls pass on frozen data. Full EXP-00 actual target/SDK/QAOA validation still open; no performance claims. EXP-01 physical GPU and telemetry DATA_BLOCKED pending access. A–H/FND/EQN integration statuses and next gates in [machine record](integration/INT-20261229-EXP00-EXACT-PACKET.json).
+
 ## RG-017 — Universal AI affordability and full-stack efficiency
 **Status:** RESEARCH_PROGRAM / BASELINES_AND_EXPERIMENTS_REQUIRED  
 **Canonical program:** `docs/UNIVERSAL_AI_COST_REDUCTION_FULL_STACK_EFFICIENCY.md`  

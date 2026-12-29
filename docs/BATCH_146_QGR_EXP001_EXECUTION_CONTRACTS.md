@@ -127,3 +127,6 @@ This batch freezes contracts and a candidate mathematical workload. It does **no
 ## 7. Handoff
 
 The next agent should implement the independent EXP-00 evaluator and tests first, then the exact Poisson scalar reference and classical baseline. Preserve all frozen fixture hashes and test/holdout boundaries. Update this batch with actual commands, environment, outputs and failures only after running them.
+
+## 2026-12-29 execution increment
+[Partial EXP-00 exact reference packet](QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md) now executes independent rational reference and existing signed-objective/parity controls on canonical v1 fixtures; 688 logical and 7,072 physical strings checked. Actual target/SDK-specific measurement and QAOA energy gates remain open. The original historical preregistration status is preserved above; this software packet does not establish quantum performance.

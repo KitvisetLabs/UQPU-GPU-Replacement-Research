@@ -1,0 +1,174 @@
+{
+  "packet": {
+    "evidence_class": "SOFTWARE_CONTRACT_AND_MODEL_ONLY_EXACT_SMALL_INSTANCE_REFERENCE",
+    "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+    "reference_sha256": "573ad3150cff7032d9325c864417b9c08f57ceda7777796f0f8d0abc9cbd52ee",
+    "cases": [
+      {
+        "instance_id": "train-star5",
+        "split": "train",
+        "logical_assignments": 32,
+        "physical_strings": 16,
+        "feasible": 16,
+        "infeasible_rejected": 0,
+        "optimum_exact": "5",
+        "argmax": [
+          "01010",
+          "10101"
+        ],
+        "logical_quality_passes": 2
+      },
+      {
+        "instance_id": "train-cycle4",
+        "split": "train",
+        "logical_assignments": 16,
+        "physical_strings": 16,
+        "feasible": 8,
+        "infeasible_rejected": 8,
+        "optimum_exact": "5/2",
+        "argmax": [
+          "0110",
+          "1001"
+        ],
+        "logical_quality_passes": 2
+      },
+      {
+        "instance_id": "train-path6",
+        "split": "train",
+        "logical_assignments": 64,
+        "physical_strings": 32,
+        "feasible": 32,
+        "infeasible_rejected": 0,
+        "optimum_exact": "6",
+        "argmax": [
+          "001001",
+          "110110"
+        ],
+        "logical_quality_passes": 2
+      },
+      {
+        "instance_id": "train-branch6",
+        "split": "train",
+        "logical_assignments": 64,
+        "physical_strings": 32,
+        "feasible": 32,
+        "infeasible_rejected": 0,
+        "optimum_exact": "21/5",
+        "argmax": [
+          "010011",
+          "101100"
+        ],
+        "logical_quality_passes": 2
+      },
+      {
+        "instance_id": "validation-grid2x4",
+        "split": "validation",
+        "logical_assignments": 256,
+        "physical_strings": 1024,
+        "feasible": 128,
+        "infeasible_rejected": 896,
+        "optimum_exact": "8",
+        "argmax": [
+          "01101001",
+          "10010110"
+        ],
+        "logical_quality_passes": 10
+      },
+      {
+        "instance_id": "validation-prism6",
+        "split": "validation",
+        "logical_assignments": 64,
+        "physical_strings": 512,
+        "feasible": 32,
+        "infeasible_rejected": 480,
+        "optimum_exact": "53/10",
+        "argmax": [
+          "011110",
+          "100001"
+        ],
+        "logical_quality_passes": 4
+      },
+      {
+        "instance_id": "validation-k23",
+        "split": "validation",
+        "logical_assignments": 32,
+        "physical_strings": 64,
+        "feasible": 16,
+        "infeasible_rejected": 48,
+        "optimum_exact": "7/2",
+        "argmax": [
+          "00001",
+          "01101",
+          "10010",
+          "11110"
+        ],
+        "logical_quality_passes": 4
+      },
+      {
+        "instance_id": "test-wheel5",
+        "split": "test",
+        "logical_assignments": 32,
+        "physical_strings": 256,
+        "feasible": 16,
+        "infeasible_rejected": 240,
+        "optimum_exact": "26/5",
+        "argmax": [
+          "01110",
+          "10001"
+        ],
+        "logical_quality_passes": 2
+      },
+      {
+        "instance_id": "test-wheel6",
+        "split": "test",
+        "logical_assignments": 64,
+        "physical_strings": 1024,
+        "feasible": 32,
+        "infeasible_rejected": 992,
+        "optimum_exact": "57/10",
+        "argmax": [
+          "011010",
+          "100101"
+        ],
+        "logical_quality_passes": 2
+      },
+      {
+        "instance_id": "test-k6-minus-matching",
+        "split": "test",
+        "logical_assignments": 64,
+        "physical_strings": 4096,
+        "feasible": 32,
+        "infeasible_rejected": 4064,
+        "optimum_exact": "47/10",
+        "argmax": [
+          "011110",
+          "100001"
+        ],
+        "logical_quality_passes": 2
+      }
+    ],
+    "logical_assignments": 688,
+    "physical_strings": 7072,
+    "infeasible_rejected": 6728,
+    "quality_passes": 32,
+    "qpu_runs": 0,
+    "performance_claim": false
+  },
+  "controls": {
+    "positive_controls": 6,
+    "negative_controls_rejected": 7
+  },
+  "source_main": "1c78a3b63e168655a32d070a362a9c6723654ecb",
+  "source_paths": [
+    {
+      "path": "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json",
+      "sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d"
+    },
+    {
+      "path": "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json",
+      "sha256": "573ad3150cff7032d9325c864417b9c08f57ceda7777796f0f8d0abc9cbd52ee"
+    }
+  ],
+  "implementation": "software/uqpu-prototype/uqpu/{signed_maxcut_objective,parity_encoding}.py",
+  "full_exp00_pass_claimed": false
+}
