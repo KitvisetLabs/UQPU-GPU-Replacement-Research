@@ -204,3 +204,5 @@ Observed actual 52518022903 four budget arithmetic rows; N64 packed one-witness 
 [Exact accepted output validation](QGR_EXP00_ACCEPTED_OUTPUT_VALIDATION_2026-12-29.md) staged; R01 linked, actual CI pending, physical gates unchanged.
 
 Observed 52519526944 63 exact acceptance controls. [Streamed output](QGR_EXP00_STREAMING_OUTPUT_2026-12-29.md) staged two-pass count/digest, no peak memory or hardware claim.
+
+Observed actual 52519829912 seven exact streamed optimum counts/digests, twenty-one stream defects rejected; frozen grid 512 objective evaluations, 2 output bytes, 1-byte largest chunk, median760.770µs two-pass host. Streaming avoids materialized output list but doubles exhaustive evaluation and total output remains; no measured peak or external sink.

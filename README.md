@@ -1111,3 +1111,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Exact branch-bound and uniform-clique controls](docs/QGR_EXP00_CLIQUE_STRUCTURE_2026-12-29.md) actual shared-host one-witness diagnostics, no heldout or hardware; high rank/frustration alone not hardness.
 
 - [Nonuniform synthetic strata & reciprocal accepted-task resource contract](docs/QGR_EXP00_OUTPUT_RESOURCE_ADMISSION_2026-12-29.md): actual software arithmetic and explicit local-only Kitviset integration, no physical resource claim.
+
+- [Exact accepted output and streamed argmax](docs/QGR_EXP00_STREAMING_OUTPUT_2026-12-29.md): actual seven frozen reference controls, reciprocal local-only Kitviset stream method; no physical peak/device claim.
