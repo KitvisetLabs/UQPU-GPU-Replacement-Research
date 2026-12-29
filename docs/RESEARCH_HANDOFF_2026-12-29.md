@@ -286,3 +286,5 @@ Observed actual52538812756 seven receipt review cases, SQLite3.46.1 read-only UP
 
 ## 21:20 TH
 [EXP05 CG scalar vs residual](QGR_EXP05_CG_SCALAR_VS_RESIDUAL_2026-12-29.md) staged canonical matrix computation priority, no native/GPU/QPU or strict gate reduction.
+
+Observed actual52540280471 seven CG sizes, severe scalar/vector mismatch. [Exact CG truncation](QGR_EXP05_CG_TRUNCATION_EXACT_CONTROL_2026-12-29.md) staged rational formula and independent raw validation, strict inverse unchanged.

@@ -1,0 +1,156 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_CG_SCALAR_VECTOR_CONTROL",
+  "rows": [
+    {
+      "n": 16,
+      "iterations": 16,
+      "early_scalar_threshold": {
+        "iteration": 16,
+        "scalar_error": 2.220446049250313e-16,
+        "residual_inf": 4.440892098500626e-16,
+        "forward_inf": 4.440892098500626e-16
+      },
+      "final": {
+        "scalar_error": 2.220446049250313e-16,
+        "residual_inf": 4.440892098500626e-16,
+        "forward_inf": 4.440892098500626e-16
+      },
+      "three_host_elapsed_ns": [
+        166070,
+        167166,
+        128931
+      ],
+      "median_ns": 166070
+    },
+    {
+      "n": 32,
+      "iterations": 32,
+      "early_scalar_threshold": {
+        "iteration": 31,
+        "scalar_error": 0.0009469696969696129,
+        "residual_inf": 0.031249999999999997,
+        "forward_inf": 0.030303030303030304
+      },
+      "final": {
+        "scalar_error": 1.1102230246251565e-16,
+        "residual_inf": 5.551115123125783e-16,
+        "forward_inf": 5.551115123125783e-16
+      },
+      "three_host_elapsed_ns": [
+        435732,
+        405077,
+        429519
+      ],
+      "median_ns": 429519
+    },
+    {
+      "n": 64,
+      "iterations": 64,
+      "early_scalar_threshold": {
+        "iteration": 61,
+        "scalar_error": 0.0007444168734492829,
+        "residual_inf": 0.01612903225806452,
+        "forward_inf": 0.046153846153846156
+      },
+      "final": {
+        "scalar_error": 1.1102230246251565e-16,
+        "residual_inf": 1.1102230246251565e-15,
+        "forward_inf": 6.661338147750939e-16
+      },
+      "three_host_elapsed_ns": [
+        1505521,
+        1553932,
+        1504380
+      ],
+      "median_ns": 1505521
+    },
+    {
+      "n": 128,
+      "iterations": 128,
+      "early_scalar_threshold": {
+        "iteration": 114,
+        "scalar_error": 0.0009437141894170775,
+        "residual_inf": 0.00869565217391304,
+        "forward_inf": 0.10852713178294573
+      },
+      "final": {
+        "scalar_error": 2.220446049250313e-16,
+        "residual_inf": 1.3322676295501878e-15,
+        "forward_inf": 8.881784197001252e-16
+      },
+      "three_host_elapsed_ns": [
+        5582865,
+        5992617,
+        5407907
+      ],
+      "median_ns": 5582865
+    },
+    {
+      "n": 256,
+      "iterations": 256,
+      "early_scalar_threshold": {
+        "iteration": 204,
+        "scalar_error": 0.0009869981968307906,
+        "residual_inf": 0.004878048780487804,
+        "forward_inf": 0.20233463035019456
+      },
+      "final": {
+        "scalar_error": 3.3306690738754696e-16,
+        "residual_inf": 2.55351295663786e-15,
+        "forward_inf": 1.4432899320127035e-15
+      },
+      "three_host_elapsed_ns": [
+        22165639,
+        34299006,
+        22921139
+      ],
+      "median_ns": 22921139
+    },
+    {
+      "n": 512,
+      "iterations": 512,
+      "early_scalar_threshold": {
+        "iteration": 339,
+        "scalar_error": 0.0009918587317968575,
+        "residual_inf": 0.002941176470588227,
+        "forward_inf": 0.33723196881091616
+      },
+      "final": {
+        "scalar_error": 1.1102230246251565e-16,
+        "residual_inf": 4.884981308350689e-15,
+        "forward_inf": 3.219646771412954e-15
+      },
+      "three_host_elapsed_ns": [
+        92532193,
+        93587677,
+        93254777
+      ],
+      "median_ns": 93254777
+    },
+    {
+      "n": 1024,
+      "iterations": 1024,
+      "early_scalar_threshold": {
+        "iteration": 506,
+        "scalar_error": 0.0009967768316736514,
+        "residual_inf": 0.0019723865877712,
+        "forward_inf": 0.5053658536585366
+      },
+      "final": {
+        "scalar_error": 7.771561172376096e-16,
+        "residual_inf": 6.661338147750939e-15,
+        "forward_inf": 5.551115123125783e-15
+      },
+      "three_host_elapsed_ns": [
+        378704513,
+        375166829,
+        372767947
+      ],
+      "median_ns": 375166829
+    }
+  ],
+  "strict_inverse_gate_relaxed": false,
+  "physical_gpu_runs": 0,
+  "physical_qpu_runs": 0,
+  "complete_EXP01": false
+}
