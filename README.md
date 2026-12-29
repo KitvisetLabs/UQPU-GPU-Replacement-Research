@@ -1133,3 +1133,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Local selector challenge and restart evidence](docs/QGR_EXP00_SELECTOR_RESTART_REVOCATION_2026-12-29.md): actual separate host process and restart/current-state counterexamples, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
 
 - [Persistent selector and independent final permit ledger](docs/QGR_EXP00_INDEPENDENT_FINAL_PERMIT_LEDGER_2026-12-29.md): actual host normal restart and correlated rollback controls, no native/physical proof. Research owner: Kanutsanan Pongpanna.
+
+- [Protected capability fail-closed and read-only receipt evidence](docs/QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md): actual host controls, positive review never grants action, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.

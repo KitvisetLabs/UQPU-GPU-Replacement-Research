@@ -1,0 +1,59 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_READONLY_RECEIPT_EVIDENCE",
+  "rows": [
+    {
+      "case": "current-revoked",
+      "status": "review-only-revoked-fixture",
+      "sqlite_readonly_write_denied": true,
+      "reviewed_version": 2,
+      "action_authorized": false
+    },
+    {
+      "case": "unknown-pin",
+      "status": "blocked-unknown-pin",
+      "sqlite_readonly_write_denied": true,
+      "reviewed_version": null,
+      "action_authorized": false
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope",
+      "sqlite_readonly_write_denied": true,
+      "reviewed_version": null,
+      "action_authorized": false
+    },
+    {
+      "case": "missing-receipt",
+      "status": "blocked-missing-receipt",
+      "sqlite_readonly_write_denied": false,
+      "reviewed_version": null,
+      "action_authorized": false
+    },
+    {
+      "case": "changed-by-external-writer",
+      "status": "blocked-receipt-pin",
+      "sqlite_readonly_write_denied": true,
+      "reviewed_version": null,
+      "action_authorized": false
+    },
+    {
+      "case": "stale-snapshot-current-pin",
+      "status": "blocked-receipt-pin",
+      "sqlite_readonly_write_denied": true,
+      "reviewed_version": null,
+      "action_authorized": false
+    },
+    {
+      "case": "stale-snapshot-stale-pin",
+      "status": "review-only-permitted-fixture",
+      "sqlite_readonly_write_denied": true,
+      "reviewed_version": 1,
+      "action_authorized": false
+    }
+  ],
+  "actual_sqlite_version": "3.46.1",
+  "read_only_connection_is_protected_freshness": false,
+  "actual_production_authority": false,
+  "native_devices": 0,
+  "action_taken": false
+}

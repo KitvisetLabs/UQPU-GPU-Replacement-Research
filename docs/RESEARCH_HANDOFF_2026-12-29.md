@@ -281,3 +281,5 @@ Observed actual52537229037 seven separate ledger cases: normal pre-revoke receip
 [Protected capability fail-closed](QGR_EXP00_PROTECTED_CAPABILITY_FAIL_CLOSED_2026-12-29.md) staged R12 read-only review vs action; no physical gate advance.
 
 Observed actual52538479391 11 fail-closed controls. [Read-only receipt evidence](QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md) staged actual SQLite RO and external stale snapshot, no authority.
+
+Observed actual52538812756 seven receipt review cases, SQLite3.46.1 read-only UPDATE denied whenever DB exists. Current revoked receipt review-only; unknown pin/scope/missing/external writer/stale-current-pin held; stale snapshot+old pin reviews permitted fixture only, no action authorized. No independently protected freshness/actual authority.
