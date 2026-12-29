@@ -287,3 +287,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Actual host CG](QGR_EXP05_CG_SCALAR_VS_RESIDUAL_2026-12-29.md) actual52540280471 and [exact rational truncation](QGR_EXP05_CG_TRUNCATION_EXACT_CONTROL_2026-12-29.md) actual52540644359; scalar acceptance is not full residual/forward, strict inverse unchanged. No hardware/heldout/full EXP01.
 
 [Exact manufactured error bound](QGR_EXP05_MANUFACTURED_EXACT_ERROR_BOUND_2026-12-29.md) actual52543888547 and [input precision ladder](QGR_EXP05_INPUT_PRECISION_LADDER_2026-12-29.md) actual52544243466, input fidelity vs solve precision distinction, strict frozen inverse unchanged.
+
+[Fixed-grid RHS quantization](QGR_EXP05_RHS_FIXED_GRID_QUANTIZATION_2026-12-29.md) actual52545602776 and [ideal scaled RHS](QGR_EXP05_RHS_SCALED_QUANTIZATION_2026-12-29.md) actual52545942257, separate synthetic manufactured input representation sensitivity, no strict inverse/physical/heldout claim.

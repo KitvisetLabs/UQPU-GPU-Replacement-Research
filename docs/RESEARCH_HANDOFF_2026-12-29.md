@@ -309,3 +309,5 @@ Observed actual52544243466 sixteen precision ladder cases. N512 exact-rational R
 [Fixed-grid RHS quantization](QGR_EXP05_RHS_FIXED_GRID_QUANTIZATION_2026-12-29.md) staged separate exact input effects, strict inverse unchanged.
 
 Observed actual52545602776 48 fixed-grid cases; [scaled input quantization](QGR_EXP05_RHS_SCALED_QUANTIZATION_2026-12-29.md) staged exact scale sensitivity, strict gate unchanged.
+
+Observed actual52545942257 56 exact scaled quantization controls. Smooth constant RHS exact even signed8 bits with exact ideal scale; alternating 8-bit forward N32 .213589, N128 .00769185, N51215.6797, N1024 9.04522. Tested strict passes N32 alternating at48/56, N128/512/1024 alternating at56 only; scale representation omitted, not equivalent bit cost to fixed-grid. No strict gate relaxation or physical inference.

@@ -1,0 +1,562 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXACT_SCALED_RHS_QUANTIZATION",
+  "rows": [
+    {
+      "n": 32,
+      "shape": "smooth",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "2/138303",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "2/35683263",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "2/9135193023",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "2/2338609691583",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "2/598684081322943",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "2/153263124818951103",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "2/39235359953651760063",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "shape": "alternating",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "124/4191",
+          "rhs_error_inf": 0.014316392269148175,
+          "forward_error_inf": 0.21358900385385712,
+          "rigorous_bound": 1.9470293486041517,
+          "strict_1e12": false,
+          "scalar_error_abs": 0.024026955308272417
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "4/34881",
+          "rhs_error_inf": 2.866890284108827e-05,
+          "forward_error_inf": 2.7800148209540142e-05,
+          "rigorous_bound": 0.003898970786388005,
+          "strict_1e12": false,
+          "scalar_error_abs": 8.687546315481294e-07
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "124/276824031",
+          "rhs_error_inf": 2.1674418865752303e-07,
+          "forward_error_inf": 2.1303326542747756e-06,
+          "rigorous_bound": 2.947720965742313e-05,
+          "strict_1e12": false,
+          "scalar_error_abs": 9.68780843241959e-08
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "124/70866960351",
+          "rhs_error_inf": 8.466568864083267e-10,
+          "forward_error_inf": 6.98534691735678e-09,
+          "rigorous_bound": 1.1514533655153243e-07,
+          "strict_1e12": false,
+          "scalar_error_abs": 4.648060785484097e-10
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "124/18141941858271",
+          "rhs_error_inf": 3.3623743520151235e-12,
+          "forward_error_inf": 2.2951670887317143e-10,
+          "rigorous_bound": 4.572829118740568e-10,
+          "strict_1e12": false,
+          "scalar_error_abs": 2.7959654385683633e-11
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "124/4644337115725791",
+          "rhs_error_inf": 1.2918958832001913e-14,
+          "forward_error_inf": 1.9274042621077602e-13,
+          "rigorous_bound": 1.7569784011522603e-12,
+          "strict_1e12": true,
+          "scalar_error_abs": 2.1681666767041595e-14
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "4/38353235536316481",
+          "rhs_error_inf": 2.607341951771201e-17,
+          "forward_error_inf": 2.5283315895963163e-17,
+          "rigorous_bound": 3.5459850544088335e-15,
+          "strict_1e12": true,
+          "scalar_error_abs": 7.901036217488488e-19
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "shape": "smooth",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "2/2113407",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "2/545275647",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "2/139594809087",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "2/35736275369727",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "2/9148486498893567",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "2/2342012543720996607",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "2/599555211192579374847",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "shape": "alternating",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "4/129",
+          "rhs_error_inf": 0.007751937984496124,
+          "forward_error_inf": 0.00769184544198065,
+          "rigorous_bound": 16.124031007751938,
+          "strict_1e12": false,
+          "scalar_error_abs": 6.009254251547383e-05
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "508/4226943",
+          "rhs_error_inf": 5.961755339497126e-05,
+          "forward_error_inf": 0.0019226679309226513,
+          "rigorous_bound": 0.12400451106154022,
+          "strict_1e12": false,
+          "scalar_error_abs": 3.05148416063408e-05
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "508/1082130303",
+          "rhs_error_inf": 2.3287398874366426e-07,
+          "forward_error_inf": 1.2788699033123668e-05,
+          "rigorous_bound": 0.0004843778965868217,
+          "strict_1e12": false,
+          "scalar_error_abs": 3.59404481643238e-07
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "508/277025390463",
+          "rhs_error_inf": 9.096639105131324e-10,
+          "forward_error_inf": 1.076980731814134e-07,
+          "rigorous_bound": 1.8921009338673155e-06,
+          "strict_1e12": false,
+          "scalar_error_abs": 3.2805601251694067e-09
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "508/70918499991423",
+          "rhs_error_inf": 3.553374648793718e-12,
+          "forward_error_inf": 1.2710266339034666e-10,
+          "rigorous_bound": 7.391019269490934e-09,
+          "strict_1e12": false,
+          "scalar_error_abs": 1.6209238546499953e-12
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "508/18155135997837183",
+          "rhs_error_inf": 1.3880369721825312e-14,
+          "forward_error_inf": 1.1129389579864323e-12,
+          "rigorous_bound": 2.8871169021396648e-11,
+          "strict_1e12": false,
+          "scalar_error_abs": 6.228019589009357e-14
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "508/4647714815446351743",
+          "rhs_error_inf": 5.443535372677609e-17,
+          "forward_error_inf": 5.67891919949697e-14,
+          "rigorous_bound": 1.1322553575169426e-13,
+          "strict_1e12": true,
+          "scalar_error_abs": 1.7615241770632642e-15
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "shape": "smooth",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "2/33422463",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "2/8623258623",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "2/2207621315583",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "2/565151123897343",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "2/144678687784827903",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "2/37037744072983051263",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "2/9481662482683728231423",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "shape": "alternating",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "2044/65151",
+          "rhs_error_inf": 0.015655937744624027,
+          "forward_error_inf": 15.67972118033312,
+          "rigorous_bound": 515.017728047152,
+          "strict_1e12": false,
+          "scalar_error_abs": 0.3208957101695348
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "292/2401353",
+          "rhs_error_inf": 5.9966194058099744e-05,
+          "forward_error_inf": 0.005655253209028102,
+          "rigorous_bound": 1.9726479197352493,
+          "strict_1e12": false,
+          "scalar_error_abs": 0.00027097378174042037
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "2044/4303355391",
+          "rhs_error_inf": 2.370243466605661e-07,
+          "forward_error_inf": 3.217721286643796e-05,
+          "rigorous_bound": 0.0077971529077459825,
+          "strict_1e12": false,
+          "scalar_error_abs": 1.1223528159065942e-07
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "2044/1101659110911",
+          "rhs_error_inf": 9.258762442009186e-10,
+          "forward_error_inf": 9.01232556148146e-07,
+          "rigorous_bound": 3.0457624929233422e-05,
+          "strict_1e12": false,
+          "scalar_error_abs": 6.997524790764364e-09
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "292/40289247503433",
+          "rhs_error_inf": 3.574154617500114e-12,
+          "forward_error_inf": 7.115490994299417e-11,
+          "rigorous_bound": 1.1757539029728375e-07,
+          "strict_1e12": false,
+          "scalar_error_abs": 1.7976732024747772e-12
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "2044/72198331526282751",
+          "rhs_error_inf": 1.4127750301662911e-14,
+          "forward_error_inf": 3.03628913732981e-12,
+          "rigorous_bound": 4.647464739235031e-10,
+          "strict_1e12": false,
+          "scalar_error_abs": 2.1343713549137083e-14
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "2044/18482772870728515071",
+          "rhs_error_inf": 5.518652461587036e-17,
+          "forward_error_inf": 7.0776718874521096e-15,
+          "rigorous_bound": 1.8154159137636713e-12,
+          "strict_1e12": true,
+          "scalar_error_abs": 2.7755364682155627e-17
+        }
+      ]
+    },
+    {
+      "n": 1024,
+      "shape": "smooth",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "2/133429375",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "2/34425829375",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "2/8813280229375",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "2/2256200006629375",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "2/577587201965029375",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "2/147862323703315429375",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "2/37852754868049017829375",
+          "rhs_error_inf": 0.0,
+          "forward_error_inf": 0.0,
+          "rigorous_bound": 0.0,
+          "strict_1e12": true,
+          "scalar_error_abs": 0.0
+        }
+      ]
+    },
+    {
+      "n": 1024,
+      "shape": "alternating",
+      "controls": [
+        {
+          "signed_integer_bits": 8,
+          "scale_exact": "4092/130175",
+          "rhs_error_inf": 0.01570193969656232,
+          "forward_error_inf": 9.04522295034358,
+          "rigorous_bound": 2062.1043364701363,
+          "strict_1e12": false,
+          "scalar_error_abs": 0.13288981530491317
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_exact": "132/1083425",
+          "rhs_error_inf": 5.907192468329603e-05,
+          "forward_error_inf": 0.0005918835760801479,
+          "rigorous_bound": 7.757797724807901,
+          "strict_1e12": false,
+          "scalar_error_abs": 2.9625110520667012e-05
+        },
+        {
+          "signed_integer_bits": 24,
+          "scale_exact": "4092/8598322175",
+          "rhs_error_inf": 2.3772079696467062e-07,
+          "forward_error_inf": 0.0002183210834017076,
+          "rigorous_bound": 0.031219396823776262,
+          "strict_1e12": false,
+          "scalar_error_abs": 8.351599867966498e-07
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_exact": "4092/2201170738175",
+          "rhs_error_inf": 9.285967528782838e-10,
+          "forward_error_inf": 2.3795291836828334e-07,
+          "rigorous_bound": 0.00012195075436199925,
+          "strict_1e12": false,
+          "scalar_error_abs": 4.6566040107834526e-10
+        },
+        {
+          "signed_integer_bits": 40,
+          "scale_exact": "4092/563499709234175",
+          "rhs_error_inf": 3.629105688056627e-12,
+          "forward_error_inf": 2.3841495176400658e-07,
+          "rigorous_bound": 4.7660319180110073e-07,
+          "strict_1e12": false,
+          "scalar_error_abs": 9.304051079589828e-10
+        },
+        {
+          "signed_integer_bits": 48,
+          "scale_exact": "4092/144255925564210175",
+          "rhs_error_inf": 1.4169261969694196e-14,
+          "forward_error_inf": 8.162312175085468e-12,
+          "rigorous_bound": 1.8608208359559994e-09,
+          "strict_1e12": false,
+          "scalar_error_abs": 1.199183440101883e-13
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_exact": "132/1191274740143163425",
+          "rhs_error_inf": 5.372396294771489e-17,
+          "forward_error_inf": 5.382985484419568e-16,
+          "rigorous_bound": 7.0554606059975016e-12,
+          "strict_1e12": true,
+          "scalar_error_abs": 2.6943058795988906e-17
+        }
+      ]
+    }
+  ],
+  "scale_storage_precision_not_counted": true,
+  "strict_inverse_gate_relaxed": false,
+  "frozen_b_e1_changed": false,
+  "qpu_runs": 0,
+  "gpu_runs": 0
+}
