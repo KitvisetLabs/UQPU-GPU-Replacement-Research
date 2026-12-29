@@ -1102,4 +1102,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP00 exact cycle-syndrome DP](docs/QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) actual exact 7 graphs, rank0–4, four infeasible chord controls; no heldout/hardware.
 
-[Separate synthetic cycle-rank scaling](docs/QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) staged; not frozen workload/heldout.
+[Separate synthetic cycle-rank scaling](docs/QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) actual 8 synthetic rank/output cases, not frozen workload/heldout.

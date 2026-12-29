@@ -2777,3 +2777,5 @@ Research-Sync: main
 - 18:43 TH actual 52513186608 cycle-syndrome DP success,7 exact argmax/four chord negatives and zero/triangle controls, rank0–4 actual states; no holdout/physical.
 
 - 18:44 TH [controlled cactus rank scaling](docs/QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) staged; actual host results pending.
+
+- 18:47 TH actual 52513761130 synthetic rank scaling eight analytic checks, rank2 tail64 keeps4 states/18 optima, rank6 gives64/1458; not hardware benchmark.

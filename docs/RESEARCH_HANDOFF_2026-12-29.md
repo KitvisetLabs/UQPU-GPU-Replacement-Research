@@ -174,3 +174,5 @@ Observed actual 52512425147 signed-tree exact CPU 3/3, four non-tree rejects, ze
 Observed actual 52513186608 cycle syndrome DP seven exact optimum/full argmax, rank0–4, 4 invalid chord and two synthetic controls. Next rank/output scaling separate synthetic control; low-rank strong classical baseline. Strict inverse and physical gates unchanged.
 
 [Controlled synthetic cycle-rank scaling](QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) staged; exact analytic optimum/count, separate synthetic complexity diagnostic. Actual CI required; no physical/heldout.
+
+Observed actual 52513761130 eight synthetic rank scaling controls, rank fixed versus output degeneracy documented. Next higher-rank preregistered workloads and matching accepted tasks; no heldout/physical.
