@@ -2787,3 +2787,5 @@ Research-Sync: main
 - 18:55 TH [signed preference consistency](docs/QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; actual host controls pending.
 
 - 18:57 TH actual 52515372686 sign-preference filter exact7 cases plus rank55 satisfiable vs one-flip conflict; rank alone not hardness, no hardware.
+
+- 19:00–19:07 TH [exact branch bound](docs/QGR_EXP00_BRANCH_BOUND_2026-12-29.md) actual CI52516424198 7 frozen +5 synthetic exact witnesses; all-positive clique node growth adverse. [Uniform clique](docs/QGR_EXP00_CLIQUE_STRUCTURE_2026-12-29.md): Observed actual 52516751073 uniform clique: 7 analytic witnesses, Gray independent 5 sizes, 5 structure defects refused. N64 rank1953 optimum3072, exact combinatorial multiplicity1832624140942590534, resident median584.457µs one witness/count only. High rank+frustration still not hardness, no heldout or hardware.
