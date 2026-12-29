@@ -8,6 +8,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_cg_exact_truncation.py"
       - "benchmarks/experiments/qgr_exp05_manufactured_rhs.py"
       - "benchmarks/experiments/qgr_exp05_manufactured_exact_bound.py"
+      - "benchmarks/experiments/qgr_exp05_precision_input_ladder.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -16,6 +17,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_cg_exact_truncation.py"
       - "benchmarks/experiments/qgr_exp05_manufactured_rhs.py"
       - "benchmarks/experiments/qgr_exp05_manufactured_exact_bound.py"
+      - "benchmarks/experiments/qgr_exp05_precision_input_ladder.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -44,6 +46,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_manufactured_rhs.py
       - name: Run exact rational manufactured error bound
         run: python benchmarks/experiments/qgr_exp05_manufactured_exact_bound.py
+      - name: Run manufactured RHS input precision ladder
+        run: python benchmarks/experiments/qgr_exp05_precision_input_ladder.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

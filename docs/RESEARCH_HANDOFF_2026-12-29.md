@@ -300,3 +300,5 @@ Observed actual corrected52542821234 six same-output cases. Five of six pass str
 
 ## 21:40 TH
 [Manufactured exact error bound](QGR_EXP05_MANUFACTURED_EXACT_ERROR_BOUND_2026-12-29.md) staged independent rational high precision decompose, prior strict failure preserved.
+
+Observed actual52543888547 exact input rounding dominates N512 negative. [Input precision ladder](QGR_EXP05_INPUT_PRECISION_LADDER_2026-12-29.md) staged precision vs lost RHS information, strict gate unchanged.

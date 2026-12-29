@@ -1,0 +1,177 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXACT_RATIONAL_MANUFACTURED_ERROR_BOUND",
+  "rows": [
+    {
+      "n": 32,
+      "shape": "smooth",
+      "inverse_inf_norm_exact": "136",
+      "cg_iterations": 16,
+      "solvers": [
+        {
+          "solver": "thomas",
+          "input_rounding_inf": 2.897577596695879e-18,
+          "solver_error_vs_rounded_rhs_inf": 8.695301423333746e-16,
+          "total_forward_inf": 8.722998856243338e-16,
+          "exact_residual_vs_rounded_rhs_inf": 4.618701254788249e-17,
+          "rigorous_forward_bound_vs_rounded_rhs": 6.2814337065120185e-15,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        },
+        {
+          "solver": "cg",
+          "input_rounding_inf": 2.897577596695879e-18,
+          "solver_error_vs_rounded_rhs_inf": 1.3010426069826053e-16,
+          "total_forward_inf": 1.2720668310156465e-16,
+          "exact_residual_vs_rounded_rhs_inf": 1.8431436932253575e-17,
+          "rigorous_forward_bound_vs_rounded_rhs": 2.5066754227864863e-15,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "shape": "alternating",
+      "inverse_inf_norm_exact": "136",
+      "cg_iterations": 32,
+      "solvers": [
+        {
+          "solver": "thomas",
+          "input_rounding_inf": 2.449219278567012e-15,
+          "solver_error_vs_rounded_rhs_inf": 1.2010594539126694e-15,
+          "total_forward_inf": 3.3811337568129766e-15,
+          "exact_residual_vs_rounded_rhs_inf": 2.220446049250313e-16,
+          "rigorous_forward_bound_vs_rounded_rhs": 3.019806626980426e-14,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        },
+        {
+          "solver": "cg",
+          "input_rounding_inf": 2.449219278567012e-15,
+          "solver_error_vs_rounded_rhs_inf": 6.1718307232571205e-15,
+          "total_forward_inf": 6.536858596505088e-15,
+          "exact_residual_vs_rounded_rhs_inf": 2.3370194668359545e-14,
+          "rigorous_forward_bound_vs_rounded_rhs": 3.178346474896898e-12,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "shape": "smooth",
+      "inverse_inf_norm_exact": "2080",
+      "cg_iterations": 64,
+      "solvers": [
+        {
+          "solver": "thomas",
+          "input_rounding_inf": 3.250717095967295e-18,
+          "solver_error_vs_rounded_rhs_inf": 2.404177659905138e-15,
+          "total_forward_inf": 2.4071611305475425e-15,
+          "exact_residual_vs_rounded_rhs_inf": 5.723232218007857e-17,
+          "rigorous_forward_bound_vs_rounded_rhs": 1.1904323013456342e-13,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        },
+        {
+          "solver": "cg",
+          "input_rounding_inf": 3.250717095967295e-18,
+          "solver_error_vs_rounded_rhs_inf": 6.239583502654078e-17,
+          "total_forward_inf": 6.559028971123172e-17,
+          "exact_residual_vs_rounded_rhs_inf": 2.6034404666808175e-17,
+          "rigorous_forward_bound_vs_rounded_rhs": 5.4151561706961004e-14,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "shape": "alternating",
+      "inverse_inf_norm_exact": "2080",
+      "cg_iterations": 128,
+      "solvers": [
+        {
+          "solver": "thomas",
+          "input_rounding_inf": 4.5689550334341325e-14,
+          "solver_error_vs_rounded_rhs_inf": 6.914365720805045e-15,
+          "total_forward_inf": 3.968401834532246e-14,
+          "exact_residual_vs_rounded_rhs_inf": 2.220446049250313e-16,
+          "rigorous_forward_bound_vs_rounded_rhs": 4.618527782440651e-13,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        },
+        {
+          "solver": "cg",
+          "input_rounding_inf": 4.5689550334341325e-14,
+          "solver_error_vs_rounded_rhs_inf": 1.9081377305092459e-13,
+          "total_forward_inf": 1.7193869067529154e-13,
+          "exact_residual_vs_rounded_rhs_inf": 6.360467708077522e-13,
+          "rigorous_forward_bound_vs_rounded_rhs": 1.3229772832801245e-09,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "shape": "smooth",
+      "inverse_inf_norm_exact": "32896",
+      "cg_iterations": 256,
+      "solvers": [
+        {
+          "solver": "thomas",
+          "input_rounding_inf": 1.3714787730394221e-17,
+          "solver_error_vs_rounded_rhs_inf": 2.0085956552520767e-14,
+          "total_forward_inf": 2.0073082262482022e-14,
+          "exact_residual_vs_rounded_rhs_inf": 5.680965273939867e-17,
+          "rigorous_forward_bound_vs_rounded_rhs": 1.8688103365152586e-12,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        },
+        {
+          "solver": "cg",
+          "input_rounding_inf": 1.3714787730394221e-17,
+          "solver_error_vs_rounded_rhs_inf": 1.993212520490402e-16,
+          "total_forward_inf": 1.8570277134581404e-16,
+          "exact_residual_vs_rounded_rhs_inf": 2.645707410748807e-17,
+          "rigorous_forward_bound_vs_rounded_rhs": 8.703319098399276e-13,
+          "strict_true_forward_1e12": true,
+          "strict_rounded_forward_1e12": true
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "shape": "alternating",
+      "inverse_inf_norm_exact": "32896",
+      "cg_iterations": 513,
+      "solvers": [
+        {
+          "solver": "thomas",
+          "input_rounding_inf": 2.059729038833309e-12,
+          "solver_error_vs_rounded_rhs_inf": 1.3047284716781505e-13,
+          "total_forward_inf": 1.9378185432729536e-12,
+          "exact_residual_vs_rounded_rhs_inf": 2.220446049250313e-16,
+          "rigorous_forward_bound_vs_rounded_rhs": 7.30437932361383e-12,
+          "strict_true_forward_1e12": false,
+          "strict_rounded_forward_1e12": true
+        },
+        {
+          "solver": "cg",
+          "input_rounding_inf": 2.059729038833309e-12,
+          "solver_error_vs_rounded_rhs_inf": 6.442009585507983e-13,
+          "total_forward_inf": 1.498374091035855e-12,
+          "exact_residual_vs_rounded_rhs_inf": 5.551115123125783e-15,
+          "rigorous_forward_bound_vs_rounded_rhs": 1.8260948309034575e-10,
+          "strict_true_forward_1e12": false,
+          "strict_rounded_forward_1e12": true
+        }
+      ]
+    }
+  ],
+  "strict_inverse_gate_relaxed": false,
+  "frozen_b_e1_changed": false,
+  "qpu_runs": 0,
+  "gpu_runs": 0
+}
