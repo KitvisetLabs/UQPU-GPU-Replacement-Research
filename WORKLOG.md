@@ -2691,3 +2691,9 @@ Research-Sync: main
 [Qiskit run](docs/QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) 52495502169/job 162404009370 success, 14 equivalences/14 omitted SX defects. Basis rz/sx/x/cx without coupling map; star larger all 7 fixed-angle synthetic lists, no target/native hardware or actual cost.
 
 Research-Sync: main
+
+
+## 2026-12-29 17:00 TH
+[Fixed-angle basis quality proxy](docs/QGR_EXP00_SYNTHETIC_BASIS_QUALITY_PROXY_2026-12-29.md) 21 weights/cases, ordinary higher all 21, 12 higher-feasibility inverse countercases. [Actual all-angle synthetic basis runner](docs/QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md) staged, syntax passed; CI pending, no native costs or test.
+
+Research-Sync: main

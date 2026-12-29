@@ -1061,3 +1061,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Equal unit logical gate-list cap replay](docs/QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md): 28 fixture/order cases, proxy cap only, not physical resource/method winner.
 
 - [Weighted logical CX cap sensitivity](docs/QGR_EXP00_WEIGHTED_GATE_PROXY_2026-12-29.md): universal star proxy improvement fails at higher CX weight; [synthetic SDK basis](docs/QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) actual CI passed, no physical target.
+
+- [Fixed-angle synthetic basis quality proxy](docs/QGR_EXP00_SYNTHETIC_BASIS_QUALITY_PROXY_2026-12-29.md): adverse countercases; [all-angle SDK proxy staged](docs/QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md), actual CI pending.

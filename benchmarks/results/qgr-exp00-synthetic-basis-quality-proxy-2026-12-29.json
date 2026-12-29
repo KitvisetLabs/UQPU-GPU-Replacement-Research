@@ -1,0 +1,349 @@
+{
+  "evidence_class": "FIXED_ANGLE_SYNTHETIC_BASIS_QUALITY_PROXY_ONLY",
+  "source_sha256": {
+    "basis": "360b5aea7edf0a28dd69b293b958da65202873d40448b1b6d0b8803d83fe626f",
+    "acceptance": "581bbabee38eec299d892c2977de19e4b96a81c0129505f6f18486f035b2922b"
+  },
+  "rows": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "metrics": [
+        {
+          "cx_weight": 1,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 36,
+            "accepted_probability": 0.027242503598052935,
+            "accepted_mass_per_proxy_unit": 0.000756736211057026
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 83,
+            "accepted_probability": 0.0057790539758593535,
+            "accepted_mass_per_proxy_unit": 6.962715633565486e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 36,
+            "accepted_probability": 0.027242503598052935,
+            "accepted_mass_per_proxy_unit": 0.000756736211057026
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 139,
+            "accepted_probability": 0.0057790539758593535,
+            "accepted_mass_per_proxy_unit": 4.157592788388024e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 36,
+            "accepted_probability": 0.027242503598052935,
+            "accepted_mass_per_proxy_unit": 0.000756736211057026
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 209,
+            "accepted_probability": 0.0057790539758593535,
+            "accepted_mass_per_proxy_unit": 2.765097596104954e-05
+          },
+          "star_proxy_higher": false
+        }
+      ]
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "metrics": [
+        {
+          "cx_weight": 1,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 43,
+            "accepted_probability": 0.02894249406056379,
+            "accepted_mass_per_proxy_unit": 0.0006730812572224137
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 83,
+            "accepted_probability": 0.05457725985244024,
+            "accepted_mass_per_proxy_unit": 0.0006575573476197619
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 67,
+            "accepted_probability": 0.02894249406056379,
+            "accepted_mass_per_proxy_unit": 0.00043197752329199687
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 155,
+            "accepted_probability": 0.05457725985244024,
+            "accepted_mass_per_proxy_unit": 0.0003521113538867112
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 97,
+            "accepted_probability": 0.02894249406056379,
+            "accepted_mass_per_proxy_unit": 0.0002983762274284927
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 245,
+            "accepted_probability": 0.05457725985244024,
+            "accepted_mass_per_proxy_unit": 0.0002227643259283275
+          },
+          "star_proxy_higher": false
+        }
+      ]
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "metrics": [
+        {
+          "cx_weight": 1,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 45,
+            "accepted_probability": 0.012332358348569947,
+            "accepted_mass_per_proxy_unit": 0.0002740524077459988
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 118,
+            "accepted_probability": 0.004094253806099981,
+            "accepted_mass_per_proxy_unit": 3.469706615338967e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 45,
+            "accepted_probability": 0.012332358348569947,
+            "accepted_mass_per_proxy_unit": 0.0002740524077459988
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 246,
+            "accepted_probability": 0.004094253806099981,
+            "accepted_mass_per_proxy_unit": 1.664330815487797e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 45,
+            "accepted_probability": 0.012332358348569947,
+            "accepted_mass_per_proxy_unit": 0.0002740524077459988
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 406,
+            "accepted_probability": 0.004094253806099981,
+            "accepted_mass_per_proxy_unit": 1.0084368980541825e-05
+          },
+          "star_proxy_higher": false
+        }
+      ]
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "metrics": [
+        {
+          "cx_weight": 1,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 45,
+            "accepted_probability": 0.017061730772765096,
+            "accepted_mass_per_proxy_unit": 0.0003791495727281132
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 110,
+            "accepted_probability": 0.008934430382469247,
+            "accepted_mass_per_proxy_unit": 8.122209438608406e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 45,
+            "accepted_probability": 0.017061730772765096,
+            "accepted_mass_per_proxy_unit": 0.0003791495727281132
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 206,
+            "accepted_probability": 0.008934430382469247,
+            "accepted_mass_per_proxy_unit": 4.337102127412256e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 45,
+            "accepted_probability": 0.017061730772765096,
+            "accepted_mass_per_proxy_unit": 0.0003791495727281132
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 326,
+            "accepted_probability": 0.008934430382469247,
+            "accepted_mass_per_proxy_unit": 2.740622816708358e-05
+          },
+          "star_proxy_higher": false
+        }
+      ]
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "metrics": [
+        {
+          "cx_weight": 1,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 111,
+            "accepted_probability": 0.02967587408424545,
+            "accepted_mass_per_proxy_unit": 0.0002673502169751842
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 217,
+            "accepted_probability": 0.005934362892477912,
+            "accepted_mass_per_proxy_unit": 2.7347294435382082e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 183,
+            "accepted_probability": 0.02967587408424545,
+            "accepted_mass_per_proxy_unit": 0.000162163246361997
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 449,
+            "accepted_probability": 0.005934362892477912,
+            "accepted_mass_per_proxy_unit": 1.3216843858525417e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 273,
+            "accepted_probability": 0.02967587408424545,
+            "accepted_mass_per_proxy_unit": 0.00010870283547342656
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 739,
+            "accepted_probability": 0.005934362892477912,
+            "accepted_mass_per_proxy_unit": 8.03026101823804e-06
+          },
+          "star_proxy_higher": false
+        }
+      ]
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "metrics": [
+        {
+          "cx_weight": 1,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 109,
+            "accepted_probability": 0.006960063456207264,
+            "accepted_mass_per_proxy_unit": 6.385379317621343e-05
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 184,
+            "accepted_probability": 0.006841236879374556,
+            "accepted_mass_per_proxy_unit": 3.718063521399215e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 205,
+            "accepted_probability": 0.006960063456207264,
+            "accepted_mass_per_proxy_unit": 3.395152905466958e-05
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 368,
+            "accepted_probability": 0.006841236879374556,
+            "accepted_mass_per_proxy_unit": 1.8590317606996075e-05
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 325,
+            "accepted_probability": 0.006960063456207264,
+            "accepted_mass_per_proxy_unit": 2.141557986525312e-05
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 598,
+            "accepted_probability": 0.006841236879374556,
+            "accepted_mass_per_proxy_unit": 1.1440195450459124e-05
+          },
+          "star_proxy_higher": false
+        }
+      ]
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "metrics": [
+        {
+          "cx_weight": 1,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 68,
+            "accepted_probability": 0.03397702562124717,
+            "accepted_mass_per_proxy_unit": 0.000499662141488929
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 123,
+            "accepted_probability": 0.04572995010234501,
+            "accepted_mass_per_proxy_unit": 0.0003717882122141871
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 5,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 116,
+            "accepted_probability": 0.03397702562124717,
+            "accepted_mass_per_proxy_unit": 0.00029290539328661355
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 235,
+            "accepted_probability": 0.04572995010234501,
+            "accepted_mass_per_proxy_unit": 0.0001945955323504043
+          },
+          "star_proxy_higher": false
+        },
+        {
+          "cx_weight": 10,
+          "ordinary": {
+            "synthetic_weighted_basis_count": 176,
+            "accepted_probability": 0.03397702562124717,
+            "accepted_mass_per_proxy_unit": 0.0001930512819389044
+          },
+          "star": {
+            "synthetic_weighted_basis_count": 375,
+            "accepted_probability": 0.04572995010234501,
+            "accepted_mass_per_proxy_unit": 0.00012194653360625337
+          },
+          "star_proxy_higher": false
+        }
+      ]
+    }
+  ],
+  "higher_feasibility_not_higher_proxy_countercases": 12,
+  "new_statevectors": 0,
+  "qpu_runs": 0,
+  "physical_cost_claim": false
+}
