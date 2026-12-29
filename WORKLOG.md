@@ -2751,3 +2751,5 @@ Research-Sync: main
 - 18:10 TH [conditional iid readout CPU budget](docs/QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) staged, actual arithmetic pending.
 
 - 18:13 TH actual 52508357615 success, 56 exact rate ceilings/14 half-rate negatives; N1024 Chebyshev conditional necessary >3.18e19 aggregate trials/s to fit CPU accepted median; no hardware.
+
+- 18:15 TH [signed graph CPU comparator](docs/QGR_EXP00_HOST_CPU_GRAPH_BASELINE_2026-12-29.md) staged; actual shared host timing pending.
