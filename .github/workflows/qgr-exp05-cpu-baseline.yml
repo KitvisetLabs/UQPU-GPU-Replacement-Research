@@ -48,6 +48,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_weighted_staged_e2e.py"
       - "benchmarks/experiments/qgr_exp05_staged_exchange_storage.py"
       - "benchmarks/experiments/qgr_exp05_staged_publication_budget.py"
+      - "benchmarks/experiments/qgr_exp05_staged_alias_mutation.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -96,6 +97,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_weighted_staged_e2e.py"
       - "benchmarks/experiments/qgr_exp05_staged_exchange_storage.py"
       - "benchmarks/experiments/qgr_exp05_staged_publication_budget.py"
+      - "benchmarks/experiments/qgr_exp05_staged_alias_mutation.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -204,6 +206,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_staged_exchange_storage.py
       - name: Test staged candidate storage accounting
         run: python benchmarks/experiments/qgr_exp05_staged_publication_budget.py
+      - name: Test staged alias mutation boundary
+        run: python benchmarks/experiments/qgr_exp05_staged_alias_mutation.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
