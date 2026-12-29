@@ -10,12 +10,12 @@ def checkpoint(m,records,k):
     prefix=b"".join(b for _,b in records[:k])
     body={"scope":m["scope"],"manifest_pin":pin(m),"version":2,"next_index":k,"prefix_length":len(prefix),"prefix_sha256":sha(prefix)}
     return body,tagged(body),prefix
-def resume(root,m,trust,body,tag,quota,records,permit):
+def resume(root,m,trust,body,tag,quota,records,permit,inject_post_link=False):
     if trust is None:return "blocked-unknown-trust",0
     if not hmac.compare_digest(tag,tagged(body)):return "blocked-checkpoint-mac",0
     if body["scope"]!=trust["scope"] or body["manifest_pin"]!=trust["manifest_pin"] or pin(m)!=trust["manifest_pin"]:return "blocked-scope",0
     if type(body["version"]) is not int or body["version"]!=trust["version"] or type(body["next_index"]) is not int or body["next_index"]!=trust["next_index"]:return "blocked-checkpoint-version-or-index",0
-    prefix=root/"prefix";stage=root/"new-pending";target=root/"accepted";count=0;total=0;whole=hashlib.sha256()
+    prefix=root/"prefix";stage=root/"new-pending";target=root/"accepted";count=0;total=0;whole=hashlib.sha256();linked=False
     k=body["next_index"]
     if not 0<=k<=len(m["chunks"]):return "blocked-checkpoint-version-or-index",0
     expected_prefix=sum(x["length"] for x in m["chunks"][:k])
@@ -48,10 +48,13 @@ def resume(root,m,trust,body,tag,quota,records,permit):
         if permit is not True:return "blocked-final-permit",total
         try:os.link(stage,target)
         except FileExistsError:return "existing-unresolved",total
-        stage.unlink();fd=os.open(root,os.O_DIRECTORY|os.O_RDONLY)
-        try:os.fsync(fd)
+        linked=True;stage.unlink();fd=os.open(root,os.O_DIRECTORY|os.O_RDONLY)
+        try:
+            if inject_post_link:raise OSError("injected resumed directory sync failure")
+            os.fsync(fd)
         finally:os.close(fd)
         return "resumed-whole-host-receipt",total
+    except OSError:return ("visible-durability-unconfirmed" if linked else "pre-publication-failure"),total
     finally:
         if stage.exists():stage.unlink()
 def packet(data,expected,scope,manifest_pin,evidence):

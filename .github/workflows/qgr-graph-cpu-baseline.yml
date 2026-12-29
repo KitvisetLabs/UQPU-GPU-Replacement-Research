@@ -28,6 +28,7 @@ on:
       - "benchmarks/experiments/qgr_graph_chunk_staging.py"
       - "benchmarks/experiments/qgr_graph_manifest_trust.py"
       - "benchmarks/experiments/qgr_graph_scoped_resume.py"
+      - "benchmarks/experiments/qgr_graph_resume_sync.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -58,6 +59,7 @@ on:
       - "benchmarks/experiments/qgr_graph_chunk_staging.py"
       - "benchmarks/experiments/qgr_graph_manifest_trust.py"
       - "benchmarks/experiments/qgr_graph_scoped_resume.py"
+      - "benchmarks/experiments/qgr_graph_resume_sync.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -126,6 +128,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_manifest_trust.py
       - name: Run exact graph scoped checkpoint resume controls
         run: python benchmarks/experiments/qgr_graph_scoped_resume.py
+      - name: Run resumed graph publication sync controls
+        run: python benchmarks/experiments/qgr_graph_resume_sync.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
