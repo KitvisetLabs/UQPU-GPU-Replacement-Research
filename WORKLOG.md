@@ -2719,3 +2719,5 @@ Research-Sync: main
 - 17:25 TH [archive placement sensitivity](docs/QGR_EXP00_ARCHIVED_PLACEMENT_2026-12-29.md) staged; actual SDK pending.
 
 - 17:26 TH actual SDK 52500532174 success; 42 equivalence/padding, star routed CZ greater 21/21, raw JSON preserved.
+
+- 17:30 TH staged [archive all-grid CZ proxy](docs/QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md); actual SDK pending.
