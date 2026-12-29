@@ -49,7 +49,7 @@ For original project contributions, retain pull requests, commit history, contri
 
 ## 5. Automated repository guard
 
-The workflow in .github/workflows/open-source-compliance.yml runs a deterministic, local Python check. It verifies the presence and consistency of core policy, license-history, and provenance records. It is a documentation-integrity gate, not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
+The workflow in .github/workflows/open-source-records.yml runs a deterministic, local Python check. It verifies the presence and consistency of core policy, license-history, and provenance records. It is a documentation-integrity gate, not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
 
 A failing check should identify a missing or inconsistent project record. Maintainers should fix the record or document an approved exception; the check must not automatically accuse or blacklist a person.
 

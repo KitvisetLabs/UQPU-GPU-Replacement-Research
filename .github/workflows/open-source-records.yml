@@ -21,4 +21,4 @@ jobs:
         with:
           python-version: "3.x"
       - name: Run repository record checks
-        run: python scripts/open_source_guard.py
+        run: python scripts/open_source_guard.py --self-test

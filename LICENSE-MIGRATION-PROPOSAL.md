@@ -21,3 +21,12 @@ The repository's third-party inventory and provenance records must be completed 
 - Official text: https://www.apache.org/licenses/LICENSE-2.0
 - SPDX identifier: Apache-2.0
 - Apache-2.0 is an OSI-approved open-source license.
+
+## Historical record (not the current license)
+
+The previous custom MITNC-1.1 (SPDX: LicenseRef-MITNC-1.1) was a restricted, source-available license, not standard MIT and not OSI-approved Open Source. These former terms differ from current Apache-2.0. Earlier grants remain subject to their applicable terms; this documentation does not revoke them or grant rights held by others.
+
+- Apache-2.0 adoption: [2026-12-28 commit](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/commit/b97fd8f37c3726ad41d40fa787ebdb4f8b2b57f4).
+- Historical custom MITNC-1.1 adoption: [2026-12-26 commit](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/commit/86e4ea71f173c77d0602462973f23b964db9cdbe).
+- Historical MITNC-1.0 adoption: [2026-12-26 commit](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/commit/2a17b5cfe0fffef8c7d43d98712e2b02a71301c9).
+- Previous migration record (preserved as a historical snapshot): [file at prior HEAD](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/3741cf3eabae6048b3afcbc7cd850964f50326bb/LICENSE-MIGRATION-PROPOSAL.md).

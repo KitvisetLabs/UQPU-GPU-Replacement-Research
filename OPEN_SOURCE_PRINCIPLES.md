@@ -30,7 +30,7 @@ This statement expresses project values and community expectations. It does not 
 
 ## License transparency
 
-The root LICENSE and LICENSE-MIGRATION-PROPOSAL.md govern the repository's licensing status and history. Where the repository uses the custom MITNC-1.1 text, it is a restricted, source-available license (SPDX: LicenseRef-MITNC-1.1), not the standard MIT License and not an OSI-approved Open Source license. Do not describe it as OSI-certified or OSI-compliant.
+The root LICENSE is Apache-2.0, adopted 2026-12-28. LICENSE-MIGRATION-PROPOSAL.md records the licensing history. The historical custom MITNC-1.1 text was a restricted, source-available license (SPDX: LicenseRef-MITNC-1.1), not standard MIT and not an OSI-approved Open Source license. Apache-2.0 does not contain use-based exclusions; preserve valid earlier grants and the rights of third parties.
 
 Third-party components, datasets, model weights, external contributions, and previously granted rights retain their own applicable terms. No repository statement can relicense material that KitvisetLabs does not own or control.
 
