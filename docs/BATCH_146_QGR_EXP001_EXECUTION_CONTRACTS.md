@@ -233,3 +233,5 @@ Observed 52510005857 sample acceptance/optimum/coverage diagnostic; complete exa
 Observed 52510582520 objective-only CPU single candidates, actual raw quality and candidate timing, not full accepted-task equivalence; no heldout/GPU/QPU.
 
 [Exact greedy basin controls](QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged; no actual sample/hardware comparison.
+
+Observed 52511937758 exact greedy basins, 528 starts and 896 prior seed checks, eight nonglobal terminal masks; conditional restart quality not equivalent work.

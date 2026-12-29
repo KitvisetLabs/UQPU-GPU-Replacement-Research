@@ -2765,3 +2765,5 @@ Research-Sync: main
 - 18:27 TH actual 52510582520 shared graph single-candidate success, 896 local improvement controls; grid128 accepted/72 optimum illustrates difference, no physical sample or heldout.
 
 - 18:30 TH [exact greedy basins](docs/QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged, actual CI pending.
+
+- 18:35 TH actual 52511937758 exact basins success, 528 all starts/896 prior seed controls/8 nonglobal, grid accepted1 exact optimum75/128; no heldout/hardware.

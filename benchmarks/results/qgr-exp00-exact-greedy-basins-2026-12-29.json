@@ -1,0 +1,741 @@
+{
+  "evidence_class": "EXACT_ALL_START_GREEDY_BASINS_CONDITIONAL_RESTARTS",
+  "rows": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "all_start_masks": 32,
+      "stored_seed_replays": 128,
+      "distinct_terminal_masks": 2,
+      "nonglobal_terminal_masks": 0,
+      "basins": [
+        {
+          "terminal_mask": 10,
+          "start_count": 16,
+          "score": "5"
+        },
+        {
+          "terminal_mask": 21,
+          "start_count": 16,
+          "score": "5"
+        }
+      ],
+      "max_flips": 2,
+      "uniform": {
+        "accepted_mass": "1/16",
+        "optimum_mass": "1/16",
+        "draws95_accepted": 47,
+        "draws95_optimum": 47,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1/16",
+            "optimum": "1/16"
+          },
+          {
+            "starts": 2,
+            "accepted": "31/256",
+            "optimum": "31/256"
+          },
+          {
+            "starts": 4,
+            "accepted": "14911/65536",
+            "optimum": "14911/65536"
+          },
+          {
+            "starts": 8,
+            "accepted": "1732076671/4294967296",
+            "optimum": "1732076671/4294967296"
+          },
+          {
+            "starts": 16,
+            "accepted": "11878335717996660991/18446744073709551616",
+            "optimum": "11878335717996660991/18446744073709551616"
+          },
+          {
+            "starts": 32,
+            "accepted": "297138378593539543962964050638555320831/340282366920938463463374607431768211456",
+            "optimum": "297138378593539543962964050638555320831/340282366920938463463374607431768211456"
+          }
+        ]
+      },
+      "greedy": {
+        "accepted_mass": "1",
+        "optimum_mass": "1",
+        "draws95_accepted": 1,
+        "draws95_optimum": 1,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 2,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 4,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 8,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 16,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 32,
+            "accepted": "1",
+            "optimum": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "all_start_masks": 16,
+      "stored_seed_replays": 128,
+      "distinct_terminal_masks": 2,
+      "nonglobal_terminal_masks": 0,
+      "basins": [
+        {
+          "terminal_mask": 6,
+          "start_count": 8,
+          "score": "5/2"
+        },
+        {
+          "terminal_mask": 9,
+          "start_count": 8,
+          "score": "5/2"
+        }
+      ],
+      "max_flips": 2,
+      "uniform": {
+        "accepted_mass": "1/8",
+        "optimum_mass": "1/8",
+        "draws95_accepted": 23,
+        "draws95_optimum": 23,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1/8",
+            "optimum": "1/8"
+          },
+          {
+            "starts": 2,
+            "accepted": "15/64",
+            "optimum": "15/64"
+          },
+          {
+            "starts": 4,
+            "accepted": "1695/4096",
+            "optimum": "1695/4096"
+          },
+          {
+            "starts": 8,
+            "accepted": "11012415/16777216",
+            "optimum": "11012415/16777216"
+          },
+          {
+            "starts": 16,
+            "accepted": "248242046141055/281474976710656",
+            "optimum": "248242046141055/281474976710656"
+          },
+          {
+            "starts": 32,
+            "accepted": "78123734840020416947238651135/79228162514264337593543950336",
+            "optimum": "78123734840020416947238651135/79228162514264337593543950336"
+          }
+        ]
+      },
+      "greedy": {
+        "accepted_mass": "1",
+        "optimum_mass": "1",
+        "draws95_accepted": 1,
+        "draws95_optimum": 1,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 2,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 4,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 8,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 16,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 32,
+            "accepted": "1",
+            "optimum": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "all_start_masks": 64,
+      "stored_seed_replays": 128,
+      "distinct_terminal_masks": 4,
+      "nonglobal_terminal_masks": 2,
+      "basins": [
+        {
+          "terminal_mask": 27,
+          "start_count": 18,
+          "score": "6"
+        },
+        {
+          "terminal_mask": 28,
+          "start_count": 14,
+          "score": "5"
+        },
+        {
+          "terminal_mask": 35,
+          "start_count": 14,
+          "score": "5"
+        },
+        {
+          "terminal_mask": 36,
+          "start_count": 18,
+          "score": "6"
+        }
+      ],
+      "max_flips": 3,
+      "uniform": {
+        "accepted_mass": "1/32",
+        "optimum_mass": "1/32",
+        "draws95_accepted": 95,
+        "draws95_optimum": 95,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1/32",
+            "optimum": "1/32"
+          },
+          {
+            "starts": 2,
+            "accepted": "63/1024",
+            "optimum": "63/1024"
+          },
+          {
+            "starts": 4,
+            "accepted": "125055/1048576",
+            "optimum": "125055/1048576"
+          },
+          {
+            "starts": 8,
+            "accepted": "246620590335/1099511627776",
+            "optimum": "246620590335/1099511627776"
+          },
+          {
+            "starts": 16,
+            "accepted": "481502697867443910877695/1208925819614629174706176",
+            "optimum": "481502697867443910877695/1208925819614629174706176"
+          },
+          {
+            "starts": 32,
+            "accepted": "932357239278482603486754898815444262218545775615/1461501637330902918203684832716283019655932542976",
+            "optimum": "932357239278482603486754898815444262218545775615/1461501637330902918203684832716283019655932542976"
+          }
+        ]
+      },
+      "greedy": {
+        "accepted_mass": "9/16",
+        "optimum_mass": "9/16",
+        "draws95_accepted": 4,
+        "draws95_optimum": 4,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "9/16",
+            "optimum": "9/16"
+          },
+          {
+            "starts": 2,
+            "accepted": "207/256",
+            "optimum": "207/256"
+          },
+          {
+            "starts": 4,
+            "accepted": "63135/65536",
+            "optimum": "63135/65536"
+          },
+          {
+            "starts": 8,
+            "accepted": "4289202495/4294967296",
+            "optimum": "4289202495/4294967296"
+          },
+          {
+            "starts": 16,
+            "accepted": "18446710840778982015/18446744073709551616",
+            "optimum": "18446710840778982015/18446744073709551616"
+          },
+          {
+            "starts": 32,
+            "accepted": "340282366919834035789130686785462912255/340282366920938463463374607431768211456",
+            "optimum": "340282366919834035789130686785462912255/340282366920938463463374607431768211456"
+          }
+        ]
+      }
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "all_start_masks": 64,
+      "stored_seed_replays": 128,
+      "distinct_terminal_masks": 4,
+      "nonglobal_terminal_masks": 2,
+      "basins": [
+        {
+          "terminal_mask": 13,
+          "start_count": 22,
+          "score": "21/5"
+        },
+        {
+          "terminal_mask": 22,
+          "start_count": 10,
+          "score": "7/2"
+        },
+        {
+          "terminal_mask": 41,
+          "start_count": 10,
+          "score": "7/2"
+        },
+        {
+          "terminal_mask": 50,
+          "start_count": 22,
+          "score": "21/5"
+        }
+      ],
+      "max_flips": 3,
+      "uniform": {
+        "accepted_mass": "1/32",
+        "optimum_mass": "1/32",
+        "draws95_accepted": 95,
+        "draws95_optimum": 95,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1/32",
+            "optimum": "1/32"
+          },
+          {
+            "starts": 2,
+            "accepted": "63/1024",
+            "optimum": "63/1024"
+          },
+          {
+            "starts": 4,
+            "accepted": "125055/1048576",
+            "optimum": "125055/1048576"
+          },
+          {
+            "starts": 8,
+            "accepted": "246620590335/1099511627776",
+            "optimum": "246620590335/1099511627776"
+          },
+          {
+            "starts": 16,
+            "accepted": "481502697867443910877695/1208925819614629174706176",
+            "optimum": "481502697867443910877695/1208925819614629174706176"
+          },
+          {
+            "starts": 32,
+            "accepted": "932357239278482603486754898815444262218545775615/1461501637330902918203684832716283019655932542976",
+            "optimum": "932357239278482603486754898815444262218545775615/1461501637330902918203684832716283019655932542976"
+          }
+        ]
+      },
+      "greedy": {
+        "accepted_mass": "11/16",
+        "optimum_mass": "11/16",
+        "draws95_accepted": 3,
+        "draws95_optimum": 3,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "11/16",
+            "optimum": "11/16"
+          },
+          {
+            "starts": 2,
+            "accepted": "231/256",
+            "optimum": "231/256"
+          },
+          {
+            "starts": 4,
+            "accepted": "64911/65536",
+            "optimum": "64911/65536"
+          },
+          {
+            "starts": 8,
+            "accepted": "4294576671/4294967296",
+            "optimum": "4294576671/4294967296"
+          },
+          {
+            "starts": 16,
+            "accepted": "18446743921121660991/18446744073709551616",
+            "optimum": "18446743921121660991/18446744073709551616"
+          },
+          {
+            "starts": 32,
+            "accepted": "340282366920938440180310242044805320831/340282366920938463463374607431768211456",
+            "optimum": "340282366920938440180310242044805320831/340282366920938463463374607431768211456"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "all_start_masks": 256,
+      "stored_seed_replays": 128,
+      "distinct_terminal_masks": 4,
+      "nonglobal_terminal_masks": 2,
+      "basins": [
+        {
+          "terminal_mask": 88,
+          "start_count": 53,
+          "score": "37/5"
+        },
+        {
+          "terminal_mask": 105,
+          "start_count": 75,
+          "score": "8"
+        },
+        {
+          "terminal_mask": 150,
+          "start_count": 75,
+          "score": "8"
+        },
+        {
+          "terminal_mask": 167,
+          "start_count": 53,
+          "score": "37/5"
+        }
+      ],
+      "max_flips": 5,
+      "uniform": {
+        "accepted_mass": "5/128",
+        "optimum_mass": "1/128",
+        "draws95_accepted": 76,
+        "draws95_optimum": 382,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "5/128",
+            "optimum": "1/128"
+          },
+          {
+            "starts": 2,
+            "accepted": "1255/16384",
+            "optimum": "255/16384"
+          },
+          {
+            "starts": 4,
+            "accepted": "39548815/268435456",
+            "optimum": "8290815/268435456"
+          },
+          {
+            "starts": 8,
+            "accepted": "19668499609665055/72057594037927936",
+            "optimum": "4382359796909055/72057594037927936"
+          },
+          {
+            "starts": 16,
+            "accepted": "2447679643521382786281773086799935/5192296858534827628530496329220096",
+            "optimum": "612359528958053230254087330727935/5192296858534827628530496329220096"
+          },
+          {
+            "starts": 32,
+            "accepted": "19427023010202481678689224077402553332839917646701450304763150983295/26959946667150639794667015087019630673637144422540572481103610249216",
+            "optimum": "5984120724299804359179068715981011246590606351104977019132031799295/26959946667150639794667015087019630673637144422540572481103610249216"
+          }
+        ]
+      },
+      "greedy": {
+        "accepted_mass": "1",
+        "optimum_mass": "75/128",
+        "draws95_accepted": 1,
+        "draws95_optimum": 4,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1",
+            "optimum": "75/128"
+          },
+          {
+            "starts": 2,
+            "accepted": "1",
+            "optimum": "13575/16384"
+          },
+          {
+            "starts": 4,
+            "accepted": "1",
+            "optimum": "260544975/268435456"
+          },
+          {
+            "starts": 8,
+            "accepted": "1",
+            "optimum": "71995334347516575/72057594037927936"
+          },
+          {
+            "starts": 16,
+            "accepted": "1",
+            "optimum": "5192292982265777510013650931347775/5192296858534827628530496329220096"
+          },
+          {
+            "starts": 32,
+            "accepted": "1",
+            "optimum": "26959946667135614332918108378160177812567013429271018684229792322175/26959946667150639794667015087019630673637144422540572481103610249216"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "all_start_masks": 64,
+      "stored_seed_replays": 128,
+      "distinct_terminal_masks": 4,
+      "nonglobal_terminal_masks": 2,
+      "basins": [
+        {
+          "terminal_mask": 17,
+          "start_count": 9,
+          "score": "17/5"
+        },
+        {
+          "terminal_mask": 30,
+          "start_count": 23,
+          "score": "53/10"
+        },
+        {
+          "terminal_mask": 33,
+          "start_count": 23,
+          "score": "53/10"
+        },
+        {
+          "terminal_mask": 46,
+          "start_count": 9,
+          "score": "17/5"
+        }
+      ],
+      "max_flips": 3,
+      "uniform": {
+        "accepted_mass": "1/16",
+        "optimum_mass": "1/32",
+        "draws95_accepted": 47,
+        "draws95_optimum": 95,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1/16",
+            "optimum": "1/32"
+          },
+          {
+            "starts": 2,
+            "accepted": "31/256",
+            "optimum": "63/1024"
+          },
+          {
+            "starts": 4,
+            "accepted": "14911/65536",
+            "optimum": "125055/1048576"
+          },
+          {
+            "starts": 8,
+            "accepted": "1732076671/4294967296",
+            "optimum": "246620590335/1099511627776"
+          },
+          {
+            "starts": 16,
+            "accepted": "11878335717996660991/18446744073709551616",
+            "optimum": "481502697867443910877695/1208925819614629174706176"
+          },
+          {
+            "starts": 32,
+            "accepted": "297138378593539543962964050638555320831/340282366920938463463374607431768211456",
+            "optimum": "932357239278482603486754898815444262218545775615/1461501637330902918203684832716283019655932542976"
+          }
+        ]
+      },
+      "greedy": {
+        "accepted_mass": "23/32",
+        "optimum_mass": "23/32",
+        "draws95_accepted": 3,
+        "draws95_optimum": 3,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "23/32",
+            "optimum": "23/32"
+          },
+          {
+            "starts": 2,
+            "accepted": "943/1024",
+            "optimum": "943/1024"
+          },
+          {
+            "starts": 4,
+            "accepted": "1042015/1048576",
+            "optimum": "1042015/1048576"
+          },
+          {
+            "starts": 8,
+            "accepted": "1099468581055/1099511627776",
+            "optimum": "1099468581055/1099511627776"
+          },
+          {
+            "starts": 16,
+            "accepted": "1208925817761608985854335/1208925819614629174706176",
+            "optimum": "1208925817761608985854335/1208925819614629174706176"
+          },
+          {
+            "starts": 32,
+            "accepted": "1461501637330902914770001012423770534998083453695/1461501637330902918203684832716283019655932542976",
+            "optimum": "1461501637330902914770001012423770534998083453695/1461501637330902918203684832716283019655932542976"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "all_start_masks": 32,
+      "stored_seed_replays": 128,
+      "distinct_terminal_masks": 4,
+      "nonglobal_terminal_masks": 0,
+      "basins": [
+        {
+          "terminal_mask": 9,
+          "start_count": 8,
+          "score": "7/2"
+        },
+        {
+          "terminal_mask": 15,
+          "start_count": 8,
+          "score": "7/2"
+        },
+        {
+          "terminal_mask": 16,
+          "start_count": 8,
+          "score": "7/2"
+        },
+        {
+          "terminal_mask": 22,
+          "start_count": 8,
+          "score": "7/2"
+        }
+      ],
+      "max_flips": 3,
+      "uniform": {
+        "accepted_mass": "1/8",
+        "optimum_mass": "1/8",
+        "draws95_accepted": 23,
+        "draws95_optimum": 23,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1/8",
+            "optimum": "1/8"
+          },
+          {
+            "starts": 2,
+            "accepted": "15/64",
+            "optimum": "15/64"
+          },
+          {
+            "starts": 4,
+            "accepted": "1695/4096",
+            "optimum": "1695/4096"
+          },
+          {
+            "starts": 8,
+            "accepted": "11012415/16777216",
+            "optimum": "11012415/16777216"
+          },
+          {
+            "starts": 16,
+            "accepted": "248242046141055/281474976710656",
+            "optimum": "248242046141055/281474976710656"
+          },
+          {
+            "starts": 32,
+            "accepted": "78123734840020416947238651135/79228162514264337593543950336",
+            "optimum": "78123734840020416947238651135/79228162514264337593543950336"
+          }
+        ]
+      },
+      "greedy": {
+        "accepted_mass": "1",
+        "optimum_mass": "1",
+        "draws95_accepted": 1,
+        "draws95_optimum": 1,
+        "restart_budget_probabilities": [
+          {
+            "starts": 1,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 2,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 4,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 8,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 16,
+            "accepted": "1",
+            "optimum": "1"
+          },
+          {
+            "starts": 32,
+            "accepted": "1",
+            "optimum": "1"
+          }
+        ]
+      }
+    }
+  ],
+  "complement_and_local_optimum_controls": 528,
+  "stored_seed_replays": 896,
+  "nonglobal_terminal_counterexamples": 8,
+  "test_split_touched": false,
+  "physical_sample_runs": 0,
+  "qpu_runs": 0,
+  "matched_native_work_claim": false
+}
