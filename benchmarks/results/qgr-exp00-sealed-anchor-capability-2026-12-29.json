@@ -1,0 +1,44 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_SEALED_ANCHOR_CAPABILITY",
+  "rows": [
+    {
+      "case": "current-selected",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "old-checkpoint-current-selected",
+      "status": "blocked-freshness",
+      "visible": false
+    },
+    {
+      "case": "unknown-selector",
+      "status": "blocked-unknown-head",
+      "visible": false
+    },
+    {
+      "case": "old-sealed-head-selected",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    }
+  ],
+  "actual_seal_mask": 15,
+  "mutation_denied_errno": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "host_tpm_device_paths_present": {
+    "/dev/tpm0": false,
+    "/dev/tpmrm0": false
+  },
+  "tpm_command_executed": false,
+  "volatile_sealed_descriptor": true,
+  "protected_current_selector": false,
+  "secure_monotonic_storage": false,
+  "native_devices": 0,
+  "actual_production_authority": false
+}

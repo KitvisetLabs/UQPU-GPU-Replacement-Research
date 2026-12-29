@@ -1127,3 +1127,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Resumed publication sync and checkpoint freshness](docs/QGR_EXP00_CHECKPOINT_FRESHNESS_BOUNDARY_2026-12-29.md): actual host post-link uncertainty and co-rollback counterexample, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
 
 - [Independent checkpoint anchor and fail-closed fresh attempt](docs/QGR_EXP00_FAIL_CLOSED_FRESH_ATTEMPT_2026-12-29.md): actual SQLite co-rollback and non-destructive restart controls, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
+
+- [One-use challenge and sealed anchor capability boundary](docs/QGR_EXP00_SEALED_ANCHOR_CAPABILITY_2026-12-29.md): actual SQLite replay and Linux sealed descriptor counterexamples, reciprocal local-only evidence. Research owner: Kanutsanan Pongpanna.

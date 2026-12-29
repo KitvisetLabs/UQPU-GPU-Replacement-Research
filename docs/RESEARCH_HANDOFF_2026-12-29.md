@@ -260,3 +260,5 @@ Observed actual52532090829 ten fresh attempt cases; matching explicit fixture ap
 [One-use challenge](QGR_EXP00_ONE_USE_CHALLENGE_2026-12-29.md) staged R09 actual conditional SQLite redeem and rollback, no physical gate advance.
 
 Observed actual52533063198 eight one-use challenge cases; ordinary DB rollback replay adverse. [Sealed anchor capability](QGR_EXP00_SEALED_ANCHOR_CAPABILITY_2026-12-29.md) staged actual volatile seals vs selector freshness, no physical.
+
+Observed actual52533391278 four sealed head cases, mask15, six write/grow/shrink attempts denied EPERM. Current selected resumes, old under current and unknown selector deny; old sealed head selected with matching old checkpoint resumes (adverse). /dev/tpm0 and /dev/tpmrm0 absent on CI host, no TPM command. Actual immutable volatile head not secure current selector, native/physical proof absent.
