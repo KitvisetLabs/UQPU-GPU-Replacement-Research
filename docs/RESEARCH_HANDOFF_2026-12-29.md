@@ -302,3 +302,5 @@ Observed actual corrected52542821234 six same-output cases. Five of six pass str
 [Manufactured exact error bound](QGR_EXP05_MANUFACTURED_EXACT_ERROR_BOUND_2026-12-29.md) staged independent rational high precision decompose, prior strict failure preserved.
 
 Observed actual52543888547 exact input rounding dominates N512 negative. [Input precision ladder](QGR_EXP05_INPUT_PRECISION_LADDER_2026-12-29.md) staged precision vs lost RHS information, strict gate unchanged.
+
+Observed actual52544243466 sixteen precision ladder cases. N512 exact-rational RHS rounded at context16 already passes true forward8.195e-13; 50-digit exact RHS true error2.679e-47, but fixed binary64 RHS 50-digit solver error6.75e-48 and true error2.059729e-12 still FAIL. N1024 at16 both modes fail, at20+ both pass, binary64 input floor2.277e-13; shape/size/precision dependent, no uniform superiority and strict unchanged.

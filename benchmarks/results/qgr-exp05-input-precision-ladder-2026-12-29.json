@@ -1,0 +1,169 @@
+{
+  "evidence_class": "ACTUAL_HOST_MANUFACTURED_INPUT_PRECISION_LADDER",
+  "rows": [
+    {
+      "n": 512,
+      "precision_digits": 16,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 5.799457309941521e-14,
+      "solver_error_inf": 8.709226432748538e-13,
+      "true_forward_inf": 8.194994152046784e-13,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 361413
+    },
+    {
+      "n": 512,
+      "precision_digits": 16,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 2.013318105263158e-12,
+      "solver_error_inf": 7.665990019493178e-13,
+      "true_forward_inf": 1.2606986354775829e-12,
+      "strict_1e12_accepted": false,
+      "elapsed_ns": 326348
+    },
+    {
+      "n": 512,
+      "precision_digits": 20,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 6.2033543859649125e-18,
+      "solver_error_inf": 5.4764934892787523e-17,
+      "true_forward_inf": 4.897208576998051e-17,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 431574
+    },
+    {
+      "n": 512,
+      "precision_digits": 20,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 2.060117112865497e-12,
+      "solver_error_inf": 1.0445510721247564e-16,
+      "true_forward_inf": 2.0600149537816766e-12,
+      "strict_1e12_accepted": false,
+      "elapsed_ns": 416122
+    },
+    {
+      "n": 512,
+      "precision_digits": 28,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 4.834859649122807e-26,
+      "solver_error_inf": 5.12094044834308e-25,
+      "true_forward_inf": 5.029253411306043e-25,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 427840
+    },
+    {
+      "n": 512,
+      "precision_digits": 28,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 2.0597290388333384e-12,
+      "solver_error_inf": 8.424402105263158e-25,
+      "true_forward_inf": 2.0597290388324983e-12,
+      "strict_1e12_accepted": false,
+      "elapsed_ns": 425220
+    },
+    {
+      "n": 512,
+      "precision_digits": 50,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 6.043663352826511e-48,
+      "solver_error_inf": 2.579050682261209e-47,
+      "true_forward_inf": 2.6793723196881093e-47,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 610213
+    },
+    {
+      "n": 512,
+      "precision_digits": 50,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 2.059729038833309e-12,
+      "solver_error_inf": 6.749638401559454e-48,
+      "true_forward_inf": 2.059729038833309e-12,
+      "strict_1e12_accepted": false,
+      "elapsed_ns": 611423
+    },
+    {
+      "n": 1024,
+      "precision_digits": 16,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 2.4188597853658536e-13,
+      "solver_error_inf": 3.902763262439025e-12,
+      "true_forward_inf": 3.772931707317073e-12,
+      "strict_1e12_accepted": false,
+      "elapsed_ns": 624073
+    },
+    {
+      "n": 1024,
+      "precision_digits": 16,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 9.593903375609757e-13,
+      "solver_error_inf": 3.889670372682927e-12,
+      "true_forward_inf": 4.564490243902439e-12,
+      "strict_1e12_accepted": false,
+      "elapsed_ns": 634828
+    },
+    {
+      "n": 1024,
+      "precision_digits": 20,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 8.206899512195122e-19,
+      "solver_error_inf": 6.798358204878049e-17,
+      "true_forward_inf": 6.771878048780488e-17,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 826517
+    },
+    {
+      "n": 1024,
+      "precision_digits": 20,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 2.2766246649160974e-13,
+      "solver_error_inf": 5.497500068292683e-17,
+      "true_forward_inf": 2.277119287804878e-13,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 836158
+    },
+    {
+      "n": 1024,
+      "precision_digits": 28,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 2.8628643902439027e-26,
+      "solver_error_inf": 1.3912969756097561e-24,
+      "true_forward_inf": 1.409680487804878e-24,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 860914
+    },
+    {
+      "n": 1024,
+      "precision_digits": 28,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 2.2769041394862176e-13,
+      "solver_error_inf": 2.743901190243902e-25,
+      "true_forward_inf": 2.276904139483522e-13,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 863922
+    },
+    {
+      "n": 1024,
+      "precision_digits": 50,
+      "input_mode": "exact-rational-rhs-rounded-at-context",
+      "input_rounding_inf": 8.206899512195121e-49,
+      "solver_error_inf": 5.556468448780488e-47,
+      "true_forward_inf": 5.601219512195122e-47,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 1235474
+    },
+    {
+      "n": 1024,
+      "precision_digits": 50,
+      "input_mode": "binary64-rhs-preserved",
+      "input_rounding_inf": 2.276904139485745e-13,
+      "solver_error_inf": 6.023252975609756e-47,
+      "true_forward_inf": 2.276904139485745e-13,
+      "strict_1e12_accepted": true,
+      "elapsed_ns": 1238361
+    }
+  ],
+  "frozen_b_e1_changed": false,
+  "strict_inverse_gate_relaxed": false,
+  "gpu_runs": 0,
+  "qpu_runs": 0
+}

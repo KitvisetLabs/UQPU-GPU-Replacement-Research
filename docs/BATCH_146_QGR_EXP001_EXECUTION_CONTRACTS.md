@@ -285,3 +285,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Fail-closed capability](QGR_EXP00_PROTECTED_CAPABILITY_FAIL_CLOSED_2026-12-29.md) actual52538479391 and [read-only receipt](QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md) actual52538812756; audit evidence not authority, no protected native freshness/QPU/GPU/heldout/full EXP01.
 
 [Actual host CG](QGR_EXP05_CG_SCALAR_VS_RESIDUAL_2026-12-29.md) actual52540280471 and [exact rational truncation](QGR_EXP05_CG_TRUNCATION_EXACT_CONTROL_2026-12-29.md) actual52540644359; scalar acceptance is not full residual/forward, strict inverse unchanged. No hardware/heldout/full EXP01.
+
+[Exact manufactured error bound](QGR_EXP05_MANUFACTURED_EXACT_ERROR_BOUND_2026-12-29.md) actual52543888547 and [input precision ladder](QGR_EXP05_INPUT_PRECISION_LADDER_2026-12-29.md) actual52544243466, input fidelity vs solve precision distinction, strict frozen inverse unchanged.

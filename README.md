@@ -1137,3 +1137,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Protected capability fail-closed and read-only receipt evidence](docs/QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md): actual host controls, positive review never grants action, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
 
 - [EXP05 conjugate gradient scalar versus full vector](docs/QGR_EXP05_CG_TRUNCATION_EXACT_CONTROL_2026-12-29.md): actual host and exact rational counterexample, no strict gate relaxation or hardware claim. Research owner: Kanutsanan Pongpanna.
+
+- [Manufactured exact error bounds and precision ladder](docs/QGR_EXP05_INPUT_PRECISION_LADDER_2026-12-29.md): actual independently verified input-vs-solver error, no strict relaxation or hardware comparison. Research owner: Kanutsanan Pongpanna.
