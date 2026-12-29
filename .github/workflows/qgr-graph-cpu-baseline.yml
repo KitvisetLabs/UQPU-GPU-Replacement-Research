@@ -35,6 +35,7 @@ on:
       - "benchmarks/experiments/qgr_graph_one_use_challenge.py"
       - "benchmarks/experiments/qgr_graph_sealed_anchor.py"
       - "benchmarks/experiments/qgr_graph_local_selector_ipc.py"
+      - "benchmarks/experiments/qgr_graph_selector_restart.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -72,6 +73,7 @@ on:
       - "benchmarks/experiments/qgr_graph_one_use_challenge.py"
       - "benchmarks/experiments/qgr_graph_sealed_anchor.py"
       - "benchmarks/experiments/qgr_graph_local_selector_ipc.py"
+      - "benchmarks/experiments/qgr_graph_selector_restart.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -154,6 +156,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_sealed_anchor.py
       - name: Run local graph selector IPC challenge controls
         run: python benchmarks/experiments/qgr_graph_local_selector_ipc.py
+      - name: Run graph selector restart and final revoke controls
+        run: python benchmarks/experiments/qgr_graph_selector_restart.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

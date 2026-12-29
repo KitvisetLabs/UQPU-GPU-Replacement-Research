@@ -265,3 +265,5 @@ Observed actual52533391278 four sealed head cases, mask15, six write/grow/shrink
 
 ## 20:50 TH
 [Local selector IPC](QGR_EXP00_LOCAL_SELECTOR_CHALLENGE_2026-12-29.md) staged R10 actual separate host process fixture, evidence never authority; no physical proof.
+
+Observed actual52534914918 eight local selector controls. [Selector restart](QGR_EXP00_SELECTOR_RESTART_REVOCATION_2026-12-29.md) staged actual process restart and separate final permit, no physical proof.
