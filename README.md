@@ -1051,3 +1051,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP00 feasible clean-scratch preparation](docs/QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md): 264 basis columns and 7 uncompute defects; logical primitives only.
 
 - [EXP00 composed star gate controls](docs/QGR_EXP00_COMPOSED_STAR_GADGETS_2026-12-29.md): 7 abstract composed H/RZ/CX statevectors and 7 missing-inverse defects; no native SDK.
+
+- [EXP00 dedicated pinned SDK control](docs/QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md): runner/CI staged, actual run pending.

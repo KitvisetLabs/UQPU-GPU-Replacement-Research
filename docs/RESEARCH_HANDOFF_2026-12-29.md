@@ -65,3 +65,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [Explicit clean parity preparation](QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md) 264 basis/inverse checks, 7 omitted-uncompute controls, exact logical H/CNOT list counts, train/validation only. Next explicit star phase gadget/composition and actual SDK target, EXP01 physical baseline.
 
 [Supplemental composed star gadgets](QGR_EXP00_COMPOSED_STAR_GADGETS_2026-12-29.md) 7 training/validation statevectors matched logical quotient, 7 inverse defects; known abstract prep/mixer gate counts, no native target. Next SDK and equal-budget train/validation optimizer, EXP01 baseline.
+
+## 16:20 TH round
+[Pinned SDK control](QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) staged dedicated read-only Actions, actual result pending. Inspect exact SHA run logs before recording observed controls. No paid provider/SDK result claimed until run. EXP01 physical baseline independent.
