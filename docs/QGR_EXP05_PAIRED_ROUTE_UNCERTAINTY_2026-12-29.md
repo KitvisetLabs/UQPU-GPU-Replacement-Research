@@ -1,0 +1,3 @@
+# Paired route repetition uncertainty — 2026-12-29
+
+Research owner: Kanutsanan Pongpanna. Same ordered16 task, exact reference, alternating stream/prefix order seven pairs, three separate traced peak repeats, 0/262144B retained buffer. Worst observed cap fitting and timing, not statistical confidence or enforced memory. [Prior paired pressure](QGR_EXP05_STREAM_PRESSURE_PARETO_2026-12-29.md), CPython/PSF3.12.16 [time](https://docs.python.org/3.12/library/time.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): PT route/measurement uncertainty, YA pressure cap, DS strict reference and no physical claim. [Runner](../benchmarks/experiments/qgr_exp05_paired_route_uncertainty.py). Actual CI pending.
