@@ -227,3 +227,5 @@ Observed 52509023971 actual shared CPU graph exact comparator seven train/valida
 [Sample acceptance vs full optimum coverage](QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) staged; no physical samples, complete argmax distinct.
 
 Observed 52510005857 sample acceptance/optimum/coverage diagnostic; complete exact argmax distinct; no physical sample or heldout.
+
+[Objective-only CPU single candidate](QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) staged; quality audit after generation, no heldout.

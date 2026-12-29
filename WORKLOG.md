@@ -2759,3 +2759,5 @@ Research-Sync: main
 - 18:20 TH [sample acceptance/optimum coverage](docs/QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) staged.
 
 - 18:23 TH actual quality diagnostic 52510005857 success; seven graph cases, grid star8 accepted/36 optimum draws 95%, prism ordinary543/1263 vs uniform47/95; aggregate mass cannot certify all argmax.
+
+- 18:25 TH [objective-only CPU single candidate](docs/QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) staged, actual CI pending.

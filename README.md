@@ -1093,3 +1093,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP00 shared-host signed graph CPU comparator](docs/QGR_EXP00_HOST_CPU_GRAPH_BASELINE_2026-12-29.md) actual seven exact graph timings and argmax controls, train/validation only.
 
 [EXP00 sample acceptance/optimum coverage](docs/QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) actual exact/stored ideal quality and coverage negative; no physical samples or heldout.
+
+[EXP00 objective-only CPU single candidate](docs/QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) staged, no heldout or hardware comparison.
