@@ -1,0 +1,37 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_INDEPENDENT_CHECKPOINT_ANCHOR",
+  "rows": [
+    {
+      "case": "current",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "local-correlated-rollback",
+      "status": "blocked-freshness",
+      "visible": false
+    },
+    {
+      "case": "current-final-revoke",
+      "status": "blocked-final-permit",
+      "visible": false
+    },
+    {
+      "case": "missing-anchor",
+      "status": "blocked-unknown-head",
+      "visible": false
+    },
+    {
+      "case": "all-correlated-rollback-including-anchor",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    }
+  ],
+  "stale_cas_blocked": true,
+  "regression_blocked": true,
+  "wrong_scope_update_blocked": true,
+  "actual_sqlite_version": "3.46.1",
+  "secure_monotonic_storage": false,
+  "native_devices": 0,
+  "actual_production_authority": false
+}

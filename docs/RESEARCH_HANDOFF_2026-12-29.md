@@ -251,3 +251,5 @@ Observed actual52529877626 eight checkpoint identity cases. Current exact head r
 
 ## 20:30 TH
 [Independent checkpoint anchor](QGR_EXP00_INDEPENDENT_CHECKPOINT_ANCHOR_2026-12-29.md) staged R08 actual host SQLite persistence vs secure freshness, no hardware.
+
+Observed actual52531744416 SQLite head rollback counterexample. [Fail-closed fresh attempt](QGR_EXP00_FAIL_CLOSED_FRESH_ATTEMPT_2026-12-29.md) staged no blind reuse, preserve prior prefix, no physical proof.
