@@ -317,3 +317,5 @@ Research owner: Kanutsanan Pongpanna. Historical CITATION.cff root type report i
 
 ## 22:00 TH
 [Serialized scale precision](QGR_EXP05_SERIALIZED_SCALE_PRECISION_2026-12-29.md) staged finite representation, strict joint gate, no physical claim.
+
+Observed actual52547898264 96 serialized scale controls. [Grouped scale payload](QGR_EXP05_GROUPED_SCALE_PAYLOAD_2026-12-29.md) staged total scale bits cost, strict inverse unchanged.

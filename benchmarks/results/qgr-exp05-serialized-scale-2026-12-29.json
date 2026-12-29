@@ -1,0 +1,1150 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXACT_SERIALIZED_SCALE_CONTROL",
+  "rows": [
+    {
+      "n": 32,
+      "shape": "smooth",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 272,
+          "stored_scale": "243/16777216",
+          "ideal_scale": "2/138303",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.91165132058444e-06,
+          "forward_inf": 0.00039598457959948385,
+          "strict_joint_1e12": false,
+          "bound": 0.00039598457959948385
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 288,
+          "stored_scale": "1987505/137438953472",
+          "ideal_scale": "2/138303",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.9569586640902896e-11,
+          "forward_inf": 2.661463783162794e-09,
+          "strict_joint_1e12": false,
+          "bound": 2.661463783162794e-09
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 320,
+          "stored_scale": "8536269066595889/590295810358705651712",
+          "ideal_scale": "2/138303",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.0431494645368525e-19,
+          "forward_inf": 1.4186832717701195e-17,
+          "strict_joint_1e12": true,
+          "bound": 1.4186832717701195e-17
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 528,
+          "stored_scale": "1/16777216",
+          "ideal_scale": "2/35683263",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 8.976273409700701e-09,
+          "forward_inf": 1.2207731837192951e-06,
+          "strict_joint_1e12": false,
+          "bound": 1.2207731837192951e-06
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 544,
+          "stored_scale": "15776303/281474976710656",
+          "ideal_scale": "2/35683263",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.120402255448188e-11,
+          "forward_inf": 6.963747067409536e-09,
+          "strict_joint_1e12": false,
+          "bound": 6.963747067409536e-09
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 576,
+          "stored_scale": "8469837943454255/151115727451828646838272",
+          "ideal_scale": "2/35683263",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 9.696787508251829e-20,
+          "forward_inf": 1.3187631011222489e-17,
+          "strict_joint_1e12": true,
+          "bound": 1.3187631011222489e-17
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 1040,
+          "stored_scale": "0",
+          "ideal_scale": "2/2338609691583",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 1056,
+          "stored_scale": "15775821/18446744073709551616",
+          "ideal_scale": "2/2338609691583",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.3148837996766592e-11,
+          "forward_inf": 1.7882419675602565e-09,
+          "strict_joint_1e12": false,
+          "bound": 1.7882419675602565e-09
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 1088,
+          "stored_scale": "1058697433557133/1237940039285380274899124224",
+          "ideal_scale": "2/2338609691583",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 8.163873104004949e-20,
+          "forward_inf": 1.110286742144673e-17,
+          "strict_joint_1e12": true,
+          "bound": 1.110286742144673e-17
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 1808,
+          "stored_scale": "0",
+          "ideal_scale": "2/39235359953651760063",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 1824,
+          "stored_scale": "15775821/309485009821345068724781056",
+          "ideal_scale": "2/39235359953651760063",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.2293629077693897e-11,
+          "forward_inf": 1.67193355456637e-09,
+          "strict_joint_1e12": false,
+          "bound": 1.67193355456637e-09
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 1856,
+          "stored_scale": "8469579464513109/166153499473114484112975882535043072",
+          "ideal_scale": "2/39235359953651760063",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 7.228014483236696e-20,
+          "forward_inf": 9.830099697201907e-18,
+          "strict_joint_1e12": true,
+          "bound": 9.830099697201907e-18
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "shape": "alternating",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 272,
+          "stored_scale": "1939/65536",
+          "ideal_scale": "124/4191",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.01432476621685606,
+          "forward_inf": 0.2135791200580019,
+          "strict_joint_1e12": false,
+          "bound": 1.9481682054924243
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 288,
+          "stored_scale": "15884513/536870912",
+          "ideal_scale": "124/4191",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.01431643483087872,
+          "forward_inf": 0.21358901324371496,
+          "strict_joint_1e12": false,
+          "bound": 1.947035136999506
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 320,
+          "stored_scale": "4263966433167771/144115188075855872",
+          "ideal_scale": "124/4191",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.014316392269148197,
+          "forward_inf": 0.21358900385385712,
+          "strict_joint_1e12": false,
+          "bound": 1.947029348604155
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 528,
+          "stored_scale": "481/4194304",
+          "ideal_scale": "4/34881",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.5616552179509945e-05,
+          "forward_inf": 0.0004674087871204723,
+          "strict_joint_1e12": false,
+          "bound": 0.007563851096413352
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 544,
+          "stored_scale": "30783/268435456",
+          "ideal_scale": "4/34881",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.866622173424923e-05,
+          "forward_inf": 2.779924508297082e-05,
+          "strict_joint_1e12": false,
+          "bound": 0.0038986061558578954
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 576,
+          "stored_scale": "33052994598975/288230376151711744",
+          "ideal_scale": "4/34881",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.8668902841085774e-05,
+          "forward_inf": 2.78001482095393e-05,
+          "strict_joint_1e12": false,
+          "bound": 0.0038989707863876654
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 1040,
+          "stored_scale": "0",
+          "ideal_scale": "124/70866960351",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 1056,
+          "stored_scale": "15760415/9007199254740992",
+          "ideal_scale": "124/70866960351",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 8.974562988384845e-09,
+          "forward_inf": 1.7288904624433426e-08,
+          "strict_joint_1e12": false,
+          "bound": 1.2205405664203388e-06
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 1088,
+          "stored_scale": "8461308394757399/4835703278458516698824704",
+          "ideal_scale": "124/70866960351",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 8.4665694540673e-10,
+          "forward_inf": 6.985346901623873e-09,
+          "strict_joint_1e12": false,
+          "bound": 1.1514534457531527e-07
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 1808,
+          "stored_scale": "0",
+          "ideal_scale": "4/38353235536316481",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 1824,
+          "stored_scale": "15760415/151115727451828646838272",
+          "ideal_scale": "4/38353235536316481",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 7.224805531613754e-09,
+          "forward_inf": 1.3573877156967168e-08,
+          "strict_joint_1e12": false,
+          "bound": 9.825735522994705e-07
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 1856,
+          "stored_scale": "528831774426081/5070602400912917605986812821504",
+          "ideal_scale": "4/38353235536316481",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.057320913737273e-17,
+          "forward_inf": 4.2507739283724225e-16,
+          "strict_joint_1e12": true,
+          "bound": 6.877956442682691e-15
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "shape": "smooth",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 1040,
+          "stored_scale": "1/1048576",
+          "ideal_scale": "2/2113407",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.2121163760159394e-08,
+          "forward_inf": 4.6012020621131544e-05,
+          "strict_joint_1e12": false,
+          "bound": 4.6012020621131544e-05
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 1056,
+          "stored_scale": "1040511/1099511627776",
+          "ideal_scale": "2/2113407",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.3431183400077946e-12,
+          "forward_inf": 2.793686147216213e-09,
+          "strict_joint_1e12": false,
+          "bound": 2.793686147216213e-09
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 1088,
+          "stored_scale": "8937921532141505/9444732965739290427392",
+          "ideal_scale": "2/2113407",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.1075397019510306e-21,
+          "forward_inf": 1.0623682580058144e-17,
+          "strict_joint_1e12": true,
+          "bound": 1.0623682580058144e-17
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 2064,
+          "stored_scale": "0",
+          "ideal_scale": "2/545275647",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 2080,
+          "stored_scale": "2064827/562949953421312",
+          "ideal_scale": "2/545275647",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 3.039539121635034e-12,
+          "forward_inf": 6.322241373000871e-09,
+          "strict_joint_1e12": false,
+          "bound": 6.322241373000871e-09
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 2112,
+          "stored_scale": "4434182330591519/1208925819614629174706176",
+          "ideal_scale": "2/545275647",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 3.281952090046499e-21,
+          "forward_inf": 6.826460347296718e-18,
+          "strict_joint_1e12": true,
+          "bound": 6.826460347296718e-18
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 4112,
+          "stored_scale": "0",
+          "ideal_scale": "2/35736275369727",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 4128,
+          "stored_scale": "516191/9223372036854775808",
+          "ideal_scale": "2/35736275369727",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.3085785821424693e-12,
+          "forward_inf": 4.8018434508563366e-09,
+          "strict_joint_1e12": false,
+          "bound": 4.8018434508563366e-09
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 4160,
+          "stored_scale": "8868094024301177/158456325028528675187087900672",
+          "ideal_scale": "2/35736275369727",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.6378604313603657e-21,
+          "forward_inf": 5.4867496972295606e-18,
+          "strict_joint_1e12": true,
+          "bound": 5.4867496972295606e-18
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 7184,
+          "stored_scale": "0",
+          "ideal_scale": "2/599555211192579374847",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 7200,
+          "stored_scale": "516191/154742504910672534362390528",
+          "ideal_scale": "2/599555211192579374847",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.252613045116529e-12,
+          "forward_inf": 4.685435133842381e-09,
+          "strict_joint_1e12": false,
+          "bound": 4.685435133842381e-09
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 7232,
+          "stored_scale": "8868094020171649/2658455991569831745807614120560689152",
+          "ideal_scale": "2/599555211192579374847",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 4.8986509731238425e-21,
+          "forward_inf": 1.0189194024097592e-17,
+          "strict_joint_1e12": true,
+          "bound": 1.0189194024097592e-17
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "shape": "alternating",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 1040,
+          "stored_scale": "127/4096",
+          "ideal_scale": "4/129",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.007570251937984496,
+          "forward_inf": 0.007691375968992248,
+          "strict_joint_1e12": false,
+          "bound": 15.746124031007753
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 1056,
+          "stored_scale": "2080895/67108864",
+          "ideal_scale": "4/129",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.007751926895259886,
+          "forward_inf": 0.007691841716914214,
+          "strict_joint_1e12": false,
+          "bound": 16.124007942140565
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 1088,
+          "stored_scale": "558586000294015/18014398509481984",
+          "ideal_scale": "4/129",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.007751937984496082,
+          "forward_inf": 0.007691845441980636,
+          "strict_joint_1e12": false,
+          "bound": 16.124031007751853
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 2064,
+          "stored_scale": "63/524288",
+          "ideal_scale": "508/4226943",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.0006046590878981952,
+          "forward_inf": 0.0014767166255980498,
+          "strict_joint_1e12": false,
+          "bound": 1.2576909028282461
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 2080,
+          "stored_scale": "2064701/17179869184",
+          "ideal_scale": "508/4226943",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.964137516309356e-05,
+          "forward_inf": 0.0019226618573185085,
+          "strict_joint_1e12": false,
+          "bound": 0.12405406033923459
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 2112,
+          "stored_scale": "2216955844790065/18446744073709551616",
+          "ideal_scale": "508/4226943",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.961755339507541e-05,
+          "forward_inf": 0.0019226679309226247,
+          "strict_joint_1e12": false,
+          "bound": 0.12400451106175686
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 4112,
+          "stored_scale": "0",
+          "ideal_scale": "508/277025390463",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 4128,
+          "stored_scale": "1032319/562949953421312",
+          "ideal_scale": "508/277025390463",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 3.1405063548844765e-08,
+          "forward_inf": 6.312019684878754e-08,
+          "strict_joint_1e12": false,
+          "bound": 6.532253218159711e-05
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 4160,
+          "stored_scale": "2216888189699191/1208925819614629174706176",
+          "ideal_scale": "508/277025390463",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 9.096639193562196e-10,
+          "forward_inf": 1.0769807316569237e-07,
+          "strict_joint_1e12": false,
+          "bound": 1.8921009522609369e-06
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 7184,
+          "stored_scale": "0",
+          "ideal_scale": "508/4647714815446351743",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 7200,
+          "stored_scale": "1032319/9444732965739290427392",
+          "ideal_scale": "508/4647714815446351743",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.9571296742052963e-08,
+          "forward_inf": 5.822565395449289e-08,
+          "strict_joint_1e12": false,
+          "bound": 6.150829722347017e-05
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 7232,
+          "stored_scale": "277111023583359/2535301200456458802993406410752",
+          "ideal_scale": "508/4647714815446351743",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.1946269091427513e-16,
+          "forward_inf": 7.565215449357154e-15,
+          "strict_joint_1e12": true,
+          "bound": 4.564823971016923e-13
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "shape": "smooth",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 4112,
+          "stored_scale": "1/16777216",
+          "ideal_scale": "2/33422463",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.98894070592035e-08,
+          "forward_inf": 0.0009832419346195583,
+          "strict_joint_1e12": false,
+          "bound": 0.0009832419346195583
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 4128,
+          "stored_scale": "8421731/140737488355328",
+          "ideal_scale": "2/33422463",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 4.3287725538594316e-13,
+          "forward_inf": 1.4239930193175986e-08,
+          "strict_joint_1e12": false,
+          "bound": 1.4239930193175986e-08
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 4160,
+          "stored_scale": "4521382145051029/75557863725914323419136",
+          "ideal_scale": "2/33422463",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.5218672391233967e-22,
+          "forward_inf": 5.006334469820326e-18,
+          "strict_joint_1e12": true,
+          "bound": 5.006334469820326e-18
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 8208,
+          "stored_scale": "0",
+          "ideal_scale": "2/8623258623",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 8224,
+          "stored_scale": "8356191/36028797018963968",
+          "ideal_scale": "2/8623258623",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.1707765497442833e-13,
+          "forward_inf": 7.1409865380387945e-09,
+          "strict_joint_1e12": false,
+          "bound": 7.1409865380387945e-09
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 8256,
+          "stored_scale": "4486195754872251/19342813113834066795298816",
+          "ideal_scale": "2/8623258623",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.7511830471723647e-22,
+          "forward_inf": 5.760691751978211e-18,
+          "strict_joint_1e12": true,
+          "bound": 5.760691751978211e-18
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 16400,
+          "stored_scale": "0",
+          "ideal_scale": "2/565151123897343",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 16416,
+          "stored_scale": "261123/73786976294838206464",
+          "ideal_scale": "2/565151123897343",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 3.317629067681851e-16,
+          "forward_inf": 1.0913672581046216e-11,
+          "strict_joint_1e12": false,
+          "bound": 1.0913672581046216e-11
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 16448,
+          "stored_scale": "8972117698263603/2535301200456458802993406410752",
+          "ideal_scale": "2/565151123897343",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 3.12940226206127e-22,
+          "forward_inf": 1.0294481681276755e-17,
+          "strict_joint_1e12": true,
+          "bound": 1.0294481681276755e-17
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 28688,
+          "stored_scale": "0",
+          "ideal_scale": "2/9481662482683728231423",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 28704,
+          "stored_scale": "261123/1237940039285380274899124224",
+          "ideal_scale": "2/9481662482683728231423",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.9789295316263238e-23,
+          "forward_inf": 6.509886587237954e-19,
+          "strict_joint_1e12": true,
+          "bound": 6.509886587237954e-19
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 28736,
+          "stored_scale": "2243029423521409/10633823966279326983230456482242756608",
+          "ideal_scale": "2/9481662482683728231423",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 8.252463157742818e-24,
+          "forward_inf": 2.7147302803710775e-19,
+          "strict_joint_1e12": true,
+          "bound": 2.7147302803710775e-19
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "shape": "alternating",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 4112,
+          "stored_scale": "257/8192",
+          "ideal_scale": "2044/65151",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.015665690104166668,
+          "forward_inf": 15.242535150539108,
+          "strict_joint_1e12": false,
+          "bound": 515.3385416666666
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 4128,
+          "stored_scale": "4210849/134217728",
+          "ideal_scale": "2044/65151",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.015655999382336933,
+          "forward_inf": 15.679720470126261,
+          "strict_joint_1e12": false,
+          "bound": 515.0197556813558
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 4160,
+          "stored_scale": "4521364897346923/144115188075855872",
+          "ideal_scale": "2044/65151",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.015655937744624124,
+          "forward_inf": 15.679721180333118,
+          "strict_joint_1e12": false,
+          "bound": 515.0177280471553
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 8208,
+          "stored_scale": "255/2097152",
+          "ideal_scale": "292/2401353",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.00015205156501041286,
+          "forward_inf": 0.03287231062355562,
+          "strict_joint_1e12": false,
+          "bound": 5.0018882825825415
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 8224,
+          "stored_scale": "8356159/68719476736",
+          "ideal_scale": "292/2401353",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 6.0020611952984845e-05,
+          "forward_inf": 0.0056552660324895344,
+          "strict_joint_1e12": false,
+          "bound": 1.9744380508053896
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 8256,
+          "stored_scale": "1121544660348393/9223372036854775808",
+          "ideal_scale": "292/2401353",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.9966194058158155e-05,
+          "forward_inf": 0.005655253209028116,
+          "strict_joint_1e12": false,
+          "bound": 1.9726479197371707
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 16400,
+          "stored_scale": "0",
+          "ideal_scale": "2044/1101659110911",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 16416,
+          "stored_scale": "130561/70368744177664",
+          "ideal_scale": "2044/1101659110911",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 9.260257763112022e-10,
+          "forward_inf": 2.0271601512940726e-07,
+          "strict_joint_1e12": false,
+          "bound": 3.0462543937533304e-05
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 16448,
+          "stored_scale": "8972083472350753/4835703278458516698824704",
+          "ideal_scale": "2044/1101659110911",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 9.25876270982449e-10,
+          "forward_inf": 9.012325561516157e-07,
+          "strict_joint_1e12": false,
+          "bound": 3.0457625810238642e-05
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 28688,
+          "stored_scale": "0",
+          "ideal_scale": "2044/18482772870728515071",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 28704,
+          "stored_scale": "130561/1180591620717411303424",
+          "ideal_scale": "2044/18482772870728515071",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.4981544293771166e-17,
+          "forward_inf": 2.363771594385903e-15,
+          "strict_joint_1e12": true,
+          "bound": 1.808672881087896e-12
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 28736,
+          "stored_scale": "8972083468172801/81129638414606681695789005144064",
+          "ideal_scale": "2044/18482772870728515071",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.0972379600096576e-16,
+          "forward_inf": 7.0634982147785715e-15,
+          "strict_joint_1e12": true,
+          "bound": 3.6094739932477697e-12
+        }
+      ]
+    },
+    {
+      "n": 1024,
+      "shape": "smooth",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 8208,
+          "stored_scale": "0",
+          "ideal_scale": "2/133429375",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 8224,
+          "stored_scale": "8438171/562949953421312",
+          "ideal_scale": "2/133429375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 4.0864870770757894e-14,
+          "forward_inf": 5.366701748582093e-09,
+          "strict_joint_1e12": false,
+          "bound": 5.366701748582093e-09
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 8256,
+          "stored_scale": "4530208657631159/302231454903657293676544",
+          "ideal_scale": "2/133429375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.9354735282444272e-22,
+          "forward_inf": 2.5418186751728415e-17,
+          "strict_joint_1e12": true,
+          "bound": 2.5418186751728415e-17
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 16400,
+          "stored_scale": "0",
+          "ideal_scale": "2/34425829375",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 16416,
+          "stored_scale": "16745007/288230376151711744",
+          "ideal_scale": "2/34425829375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.1573430469067965e-15,
+          "forward_inf": 6.773035476641758e-10,
+          "strict_joint_1e12": false,
+          "bound": 6.773035476641758e-10
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 16448,
+          "stored_scale": "8989907155180777/154742504910672534362390528",
+          "ideal_scale": "2/34425829375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 4.6483658832253425e-23,
+          "forward_inf": 6.104605947122178e-18,
+          "strict_joint_1e12": true,
+          "bound": 6.104605947122178e-18
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 32784,
+          "stored_scale": "0",
+          "ideal_scale": "2/2256200006629375",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 32800,
+          "stored_scale": "1046531/1180591620717411303424",
+          "ideal_scale": "2/2256200006629375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.193994464945307e-18,
+          "forward_inf": 6.821169050923373e-13,
+          "strict_joint_1e12": true,
+          "bound": 6.821169050923373e-13
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 32832,
+          "stored_scale": "2247408202293239/2535301200456458802993406410752",
+          "ideal_scale": "2/2256200006629375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 8.675713543234749e-24,
+          "forward_inf": 1.1393641082059331e-18,
+          "strict_joint_1e12": true,
+          "bound": 1.1393641082059331e-18
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 57360,
+          "stored_scale": "0",
+          "ideal_scale": "2/37852754868049017829375",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 57376,
+          "stored_scale": "1046531/19807040628566084398385987584",
+          "ideal_scale": "2/37852754868049017829375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 2.6379443999387313e-23,
+          "forward_inf": 3.464359621551537e-18,
+          "strict_joint_1e12": true,
+          "bound": 3.464359621551537e-18
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 57408,
+          "stored_scale": "561852050311677/10633823966279326983230456482242756608",
+          "ideal_scale": "2/37852754868049017829375",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 6.440393095392032e-23,
+          "forward_inf": 8.458039444316446e-18,
+          "strict_joint_1e12": true,
+          "bound": 8.458039444316446e-18
+        }
+      ]
+    },
+    {
+      "n": 1024,
+      "shape": "alternating",
+      "cells": [
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 8208,
+          "stored_scale": "515/16384",
+          "ideal_scale": "4092/130175",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.015707829173018294,
+          "forward_inf": 9.218155190072409,
+          "strict_joint_1e12": false,
+          "bound": 2062.877789634146
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 8224,
+          "stored_scale": "8438163/268435456",
+          "ideal_scale": "4092/130175",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.015701966627341944,
+          "forward_inf": 9.0452228147482,
+          "strict_joint_1e12": false,
+          "bound": 2062.107873235563
+        },
+        {
+          "signed_integer_bits": 8,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 8256,
+          "stored_scale": "4530204337287515/144115188075855872",
+          "ideal_scale": "4092/130175",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.015701939696562462,
+          "forward_inf": 9.04522295034358,
+          "strict_joint_1e12": false,
+          "bound": 2062.1043364701554
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 16400,
+          "stored_scale": "511/4194304",
+          "ideal_scale": "132/1083425",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 0.00012945384514041064,
+          "forward_inf": 0.036325689641440784,
+          "strict_joint_1e12": false,
+          "bound": 17.000914574599847
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 16416,
+          "stored_scale": "16744991/137438953472",
+          "ideal_scale": "132/1083425",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.907536257859092e-05,
+          "forward_inf": 0.0005918844360588459,
+          "strict_joint_1e12": false,
+          "bound": 7.758249216721189
+        },
+        {
+          "signed_integer_bits": 16,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 16448,
+          "stored_scale": "35116791334911/288230376151711744",
+          "ideal_scale": "132/1083425",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.907192468329944e-05,
+          "forward_inf": 0.000591883576080147,
+          "strict_joint_1e12": false,
+          "bound": 7.757797724808348
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 32784,
+          "stored_scale": "0",
+          "ideal_scale": "4092/2201170738175",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 32800,
+          "stored_scale": "523265/281474976710656",
+          "ideal_scale": "4092/2201170738175",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 9.286056463612867e-10,
+          "forward_inf": 2.4049522433348857e-07,
+          "strict_joint_1e12": false,
+          "bound": 0.00012195192232533506
+        },
+        {
+          "signed_integer_bits": 32,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 32832,
+          "stored_scale": "1123703029498879/604462909807314587353088",
+          "ideal_scale": "4092/2201170738175",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 9.285967550420324e-10,
+          "forward_inf": 2.3795291836774135e-07,
+          "strict_joint_1e12": false,
+          "bound": 0.00012195075464616002
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 16,
+          "payload_bits_excluding_metadata": 57360,
+          "stored_scale": "0",
+          "ideal_scale": "132/1191274740143163425",
+          "status": "scale-underflow",
+          "strict_joint_1e12": false
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 32,
+          "payload_bits_excluding_metadata": 57376,
+          "stored_scale": "523265/4722366482869645213696",
+          "ideal_scale": "132/1191274740143163425",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 5.529476964070606e-17,
+          "forward_inf": 2.742489073698135e-14,
+          "strict_joint_1e12": true,
+          "bound": 7.261751507374645e-12
+        },
+        {
+          "signed_integer_bits": 56,
+          "scale_bits": 64,
+          "payload_bits_excluding_metadata": 57408,
+          "stored_scale": "561851514487807/5070602400912917605986812821504",
+          "ideal_scale": "132/1191274740143163425",
+          "status": "exact-solve-quantized-input",
+          "residual_inf": 1.1773779783098002e-16,
+          "forward_inf": 3.3038085341150416e-14,
+          "strict_joint_1e12": true,
+          "bound": 1.5462269513546943e-11
+        }
+      ]
+    }
+  ],
+  "strict_inverse_gate_relaxed": false,
+  "frozen_b_e1_changed": false,
+  "scale_conversion_via_binary64": true,
+  "qpu_runs": 0,
+  "gpu_runs": 0
+}
