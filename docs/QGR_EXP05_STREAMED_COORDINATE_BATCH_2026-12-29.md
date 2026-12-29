@@ -1,0 +1,3 @@
+# Streamed exact coordinate batch — 2026-12-29
+
+Research owner: Kanutsanan Pongpanna. Same ordered request and receipt as prefix route, streaming weighted sums avoids two full prefix arrays, exact selected outputs, actual matched joint medians and separate traced peak. Sorted unique index gate, no device or QPU claim. [Prior Pareto](QGR_EXP05_QUERY_PARETO_BUDGET_2026-12-29.md), CPython/PSF3.12.16 [fractions](https://docs.python.org/3.12/library/fractions.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): PT ordering and memory, YA wrong index order, DS matched scope. [Runner](../benchmarks/experiments/qgr_exp05_streamed_coordinate_batch.py). Actual CI pending.
