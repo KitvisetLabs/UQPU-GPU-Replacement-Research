@@ -1,0 +1,171 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_SEPARATE_MANUFACTURED_RHS",
+  "rows": [
+    {
+      "n": 32,
+      "shape": "smooth",
+      "thomas": {
+        "residual_inf": 4.618701254788249e-17,
+        "forward_inf": 8.604228440844963e-16,
+        "strict_1e12_accepted": true
+      },
+      "cg": {
+        "residual_inf": 1.8431436932253575e-17,
+        "forward_inf": 1.3877787807814457e-16,
+        "strict_1e12_accepted": true
+      },
+      "cg_iterations": 16,
+      "thomas_elapsed_ns": [
+        16274,
+        11877,
+        10165
+      ],
+      "cg_elapsed_ns": [
+        299896,
+        273526,
+        283781
+      ],
+      "thomas_median_ns": 11877,
+      "cg_median_ns": 283781
+    },
+    {
+      "n": 32,
+      "shape": "alternating",
+      "thomas": {
+        "residual_inf": 4.440892098500626e-16,
+        "forward_inf": 3.3306690738754696e-15,
+        "strict_1e12_accepted": true
+      },
+      "cg": {
+        "residual_inf": 2.3314683517128287e-14,
+        "forward_inf": 6.5503158452884236e-15,
+        "strict_1e12_accepted": true
+      },
+      "cg_iterations": 32,
+      "thomas_elapsed_ns": [
+        10355,
+        9394,
+        9374
+      ],
+      "cg_elapsed_ns": [
+        527614,
+        525651,
+        523248
+      ],
+      "thomas_median_ns": 9394,
+      "cg_median_ns": 525651
+    },
+    {
+      "n": 128,
+      "shape": "smooth",
+      "thomas": {
+        "residual_inf": 5.723232218007857e-17,
+        "forward_inf": 2.4147350785597155e-15,
+        "strict_1e12_accepted": true
+      },
+      "cg": {
+        "residual_inf": 2.947674656444965e-17,
+        "forward_inf": 5.551115123125783e-17,
+        "strict_1e12_accepted": true
+      },
+      "cg_iterations": 64,
+      "thomas_elapsed_ns": [
+        34230,
+        35723,
+        35673
+      ],
+      "cg_elapsed_ns": [
+        3915077,
+        3878143,
+        3853305
+      ],
+      "thomas_median_ns": 35673,
+      "cg_median_ns": 3878143
+    },
+    {
+      "n": 128,
+      "shape": "alternating",
+      "thomas": {
+        "residual_inf": 4.440892098500626e-16,
+        "forward_inf": 3.963496197911809e-14,
+        "strict_1e12_accepted": true
+      },
+      "cg": {
+        "residual_inf": 6.359357485052897e-13,
+        "forward_inf": 1.719180353632055e-13,
+        "strict_1e12_accepted": true
+      },
+      "cg_iterations": 128,
+      "thomas_elapsed_ns": [
+        36334,
+        36834,
+        37055
+      ],
+      "cg_elapsed_ns": [
+        7766480,
+        7496709,
+        7416299
+      ],
+      "thomas_median_ns": 36834,
+      "cg_median_ns": 7496709
+    },
+    {
+      "n": 512,
+      "shape": "smooth",
+      "thomas": {
+        "residual_inf": 5.680965273939867e-17,
+        "forward_inf": 2.0067281170099704e-14,
+        "strict_1e12_accepted": true
+      },
+      "cg": {
+        "residual_inf": 2.645707410748807e-17,
+        "forward_inf": 1.942890293094024e-16,
+        "strict_1e12_accepted": true
+      },
+      "cg_iterations": 256,
+      "thomas_elapsed_ns": [
+        152767,
+        156212,
+        168370
+      ],
+      "cg_elapsed_ns": [
+        63890642,
+        62708386,
+        63331602
+      ],
+      "thomas_median_ns": 156212,
+      "cg_median_ns": 63331602
+    },
+    {
+      "n": 512,
+      "shape": "alternating",
+      "thomas": {
+        "residual_inf": 4.440892098500626e-16,
+        "forward_inf": 1.9377832671807482e-12,
+        "strict_1e12_accepted": false
+      },
+      "cg": {
+        "residual_inf": 5.773159728050814e-15,
+        "forward_inf": 1.4983569940341113e-12,
+        "strict_1e12_accepted": false
+      },
+      "cg_iterations": 513,
+      "thomas_elapsed_ns": [
+        158415,
+        173368,
+        164695
+      ],
+      "cg_elapsed_ns": [
+        126729912,
+        121290721,
+        120712702
+      ],
+      "thomas_median_ns": 164695,
+      "cg_median_ns": 121290721
+    }
+  ],
+  "frozen_b_e1_changed": false,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0,
+  "gpu_runs": 0
+}
