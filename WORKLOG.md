@@ -2753,3 +2753,5 @@ Research-Sync: main
 - 18:13 TH actual 52508357615 success, 56 exact rate ceilings/14 half-rate negatives; N1024 Chebyshev conditional necessary >3.18e19 aggregate trials/s to fit CPU accepted median; no hardware.
 
 - 18:15 TH [signed graph CPU comparator](docs/QGR_EXP00_HOST_CPU_GRAPH_BASELINE_2026-12-29.md) staged; actual shared host timing pending.
+
+- 18:17 TH actual shared CPU graph 52509023971 success, seven exact optimum/full argmax and missing optimum negatives; actual Gray/accepted timing, no holdout/GPU/QPU.

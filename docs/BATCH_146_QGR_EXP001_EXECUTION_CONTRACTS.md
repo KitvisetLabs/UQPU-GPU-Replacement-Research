@@ -221,3 +221,5 @@ Observed 52507227069 actual host EXP05 CPU scalar diagnostic, seven sizes/reside
 Observed actual 52508357615 conditional iid CPU budget arithmetic, N1024 Cheby >3.18e19 trials/s zero overhead; not hardware comparison; strict target unchanged.
 
 [EXP00 shared-host graph CPU comparator](QGR_EXP00_HOST_CPU_GRAPH_BASELINE_2026-12-29.md) staged; no heldout or full EXP01.
+
+Observed 52509023971 actual shared CPU graph exact comparator seven train/validation; full EXP01 GPU remains blocked, no quantum comparison.
