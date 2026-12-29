@@ -229,3 +229,5 @@ Observed 52509023971 actual shared CPU graph exact comparator seven train/valida
 Observed 52510005857 sample acceptance/optimum/coverage diagnostic; complete exact argmax distinct; no physical sample or heldout.
 
 [Objective-only CPU single candidate](QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) staged; quality audit after generation, no heldout.
+
+Observed 52510582520 objective-only CPU single candidates, actual raw quality and candidate timing, not full accepted-task equivalence; no heldout/GPU/QPU.
