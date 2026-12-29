@@ -1,0 +1,75 @@
+{
+  "evidence_class": "ACTUAL_HOST_WIRE_COMPRESSION_CONTROL",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "zlib_level": 1,
+      "wire_bytes": 2064,
+      "compressed_bytes": 175,
+      "compressed_with_existing_envelope_bytes": 456,
+      "decoded_limit": 2064,
+      "encode_median_ns": 64466,
+      "decode_and_digest_median_ns": 9724,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "zlib_level": 6,
+      "wire_bytes": 2064,
+      "compressed_bytes": 159,
+      "compressed_with_existing_envelope_bytes": 440,
+      "decoded_limit": 2064,
+      "encode_median_ns": 61681,
+      "decode_and_digest_median_ns": 4737,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "zlib_level": 9,
+      "wire_bytes": 2064,
+      "compressed_bytes": 157,
+      "compressed_with_existing_envelope_bytes": 438,
+      "decoded_limit": 2064,
+      "encode_median_ns": 63995,
+      "decode_and_digest_median_ns": 4617,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "zlib_level": 1,
+      "wire_bytes": 7440,
+      "compressed_bytes": 254,
+      "compressed_with_existing_envelope_bytes": 539,
+      "decoded_limit": 7440,
+      "encode_median_ns": 65026,
+      "decode_and_digest_median_ns": 11027,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "zlib_level": 6,
+      "wire_bytes": 7440,
+      "compressed_bytes": 217,
+      "compressed_with_existing_envelope_bytes": 502,
+      "decoded_limit": 7440,
+      "encode_median_ns": 78296,
+      "decode_and_digest_median_ns": 11757,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "zlib_level": 9,
+      "wire_bytes": 7440,
+      "compressed_bytes": 214,
+      "compressed_with_existing_envelope_bytes": 499,
+      "decoded_limit": 7440,
+      "encode_median_ns": 82142,
+      "decode_and_digest_median_ns": 9705,
+      "same_output_receipt": true
+    }
+  ],
+  "zlib_runtime": "1.3.1",
+  "negative_control_count": 30,
+  "physical_enforcement": false,
+  "qpu_runs": 0
+}
