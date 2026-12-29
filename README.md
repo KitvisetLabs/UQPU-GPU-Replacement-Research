@@ -1109,3 +1109,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Signed graph preference consistency](docs/QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) actual seven signed consistency and rank55 synthetic controls, high rank alone not hardness.
 
 - [Exact branch-bound and uniform-clique controls](docs/QGR_EXP00_CLIQUE_STRUCTURE_2026-12-29.md) actual shared-host one-witness diagnostics, no heldout or hardware; high rank/frustration alone not hardness.
+
+- [Nonuniform synthetic strata & reciprocal accepted-task resource contract](docs/QGR_EXP00_OUTPUT_RESOURCE_ADMISSION_2026-12-29.md): actual software arithmetic and explicit local-only Kitviset integration, no physical resource claim.

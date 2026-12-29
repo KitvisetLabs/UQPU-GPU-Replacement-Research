@@ -257,3 +257,5 @@ Observed 52514857125 actual 15 one-witness/full-output cases, separate output wo
 Observed 52515372686 signed consistency 7 frozen train/validation and rank55 separate synthetic controls; workload classification rank+frustration/output, no holdout or hardware.
 
 [Exact branch-bound](QGR_EXP00_BRANCH_BOUND_2026-12-29.md) actual CI52516424198 and [uniform clique](QGR_EXP00_CLIQUE_STRUCTURE_2026-12-29.md) actual CI52516751073 structural comparator. Observed actual 52516751073 uniform clique: 7 analytic witnesses, Gray independent 5 sizes, 5 structure defects refused. N64 rank1953 optimum3072, exact combinatorial multiplicity1832624140942590534, resident median584.457µs one witness/count only. High rank+frustration still not hardness, no heldout or hardware.
+
+[Fixed nonuniform graph strata](QGR_EXP00_NONUNIFORM_STRATA_2026-12-29.md) actual CI52517739057, [output budget](QGR_EXP00_OUTPUT_RESOURCE_ADMISSION_2026-12-29.md) actual CI52518022903 exact representation arithmetic; no hardware, full EXP01 or heldout.

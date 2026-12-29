@@ -1,0 +1,97 @@
+{
+  "evidence_class": "ACTUAL_HOST_REPRESENTATION_BUDGET_ARITHMETIC",
+  "rows": [
+    {
+      "n": 8,
+      "rank": 21,
+      "count": 2,
+      "fixture_budget_bytes": 67108864,
+      "one": {
+        "packed_output_min_bytes": 1,
+        "dense_one_byte_per_state_bytes": 2097152,
+        "output_within_budget": true,
+        "dense_table_within_budget": true,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      },
+      "all": {
+        "packed_output_min_bytes": 2,
+        "dense_one_byte_per_state_bytes": 2097152,
+        "output_within_budget": true,
+        "dense_table_within_budget": true,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      }
+    },
+    {
+      "n": 10,
+      "rank": 36,
+      "count": 4,
+      "fixture_budget_bytes": 67108864,
+      "one": {
+        "packed_output_min_bytes": 2,
+        "dense_one_byte_per_state_bytes": 68719476736,
+        "output_within_budget": true,
+        "dense_table_within_budget": false,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      },
+      "all": {
+        "packed_output_min_bytes": 8,
+        "dense_one_byte_per_state_bytes": 68719476736,
+        "output_within_budget": true,
+        "dense_table_within_budget": false,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      }
+    },
+    {
+      "n": 12,
+      "rank": 55,
+      "count": 2,
+      "fixture_budget_bytes": 67108864,
+      "one": {
+        "packed_output_min_bytes": 2,
+        "dense_one_byte_per_state_bytes": 36028797018963968,
+        "output_within_budget": true,
+        "dense_table_within_budget": false,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      },
+      "all": {
+        "packed_output_min_bytes": 4,
+        "dense_one_byte_per_state_bytes": 36028797018963968,
+        "output_within_budget": true,
+        "dense_table_within_budget": false,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      }
+    },
+    {
+      "n": 64,
+      "rank": 1953,
+      "count": 1832624140942590534,
+      "fixture_budget_bytes": 67108864,
+      "one": {
+        "packed_output_min_bytes": 8,
+        "dense_one_byte_per_state_bytes": 815795925230314739616825080174807271775931171538825879336544301754774907488162450772975010918135488622088732767414471974694207972947207943140264316757746019981780628038679594742808228234594344538016677788501498332476667937714782140882029367222588362344772836523264905458636275210603455218007441530192612911379291837366583490637449108418721684905497514964373825682078417504229208619195512794144547422925531058946521185696253865120326353802604893783303122020115636705064032579952538804662381417760958745726756728684321839241624633270305754059245911832097598729060399597463819324744104148992,
+        "output_within_budget": true,
+        "dense_table_within_budget": false,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      },
+      "all": {
+        "packed_output_min_bytes": 14660993127540724272,
+        "dense_one_byte_per_state_bytes": 815795925230314739616825080174807271775931171538825879336544301754774907488162450772975010918135488622088732767414471974694207972947207943140264316757746019981780628038679594742808228234594344538016677788501498332476667937714782140882029367222588362344772836523264905458636275210603455218007441530192612911379291837366583490637449108418721684905497514964373825682078417504229208619195512794144547422925531058946521185696253865120326353802604893783303122020115636705064032579952538804662381417760958745726756728684321839241624633270305754059245911832097598729060399597463819324744104148992,
+        "output_within_budget": false,
+        "dense_table_within_budget": false,
+        "actual_peak_memory": null,
+        "actual_task_admission": false
+      }
+    }
+  ],
+  "physical_devices": 0,
+  "qpu_runs": 0,
+  "test_split_touched": false,
+  "native_memory_measurement": false
+}
