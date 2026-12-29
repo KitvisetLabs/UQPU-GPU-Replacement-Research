@@ -1033,3 +1033,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP05 reversible abstract SELECT synthesis](docs/QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md) — 16,256 inputs/inverses and 2,032 composed block columns, no native resource claims.
 
 - [EXP05 clean-ancilla logical SELECT](docs/QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md): actual X/Z/CCX primitive-count verification, not native gates.
+
+- [EXP05 classical inverse residual polynomial diagnostic](docs/QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md): 7 sizes and 7 previous-degree falsifiers, not QSVT phases or degree.

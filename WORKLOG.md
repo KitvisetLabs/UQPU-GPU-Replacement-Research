@@ -2589,3 +2589,9 @@ Research-Sync: main
 [Exact decomposition](docs/QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md) 16,256 basis/inverse checks, 7 missing uncompute defects; explicit X/Z/CCX counts and clean ancilla, not native target resources. A/C/D/F progress only, other lanes explicit limitations; EXP00/01 unresolved.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental inverse residual polynomial
+[Diagnostic](docs/QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md) seven spectra and previous-degree endpoint falsifiers; classical residual degrees 41..2480 at diagnostic ε=0.001. Parity/full-domain bound and phases not certified; QSVT degree null, no hardware.
+
+Research-Sync: main

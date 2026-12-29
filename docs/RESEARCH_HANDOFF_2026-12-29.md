@@ -43,3 +43,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 15:30 TH research packet
 [Logical clean-ancilla SELECT decomposition](QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md): 16,256 basis plus inverse tests, 7 omitted-uncompute negatives, clean workspace and primitive counts; no native, hardware, or cost/speed claim. Next independent native decomposition, precision and scalar output; EXP00 SDK and EXP01 measured baseline pending.
+
+[Supplemental residual polynomial](QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md) 7 spectral cases and endpoint degree falsifiers; next parity and bounded full-domain extension, certified phases then scalar estimator. EXP00 SDK, EXP01 physical baseline remain open. No QSVT degree claim.

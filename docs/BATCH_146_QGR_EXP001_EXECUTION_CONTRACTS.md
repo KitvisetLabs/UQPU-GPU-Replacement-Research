@@ -141,3 +141,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Abstract reversible SELECT synthesis](QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md) gives 22..46 high-level conditioned operations, not native gate count; 16,256 basis/inverse checks and all 2,032 composed block columns.
 
 [Logical clean-ancilla SELECT](QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md) verified exact primitive X/Z/CCX operation lists; native decomposition, full QSVT and comparative timing remain open.
+
+[Classical inverse residual polynomial candidate](QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md) seven spectral diagnostics under declared illustrative residual ε=0.001; not comparative precision freeze, QSVT degree or phase synthesis.
