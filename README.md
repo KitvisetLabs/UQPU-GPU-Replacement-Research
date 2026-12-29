@@ -1099,3 +1099,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP00 exact greedy basins](docs/QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) actual 528 starting masks,896 seed replays,8 nonglobal terminal counterexamples; no heldout/hardware.
 
 [EXP00 signed-tree exact comparator](docs/QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) actual exact three tree CPU baselines and four non-tree rejects; no heldout/hardware.
+
+[EXP00 exact cycle-syndrome DP](docs/QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) staged; no heldout/hardware.

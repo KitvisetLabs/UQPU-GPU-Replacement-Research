@@ -239,3 +239,5 @@ Observed 52511937758 exact greedy basins, 528 starts and 896 prior seed checks, 
 [Constructive signed-tree comparator](QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) staged; structure-specific exact baseline, no heldout.
 
 Observed 52512425147 actual three-tree exact CPU, four non-tree controls; structure-specific accepted output baseline, no GPU/QPU.
+
+[Cycle-syndrome exact DP](QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) staged; complexity cycle rank/output, no heldout/hardware.

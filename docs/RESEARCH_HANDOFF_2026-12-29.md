@@ -167,3 +167,6 @@ Observed actual 52511937758 basin controls; grid accepted1/optimum75/128, path/b
 [Signed-tree exact comparator](QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) staged; exact tree baseline stronger than greedy; actual CI pending. Non-tree workloads distinct, strict inverse unchanged.
 
 Observed actual 52512425147 signed-tree exact CPU 3/3, four non-tree rejects, zero/triangle controls. Strong tree structure baseline despite greedy stalls; next non-tree cycle/general and measured GPU/target pending. Strict inverse untouched.
+
+## 18:40 TH
+[Cycle-syndrome DP](QGR_EXP00_CYCLE_SYNDROME_DP_2026-12-29.md) staged, exact full argmax and rank state controls; no hardware/heldout. Common corpus map and strict inverse unchanged.
