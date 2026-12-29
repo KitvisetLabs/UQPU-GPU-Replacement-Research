@@ -1,0 +1,62 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCOPED_CAP_ADMISSION",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 0,
+      "calibration_peak": 46158,
+      "predeclared_diagnostic_ceiling": 54350,
+      "observed_traced_peaks": [
+        46158,
+        46158,
+        46158
+      ],
+      "observed_within_ceiling": true,
+      "reference_error": 6.508535477874453e-17
+    },
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 262144,
+      "calibration_peak": 308303,
+      "predeclared_diagnostic_ceiling": 316495,
+      "observed_traced_peaks": [
+        308303,
+        308303,
+        308303
+      ],
+      "observed_within_ceiling": true,
+      "reference_error": 6.508535477874453e-17
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 0,
+      "calibration_peak": 147562,
+      "predeclared_diagnostic_ceiling": 155754,
+      "observed_traced_peaks": [
+        147162,
+        147162,
+        147162
+      ],
+      "observed_within_ceiling": true,
+      "reference_error": 6.459501329255849e-19
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 262144,
+      "calibration_peak": 409307,
+      "predeclared_diagnostic_ceiling": 417499,
+      "observed_traced_peaks": [
+        409307,
+        409307,
+        409307
+      ],
+      "observed_within_ceiling": true,
+      "reference_error": 6.459501329255849e-19
+    }
+  ],
+  "negative_control_count": 24,
+  "calibration_source": "501e341613a5cc347f49c7b771cdd9e2ccb12d3a",
+  "physical_enforcement": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
