@@ -1,0 +1,29 @@
+{
+  "evidence_class": "ACTUAL_HOST_STAGED_WEIGHTED_SCAN",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "consumed_bytes": 2064,
+      "selected": 16,
+      "saved_prefix_pairs": 16,
+      "direct_read_route_median_ns": 14205126,
+      "weighted_scan_median_ns": 5106941,
+      "same_output": true,
+      "tamper_denied": true
+    },
+    {
+      "shape": "dense-alternating",
+      "consumed_bytes": 7440,
+      "selected": 16,
+      "saved_prefix_pairs": 16,
+      "direct_read_route_median_ns": 56568305,
+      "weighted_scan_median_ns": 8329388,
+      "same_output": true,
+      "tamper_denied": true
+    }
+  ],
+  "trials": 3,
+  "stage_prebuilt": true,
+  "physical_memory_peak": null,
+  "qpu_runs": 0
+}

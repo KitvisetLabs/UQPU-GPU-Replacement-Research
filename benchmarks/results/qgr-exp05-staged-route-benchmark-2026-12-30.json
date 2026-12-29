@@ -1,0 +1,78 @@
+{
+  "evidence_class": "ACTUAL_HOST_STAGED_ROUTE_BENCHMARK",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "chunk_size": 128,
+      "frame_bytes": 1372,
+      "expanded_bytes": 2064,
+      "routes": {
+        "staged": {
+          "joint_median_ns": 17153034,
+          "traced_peak_bytes": 22136
+        },
+        "retained": {
+          "joint_median_ns": 8515037,
+          "traced_peak_bytes": 48264
+        }
+      },
+      "same_output_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "chunk_size": 2048,
+      "frame_bytes": 274,
+      "expanded_bytes": 2064,
+      "routes": {
+        "staged": {
+          "joint_median_ns": 17049260,
+          "traced_peak_bytes": 22974
+        },
+        "retained": {
+          "joint_median_ns": 8406936,
+          "traced_peak_bytes": 48264
+        }
+      },
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "chunk_size": 128,
+      "frame_bytes": 4838,
+      "expanded_bytes": 7440,
+      "routes": {
+        "staged": {
+          "joint_median_ns": 66256322,
+          "traced_peak_bytes": 25530
+        },
+        "retained": {
+          "joint_median_ns": 14106111,
+          "traced_peak_bytes": 154644
+        }
+      },
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "chunk_size": 2048,
+      "frame_bytes": 585,
+      "expanded_bytes": 7440,
+      "routes": {
+        "staged": {
+          "joint_median_ns": 66762380,
+          "traced_peak_bytes": 23433
+        },
+        "retained": {
+          "joint_median_ns": 13874459,
+          "traced_peak_bytes": 154644
+        }
+      },
+      "same_output_receipt": true
+    }
+  ],
+  "trials": 3,
+  "input_frame_prebuilt": true,
+  "python_traced_only": true,
+  "filesystem_cache_uncontrolled": true,
+  "qpu_runs": 0
+}
