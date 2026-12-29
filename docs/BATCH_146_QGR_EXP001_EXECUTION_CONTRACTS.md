@@ -237,3 +237,5 @@ Observed 52510582520 objective-only CPU single candidates, actual raw quality an
 Observed 52511937758 exact greedy basins, 528 starts and 896 prior seed checks, eight nonglobal terminal masks; conditional restart quality not equivalent work.
 
 [Constructive signed-tree comparator](QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) staged; structure-specific exact baseline, no heldout.
+
+Observed 52512425147 actual three-tree exact CPU, four non-tree controls; structure-specific accepted output baseline, no GPU/QPU.

@@ -165,3 +165,5 @@ Observed actual 52510582520 single-candidate 128×7 fixed seeds and 896 local im
 Observed actual 52511937758 basin controls; grid accepted1/optimum75/128, path/branch local traps. Next direct tree exact comparator and larger frozen graph scope; strict inverse/hardware unchanged.
 
 [Signed-tree exact comparator](QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) staged; exact tree baseline stronger than greedy; actual CI pending. Non-tree workloads distinct, strict inverse unchanged.
+
+Observed actual 52512425147 signed-tree exact CPU 3/3, four non-tree rejects, zero/triangle controls. Strong tree structure baseline despite greedy stalls; next non-tree cycle/general and measured GPU/target pending. Strict inverse untouched.
