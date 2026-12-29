@@ -1,0 +1,152 @@
+{
+  "evidence_class": "ACTUAL_HOST_WIRE_INDEX_LOOKUP",
+  "rows": [
+    {
+      "n": 512,
+      "dense": false,
+      "group": 16,
+      "wire_bytes": 1424,
+      "index_descriptors": 32,
+      "index_setup_and_digest_median_ns": 32593,
+      "queried_values": 4,
+      "payload_bytes_selected": 7,
+      "full_digest_bytes": 1424,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 512,
+      "dense": false,
+      "group": 64,
+      "wire_bytes": 1040,
+      "index_descriptors": 8,
+      "index_setup_and_digest_median_ns": 8346,
+      "queried_values": 4,
+      "payload_bytes_selected": 7,
+      "full_digest_bytes": 1040,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 512,
+      "dense": false,
+      "group": 512,
+      "wire_bytes": 3616,
+      "index_descriptors": 1,
+      "index_setup_and_digest_median_ns": 5498,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 3616,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 512,
+      "dense": true,
+      "group": 16,
+      "wire_bytes": 4112,
+      "index_descriptors": 32,
+      "index_setup_and_digest_median_ns": 27475,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 4112,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 512,
+      "dense": true,
+      "group": 64,
+      "wire_bytes": 3728,
+      "index_descriptors": 8,
+      "index_setup_and_digest_median_ns": 18397,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 3728,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 512,
+      "dense": true,
+      "group": 512,
+      "wire_bytes": 3616,
+      "index_descriptors": 1,
+      "index_setup_and_digest_median_ns": 5270,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 3616,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 1024,
+      "dense": false,
+      "group": 16,
+      "wire_bytes": 2832,
+      "index_descriptors": 64,
+      "index_setup_and_digest_median_ns": 49998,
+      "queried_values": 4,
+      "payload_bytes_selected": 7,
+      "full_digest_bytes": 2832,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 1024,
+      "dense": false,
+      "group": 64,
+      "wire_bytes": 2064,
+      "index_descriptors": 16,
+      "index_setup_and_digest_median_ns": 14681,
+      "queried_values": 4,
+      "payload_bytes_selected": 7,
+      "full_digest_bytes": 2064,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 1024,
+      "dense": false,
+      "group": 1024,
+      "wire_bytes": 7200,
+      "index_descriptors": 1,
+      "index_setup_and_digest_median_ns": 7750,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 7200,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 1024,
+      "dense": true,
+      "group": 16,
+      "wire_bytes": 8208,
+      "index_descriptors": 64,
+      "index_setup_and_digest_median_ns": 54200,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 8208,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 1024,
+      "dense": true,
+      "group": 64,
+      "wire_bytes": 7440,
+      "index_descriptors": 16,
+      "index_setup_and_digest_median_ns": 20286,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 7440,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    },
+    {
+      "n": 1024,
+      "dense": true,
+      "group": 1024,
+      "wire_bytes": 7200,
+      "index_descriptors": 1,
+      "index_setup_and_digest_median_ns": 7521,
+      "queried_values": 4,
+      "payload_bytes_selected": 28,
+      "full_digest_bytes": 7200,
+      "trusted_full_digest_rejects_unqueried_tamper": true
+    }
+  ],
+  "quantum_oracle_cost": null,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
