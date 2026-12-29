@@ -26,6 +26,7 @@ on:
       - "benchmarks/experiments/qgr_graph_consumer_snapshot.py"
       - "benchmarks/experiments/qgr_graph_indexed_chunks.py"
       - "benchmarks/experiments/qgr_graph_chunk_staging.py"
+      - "benchmarks/experiments/qgr_graph_manifest_trust.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -54,6 +55,7 @@ on:
       - "benchmarks/experiments/qgr_graph_consumer_snapshot.py"
       - "benchmarks/experiments/qgr_graph_indexed_chunks.py"
       - "benchmarks/experiments/qgr_graph_chunk_staging.py"
+      - "benchmarks/experiments/qgr_graph_manifest_trust.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -118,6 +120,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_indexed_chunks.py
       - name: Run graph indexed chunk staging and whole receipt
         run: python benchmarks/experiments/qgr_graph_chunk_staging.py
+      - name: Run independent graph manifest provenance controls
+        run: python benchmarks/experiments/qgr_graph_manifest_trust.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
