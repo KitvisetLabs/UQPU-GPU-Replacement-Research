@@ -248,3 +248,6 @@ Observed actual52528166237 thirteen checkpoint cases. Normal384-byte prefix +184
 Observed actual52529570550 resume sync correction and scoped reconcile. [Checkpoint freshness](QGR_EXP00_CHECKPOINT_FRESHNESS_BOUNDARY_2026-12-29.md) staged co-rollback false freshness, no hardware.
 
 Observed actual52529877626 eight checkpoint identity cases. Current exact head resumes host whole output; unknown/current-head old checkpoint/mismatched attempt/digest/bad MAC denied; old head+old valid checkpoint and prefix co-rollback resumes actual host whole output (adverse), current head valid late revoke denies. No protected independent monotonic state/authority/crash proof.
+
+## 20:30 TH
+[Independent checkpoint anchor](QGR_EXP00_INDEPENDENT_CHECKPOINT_ANCHOR_2026-12-29.md) staged R08 actual host SQLite persistence vs secure freshness, no hardware.
