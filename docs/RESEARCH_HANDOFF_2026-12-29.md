@@ -88,3 +88,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 17:00 TH round
 [Fixed-angle synthetic basis proxy](QGR_EXP00_SYNTHETIC_BASIS_QUALITY_PROXY_2026-12-29.md) 21 cases ordinary higher, counterexample to universal feasibility-quality win. [All-angle SDK synthetic proxy](QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md) staged; actual CI logs required, no real target or heldout.
+
+[Observed all-angle SDK basis proxy](QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md) actual run 52496981598 success, raw record 448 translations/14 selected-point SDK checks/84 caps. Star higher all 28 orders at each synthetic weight; previous logical cost reversals and fixed angle adverse retained. Next explicit saved target routing/cost, not heldout or hardware; EXP01 physical pending.

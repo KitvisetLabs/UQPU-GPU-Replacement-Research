@@ -2697,3 +2697,9 @@ Research-Sync: main
 [Fixed-angle basis quality proxy](docs/QGR_EXP00_SYNTHETIC_BASIS_QUALITY_PROXY_2026-12-29.md) 21 weights/cases, ordinary higher all 21, 12 higher-feasibility inverse countercases. [Actual all-angle synthetic basis runner](docs/QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md) staged, syntax passed; CI pending, no native costs or test.
 
 Research-Sync: main
+
+
+## 2026-12-29 17:04 TH — actual all-angle SDK basis proxy
+[Observed CI](docs/QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md) run 52496981598/job 162408991298 SUCCESS, 448 translated circuits, 14 selected-point equivalence and acceptance checks, 84 prefix checks, star higher all 28 orders at each synthetic CX weight. Distinct from weighted logical/fixed angle prior results, no native target or winner.
+
+Research-Sync: main
