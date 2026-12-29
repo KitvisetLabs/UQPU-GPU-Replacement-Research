@@ -133,3 +133,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 
 ## 15:00 TH execution increment
 [EXP-05 classical scalar reference](QGR_EXP05_POISSON_REFERENCE_2026-12-29.md) passes seven frozen sizes and six negative controls without hardware timing. Null resource fields prevent unsupported cost/qubit claims. EXP00 SDK/QAOA and EXP01 remain open; no quantum comparison.
+
+[EXP05 exact signed-permutation LCU algebra](QGR_EXP05_POISSON_LCU_2026-12-29.md) verifies alpha=4 term identity on 2,032 columns; not PREP/SELECT construction or actual quantum resource estimate.

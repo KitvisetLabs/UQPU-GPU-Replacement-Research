@@ -1025,3 +1025,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Archived ER6 B/D/G target geometry audit](docs/ER6_ARCHIVED_TARGET_GEOMETRY_2026-12-29.md) — derived topology/route consistency only, no new simulation or hardware.
 
 - [Abhidhamma-informed research bridge / พระอภิธรรม](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md) — textual source distinctions, all lanes and executed dependency audit; doctrine is not scientific evidence.
+
+- [EXP05 signed-permutation LCU model](docs/QGR_EXP05_POISSON_LCU_2026-12-29.md): exact bounded algebra only, 2,032 basis columns checked.

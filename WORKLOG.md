@@ -2565,3 +2565,9 @@ Research-Sync: main
 [Source-pinned bridge](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md) for A–H, FND/EQN/BIO/FUS/FIN and specialized tracks; distinction between doctrinal text and engineering evidence. Actual source-dependent audit of 3 current JSON packets blocks 5 unsupported promotions and rejects 6 deliberate false controls; no new QPU/simulation/hardware. Next SDK EXP00, physical comparison EXP01, access model EXP05.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental EXP05 LCU algebra
+[Exact five-term signed-permutation identity](docs/QGR_EXP05_POISSON_LCU_2026-12-29.md): alpha=4, 2,032 columns and 14 defect controls. No circuit or resource/time estimate. PREP/SELECT, EXP00 SDK and EXP01 physical remain open.
+
+Research-Sync: main
