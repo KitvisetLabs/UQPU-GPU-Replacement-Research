@@ -1,0 +1,43 @@
+{
+  "evidence_class": "ACTUAL_HOST_ALIAS_OPEN_DESCRIPTOR",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "mode": "link",
+      "stage_path_absent": true,
+      "writable_descriptor_still_live": true,
+      "candidate_digest_matches": false,
+      "consumed_candidate_accepted": false,
+      "published": false
+    },
+    {
+      "shape": "mixed-quarter",
+      "mode": "copy",
+      "stage_path_absent": true,
+      "writable_descriptor_still_live": true,
+      "candidate_digest_matches": true,
+      "consumed_candidate_accepted": true,
+      "published": false
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "link",
+      "stage_path_absent": true,
+      "writable_descriptor_still_live": true,
+      "candidate_digest_matches": false,
+      "consumed_candidate_accepted": false,
+      "published": false
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "copy",
+      "stage_path_absent": true,
+      "writable_descriptor_still_live": true,
+      "candidate_digest_matches": true,
+      "consumed_candidate_accepted": true,
+      "published": false
+    }
+  ],
+  "protected_immutability": false,
+  "qpu_runs": 0
+}

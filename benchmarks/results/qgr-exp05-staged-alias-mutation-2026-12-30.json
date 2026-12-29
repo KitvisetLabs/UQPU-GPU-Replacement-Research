@@ -1,0 +1,43 @@
+{
+  "evidence_class": "ACTUAL_HOST_STAGED_ALIAS_MUTATION",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "mode": "link",
+      "same_inode": true,
+      "stage_digest_matches": false,
+      "candidate_digest_matches": false,
+      "consumed_candidate_accepted": false,
+      "published": false
+    },
+    {
+      "shape": "mixed-quarter",
+      "mode": "copy",
+      "same_inode": false,
+      "stage_digest_matches": false,
+      "candidate_digest_matches": true,
+      "consumed_candidate_accepted": true,
+      "published": false
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "link",
+      "same_inode": true,
+      "stage_digest_matches": false,
+      "candidate_digest_matches": false,
+      "consumed_candidate_accepted": false,
+      "published": false
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "copy",
+      "same_inode": false,
+      "stage_digest_matches": false,
+      "candidate_digest_matches": true,
+      "consumed_candidate_accepted": true,
+      "published": false
+    }
+  ],
+  "protected_immutability": false,
+  "qpu_runs": 0
+}
