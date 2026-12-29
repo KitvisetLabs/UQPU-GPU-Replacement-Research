@@ -97,3 +97,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 Observed actual static line run 52498434153 passed; 14 exact controls, raw statevector mismatches without layout ten, adverse star line CX all 7. No actual calibrated target. Next equal-width synthetic graph and saved topology subset, EXP01 baseline.
 
 [Equal allocated synthetic width topology](QGR_EXP00_EQUAL_WIDTH_TOPOLOGY_2026-12-29.md) staged; inspect exact SDK result. Physical baseline and actual archived target pending.
+
+Observed 52499132358 actual SDK success, raw JSON retained. Matching allocated width preserved fixed-angle line counts; ring star still greater than ordinary all7 and one star CX increases despite edge. Next pinned archived target graph subset and actual measured baseline (no heldout/paid jobs).

@@ -2709,3 +2709,5 @@ Research-Sync: main
 - 17:14 TH actual run 52498434153 passed, 14 layout-aware equivalences, 14 omitted SX and illegal-edge negative; synthetic line CX adverse all7; raw record retained.
 
 - 17:16 TH equal allocated width line/ring [control](docs/QGR_EXP00_EQUAL_WIDTH_TOPOLOGY_2026-12-29.md) staged; actual SDK pending.
+
+- 17:17 TH actual SDK 52499132358 success, 28 equivalences/clean padding, ring increased star CX in 1/7 despite added edge; no real hardware.

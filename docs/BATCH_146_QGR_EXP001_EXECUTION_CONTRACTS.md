@@ -177,3 +177,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 Observed 52498434153 SDK success; 14 equivalences, all star fixed-angle synthetic line CX larger, actual hardware and heldout absent.
 
 [Equal allocated synthetic width topology](QGR_EXP00_EQUAL_WIDTH_TOPOLOGY_2026-12-29.md) staged; no actual target or heldout.
+
+Observed equal allocated width SDK control 52499132358 passed, adverse star CX all7 line/ring, added connectivity not uniform improvement; real target and EXP01 pending.

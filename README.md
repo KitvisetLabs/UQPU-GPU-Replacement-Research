@@ -1066,4 +1066,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP00 static synthetic line routing control](docs/QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) — actual SDK success, synthetic line layout/cost controls.
 
-[EXP00 equal allocated width topology](docs/QGR_EXP00_EQUAL_WIDTH_TOPOLOGY_2026-12-29.md) staged; SDK result pending.
+[EXP00 equal allocated width topology](docs/QGR_EXP00_EQUAL_WIDTH_TOPOLOGY_2026-12-29.md) actual SDK run, matched allocated synthetic width line/ring.
