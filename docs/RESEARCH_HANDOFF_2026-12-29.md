@@ -293,3 +293,5 @@ Observed actual52540644359 rational truncated CG verifies all seven prior actual
 
 ## 21:30 TH
 [Manufactured RHS](QGR_EXP05_MANUFACTURED_RHS_CONTROL_2026-12-29.md) staged separate synthetic same-output host CG/Thomas, frozen/strict inverse untouched.
+
+Observed actual initial CI52542492597 failed manufactured Thomas strict1e-12 assumption. Corrected diagnostic retains threshold/pass flag and records finite errors; actual rerun pending, no claim.
