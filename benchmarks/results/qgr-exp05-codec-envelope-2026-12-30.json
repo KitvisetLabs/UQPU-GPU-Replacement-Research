@@ -1,0 +1,53 @@
+{
+  "evidence_class": "ACTUAL_HOST_CODEC_ENVELOPE",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "mode": "identity",
+      "wire_bytes": 2064,
+      "frame_bytes": 2142,
+      "header_bytes": 46,
+      "frame_tag_bytes": 32,
+      "frame_plus_task_manifest_tag": 2423,
+      "expanded_cap": 2064,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "mode": "zlib",
+      "wire_bytes": 2064,
+      "frame_bytes": 235,
+      "header_bytes": 46,
+      "frame_tag_bytes": 32,
+      "frame_plus_task_manifest_tag": 516,
+      "expanded_cap": 2064,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "identity",
+      "wire_bytes": 7440,
+      "frame_bytes": 7518,
+      "header_bytes": 46,
+      "frame_tag_bytes": 32,
+      "frame_plus_task_manifest_tag": 7803,
+      "expanded_cap": 7440,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "zlib",
+      "wire_bytes": 7440,
+      "frame_bytes": 292,
+      "header_bytes": 46,
+      "frame_tag_bytes": 32,
+      "frame_plus_task_manifest_tag": 577,
+      "expanded_cap": 7440,
+      "same_output_receipt": true
+    }
+  ],
+  "negative_control_count": 28,
+  "public_fixture_key": true,
+  "physical_enforcement": false,
+  "qpu_runs": 0
+}

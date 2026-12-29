@@ -1,0 +1,63 @@
+{
+  "evidence_class": "ACTUAL_HOST_CHUNKED_CODEC_BUDGET",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "chunk_size": 128,
+      "count": 17,
+      "framed_bytes": 1291,
+      "expanded_bytes": 2064,
+      "max_chunk_expanded": 128,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "chunk_size": 512,
+      "count": 5,
+      "framed_bytes": 448,
+      "expanded_bytes": 2064,
+      "max_chunk_expanded": 512,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "chunk_size": 2048,
+      "count": 2,
+      "framed_bytes": 193,
+      "expanded_bytes": 2064,
+      "max_chunk_expanded": 2048,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "chunk_size": 128,
+      "count": 59,
+      "framed_bytes": 4757,
+      "expanded_bytes": 7440,
+      "max_chunk_expanded": 128,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "chunk_size": 512,
+      "count": 15,
+      "framed_bytes": 1455,
+      "expanded_bytes": 7440,
+      "max_chunk_expanded": 512,
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "chunk_size": 2048,
+      "count": 4,
+      "framed_bytes": 504,
+      "expanded_bytes": 7440,
+      "max_chunk_expanded": 2048,
+      "same_output_receipt": true
+    }
+  ],
+  "negative_control_count": 24,
+  "whole_output_retained": true,
+  "physical_enforcement": false,
+  "qpu_runs": 0
+}
