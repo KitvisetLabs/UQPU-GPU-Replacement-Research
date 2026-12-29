@@ -36,6 +36,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_pinned_sdk_block.py
       - name: Run independent label block product controls
         run: python benchmarks/experiments/qgr_exp05_independent_label_product.py
+      - name: Run bounded cubic LCU sign and scale controls
+        run: python benchmarks/experiments/qgr_exp05_cubic_lcu_control.py
       - name: Verify clean tracked checkout
         run: |
           git diff --exit-code

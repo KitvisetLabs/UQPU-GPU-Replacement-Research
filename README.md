@@ -1079,3 +1079,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP05 pinned SDK ideal block](docs/QGR_EXP05_PINNED_SDK_BLOCK_2026-12-29.md) actual 22 bounded SDK projected block checks; no QSVT/native claim.
 
 [EXP05 independent label product](docs/QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) actual SDK 16 correct independent and 16 incorrect shared label columns.
+
+[EXP05 bounded cubic ideal LCU](docs/QGR_EXP05_CUBIC_LCU_CONTROL_2026-12-29.md) staged; actual SDK pending.

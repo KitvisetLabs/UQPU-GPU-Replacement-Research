@@ -2733,3 +2733,5 @@ Research-Sync: main
 - 17:45 TH [independent label product](docs/QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) staged; actual SDK pending.
 
 - 17:46 TH actual EXP05 52503881970 success: 16 independent labels B² columns matched, 16 reused labels defects. No native/QSVT claim.
+
+- 17:50 TH [cubic LCU control](docs/QGR_EXP05_CUBIC_LCU_CONTROL_2026-12-29.md) staged, actual SDK pending.

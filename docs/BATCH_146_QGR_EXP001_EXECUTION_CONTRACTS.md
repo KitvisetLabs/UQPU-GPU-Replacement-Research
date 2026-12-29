@@ -201,3 +201,5 @@ Observed EXP05 52503523619 SDK success; 22 projected columns, four negative and 
 [Independent label product](QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) staged; no QSVT or native synthesis.
 
 Observed 52503881970 SDK B² control all16 independent labels correct, all16 repeated shared labels incorrect. Dense representation not gate synthesis or QSVT.
+
+[Bounded cubic ideal LCU](QGR_EXP05_CUBIC_LCU_CONTROL_2026-12-29.md) staged; normalize p(B)/2, no QSVT/native result.

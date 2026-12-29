@@ -124,3 +124,6 @@ Observed actual EXP05 SDK 52503523619 success; 22 bounded projected checks, 4 ne
 [EXP05 independent label product](QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) staged; actual CI required, no physical/QSVT claim.
 
 Observed actual 52503881970 SDK independent label products B² 16 correct, naive reused labels 16 defects, raw retained. Next bounded polynomial projection semantics, no QSVT phase/gate synthesis or physical result, EXP01 actual baseline pending.
+
+## 17:50 TH
+[Bounded cubic ideal LCU](QGR_EXP05_CUBIC_LCU_CONTROL_2026-12-29.md) staged; exact SDK logs required, no inverse/phase/native claim; EXP00 constraints and measured EXP01 open.
