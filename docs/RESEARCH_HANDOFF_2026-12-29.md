@@ -216,3 +216,5 @@ Observed actual52521432289 nine rotated same-output sink runs, caps3/192/12288B,
 
 ## 19:40 TH
 [Exact output visibility receipt](QGR_EXP00_ARTIFACT_RECEIPT_2026-12-29.md) staged R03 fault classification, no hardware/heldout, all physical gates unchanged.
+
+Observed actual52522803936 three publication states. [Scoped sink reconciliation](QGR_EXP00_SCOPED_SINK_RECONCILIATION_2026-12-29.md) staged no overwrite, exact scope/digest, no hardware.

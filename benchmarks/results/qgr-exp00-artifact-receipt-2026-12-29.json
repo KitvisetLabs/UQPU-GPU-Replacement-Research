@@ -1,0 +1,34 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_OUTPUT_VISIBILITY_RECEIPT_CONTROL",
+  "count": 924,
+  "bytes": 1848,
+  "sha256": "dac7ce11f8b4bcbeb267c97f0ebc9492e3a2d6056a70b81657a510309088eb93",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "accepted-host-sync",
+      "visible": true,
+      "retry": null,
+      "accepted": true
+    },
+    {
+      "case": "pre-link",
+      "status": "pre-publication-failure",
+      "visible": false,
+      "retry": null,
+      "accepted": false
+    },
+    {
+      "case": "post-link",
+      "status": "visible-durability-unconfirmed",
+      "visible": true,
+      "retry": "existing-target-unresolved",
+      "accepted": false
+    }
+  ],
+  "actual_crash_durability": false,
+  "injected_fault": true,
+  "qpu_runs": 0,
+  "gpu_runs": 0,
+  "test_split_touched": false
+}
