@@ -17,6 +17,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_sparse_group_wire.py"
       - "benchmarks/experiments/qgr_exp05_mixed_wire_cost.py"
       - "benchmarks/experiments/qgr_exp05_wire_index_lookup.py"
+      - "benchmarks/experiments/qgr_exp05_authenticated_task_budget.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -34,6 +35,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_sparse_group_wire.py"
       - "benchmarks/experiments/qgr_exp05_mixed_wire_cost.py"
       - "benchmarks/experiments/qgr_exp05_wire_index_lookup.py"
+      - "benchmarks/experiments/qgr_exp05_authenticated_task_budget.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -80,6 +82,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_mixed_wire_cost.py
       - name: Measure indexed wire lookup and full digest
         run: python benchmarks/experiments/qgr_exp05_wire_index_lookup.py
+      - name: Test authenticated task budget
+        run: python benchmarks/experiments/qgr_exp05_authenticated_task_budget.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
