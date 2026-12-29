@@ -1,0 +1,25 @@
+{
+  "evidence_class": "ACTUAL_HOST_STAGED_WIRE_CONSUMPTION",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "actual_wire_consumed": 2064,
+      "largest_read": 16,
+      "selected_outputs": 16,
+      "same_output_receipt": true,
+      "tamper_rejected": true
+    },
+    {
+      "shape": "dense-alternating",
+      "actual_wire_consumed": 7440,
+      "largest_read": 16,
+      "selected_outputs": 16,
+      "same_output_receipt": true,
+      "tamper_rejected": true
+    }
+  ],
+  "full_wire_input_retained_by_fixture": true,
+  "consuming_parser_retains_vector": false,
+  "physical_peak_claimed": false,
+  "qpu_runs": 0
+}
