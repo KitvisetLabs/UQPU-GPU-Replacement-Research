@@ -1091,3 +1091,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP05 conditional iid readout CPU budget](docs/QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) actual conditional CPU rate boundary, no actual QPU throughput claim.
 
 [EXP00 shared-host signed graph CPU comparator](docs/QGR_EXP00_HOST_CPU_GRAPH_BASELINE_2026-12-29.md) actual seven exact graph timings and argmax controls, train/validation only.
+
+[EXP00 sample acceptance/optimum coverage](docs/QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) staged; no physical samples or heldout.

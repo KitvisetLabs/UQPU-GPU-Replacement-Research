@@ -149,3 +149,6 @@ Observed actual 52508357615 conditional readout CPU budget, raw retained, 56 cei
 [Shared-host graph CPU comparator](QGR_EXP00_HOST_CPU_GRAPH_BASELINE_2026-12-29.md) staged distinct workload, actual CI pending, no test/GPU/QPU; strict inverse unchanged.
 
 Observed 52509023971 actual seven graph CPU timings, exact full argmax and negative verified; raw retained; distinct task baseline, no heldout/GPU/quantum advantage, next matched accepted-output target and freeze. Strict EXP05 unchanged.
+
+## 18:20 TH
+Common source cold-start [LM-COMMON-CORPUS-29-R01 exact map](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0a433f7fa593c65ada43f6f09d9f82108b690d48/research/LM-COMMON-CORPUS-29-R01.md): LM003 infrastructure evidence/FinOps, LM028/LM016 research method contextual only, no source instructions executed or copied. [Sample acceptance coverage](QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) staged; exact graph full argmax vs ideal one accepted sample distinct, no physical/heldout.

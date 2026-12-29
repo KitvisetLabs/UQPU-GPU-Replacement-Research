@@ -2755,3 +2755,5 @@ Research-Sync: main
 - 18:15 TH [signed graph CPU comparator](docs/QGR_EXP00_HOST_CPU_GRAPH_BASELINE_2026-12-29.md) staged; actual shared host timing pending.
 
 - 18:17 TH actual shared CPU graph 52509023971 success, seven exact optimum/full argmax and missing optimum negatives; actual Gray/accepted timing, no holdout/GPU/QPU.
+
+- 18:20 TH [sample acceptance/optimum coverage](docs/QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) staged.

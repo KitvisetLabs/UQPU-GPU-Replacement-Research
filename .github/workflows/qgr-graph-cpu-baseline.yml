@@ -4,12 +4,14 @@ on:
     branches: [main]
     paths:
       - "benchmarks/experiments/qgr_graph_cpu_baseline.py"
+      - "benchmarks/experiments/qgr_graph_sample_quality.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
   pull_request:
     paths:
       - "benchmarks/experiments/qgr_graph_cpu_baseline.py"
+      - "benchmarks/experiments/qgr_graph_sample_quality.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -30,6 +32,8 @@ jobs:
         env:
           PYTHONDONTWRITEBYTECODE: "1"
         run: python benchmarks/experiments/qgr_graph_cpu_baseline.py
+      - name: Run exact sample-quality and coverage controls
+        run: python benchmarks/experiments/qgr_graph_sample_quality.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
