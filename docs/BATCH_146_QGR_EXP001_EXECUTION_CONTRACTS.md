@@ -213,3 +213,5 @@ Observed actual 52505095876 normalized cubic p(B)/2 all16 correct; missing sign/
 Observed actual 52506577643 observable cutoff strict .001 q0 all7, no degree benefit; relaxed sensitivity only, no phase/native.
 
 [EXP05 shared-host CPU scalar diagnostic](QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) staged; GPU/complete EXP01 still blocked.
+
+Observed 52507227069 actual host EXP05 CPU scalar diagnostic, seven sizes/resident+accepted scopes, raw timing and correctness; full EXP01 GPU remains DATA_BLOCKED.

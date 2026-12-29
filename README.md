@@ -1086,4 +1086,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP05 observable-specific cutoff budget](docs/QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) actual strict target no cutoff gain; relaxed sensitivities only.
 
-[EXP05 shared CPU scalar diagnostic](docs/QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) staged; actual timings pending, no GPU/QPU.
+[EXP05 shared CPU scalar diagnostic](docs/QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) actual shared CPU timing with accepted scope and structured analytic reference; no GPU/QPU.
