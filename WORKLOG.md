@@ -2601,3 +2601,9 @@ Research-Sync: main
 [Geometric inverse candidate](docs/QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md) odd bounded analytic family, seven spectral sizes, 14 falsifiers. Degree/expectation burden causes candidate deprioritization, not a universal no-go. No phases, hardware or comparative claim.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental bounded odd Chebyshev
+[Revised candidate](docs/QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md) global normalization via derivative bound, 7 spectra, 14 endpoint/scale defects; candidate degree 893..3,236,483 versus geometric 190,607..2.50486e12, not QSVT speedup. Still severe readout/degree, no phase/native/physical claim.
+
+Research-Sync: main

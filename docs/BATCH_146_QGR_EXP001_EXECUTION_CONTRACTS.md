@@ -145,3 +145,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Classical inverse residual polynomial candidate](QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md) seven spectral diagnostics under declared illustrative residual ε=0.001; not comparative precision freeze, QSVT degree or phase synthesis.
 
 [Bounded odd inverse family](QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md) satisfies parity and analytic bound but severe candidate degree/scale, negative feasibility retained. No realized QSVT degree or physical result.
+
+[Revised bounded odd Chebyshev family](QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md) improves candidate degree relative to geometric negative finding; analytic bound, 7 diagnostic sizes and 14 defects; no realized QSVT or hardware comparison.

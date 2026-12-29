@@ -1037,3 +1037,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP05 classical inverse residual polynomial diagnostic](docs/QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md): 7 sizes and 7 previous-degree falsifiers, not QSVT phases or degree.
 
 - [EXP05 bounded odd inverse negative feasibility](docs/QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md): 7 spectral sizes/14 defects; geometric family impractical degree, no QSVT realization.
+
+- [Revised EXP05 bounded odd Chebyshev candidate](docs/QGR_EXP05_BOUNDED_ODD_CHEBYSHEV_2026-12-29.md): lower mathematical degree than weak geometric candidate; still no realized QSVT or hardware result.
