@@ -2625,3 +2625,9 @@ Research-Sync: main
 [Actual abstract statevector cross-check](docs/QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md) 7 training/validation, 1,696 basis states, 7 RZ sign defects. High infeasible probability at fixed diagnostic angles; no optimizer/test split/SDK or quantum advantage.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental star mixer
+[Feasibility-preserving vertex-star](docs/QGR_EXP00_STAR_MIXER_CONTROL_2026-12-29.md) 7 model cases, zero infeasible mass under feasible prep and 4 single-edge leakage controls. Logical quotient equivalent, no advantage, native or state-prep resources. Revise candidate after prior adverse RX.
+
+Research-Sync: main
