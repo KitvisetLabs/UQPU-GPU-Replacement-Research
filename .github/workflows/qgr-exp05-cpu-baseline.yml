@@ -28,6 +28,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_query_memory_budget.py"
       - "benchmarks/experiments/qgr_exp05_query_pareto_budget.py"
       - "benchmarks/experiments/qgr_exp05_streamed_coordinate_batch.py"
+      - "benchmarks/experiments/qgr_exp05_stream_pressure_pareto.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -56,6 +57,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_query_memory_budget.py"
       - "benchmarks/experiments/qgr_exp05_query_pareto_budget.py"
       - "benchmarks/experiments/qgr_exp05_streamed_coordinate_batch.py"
+      - "benchmarks/experiments/qgr_exp05_stream_pressure_pareto.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -124,6 +126,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_query_pareto_budget.py
       - name: Measure streamed coordinate batch
         run: python benchmarks/experiments/qgr_exp05_streamed_coordinate_batch.py
+      - name: Measure streamed pressure Pareto
+        run: python benchmarks/experiments/qgr_exp05_stream_pressure_pareto.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
