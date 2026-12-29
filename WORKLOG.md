@@ -2673,3 +2673,9 @@ Research-Sync: main
 [32 grid points per case/method](docs/QGR_EXP00_MATCHED_IDEAL_GRID_2026-12-29.md), 448 ideal evaluations and 14 truncated-grid rejects; star best-grid accepted higher all 7 but 1.85–4.53× abstract gate lists. Prior fixed-angle adverse finding retained; equal resource/native comparison and heldout remain open.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental equal abstract gate cap
+[Stored grid prefix replay](docs/QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md) 7 fixtures ×4 deterministic orders; star best quality higher in all 28 conditional proxy cases despite fewer points; explicit cap/overrun and prior adverse observation retained. Not native work, no new statevectors or hardware.
+
+Research-Sync: main

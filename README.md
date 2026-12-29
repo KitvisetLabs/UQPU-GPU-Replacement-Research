@@ -1057,3 +1057,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP00 pinned SDK fixed-angle acceptance contrast](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md): actual SDK contrast passed; feasible star not consistently better quality at fixed angles.
 
 - [EXP00 matched 32-point ideal grid](docs/QGR_EXP00_MATCHED_IDEAL_GRID_2026-12-29.md): 448 evaluations on train/validation, resource counts unequal; not winner claim.
+
+- [Equal unit logical gate-list cap replay](docs/QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md): 28 fixture/order cases, proxy cap only, not physical resource/method winner.

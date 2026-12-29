@@ -165,3 +165,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Actual SDK fixed-angle acceptance](QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md) seven train/validation/18 controls, feasible star not consistently better accepted quality. No equal-budget performance or heldout test conclusion.
 
 [Matched ideal evaluation-count grid](QGR_EXP00_MATCHED_IDEAL_GRID_2026-12-29.md): 32 identical points per method per case, exact training/validation optimum scoring, unequal logical gate counts; not matched physical work or heldout conclusion.
+
+[Equal abstract gate cap replay](QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md) 28 order cases, stored ideal results only; not matched target execution or equal physical resource contract.
