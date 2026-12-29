@@ -25,3 +25,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 14:50 research cycle — EXP-00 partial exact reference result
 [Software result](QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md) completed 688 logical, 7,072 physical strings and explicit negative/order/regret checks with source hashes. [All-pairs integration](../integration/INT-20261229-EXP00-EXACT-PACKET.json) records A–H/FND/EQN results or blockers. Continue actual target/SDK decoding and QAOA energy tests, then EXP-01 when measured GPU resources exist. No full EXP-00 or performance claim. Prior W01 remains a supporting fixture; pre-existing branch/PR debt not fully audited.
+
+## 15:00 TH research cycle
+[EXP-05 classical reference packet](QGR_EXP05_POISSON_REFERENCE_2026-12-29.md) seven exact/binary64 scalar sizes, six negative controls, condition-spectrum model and explicit quantum accounting nulls. [Integration](../integration/INT-20261229-EXP05-POISSON-REFERENCE.json) records A–H, FND/EQN, 28 pairs and blockers. Next actual pinned SDK decoder/QAOA energy EXP00, matched GPU EXP01, and frozen precision/access model for EXP05. No paid job, hardware or quantum advantage.

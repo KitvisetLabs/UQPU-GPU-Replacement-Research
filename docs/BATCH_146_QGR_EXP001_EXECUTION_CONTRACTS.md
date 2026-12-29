@@ -130,3 +130,6 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 
 ## 2026-12-29 execution increment
 [Partial EXP-00 exact reference packet](QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md) now executes independent rational reference and existing signed-objective/parity controls on canonical v1 fixtures; 688 logical and 7,072 physical strings checked. Actual target/SDK-specific measurement and QAOA energy gates remain open. The original historical preregistration status is preserved above; this software packet does not establish quantum performance.
+
+## 15:00 TH execution increment
+[EXP-05 classical scalar reference](QGR_EXP05_POISSON_REFERENCE_2026-12-29.md) passes seven frozen sizes and six negative controls without hardware timing. Null resource fields prevent unsupported cost/qubit claims. EXP00 SDK/QAOA and EXP01 remain open; no quantum comparison.

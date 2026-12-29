@@ -2546,3 +2546,10 @@ Research-Sync: main
 - **Evidence boundary:** documentation/taxonomy only. No RTL design, chip layout, tape-out, FPGA mapping, silicon measurement, verified PPA, quantum advantage or cost reduction was produced in this update. Literature findings require original-source review and independent reproduction.
  
 Research-Sync: main
+
+
+## 2026-12-29 15:00 TH — Batch146 EXP05 classical reference
+- Seven frozen Poisson sizes passed rational and binary64 reference; six negative controls. Analytic condition growth measured as model diagnostic, not QPU performance. [Packet](docs/QGR_EXP05_POISSON_REFERENCE_2026-12-29.md), [A–H/28 pairs](integration/INT-20261229-EXP05-POISSON-REFERENCE.json).
+- EXP00 actual SDK/QAOA still open; Qiskit unavailable here. No hardware or price/energy results; next access model, precision and matched CPU/GPU protocol.
+
+Research-Sync: main

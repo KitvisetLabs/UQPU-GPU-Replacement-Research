@@ -1019,3 +1019,5 @@ Original project materials that the relevant rights holder is authorized to lice
 
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution; a root license is not a substitute for verifying rights in each asset. Apache-2.0 does not grant rights to project trademarks.
 
+
+- [EXP-05 Poisson scalar classical reference](docs/QGR_EXP05_POISSON_REFERENCE_2026-12-29.md): 7 frozen sizes, exact/binary64 diagnostic; no timed or quantum result.

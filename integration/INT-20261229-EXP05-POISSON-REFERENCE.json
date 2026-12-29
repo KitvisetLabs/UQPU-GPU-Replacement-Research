@@ -1,0 +1,240 @@
+{
+  "id": "INT-20261229-EXP05-POISSON-REFERENCE",
+  "date": "2026-12-29",
+  "source_main": "d6cbee9277c686ea9e89e466ba66737d0a1305fb",
+  "primary_owner": "A",
+  "integration_owner": "F",
+  "evidence_class": "SOFTWARE_CONTRACT_AND_MODEL_ONLY_CLASSICAL_REFERENCE",
+  "source_artifacts": [
+    {
+      "path": "docs/BATCH_146_QGR_EXP001_EXECUTION_CONTRACTS.md",
+      "commit": "d6cbee9277c686ea9e89e466ba66737d0a1305fb"
+    }
+  ],
+  "output_contract": "Frozen scalar z=N/(N+1); seven N only; internal vector diagnostic not output claim",
+  "baseline": "Fraction Thomas + independent exact recurrence",
+  "combined": "binary64 Thomas diagnostic and analytic spectrum",
+  "observed": {
+    "sizes": 7,
+    "negative_controls": 6,
+    "max_scalar_abs_error": 6.661338147750939e-16,
+    "max_residual_inf": 2.220446049250313e-16,
+    "max_forward_error_inf": 1.6964207816272392e-13
+  },
+  "physical_measurements": null,
+  "cost": null,
+  "energy": null,
+  "lanes": [
+    {
+      "lane": "A",
+      "status": "ADVANCED_CLASSICAL_REFERENCE",
+      "observed": "Exact and binary64 tridiagonal solve executed on frozen 7 sizes.",
+      "next": "Finish actual EXP00 SDK and QAOA controls; derive verified block encoding only after access model."
+    },
+    {
+      "lane": "B",
+      "status": "BLOCKED_SDK_NOT_INSTALLED",
+      "observed": "No Qiskit on host; no provider target or job.",
+      "next": "Use pinned SDK in available environment, basis-state controls and actual decode."
+    },
+    {
+      "lane": "C",
+      "status": "ADVANCED_SCALAR_BOUNDARY",
+      "observed": "Scalar-only accepted output; explicit vector diagnostic and condition number scaling, no RAM replacement claim.",
+      "next": "Account for sparse oracle construction, input state and scalar estimation."
+    },
+    {
+      "lane": "D",
+      "status": "BLOCKED_TARGET_MAPPING",
+      "observed": "4..10 index bits alone is not total logical or physical qubits; resource estimates null.",
+      "next": "Require block encoding, native gate, routing, QEC assumptions."
+    },
+    {
+      "lane": "E",
+      "status": "BLOCKED_ENERGY_MEASUREMENTS",
+      "observed": "No energy, control, cooling, BIO or FUS result.",
+      "next": "Retain independent BIO/FUS experiments, measure accepted-task boundary."
+    },
+    {
+      "lane": "F",
+      "status": "ADVANCED_SOFTWARE_REFERENCE",
+      "observed": "7 exact and binary64 reference controls, 6 negatives, no timing.",
+      "next": "Freeze fair precision and timed CPU/GPU accepted-task baseline."
+    },
+    {
+      "lane": "G",
+      "status": "BLOCKED_MANUFACTURING_DATA",
+      "observed": "No device/package/connectivity measurement.",
+      "next": "Wait for actual native circuit and architecture requirements."
+    },
+    {
+      "lane": "H",
+      "status": "REVIEWED_STRATEGIC_BOUNDARY",
+      "observed": "Growing condition only workload-level falsifier; no $/task, phone compression or capital implication.",
+      "next": "Retain full objective and FIN lane, require physical/cost evidence."
+    }
+  ],
+  "all_pairs": [
+    {
+      "pair": "AB",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: Explicit measurement-key convention; actual provider adapter/SDK/QAOA blocked."
+    },
+    {
+      "pair": "AC",
+      "status": "TESTED_CLASSICAL_REFERENCE",
+      "reason": "Scalar reference, finite recurrence and vector diagnostic validated; no quantum state or memory replacement."
+    },
+    {
+      "pair": "AD",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: Logical encoding not device or hardware performance; require target-specific gate demand."
+    },
+    {
+      "pair": "AE",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No accepted-task energy/cooling telemetry."
+    },
+    {
+      "pair": "AF",
+      "status": "TESTED_CLASSICAL_REFERENCE",
+      "reason": "Exact and binary64 reference gates on seven frozen sizes; timing not recorded."
+    },
+    {
+      "pair": "AG",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No manufacturable chip/device requirements yet."
+    },
+    {
+      "pair": "AH",
+      "status": "REVIEWED",
+      "reason": "EXP05 cross-lane boundary reviewed: Phone-class mission maintained; no full system or financial advantage."
+    },
+    {
+      "pair": "BC",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No provider transfer/readout telemetry."
+    },
+    {
+      "pair": "BD",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: Target hardware calibration/gate data missing."
+    },
+    {
+      "pair": "BE",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: Provider energy and cooling boundary unavailable."
+    },
+    {
+      "pair": "BF",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No paid/live provider price or actual QPU run."
+    },
+    {
+      "pair": "BG",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No provider-specific hardware production requirements measured."
+    },
+    {
+      "pair": "BH",
+      "status": "REVIEWED",
+      "reason": "EXP05 cross-lane boundary reviewed: Cloud intermediate does not satisfy eventual physical phone target."
+    },
+    {
+      "pair": "CD",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: Counts are logical space only, not measurable RAM/HBM/device requirements."
+    },
+    {
+      "pair": "CE",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No memory/data movement energy measurement."
+    },
+    {
+      "pair": "CF",
+      "status": "TESTED_CLASSICAL_REFERENCE",
+      "reason": "Accepted scalar distinguished from internal vector, exact independent diagnostic."
+    },
+    {
+      "pair": "CG",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No memory device manufacturing requirements derived."
+    },
+    {
+      "pair": "CH",
+      "status": "REVIEWED",
+      "reason": "EXP05 cross-lane boundary reviewed: Do not convert state-space size into strategic memory replacement claim."
+    },
+    {
+      "pair": "DE",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No device energy/material or cooling evidence."
+    },
+    {
+      "pair": "DF",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No physical resource and device cost data."
+    },
+    {
+      "pair": "DG",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No target-specific process/device specs or manufacturing evidence."
+    },
+    {
+      "pair": "DH",
+      "status": "REVIEWED",
+      "reason": "EXP05 cross-lane boundary reviewed: No device viability or capital estimate justified."
+    },
+    {
+      "pair": "EF",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No energy, accepted fuel/electricity or costs measured."
+    },
+    {
+      "pair": "EG",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No material manufacturing, yield or process evidence."
+    },
+    {
+      "pair": "EH",
+      "status": "REVIEWED",
+      "reason": "EXP05 cross-lane boundary reviewed: BIO/FUS/FIN strategic dependencies remain; no economic result."
+    },
+    {
+      "pair": "FG",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: No manufacturing cost or lifecycle model."
+    },
+    {
+      "pair": "FH",
+      "status": "REVIEWED",
+      "reason": "EXP05 cross-lane boundary reviewed: No accepted-task cost or macro financing claim."
+    },
+    {
+      "pair": "GH",
+      "status": "BLOCKED",
+      "reason": "EXP05 cross-lane boundary reviewed: Factory investment cannot be inferred from semantic tests."
+    }
+  ],
+  "selected_multi_lane": {
+    "owners": [
+      "A",
+      "C",
+      "F"
+    ],
+    "status": "TESTED_CLASSICAL_REFERENCE",
+    "artifact": "benchmarks/results/qgr-exp05-poisson-reference-2026-12-29.json",
+    "next": "freeze access model and benchmark precision; finish EXP00 SDK before any quantum compare"
+  },
+  "FND_EQN": {
+    "status": "REVIEWED_NO_NEW_PHYSICS_OR_EQUATION_DISCOVERY",
+    "notes": "Known discrete Dirichlet system and analytic spectrum; not a novel equation or physics law; remaining foundational/equation discovery tests independent."
+  },
+  "limitations": [
+    "No exact SDK or QAOA energy gate, Qiskit unavailable.",
+    "No hardware timings, oracle synthesis, circuit simulation, energy or cost.",
+    "No all-lane research completion; all-pair review only."
+  ],
+  "falsifier": "Exact scalar or residual mismatch blocks reference; future quantum candidate subject to preregistered crossover falsifier.",
+  "next": "Complete EXP00 SDK; EXP01 baseline and EXP05 access model precision."
+}
