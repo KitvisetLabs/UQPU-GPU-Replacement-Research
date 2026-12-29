@@ -99,3 +99,6 @@ Observed actual static line run 52498434153 passed; 14 exact controls, raw state
 [Equal allocated synthetic width topology](QGR_EXP00_EQUAL_WIDTH_TOPOLOGY_2026-12-29.md) staged; inspect exact SDK result. Physical baseline and actual archived target pending.
 
 Observed 52499132358 actual SDK success, raw JSON retained. Matching allocated width preserved fixed-angle line counts; ring star still greater than ordinary all7 and one star CX increases despite edge. Next pinned archived target graph subset and actual measured baseline (no heldout/paid jobs).
+
+## 17:20 TH
+[Archived static CZ induced topology](QGR_EXP00_ARCHIVED_CZ_TOPOLOGY_2026-12-29.md) staged; actual logs required before reporting counts and controls. No heldout/provider jobs; EXP01 measured baseline and full target open.
