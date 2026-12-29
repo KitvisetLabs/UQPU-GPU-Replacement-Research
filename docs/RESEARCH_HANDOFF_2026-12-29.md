@@ -314,3 +314,6 @@ Observed actual52545942257 56 exact scaled quantization controls. Smooth constan
 
 ## Citation schema scope correction — 21:55 TH
 Research owner: Kanutsanan Pongpanna. Historical CITATION.cff root type report is not allowed by Citation File Format contributors' [CFF1.2.0 exact schema](https://github.com/citation-file-format/citation-file-format/blob/396f738fb025b1d8acdb02a56ffc923f95dc8999/schema.json), [CC BY 4.0](https://github.com/citation-file-format/citation-file-format/blob/396f738fb025b1d8acdb02a56ffc923f95dc8999/LICENSE): root enum dataset/software, nested reference permits report and requires authors/title/type. Root software describes executable research repository; added preferred historical report with same title/author/date/version. No current release claim, historical metadata/commit preserved. Checked exact schema field compatibility only, not full cffconvert validation; no technical research, licensing, or version change.
+
+## 22:00 TH
+[Serialized scale precision](QGR_EXP05_SERIALIZED_SCALE_PRECISION_2026-12-29.md) staged finite representation, strict joint gate, no physical claim.

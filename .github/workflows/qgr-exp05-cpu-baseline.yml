@@ -11,6 +11,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_precision_input_ladder.py"
       - "benchmarks/experiments/qgr_exp05_rhs_quantization_sweep.py"
       - "benchmarks/experiments/qgr_exp05_rhs_scaled_quantization.py"
+      - "benchmarks/experiments/qgr_exp05_serialized_scale.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -22,6 +23,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_precision_input_ladder.py"
       - "benchmarks/experiments/qgr_exp05_rhs_quantization_sweep.py"
       - "benchmarks/experiments/qgr_exp05_rhs_scaled_quantization.py"
+      - "benchmarks/experiments/qgr_exp05_serialized_scale.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -56,6 +58,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_rhs_quantization_sweep.py
       - name: Run exact scaled RHS quantization controls
         run: python benchmarks/experiments/qgr_exp05_rhs_scaled_quantization.py
+      - name: Run finite serialized RHS scale controls
+        run: python benchmarks/experiments/qgr_exp05_serialized_scale.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
