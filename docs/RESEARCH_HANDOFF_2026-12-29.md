@@ -218,3 +218,5 @@ Observed actual52521432289 nine rotated same-output sink runs, caps3/192/12288B,
 [Exact output visibility receipt](QGR_EXP00_ARTIFACT_RECEIPT_2026-12-29.md) staged R03 fault classification, no hardware/heldout, all physical gates unchanged.
 
 Observed actual52522803936 three publication states. [Scoped sink reconciliation](QGR_EXP00_SCOPED_SINK_RECONCILIATION_2026-12-29.md) staged no overwrite, exact scope/digest, no hardware.
+
+Observed actual52523079566 six scoped reconciliation cases: exact expected task/digest with host sync accepted; same bytes wrong task, unknown receipt, missing/corrupt target, repeated sync failure not accepted; visible bytes preserved and no overwrite. Synthetic isolated directory, no hostile path or actual power-loss proof.

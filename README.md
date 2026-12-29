@@ -1115,3 +1115,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Exact accepted output and streamed argmax](docs/QGR_EXP00_STREAMING_OUTPUT_2026-12-29.md): actual seven frozen reference controls, reciprocal local-only Kitviset stream method; no physical peak/device claim.
 
 - [Matched host output resource and application batching](docs/QGR_EXP00_SINK_BATCHING_2026-12-29.md): actual host file sink/peak observations, unchanged physical gates, reciprocal Kitviset acceptance methodology.
+
+- [Graph output visibility and scoped reconciliation](docs/QGR_EXP00_SCOPED_SINK_RECONCILIATION_2026-12-29.md): actual host injected sync uncertainty, scope-bound no-overwrite recovery, reciprocal local methodology. Research owner: Kanutsanan Pongpanna.

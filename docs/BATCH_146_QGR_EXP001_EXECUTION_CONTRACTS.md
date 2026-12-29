@@ -263,3 +263,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Exact accepted output](QGR_EXP00_ACCEPTED_OUTPUT_VALIDATION_2026-12-29.md) actual52519526944 and [streamed output](QGR_EXP00_STREAMING_OUTPUT_2026-12-29.md) actual52519829912, count/digest and correct output mode distinct from actual memory or external sink. No heldout/hardware/full EXP01.
 
 [Matched output file sink](QGR_EXP00_OUTPUT_SINK_RESOURCE_2026-12-29.md) actual52521135373 and [batch sizes](QGR_EXP00_SINK_BATCHING_2026-12-29.md) actual52521432289, host resource and verified fsync/readback, no full EXP01/paid QPU/heldout or native.
+
+[Graph output visibility receipt](QGR_EXP00_ARTIFACT_RECEIPT_2026-12-29.md) actual52522803936 and [scoped reconciliation](QGR_EXP00_SCOPED_SINK_RECONCILIATION_2026-12-29.md) actual52523079566; host sync visibility not crash durability, no physical GPU/QPU or full EXP01.

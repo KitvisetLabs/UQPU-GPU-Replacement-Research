@@ -1,0 +1,47 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_SCOPED_SINK_RECONCILIATION",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "reconciled-host-sync",
+      "visible": true,
+      "accepted": true
+    },
+    {
+      "case": "wrong-task",
+      "status": "blocked-scope-mismatch",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "unknown-receipt",
+      "status": "blocked-unknown-receipt",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "missing-output",
+      "status": "missing-output",
+      "visible": false,
+      "accepted": false
+    },
+    {
+      "case": "corrupt-bytes",
+      "status": "blocked-digest-mismatch",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "repeat-sync-fault",
+      "status": "visible-durability-unconfirmed",
+      "visible": true,
+      "accepted": false
+    }
+  ],
+  "output_bytes": 1848,
+  "trusted_receipt_fixture": true,
+  "concurrent_hostile_path_test": false,
+  "actual_power_loss": false,
+  "qpu_runs": 0,
+  "gpu_runs": 0
+}
