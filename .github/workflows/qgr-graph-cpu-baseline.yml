@@ -20,6 +20,7 @@ on:
       - "benchmarks/experiments/qgr_graph_streaming_output.py"
       - "benchmarks/experiments/qgr_graph_output_sink.py"
       - "benchmarks/experiments/qgr_graph_sink_batching.py"
+      - "benchmarks/experiments/qgr_graph_sink_receipt.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -42,6 +43,7 @@ on:
       - "benchmarks/experiments/qgr_graph_streaming_output.py"
       - "benchmarks/experiments/qgr_graph_output_sink.py"
       - "benchmarks/experiments/qgr_graph_sink_batching.py"
+      - "benchmarks/experiments/qgr_graph_sink_receipt.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -94,6 +96,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_output_sink.py
       - name: Run matched output sink batch-size sensitivity
         run: python benchmarks/experiments/qgr_graph_sink_batching.py
+      - name: Run exact output visibility and accepted receipt controls
+        run: python benchmarks/experiments/qgr_graph_sink_receipt.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
