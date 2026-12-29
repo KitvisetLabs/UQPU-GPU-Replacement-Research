@@ -43,6 +43,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_serialized_chunk_frame.py"
       - "benchmarks/experiments/qgr_exp05_chunk_sink_stream.py"
       - "benchmarks/experiments/qgr_exp05_staged_wire_consumption.py"
+      - "benchmarks/experiments/qgr_exp05_staged_route_benchmark.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -86,6 +87,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_serialized_chunk_frame.py"
       - "benchmarks/experiments/qgr_exp05_chunk_sink_stream.py"
       - "benchmarks/experiments/qgr_exp05_staged_wire_consumption.py"
+      - "benchmarks/experiments/qgr_exp05_staged_route_benchmark.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -184,6 +186,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_chunk_sink_stream.py
       - name: Test staged wire consumed-byte route
         run: python benchmarks/experiments/qgr_exp05_staged_wire_consumption.py
+      - name: Measure matched staged consumption route
+        run: python benchmarks/experiments/qgr_exp05_staged_route_benchmark.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
