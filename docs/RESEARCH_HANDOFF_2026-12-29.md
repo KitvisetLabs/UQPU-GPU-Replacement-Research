@@ -111,3 +111,5 @@ Observed 52500532174 actual SDK success, raw JSON retained with 42 layout/paddin
 
 ## 17:30 TH
 [Archive all-grid CZ proxy](QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md) staged; actual logs required for observed counts and matched prefix results. EXP01 actual measured baseline open.
+
+Observed actual archive grid 52501880091 success, raw JSON retained; star higher24/22/17 of28 and eight CZ10 zero-evaluation prefix cases. No universal winner. Next cap/coverage analysis and predeclared selection rule before heldout, EXP01 actual baseline pending.

@@ -1072,4 +1072,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP00 archive initial placement sensitivity](docs/QGR_EXP00_ARCHIVED_PLACEMENT_2026-12-29.md) actual SDK 42 layout/padding controls, static placement sensitivity.
 
-[EXP00 archive static CZ all-grid proxy](docs/QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md) staged; SDK result pending.
+[EXP00 archive static CZ all-grid proxy](docs/QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md) actual SDK 448 archive-grid translations; universal star preference refuted under proxy.

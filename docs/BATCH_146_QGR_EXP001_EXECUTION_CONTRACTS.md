@@ -189,3 +189,5 @@ Observed 52500060698 pinned SDK archived topology success; all7 star routed CZ l
 Observed actual 52500532174 archive placement success, 42 exact controls and adverse star CZ 21/21; no actual target/heldout.
 
 [Archive static CZ all-grid proxy](QGR_EXP00_ARCHIVED_CZ_GRID_PROXY_2026-12-29.md) staged; no physical cost or holdout.
+
+Observed 52501880091 archive-grid SDK success, CZ1/5/10 star higher24/22/17 of28, eight no evaluation at CZ10. No native target or execution.
