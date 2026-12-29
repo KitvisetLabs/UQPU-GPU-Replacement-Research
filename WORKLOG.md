@@ -2779,3 +2779,5 @@ Research-Sync: main
 - 18:44 TH [controlled cactus rank scaling](docs/QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) staged; actual host results pending.
 
 - 18:47 TH actual 52513761130 synthetic rank scaling eight analytic checks, rank2 tail64 keeps4 states/18 optima, rank6 gives64/1458; not hardware benchmark.
+
+- 18:50 TH [single-witness versus all-optima DP](docs/QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged; actual timing pending.

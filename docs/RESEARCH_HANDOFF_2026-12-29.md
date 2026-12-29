@@ -176,3 +176,6 @@ Observed actual 52513186608 cycle syndrome DP seven exact optimum/full argmax, r
 [Controlled synthetic cycle-rank scaling](QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) staged; exact analytic optimum/count, separate synthetic complexity diagnostic. Actual CI required; no physical/heldout.
 
 Observed actual 52513761130 eight synthetic rank scaling controls, rank fixed versus output degeneracy documented. Next higher-rank preregistered workloads and matching accepted tasks; no heldout/physical.
+
+## 18:50 TH
+[One exact witness vs full output DP](QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged, actual 15-case host controls pending. Output distinction and strict inverse gate unchanged; common corpus map remains pinned.
