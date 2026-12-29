@@ -1,0 +1,222 @@
+{
+  "evidence_class": "ACTUAL_HOST_PAIRED_ROUTE_UNCERTAINTY",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 0,
+      "times_ns": {
+        "stream": [
+          6803291,
+          7370076,
+          6999700,
+          6854520,
+          6912516,
+          6830385,
+          6757695
+        ],
+        "prefix": [
+          5585641,
+          5137264,
+          5064404,
+          5094148,
+          5097255,
+          5092373,
+          5078016
+        ]
+      },
+      "traced_peaks_bytes": {
+        "stream": [
+          46158,
+          46158,
+          46158
+        ],
+        "prefix": [
+          273382,
+          273382,
+          273382
+        ]
+      },
+      "paired_stream_minus_prefix_ns": [
+        1217650,
+        2232812,
+        1935296,
+        1760372,
+        1815261,
+        1738012,
+        1679679
+      ],
+      "median_delta_ns": 1760372,
+      "stream_faster_count": 0,
+      "worst_observed_fitting": {
+        "131072": "stream",
+        "524288": "prefix"
+      },
+      "strict_scalar_error": 6.508535477874453e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 262144,
+      "times_ns": {
+        "stream": [
+          6726854,
+          6987507,
+          6789491,
+          6696362,
+          6799970,
+          7392715,
+          6790218
+        ],
+        "prefix": [
+          4919328,
+          5111490,
+          4984338,
+          4997646,
+          4951417,
+          5025638,
+          5249515
+        ]
+      },
+      "traced_peaks_bytes": {
+        "stream": [
+          308303,
+          308303,
+          308303
+        ],
+        "prefix": [
+          535527,
+          535527,
+          535527
+        ]
+      },
+      "paired_stream_minus_prefix_ns": [
+        1807526,
+        1876017,
+        1805153,
+        1698716,
+        1848553,
+        2367077,
+        1540703
+      ],
+      "median_delta_ns": 1807526,
+      "stream_faster_count": 0,
+      "worst_observed_fitting": {
+        "131072": null,
+        "524288": "stream"
+      },
+      "strict_scalar_error": 6.508535477874453e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 0,
+      "times_ns": {
+        "stream": [
+          11662030,
+          11598634,
+          11553169,
+          11797335,
+          11546161,
+          11649285,
+          11924020
+        ],
+        "prefix": [
+          9116885,
+          9061013,
+          9002896,
+          8903793,
+          9221082,
+          9002667,
+          9165640
+        ]
+      },
+      "traced_peaks_bytes": {
+        "stream": [
+          147098,
+          147526,
+          147562
+        ],
+        "prefix": [
+          436342,
+          436342,
+          436518
+        ]
+      },
+      "paired_stream_minus_prefix_ns": [
+        2545145,
+        2537621,
+        2550273,
+        2893542,
+        2325079,
+        2646618,
+        2758380
+      ],
+      "median_delta_ns": 2550273,
+      "stream_faster_count": 0,
+      "worst_observed_fitting": {
+        "131072": null,
+        "524288": "prefix"
+      },
+      "strict_scalar_error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 262144,
+      "times_ns": {
+        "stream": [
+          11927099,
+          11749708,
+          12109997,
+          12339568,
+          12038846,
+          12209314,
+          11937987
+        ],
+        "prefix": [
+          9200594,
+          9069053,
+          9190452,
+          9401966,
+          9237074,
+          9340930,
+          9167887
+        ]
+      },
+      "traced_peaks_bytes": {
+        "stream": [
+          409307,
+          409307,
+          409307
+        ],
+        "prefix": [
+          698551,
+          698551,
+          698551
+        ]
+      },
+      "paired_stream_minus_prefix_ns": [
+        2726505,
+        2680655,
+        2919545,
+        2937602,
+        2801772,
+        2868384,
+        2770100
+      ],
+      "median_delta_ns": 2801772,
+      "stream_faster_count": 0,
+      "worst_observed_fitting": {
+        "131072": null,
+        "524288": "stream"
+      },
+      "strict_scalar_error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    }
+  ],
+  "paired_trials": 7,
+  "trace_trials": 3,
+  "confidence_interval_claimed": false,
+  "python_traced_only": true,
+  "qpu_runs": 0
+}
