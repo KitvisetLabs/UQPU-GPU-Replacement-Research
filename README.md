@@ -1085,3 +1085,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP05 cubic inverse residual counterexample](docs/QGR_EXP05_CUBIC_INVERSE_RESIDUAL_2026-12-29.md): actual 2032 spectral values, not useful uniform inverse.
 
 [EXP05 observable-specific cutoff budget](docs/QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) actual strict target no cutoff gain; relaxed sensitivities only.
+
+[EXP05 shared CPU scalar diagnostic](docs/QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) staged; actual timings pending, no GPU/QPU.

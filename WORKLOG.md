@@ -2743,3 +2743,5 @@ Research-Sync: main
 - 18:00 TH [observable cutoff](docs/QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) staged; actual diagnostics pending.
 
 - 18:03 TH actual cutoff 52506577643 success: strict .001 no low-mode omission all7; N1024 relaxed .01 degree106937 vs2256027, .05 4367 vs1570469, no change to strict target or QSVT.
+
+- 18:04 TH [EXP05 host CPU baseline](docs/QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) staged; actual CI timings required.
