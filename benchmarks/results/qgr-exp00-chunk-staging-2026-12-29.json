@@ -1,0 +1,82 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_INDEXED_CHUNK_STAGING",
+  "manifest_sha256": "e16755f0a4e604bd7e6814d753f6193e831b33338d2e83ac50a72d1ed5896f50",
+  "whole_bytes": 1848,
+  "rows": [
+    {
+      "case": "normal",
+      "status": "whole-host-receipt",
+      "staged_bytes": 1848,
+      "visible": true,
+      "whole_receipt_accepted": true
+    },
+    {
+      "case": "missing-last",
+      "status": "incomplete",
+      "staged_bytes": 1792,
+      "visible": false,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "wrong-last",
+      "status": "blocked-chunk",
+      "staged_bytes": 1792,
+      "visible": false,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "duplicate-last",
+      "status": "blocked-index",
+      "staged_bytes": 1848,
+      "visible": false,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "wrong-whole",
+      "status": "blocked-whole",
+      "staged_bytes": 1848,
+      "visible": false,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "unknown-quota",
+      "status": "blocked-cap-or-quota",
+      "staged_bytes": 0,
+      "visible": false,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "one-byte-short-quota",
+      "status": "blocked-cap-or-quota",
+      "staged_bytes": 0,
+      "visible": false,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "final-revoked",
+      "status": "blocked-final-receipt",
+      "staged_bytes": 1848,
+      "visible": false,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "existing-target",
+      "status": "existing-target-unresolved",
+      "staged_bytes": 1848,
+      "visible": true,
+      "whole_receipt_accepted": false
+    },
+    {
+      "case": "post-link-sync-fault",
+      "status": "visible-durability-unconfirmed",
+      "staged_bytes": 1848,
+      "visible": true,
+      "whole_receipt_accepted": false
+    }
+  ],
+  "chunk_cap_bytes": 128,
+  "actual_peak_memory": null,
+  "native_devices": 0,
+  "actual_crash_durability": false,
+  "real_user_data": 0
+}

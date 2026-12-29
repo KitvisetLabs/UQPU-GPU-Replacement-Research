@@ -232,3 +232,5 @@ Observed actual52524778294 eight graph consumed-byte controls; normal and mutate
 [Indexed graph chunks](QGR_EXP00_INDEXED_CHUNK_COMMITMENT_2026-12-29.md) staged R05 trusted fixture and whole coverage, no hardware or heldout.
 
 Observed actual52526085472 13 indexed chunk cases; [private staging](QGR_EXP00_CHUNK_STAGING_RECEIPT_2026-12-29.md) staged final receipt and independent quota, no hardware.
+
+Observed actual52526414121 ten staging cases; normal1848 bytes host receipt accepted. Late missing/wrong leaves1792 staged but no visible output; duplicate/wrong whole/final revoke full1848 staged yet no accepted target. Unknown/short quota zero staged. Existing target preserved; post-link injected sync error visible but unconfirmed. Actual host only, no measured peak or crash proof.

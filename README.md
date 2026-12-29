@@ -1119,3 +1119,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Graph output visibility and scoped reconciliation](docs/QGR_EXP00_SCOPED_SINK_RECONCILIATION_2026-12-29.md): actual host injected sync uncertainty, scope-bound no-overwrite recovery, reciprocal local methodology. Research owner: Kanutsanan Pongpanna.
 
 - [Graph artifact identity and consumed bytes](docs/QGR_EXP00_CONSUMED_BYTES_GATE_2026-12-29.md): actual host mutation counterexample and bounded private byte gate, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
+
+- [Indexed chunks and private whole-output receipt](docs/QGR_EXP00_CHUNK_STAGING_RECEIPT_2026-12-29.md): actual host partial coverage and late fault controls, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
