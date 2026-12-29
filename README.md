@@ -1113,3 +1113,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Nonuniform synthetic strata & reciprocal accepted-task resource contract](docs/QGR_EXP00_OUTPUT_RESOURCE_ADMISSION_2026-12-29.md): actual software arithmetic and explicit local-only Kitviset integration, no physical resource claim.
 
 - [Exact accepted output and streamed argmax](docs/QGR_EXP00_STREAMING_OUTPUT_2026-12-29.md): actual seven frozen reference controls, reciprocal local-only Kitviset stream method; no physical peak/device claim.
+
+- [Matched host output resource and application batching](docs/QGR_EXP00_SINK_BATCHING_2026-12-29.md): actual host file sink/peak observations, unchanged physical gates, reciprocal Kitviset acceptance methodology.

@@ -261,3 +261,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Fixed nonuniform graph strata](QGR_EXP00_NONUNIFORM_STRATA_2026-12-29.md) actual CI52517739057, [output budget](QGR_EXP00_OUTPUT_RESOURCE_ADMISSION_2026-12-29.md) actual CI52518022903 exact representation arithmetic; no hardware, full EXP01 or heldout.
 
 [Exact accepted output](QGR_EXP00_ACCEPTED_OUTPUT_VALIDATION_2026-12-29.md) actual52519526944 and [streamed output](QGR_EXP00_STREAMING_OUTPUT_2026-12-29.md) actual52519829912, count/digest and correct output mode distinct from actual memory or external sink. No heldout/hardware/full EXP01.
+
+[Matched output file sink](QGR_EXP00_OUTPUT_SINK_RESOURCE_2026-12-29.md) actual52521135373 and [batch sizes](QGR_EXP00_SINK_BATCHING_2026-12-29.md) actual52521432289, host resource and verified fsync/readback, no full EXP01/paid QPU/heldout or native.

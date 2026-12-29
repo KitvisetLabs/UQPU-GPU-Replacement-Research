@@ -211,3 +211,5 @@ Observed actual 52519829912 seven exact streamed optimum counts/digests, twenty-
 [Matched full-output sink](QGR_EXP00_OUTPUT_SINK_RESOURCE_2026-12-29.md) staged actual host RSS/allocation/file sink; R02 linked, no physical QPU.
 
 Observed actual52521135373 matched six workers, measured host memory difference, not speed advantage. [Sink batching](QGR_EXP00_SINK_BATCHING_2026-12-29.md) staged untraced rotating repeats, no peak/device measurement.
+
+Observed actual52521432289 nine rotated same-output sink runs, caps3/192/12288B, application writes184756/2887/46, median accepted256.801/169.731/166.411ms. Same554268 bytes/count/digest, actual host no traced peak or kernel syscall observation; larger cap gains diminishing in this fixture. Prior isolated Python peak measurement separate.
