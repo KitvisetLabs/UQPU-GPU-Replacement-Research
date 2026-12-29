@@ -39,6 +39,7 @@ on:
       - "benchmarks/experiments/qgr_graph_persistent_selector.py"
       - "benchmarks/experiments/qgr_graph_independent_permit_ledger.py"
       - "benchmarks/experiments/qgr_graph_capability_fail_closed.py"
+      - "benchmarks/experiments/qgr_graph_readonly_receipt.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -80,6 +81,7 @@ on:
       - "benchmarks/experiments/qgr_graph_persistent_selector.py"
       - "benchmarks/experiments/qgr_graph_independent_permit_ledger.py"
       - "benchmarks/experiments/qgr_graph_capability_fail_closed.py"
+      - "benchmarks/experiments/qgr_graph_readonly_receipt.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -170,6 +172,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_independent_permit_ledger.py
       - name: Run graph protected capability fail-closed controls
         run: python benchmarks/experiments/qgr_graph_capability_fail_closed.py
+      - name: Run read-only graph receipt evidence controls
+        run: python benchmarks/experiments/qgr_graph_readonly_receipt.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

@@ -1,0 +1,82 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_PROTECTED_CAPABILITY_FAIL_CLOSED",
+  "rows": [
+    {
+      "case": "valid-readonly-no-capability",
+      "review_status": "read-only-match",
+      "action_status": "blocked-unverified-protected-freshness",
+      "action_taken": false
+    },
+    {
+      "case": "ordinary-sqlite-claim",
+      "review_status": "read-only-match",
+      "action_status": "blocked-unverified-protected-freshness",
+      "action_taken": false
+    },
+    {
+      "case": "sealed-memfd-claim",
+      "review_status": "read-only-match",
+      "action_status": "blocked-unverified-protected-freshness",
+      "action_taken": false
+    },
+    {
+      "case": "self-asserted-native-protected",
+      "review_status": "read-only-match",
+      "action_status": "blocked-unverified-protected-freshness",
+      "action_taken": false
+    },
+    {
+      "case": "device-node-presence-claim",
+      "review_status": "read-only-match",
+      "action_status": "blocked-unverified-protected-freshness",
+      "action_taken": false
+    },
+    {
+      "case": "selector-missing",
+      "review_status": "read-only-match",
+      "action_status": "blocked-selector",
+      "action_taken": false
+    },
+    {
+      "case": "final-revoked",
+      "review_status": "read-only-match",
+      "action_status": "blocked-final-permit",
+      "action_taken": false
+    },
+    {
+      "case": "final-unknown",
+      "review_status": "read-only-match",
+      "action_status": "blocked-final-permit",
+      "action_taken": false
+    },
+    {
+      "case": "wrong-scope",
+      "review_status": "blocked-scope",
+      "action_status": "blocked-evidence",
+      "action_taken": false
+    },
+    {
+      "case": "unknown-digest",
+      "review_status": "blocked-unknown-digest",
+      "action_status": "blocked-evidence",
+      "action_taken": false
+    },
+    {
+      "case": "wrong-bytes",
+      "review_status": "blocked-digest",
+      "action_status": "blocked-evidence",
+      "action_taken": false
+    }
+  ],
+  "host_system": "Linux",
+  "sqlite_version": "3.46.1",
+  "memfd_api_present": true,
+  "tpm_device_paths_present": {
+    "/dev/tpm0": false,
+    "/dev/tpmrm0": false
+  },
+  "tpm_command_executed": false,
+  "protected_freshness_verified": false,
+  "native_devices": 0,
+  "real_user_data": 0
+}

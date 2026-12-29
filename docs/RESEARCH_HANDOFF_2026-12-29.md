@@ -279,3 +279,5 @@ Observed actual52537229037 seven separate ledger cases: normal pre-revoke receip
 
 ## 21:10 TH
 [Protected capability fail-closed](QGR_EXP00_PROTECTED_CAPABILITY_FAIL_CLOSED_2026-12-29.md) staged R12 read-only review vs action; no physical gate advance.
+
+Observed actual52538479391 11 fail-closed controls. [Read-only receipt evidence](QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md) staged actual SQLite RO and external stale snapshot, no authority.
