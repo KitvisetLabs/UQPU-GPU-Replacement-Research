@@ -106,3 +106,5 @@ Observed 52499132358 actual SDK success, raw JSON retained. Matching allocated w
 Observed actual archive-induced static CZ run 52500060698 success, 14 equivalence/padding, 14 missing SX and 7 illegal edge defects. Adverse star routed CZ all7; next placement sensitivity same archive. Measured EXP01 baseline open.
 
 [Archive placement sensitivity](QGR_EXP00_ARCHIVED_PLACEMENT_2026-12-29.md) staged, inspect exact SDK result; measured baseline and actual target pending.
+
+Observed 52500532174 actual SDK success, raw JSON retained with 42 layout/padding controls, star routed CZ greater 21/21 placement comparisons. Next preregister placement/budget before holdout; actual target/EXP01 measured baseline open.

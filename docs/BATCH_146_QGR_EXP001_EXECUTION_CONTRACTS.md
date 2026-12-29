@@ -185,3 +185,5 @@ Observed equal allocated width SDK control 52499132358 passed, adverse star CX a
 Observed 52500060698 pinned SDK archived topology success; all7 star routed CZ larger at fixed angles, raw JSON retained, no live target/physical result.
 
 [Archive initial placement sensitivity](QGR_EXP00_ARCHIVED_PLACEMENT_2026-12-29.md) staged; no physical target or heldout.
+
+Observed actual 52500532174 archive placement success, 42 exact controls and adverse star CZ 21/21; no actual target/heldout.

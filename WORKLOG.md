@@ -2717,3 +2717,5 @@ Research-Sync: main
 - 17:24 TH actual run 52500060698 SDK success: 14 equivalence/padding, 14 omitted SX and 7 illegal CZ, adverse star CZ all seven. Archived induced topology not native hardware.
 
 - 17:25 TH [archive placement sensitivity](docs/QGR_EXP00_ARCHIVED_PLACEMENT_2026-12-29.md) staged; actual SDK pending.
+
+- 17:26 TH actual SDK 52500532174 success; 42 equivalence/padding, star routed CZ greater 21/21, raw JSON preserved.

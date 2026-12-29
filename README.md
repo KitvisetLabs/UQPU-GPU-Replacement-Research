@@ -1070,4 +1070,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP00 archived static CZ topology](docs/QGR_EXP00_ARCHIVED_CZ_TOPOLOGY_2026-12-29.md) actual SDK archive-induced static CZ controls.
 
-[EXP00 archive initial placement sensitivity](docs/QGR_EXP00_ARCHIVED_PLACEMENT_2026-12-29.md) staged; SDK result pending.
+[EXP00 archive initial placement sensitivity](docs/QGR_EXP00_ARCHIVED_PLACEMENT_2026-12-29.md) actual SDK 42 layout/padding controls, static placement sensitivity.

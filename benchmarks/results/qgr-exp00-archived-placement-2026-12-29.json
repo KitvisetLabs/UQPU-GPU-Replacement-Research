@@ -1,0 +1,1166 @@
+{
+  "evidence_class": "PINNED_SDK_ARCHIVED_SUBSET_PLACEMENT_SENSITIVITY",
+  "qiskit_version": "2.5.2",
+  "snapshot_sha256": "06fa59ffd50202a3b6846ae1beb0fdacf6a81fcf129af01765e5ade3ad685612",
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "rows": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0
+      ],
+      "placements": {
+        "identity": {
+          "initial_layout": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "star": {
+            "cz": 47,
+            "depth": 97,
+            "final_index_layout": [
+              7,
+              5,
+              6,
+              4,
+              0,
+              2,
+              3,
+              1
+            ]
+          }
+        },
+        "reverse": {
+          "initial_layout": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          "star": {
+            "cz": 38,
+            "depth": 105,
+            "final_index_layout": [
+              4,
+              6,
+              5,
+              7,
+              2,
+              0,
+              3,
+              1
+            ]
+          }
+        },
+        "rotate_one": {
+          "initial_layout": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            0
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              0
+            ]
+          },
+          "star": {
+            "cz": 38,
+            "depth": 90,
+            "final_index_layout": [
+              5,
+              6,
+              3,
+              7,
+              2,
+              0,
+              1,
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23
+      ],
+      "placements": {
+        "identity": {
+          "initial_layout": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "ordinary": {
+            "cz": 12,
+            "depth": 57,
+            "final_index_layout": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "star": {
+            "cz": 60,
+            "depth": 177,
+            "final_index_layout": [
+              5,
+              6,
+              4,
+              1,
+              3,
+              2,
+              0
+            ]
+          }
+        },
+        "reverse": {
+          "initial_layout": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "ordinary": {
+            "cz": 27,
+            "depth": 64,
+            "final_index_layout": [
+              1,
+              0,
+              3,
+              6,
+              5,
+              4,
+              2
+            ]
+          },
+          "star": {
+            "cz": 54,
+            "depth": 145,
+            "final_index_layout": [
+              6,
+              3,
+              4,
+              5,
+              1,
+              2,
+              0
+            ]
+          }
+        },
+        "rotate_one": {
+          "initial_layout": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "ordinary": {
+            "cz": 18,
+            "depth": 58,
+            "final_index_layout": [
+              3,
+              0,
+              1,
+              4,
+              5,
+              6,
+              2
+            ]
+          },
+          "star": {
+            "cz": 57,
+            "depth": 156,
+            "final_index_layout": [
+              4,
+              6,
+              5,
+              3,
+              2,
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22
+      ],
+      "placements": {
+        "identity": {
+          "initial_layout": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "star": {
+            "cz": 143,
+            "depth": 291,
+            "final_index_layout": [
+              7,
+              4,
+              8,
+              9,
+              1,
+              5,
+              2,
+              0,
+              6,
+              3
+            ]
+          }
+        },
+        "reverse": {
+          "initial_layout": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          "star": {
+            "cz": 170,
+            "depth": 305,
+            "final_index_layout": [
+              9,
+              8,
+              7,
+              4,
+              5,
+              3,
+              6,
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        "rotate_one": {
+          "initial_layout": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            0
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              0
+            ]
+          },
+          "star": {
+            "cz": 158,
+            "depth": 280,
+            "final_index_layout": [
+              9,
+              8,
+              5,
+              6,
+              4,
+              7,
+              2,
+              1,
+              3,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22
+      ],
+      "placements": {
+        "identity": {
+          "initial_layout": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "star": {
+            "cz": 111,
+            "depth": 172,
+            "final_index_layout": [
+              8,
+              9,
+              5,
+              2,
+              7,
+              0,
+              1,
+              3,
+              6,
+              4
+            ]
+          }
+        },
+        "reverse": {
+          "initial_layout": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          "star": {
+            "cz": 123,
+            "depth": 179,
+            "final_index_layout": [
+              7,
+              9,
+              3,
+              6,
+              8,
+              4,
+              2,
+              1,
+              0,
+              5
+            ]
+          }
+        },
+        "rotate_one": {
+          "initial_layout": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            0
+          ],
+          "ordinary": {
+            "cz": 0,
+            "depth": 9,
+            "final_index_layout": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              0
+            ]
+          },
+          "star": {
+            "cz": 105,
+            "depth": 180,
+            "final_index_layout": [
+              9,
+              7,
+              6,
+              4,
+              2,
+              3,
+              5,
+              0,
+              1,
+              8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22,
+        24,
+        7,
+        21,
+        25,
+        8,
+        17,
+        20
+      ],
+      "placements": {
+        "identity": {
+          "initial_layout": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "ordinary": {
+            "cz": 54,
+            "depth": 164,
+            "final_index_layout": [
+              3,
+              8,
+              4,
+              2,
+              1,
+              0,
+              6,
+              7,
+              5,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          "star": {
+            "cz": 421,
+            "depth": 506,
+            "final_index_layout": [
+              13,
+              16,
+              15,
+              1,
+              7,
+              4,
+              10,
+              12,
+              14,
+              0,
+              8,
+              9,
+              5,
+              6,
+              11,
+              2,
+              3
+            ]
+          }
+        },
+        "reverse": {
+          "initial_layout": [
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "ordinary": {
+            "cz": 132,
+            "depth": 240,
+            "final_index_layout": [
+              10,
+              9,
+              15,
+              11,
+              0,
+              3,
+              2,
+              16,
+              14,
+              4,
+              12,
+              8,
+              7,
+              13,
+              5,
+              1,
+              6
+            ]
+          },
+          "star": {
+            "cz": 418,
+            "depth": 490,
+            "final_index_layout": [
+              13,
+              7,
+              14,
+              16,
+              10,
+              15,
+              8,
+              11,
+              12,
+              3,
+              9,
+              5,
+              2,
+              0,
+              6,
+              4,
+              1
+            ]
+          }
+        },
+        "rotate_one": {
+          "initial_layout": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            0
+          ],
+          "ordinary": {
+            "cz": 78,
+            "depth": 171,
+            "final_index_layout": [
+              7,
+              3,
+              6,
+              10,
+              0,
+              1,
+              4,
+              5,
+              9,
+              2,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              8
+            ]
+          },
+          "star": {
+            "cz": 355,
+            "depth": 381,
+            "final_index_layout": [
+              12,
+              16,
+              13,
+              14,
+              5,
+              9,
+              3,
+              10,
+              15,
+              6,
+              11,
+              2,
+              0,
+              4,
+              8,
+              1,
+              7
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22,
+        24,
+        7,
+        21,
+        25
+      ],
+      "placements": {
+        "identity": {
+          "initial_layout": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "ordinary": {
+            "cz": 93,
+            "depth": 231,
+            "final_index_layout": [
+              1,
+              0,
+              7,
+              3,
+              2,
+              5,
+              6,
+              4,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "star": {
+            "cz": 271,
+            "depth": 417,
+            "final_index_layout": [
+              11,
+              13,
+              7,
+              5,
+              12,
+              8,
+              0,
+              4,
+              3,
+              1,
+              6,
+              2,
+              10,
+              9
+            ]
+          }
+        },
+        "reverse": {
+          "initial_layout": [
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "ordinary": {
+            "cz": 159,
+            "depth": 300,
+            "final_index_layout": [
+              0,
+              3,
+              6,
+              13,
+              2,
+              5,
+              4,
+              10,
+              8,
+              7,
+              12,
+              11,
+              1,
+              9
+            ]
+          },
+          "star": {
+            "cz": 316,
+            "depth": 438,
+            "final_index_layout": [
+              13,
+              7,
+              11,
+              4,
+              12,
+              5,
+              9,
+              8,
+              10,
+              1,
+              2,
+              6,
+              0,
+              3
+            ]
+          }
+        },
+        "rotate_one": {
+          "initial_layout": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            0
+          ],
+          "ordinary": {
+            "cz": 96,
+            "depth": 247,
+            "final_index_layout": [
+              5,
+              2,
+              1,
+              7,
+              0,
+              3,
+              4,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13,
+              8
+            ]
+          },
+          "star": {
+            "cz": 268,
+            "depth": 370,
+            "final_index_layout": [
+              13,
+              11,
+              5,
+              10,
+              8,
+              7,
+              9,
+              12,
+              4,
+              6,
+              2,
+              3,
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "snapshot_node_ids": [
+        3,
+        2,
+        4,
+        16,
+        1,
+        5,
+        23,
+        0,
+        6,
+        22
+      ],
+      "placements": {
+        "identity": {
+          "initial_layout": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "ordinary": {
+            "cz": 27,
+            "depth": 103,
+            "final_index_layout": [
+              1,
+              3,
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "star": {
+            "cz": 106,
+            "depth": 185,
+            "final_index_layout": [
+              7,
+              4,
+              8,
+              9,
+              2,
+              5,
+              3,
+              0,
+              1,
+              6
+            ]
+          }
+        },
+        "reverse": {
+          "initial_layout": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "ordinary": {
+            "cz": 72,
+            "depth": 150,
+            "final_index_layout": [
+              2,
+              4,
+              0,
+              3,
+              5,
+              1,
+              9,
+              8,
+              7,
+              6
+            ]
+          },
+          "star": {
+            "cz": 100,
+            "depth": 200,
+            "final_index_layout": [
+              5,
+              8,
+              7,
+              9,
+              0,
+              3,
+              4,
+              1,
+              6,
+              2
+            ]
+          }
+        },
+        "rotate_one": {
+          "initial_layout": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            0
+          ],
+          "ordinary": {
+            "cz": 39,
+            "depth": 130,
+            "final_index_layout": [
+              6,
+              1,
+              3,
+              0,
+              5,
+              2,
+              7,
+              8,
+              9,
+              4
+            ]
+          },
+          "star": {
+            "cz": 88,
+            "depth": 160,
+            "final_index_layout": [
+              5,
+              8,
+              9,
+              7,
+              6,
+              0,
+              1,
+              3,
+              2,
+              4
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "equivalence_padding_checks": 42,
+  "duplicate_layout_rejected_by_local_contract": true,
+  "provider_jobs": 0,
+  "qpu_runs": 0,
+  "physical_target": null,
+  "test_split_touched": false
+}
