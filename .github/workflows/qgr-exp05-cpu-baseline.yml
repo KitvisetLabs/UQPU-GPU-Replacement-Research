@@ -25,6 +25,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_multiquery_budget.py"
       - "benchmarks/experiments/qgr_exp05_prefix_query_control.py"
       - "benchmarks/experiments/qgr_exp05_end_to_end_query_routes.py"
+      - "benchmarks/experiments/qgr_exp05_query_memory_budget.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -50,6 +51,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_multiquery_budget.py"
       - "benchmarks/experiments/qgr_exp05_prefix_query_control.py"
       - "benchmarks/experiments/qgr_exp05_end_to_end_query_routes.py"
+      - "benchmarks/experiments/qgr_exp05_query_memory_budget.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -112,6 +114,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_prefix_query_control.py
       - name: Measure end-to-end matched query routes
         run: python benchmarks/experiments/qgr_exp05_end_to_end_query_routes.py
+      - name: Measure matched query traced memory
+        run: python benchmarks/experiments/qgr_exp05_query_memory_budget.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
