@@ -2577,3 +2577,9 @@ Research-Sync: main
 [Exact quadratic-field PREP/SELECT/inverse](docs/QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md), 2,032 columns/14 negatives, A/C/F model-only with B/D/E/G/H blockers and FND/EQN boundary. Native synthesis and scalar estimator pending, EXP00/01 still open.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental SELECT synthesis
+[Reversible abstract SELECT](docs/QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md): 16,256 basis and inverse checks, 2,032 composed block columns, 14 defects; patterned-operation schedule only. Native decomposition, target routes, QSVT inverse scalar, EXP00 SDK and EXP01 baseline open.
+
+Research-Sync: main

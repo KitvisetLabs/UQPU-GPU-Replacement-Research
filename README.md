@@ -1029,3 +1029,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP05 signed-permutation LCU model](docs/QGR_EXP05_POISSON_LCU_2026-12-29.md): exact bounded algebra only, 2,032 basis columns checked.
 
 - [EXP05 exact ideal PREP/SELECT block](docs/QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md): 2,032 columns, 14 defect controls; no native circuit or measured scalar.
+
+- [EXP05 reversible abstract SELECT synthesis](docs/QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md) — 16,256 inputs/inverses and 2,032 composed block columns, no native resource claims.
