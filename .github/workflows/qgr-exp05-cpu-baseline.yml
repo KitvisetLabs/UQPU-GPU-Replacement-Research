@@ -14,6 +14,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_serialized_scale.py"
       - "benchmarks/experiments/qgr_exp05_grouped_serialized_scale.py"
       - "benchmarks/experiments/qgr_exp05_grouped_wire_codec.py"
+      - "benchmarks/experiments/qgr_exp05_sparse_group_wire.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -28,6 +29,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_serialized_scale.py"
       - "benchmarks/experiments/qgr_exp05_grouped_serialized_scale.py"
       - "benchmarks/experiments/qgr_exp05_grouped_wire_codec.py"
+      - "benchmarks/experiments/qgr_exp05_sparse_group_wire.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -68,6 +70,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_grouped_serialized_scale.py
       - name: Run actual grouped wire codec
         run: python benchmarks/experiments/qgr_exp05_grouped_wire_codec.py
+      - name: Run sparse group wire controls
+        run: python benchmarks/experiments/qgr_exp05_sparse_group_wire.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
