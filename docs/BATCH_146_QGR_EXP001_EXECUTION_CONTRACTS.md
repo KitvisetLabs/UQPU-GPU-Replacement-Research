@@ -269,3 +269,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Graph path identity](QGR_EXP00_SINK_PATH_IDENTITY_2026-12-29.md) actual52524484105 and [bounded consumed-byte gate](QGR_EXP00_CONSUMED_BYTES_GATE_2026-12-29.md) actual52524778294; no physical peak or full EXP01/heldout.
 
 [Indexed output chunk commitment](QGR_EXP00_INDEXED_CHUNK_COMMITMENT_2026-12-29.md) actual52526085472 and [private staged whole receipt](QGR_EXP00_CHUNK_STAGING_RECEIPT_2026-12-29.md) actual52526414121, host-only method, no peak/full EXP01/heldout/hardware.
+
+[Independent manifest provenance](QGR_EXP00_MANIFEST_PROVENANCE_2026-12-29.md) actual52527816820 and [scoped resume](QGR_EXP00_SCOPED_CHECKPOINT_RESUME_2026-12-29.md) actual52528166237; host fixture only, no trusted production publisher, hardware, heldout or full EXP01.

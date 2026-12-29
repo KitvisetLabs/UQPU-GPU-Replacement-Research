@@ -239,3 +239,5 @@ Observed actual52526414121 ten staging cases; normal1848 bytes host receipt acce
 [Manifest provenance](QGR_EXP00_MANIFEST_PROVENANCE_2026-12-29.md) staged R06 independent scope/version/pin fixture, no authority or physical evidence.
 
 Observed actual52527816820 twelve provenance controls and co-rollback counterexample. [Scoped checkpoint resume](QGR_EXP00_SCOPED_CHECKPOINT_RESUME_2026-12-29.md) staged independent prefix/authority/quota, no physical gates.
+
+Observed actual52528166237 thirteen checkpoint cases. Normal384-byte prefix +1848-byte new whole accepted, payload budget2232 bytes (not actual filesystem/RAM). Nine early adverse cases zero new staging; wrong remainder384 staged, missing last1792, late revoke1848, no accepted target; original prefix preserved. No actual crash/protected trust or physical evidence.

@@ -1,0 +1,90 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_SCOPED_CHECKPOINT_RESUME",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "resumed-whole-host-receipt",
+      "new_staging_bytes": 1848,
+      "visible": true
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "wrong-version",
+      "status": "blocked-checkpoint-version-or-index",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "replayed-older-index",
+      "status": "blocked-checkpoint-version-or-index",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "wrong-mac",
+      "status": "blocked-checkpoint-mac",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "unknown-trust",
+      "status": "blocked-unknown-trust",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "tampered-prefix",
+      "status": "blocked-prefix-chunk",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "truncated-prefix",
+      "status": "blocked-prefix-length",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "unknown-quota",
+      "status": "blocked-quota",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "one-short-quota",
+      "status": "blocked-quota",
+      "new_staging_bytes": 0,
+      "visible": false
+    },
+    {
+      "case": "wrong-remainder",
+      "status": "blocked-remainder-chunk",
+      "new_staging_bytes": 384,
+      "visible": false
+    },
+    {
+      "case": "missing-last",
+      "status": "incomplete-whole",
+      "new_staging_bytes": 1792,
+      "visible": false
+    },
+    {
+      "case": "late-revoke",
+      "status": "blocked-final-permit",
+      "new_staging_bytes": 1848,
+      "visible": false
+    }
+  ],
+  "prefix_bytes": 384,
+  "whole_bytes": 1848,
+  "peak_stored_payload_budget": 2232,
+  "trusted_checkpoint_fixture_only": true,
+  "actual_crash_durability": false,
+  "native_devices": 0,
+  "actual_peak_memory": null
+}
