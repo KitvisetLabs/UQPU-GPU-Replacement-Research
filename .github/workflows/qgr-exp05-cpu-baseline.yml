@@ -20,6 +20,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_authenticated_task_budget.py"
       - "benchmarks/experiments/qgr_exp05_full_output_receipt.py"
       - "benchmarks/experiments/qgr_exp05_scalar_query_contract.py"
+      - "benchmarks/experiments/qgr_exp05_scoped_scalar_envelope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -40,6 +41,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_authenticated_task_budget.py"
       - "benchmarks/experiments/qgr_exp05_full_output_receipt.py"
       - "benchmarks/experiments/qgr_exp05_scalar_query_contract.py"
+      - "benchmarks/experiments/qgr_exp05_scoped_scalar_envelope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -92,6 +94,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_full_output_receipt.py
       - name: Test exact scalar query contract
         run: python benchmarks/experiments/qgr_exp05_scalar_query_contract.py
+      - name: Test independently scoped scalar envelope
+        run: python benchmarks/experiments/qgr_exp05_scoped_scalar_envelope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
