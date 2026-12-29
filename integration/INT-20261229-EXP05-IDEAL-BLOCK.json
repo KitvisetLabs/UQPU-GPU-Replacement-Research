@@ -1,0 +1,237 @@
+{
+  "id": "INT-20261229-EXP05-IDEAL-BLOCK",
+  "date": "2026-12-29",
+  "source_main": "7496c0dd3970a9b194f1857f8f193098676d76e7",
+  "primary_owner": "A",
+  "integration_owner": "F",
+  "evidence_class": "EXACT_IDEAL_ABSTRACT_PREP_SELECT_BLOCK_ONLY",
+  "source_artifacts": [
+    {
+      "path": "docs/QGR_EXP05_POISSON_LCU_2026-12-29.md",
+      "commit": "7496c0dd3970a9b194f1857f8f193098676d76e7"
+    },
+    {
+      "path": "docs/BATCH_146_QGR_EXP001_EXECUTION_CONTRACTS.md",
+      "commit": "7496c0dd3970a9b194f1857f8f193098676d76e7"
+    }
+  ],
+  "output_contract": "Exact label-zero block A/4, not accepted inverse scalar",
+  "observed": {
+    "basis_columns": 2032,
+    "negative_controls_detected": 14
+  },
+  "physical_measurements": null,
+  "cost": null,
+  "energy": null,
+  "lanes": [
+    {
+      "lane": "A",
+      "status": "ADVANCED_EXACT_ABSTRACT_BLOCK",
+      "observed": "Exact PREP, SELECT, reversed PREP and projected A/4 all frozen columns",
+      "next": "Synthesize controlled shifts and independently verify target block."
+    },
+    {
+      "lane": "B",
+      "status": "BLOCKED_SDK_AND_PROVIDER",
+      "observed": "No actual SDK or current target",
+      "next": "Resolve pinned EXP00 decoder/QAOA; no paid job."
+    },
+    {
+      "lane": "C",
+      "status": "ADVANCED_EXACT_ABSTRACT_INTERFACE",
+      "observed": "Label support/normalization and block projection, not output bandwidth or RAM savings",
+      "next": "Freeze scalar estimator, input/output movement and measurement."
+    },
+    {
+      "lane": "D",
+      "status": "BLOCKED_NATIVE_SYNTHESIS",
+      "observed": "No native gates, routing, physical resource or QEC data",
+      "next": "Compile signed controlled shifts and verify connectivity/ancillas; no physical claim."
+    },
+    {
+      "lane": "E",
+      "status": "BLOCKED_ENERGY_DATA",
+      "observed": "No power/cooling/fuel/material evidence",
+      "next": "Measure full accepted task after verified physical output; separate BIO/FUS."
+    },
+    {
+      "lane": "F",
+      "status": "ADVANCED_EXACT_REFERENCE",
+      "observed": "2,032 basis tests plus 14 negative controls",
+      "next": "Matched physical CPU/GPU baseline and precision."
+    },
+    {
+      "lane": "G",
+      "status": "BLOCKED_MANUFACTURING",
+      "observed": "No process/connectivity/device yield",
+      "next": "Wait for native architecture/device constraints."
+    },
+    {
+      "lane": "H",
+      "status": "REVIEWED_STRATEGIC_BOUNDARY",
+      "observed": "No cost/phone inference, financing separate",
+      "next": "Retain physical and strategic evidence gate."
+    }
+  ],
+  "all_pairs": [
+    {
+      "pair": "AB",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Explicit measurement-key convention; actual provider adapter/SDK/QAOA blocked."
+    },
+    {
+      "pair": "AC",
+      "status": "TESTED_IDEAL_BLOCK_CONTRACT",
+      "reason": "Abstract PREP/SELECT label-zero projection and exact matrix columns, no physical memory claim."
+    },
+    {
+      "pair": "AD",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Logical encoding not device or hardware performance; require target-specific gate demand."
+    },
+    {
+      "pair": "AE",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No accepted-task energy/cooling telemetry."
+    },
+    {
+      "pair": "AF",
+      "status": "TESTED_IDEAL_BLOCK_CONTRACT",
+      "reason": "Exact basis-column crosscheck and two negative modes on all sizes."
+    },
+    {
+      "pair": "AG",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No manufacturable chip/device requirements yet."
+    },
+    {
+      "pair": "AH",
+      "status": "REVIEWED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Phone-class mission maintained; no full system or financial advantage."
+    },
+    {
+      "pair": "BC",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No provider transfer/readout telemetry."
+    },
+    {
+      "pair": "BD",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Target hardware calibration/gate data missing."
+    },
+    {
+      "pair": "BE",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Provider energy and cooling boundary unavailable."
+    },
+    {
+      "pair": "BF",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No paid/live provider price or actual QPU run."
+    },
+    {
+      "pair": "BG",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No provider-specific hardware production requirements measured."
+    },
+    {
+      "pair": "BH",
+      "status": "REVIEWED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Cloud intermediate does not satisfy eventual physical phone target."
+    },
+    {
+      "pair": "CD",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Counts are logical space only, not measurable RAM/HBM/device requirements."
+    },
+    {
+      "pair": "CE",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No memory/data movement energy measurement."
+    },
+    {
+      "pair": "CF",
+      "status": "TESTED_IDEAL_BLOCK_CONTRACT",
+      "reason": "State preparation and projected block interface verified; accepted inverse scalar not yet produced."
+    },
+    {
+      "pair": "CG",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No memory device manufacturing requirements derived."
+    },
+    {
+      "pair": "CH",
+      "status": "REVIEWED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Do not convert state-space size into strategic memory replacement claim."
+    },
+    {
+      "pair": "DE",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No device energy/material or cooling evidence."
+    },
+    {
+      "pair": "DF",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No physical resource and device cost data."
+    },
+    {
+      "pair": "DG",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No target-specific process/device specs or manufacturing evidence."
+    },
+    {
+      "pair": "DH",
+      "status": "REVIEWED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No device viability or capital estimate justified."
+    },
+    {
+      "pair": "EF",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No energy, accepted fuel/electricity or costs measured."
+    },
+    {
+      "pair": "EG",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No material manufacturing, yield or process evidence."
+    },
+    {
+      "pair": "EH",
+      "status": "REVIEWED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: BIO/FUS/FIN strategic dependencies remain; no economic result."
+    },
+    {
+      "pair": "FG",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No manufacturing cost or lifecycle model."
+    },
+    {
+      "pair": "FH",
+      "status": "REVIEWED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: No accepted-task cost or macro financing claim."
+    },
+    {
+      "pair": "GH",
+      "status": "BLOCKED",
+      "reason": "Current ideal-model boundary: EXP05 cross-lane boundary reviewed: Factory investment cannot be inferred from semantic tests."
+    }
+  ],
+  "selected_multi_lane": {
+    "owners": [
+      "A",
+      "C",
+      "F"
+    ],
+    "status": "EXACT_IDEAL_BLOCK_ONLY",
+    "artifact": "benchmarks/results/qgr-exp05-ideal-prep-select-2026-12-29.json",
+    "next": "Explicit SELECT synthesis, independent target checks and scalar estimation."
+  },
+  "FND_EQN": {
+    "status": "REVIEWED_NO_NEW_PHYSICS_OR_EQUATION",
+    "notes": "Exact algebra within existing quantum formalism only."
+  },
+  "limitations": [
+    "No actual SDK, native gates, timing, physical device, energy, cost, QSVT inverse or accepted scalar.",
+    "Religious lens not evidence of physical or mathematical claim."
+  ],
+  "next": "EXP00 pinned SDK; EXP01 baseline; EXP05 synthesis and certified approximation."
+}

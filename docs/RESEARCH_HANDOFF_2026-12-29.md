@@ -35,3 +35,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [Source-pinned bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): Dhammasaṅgaṇī, Paṭṭhāna, Yamaka original Pāli; ethics and explicit evidence/dependency/converse gates applied lane-by-lane, not physical law or AI consciousness. [Executed snapshot test](../benchmarks/results/qgr-evidence-dependency-gate-2026-12-29.json) 5 claim promotions blocked, 6 negative controls. Existing next tasks remain and source-specific limits must be maintained.
 
 [EXP05 LCU algebra](QGR_EXP05_POISSON_LCU_2026-12-29.md) exact alpha=4 five-term identity, all 2,032 columns/14 defects checked; next verified PREP/SELECT and block extraction; no quantum circuit or hardware estimate.
+
+## 15:20 TH cycle
+[EXP05 exact ideal PREP/SELECT](QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md), 2,032 basis columns and 14 defects, [cross-lane record](../integration/INT-20261229-EXP05-IDEAL-BLOCK.json). Next explicit native synthesis, independently verified target, precision and scalar estimator. EXP00 actual SDK and EXP01 measured baseline unresolved. No hardware or advantage result.

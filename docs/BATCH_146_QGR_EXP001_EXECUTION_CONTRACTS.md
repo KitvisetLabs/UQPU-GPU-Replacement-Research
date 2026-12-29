@@ -135,3 +135,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [EXP-05 classical scalar reference](QGR_EXP05_POISSON_REFERENCE_2026-12-29.md) passes seven frozen sizes and six negative controls without hardware timing. Null resource fields prevent unsupported cost/qubit claims. EXP00 SDK/QAOA and EXP01 remain open; no quantum comparison.
 
 [EXP05 exact signed-permutation LCU algebra](QGR_EXP05_POISSON_LCU_2026-12-29.md) verifies alpha=4 term identity on 2,032 columns; not PREP/SELECT construction or actual quantum resource estimate.
+
+[Exact ideal PREP/SELECT block extraction](QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md) verifies abstract A/4 block, 2,032 frozen columns/14 defect controls, not native synthesis, QSVT inverse or measured scalar.

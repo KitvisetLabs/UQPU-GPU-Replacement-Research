@@ -1,0 +1,64 @@
+{
+  "evidence_class": "EXACT_IDEAL_ABSTRACT_PREP_SELECT_BLOCK_ONLY",
+  "basis_columns": 2032,
+  "negative_controls_detected": 14,
+  "cases": [
+    {
+      "N": 16,
+      "basis_columns": 16,
+      "label_register_bits": 3,
+      "index_register_bits": 4,
+      "abstract_controlled_operations_only": true
+    },
+    {
+      "N": 32,
+      "basis_columns": 32,
+      "label_register_bits": 3,
+      "index_register_bits": 5,
+      "abstract_controlled_operations_only": true
+    },
+    {
+      "N": 64,
+      "basis_columns": 64,
+      "label_register_bits": 3,
+      "index_register_bits": 6,
+      "abstract_controlled_operations_only": true
+    },
+    {
+      "N": 128,
+      "basis_columns": 128,
+      "label_register_bits": 3,
+      "index_register_bits": 7,
+      "abstract_controlled_operations_only": true
+    },
+    {
+      "N": 256,
+      "basis_columns": 256,
+      "label_register_bits": 3,
+      "index_register_bits": 8,
+      "abstract_controlled_operations_only": true
+    },
+    {
+      "N": 512,
+      "basis_columns": 512,
+      "label_register_bits": 3,
+      "index_register_bits": 9,
+      "abstract_controlled_operations_only": true
+    },
+    {
+      "N": 1024,
+      "basis_columns": 1024,
+      "label_register_bits": 3,
+      "index_register_bits": 10,
+      "abstract_controlled_operations_only": true
+    }
+  ],
+  "physical_qubits": null,
+  "native_gates": null,
+  "routing": null,
+  "energy": null,
+  "cost": null,
+  "qpu_runs": 0,
+  "sdk_runs": 0,
+  "performance_claim": false
+}

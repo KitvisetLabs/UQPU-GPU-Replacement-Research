@@ -2571,3 +2571,9 @@ Research-Sync: main
 [Exact five-term signed-permutation identity](docs/QGR_EXP05_POISSON_LCU_2026-12-29.md): alpha=4, 2,032 columns and 14 defect controls. No circuit or resource/time estimate. PREP/SELECT, EXP00 SDK and EXP01 physical remain open.
 
 Research-Sync: main
+
+
+## 2026-12-29 15:20 TH — EXP05 exact ideal block
+[Exact quadratic-field PREP/SELECT/inverse](docs/QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md), 2,032 columns/14 negatives, A/C/F model-only with B/D/E/G/H blockers and FND/EQN boundary. Native synthesis and scalar estimator pending, EXP00/01 still open.
+
+Research-Sync: main
