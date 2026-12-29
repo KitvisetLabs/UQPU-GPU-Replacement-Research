@@ -1,0 +1,152 @@
+{
+  "evidence_class": "ACTUAL_HOST_PREFIX_QUERY_CONTROL",
+  "rows": [
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 1,
+      "verified_load_median_ns": 287059,
+      "prefix_prepare_median_ns": 1459048,
+      "prefix_batch_median_ns": 4747,
+      "direct_batch_median_ns": 809549,
+      "prefix_total_components_ns": 1750854,
+      "direct_total_components_ns": 1096608,
+      "exact_equal": true
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 4,
+      "verified_load_median_ns": 268220,
+      "prefix_prepare_median_ns": 1454882,
+      "prefix_batch_median_ns": 14431,
+      "direct_batch_median_ns": 3296552,
+      "prefix_total_components_ns": 1737533,
+      "direct_total_components_ns": 3564772,
+      "exact_equal": true
+    },
+    {
+      "n": 512,
+      "shape": "mixed-quarter",
+      "count": 16,
+      "verified_load_median_ns": 268310,
+      "prefix_prepare_median_ns": 1398508,
+      "prefix_batch_median_ns": 53770,
+      "direct_batch_median_ns": 12936366,
+      "prefix_total_components_ns": 1720588,
+      "direct_total_components_ns": 13204676,
+      "exact_equal": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 1,
+      "verified_load_median_ns": 1185029,
+      "prefix_prepare_median_ns": 2102820,
+      "prefix_batch_median_ns": 5028,
+      "direct_batch_median_ns": 1192500,
+      "prefix_total_components_ns": 3292877,
+      "direct_total_components_ns": 2377529,
+      "exact_equal": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 4,
+      "verified_load_median_ns": 1007494,
+      "prefix_prepare_median_ns": 2123391,
+      "prefix_batch_median_ns": 17636,
+      "direct_batch_median_ns": 5027837,
+      "prefix_total_components_ns": 3148521,
+      "direct_total_components_ns": 6035331,
+      "exact_equal": true
+    },
+    {
+      "n": 512,
+      "shape": "dense-alternating",
+      "count": 16,
+      "verified_load_median_ns": 1179661,
+      "prefix_prepare_median_ns": 2080737,
+      "prefix_batch_median_ns": 69234,
+      "direct_batch_median_ns": 18598260,
+      "prefix_total_components_ns": 3329632,
+      "direct_total_components_ns": 19777921,
+      "exact_equal": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 1,
+      "verified_load_median_ns": 541658,
+      "prefix_prepare_median_ns": 2866820,
+      "prefix_batch_median_ns": 3806,
+      "direct_batch_median_ns": 1663795,
+      "prefix_total_components_ns": 3412284,
+      "direct_total_components_ns": 2205453,
+      "exact_equal": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 4,
+      "verified_load_median_ns": 528670,
+      "prefix_prepare_median_ns": 2883586,
+      "prefix_batch_median_ns": 14772,
+      "direct_batch_median_ns": 6565924,
+      "prefix_total_components_ns": 3427028,
+      "direct_total_components_ns": 7094594,
+      "exact_equal": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 16,
+      "verified_load_median_ns": 531834,
+      "prefix_prepare_median_ns": 2862404,
+      "prefix_batch_median_ns": 54170,
+      "direct_batch_median_ns": 26316874,
+      "prefix_total_components_ns": 3448408,
+      "direct_total_components_ns": 26848708,
+      "exact_equal": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 1,
+      "verified_load_median_ns": 2028459,
+      "prefix_prepare_median_ns": 4306971,
+      "prefix_batch_median_ns": 4487,
+      "direct_batch_median_ns": 2283430,
+      "prefix_total_components_ns": 6339917,
+      "direct_total_components_ns": 4311889,
+      "exact_equal": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 4,
+      "verified_load_median_ns": 1975150,
+      "prefix_prepare_median_ns": 4183347,
+      "prefix_batch_median_ns": 15994,
+      "direct_batch_median_ns": 9228890,
+      "prefix_total_components_ns": 6174491,
+      "direct_total_components_ns": 11204040,
+      "exact_equal": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 16,
+      "verified_load_median_ns": 2088529,
+      "prefix_prepare_median_ns": 4277757,
+      "prefix_batch_median_ns": 70706,
+      "direct_batch_median_ns": 37003922,
+      "prefix_total_components_ns": 6436992,
+      "direct_total_components_ns": 39092451,
+      "exact_equal": true
+    }
+  ],
+  "trials": 3,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
