@@ -39,6 +39,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_archive_gate_cost.py"
       - "benchmarks/experiments/qgr_exp05_wire_compression_control.py"
       - "benchmarks/experiments/qgr_exp05_codec_envelope.py"
+      - "benchmarks/experiments/qgr_exp05_chunked_codec_budget.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -78,6 +79,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_archive_gate_cost.py"
       - "benchmarks/experiments/qgr_exp05_wire_compression_control.py"
       - "benchmarks/experiments/qgr_exp05_codec_envelope.py"
+      - "benchmarks/experiments/qgr_exp05_chunked_codec_budget.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -168,6 +170,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_wire_compression_control.py
       - name: Test provider-neutral codec envelope
         run: python benchmarks/experiments/qgr_exp05_codec_envelope.py
+      - name: Test chunked codec budget
+        run: python benchmarks/experiments/qgr_exp05_chunked_codec_budget.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
