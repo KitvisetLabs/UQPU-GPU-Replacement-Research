@@ -1097,3 +1097,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP00 objective-only CPU single candidate](docs/QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) actual fixed-seed single-candidate quality/timing, no heldout or hardware comparison.
 
 [EXP00 exact greedy basins](docs/QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) actual 528 starting masks,896 seed replays,8 nonglobal terminal counterexamples; no heldout/hardware.
+
+[EXP00 signed-tree exact comparator](docs/QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) staged; no heldout/hardware.

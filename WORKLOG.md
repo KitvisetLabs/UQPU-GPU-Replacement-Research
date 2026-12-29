@@ -2767,3 +2767,5 @@ Research-Sync: main
 - 18:30 TH [exact greedy basins](docs/QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged, actual CI pending.
 
 - 18:35 TH actual 52511937758 exact basins success, 528 all starts/896 prior seed controls/8 nonglobal, grid accepted1 exact optimum75/128; no heldout/hardware.
+
+- 18:36 TH [signed-tree exact comparator](docs/QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) staged, actual CI pending.

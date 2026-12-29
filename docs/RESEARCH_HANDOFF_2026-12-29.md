@@ -163,3 +163,5 @@ Observed actual 52510582520 single-candidate 128×7 fixed seeds and 896 local im
 [Exact greedy basins](QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged; actual CI and seed replays required. Common corpus map retained; strict inverse and physical gates untouched.
 
 Observed actual 52511937758 basin controls; grid accepted1/optimum75/128, path/branch local traps. Next direct tree exact comparator and larger frozen graph scope; strict inverse/hardware unchanged.
+
+[Signed-tree exact comparator](QGR_EXP00_SIGNED_TREE_EXACT_2026-12-29.md) staged; exact tree baseline stronger than greedy; actual CI pending. Non-tree workloads distinct, strict inverse unchanged.

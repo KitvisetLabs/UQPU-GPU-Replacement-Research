@@ -7,6 +7,7 @@ on:
       - "benchmarks/experiments/qgr_graph_sample_quality.py"
       - "benchmarks/experiments/qgr_graph_classical_candidate.py"
       - "benchmarks/experiments/qgr_graph_exact_greedy_basins.py"
+      - "benchmarks/experiments/qgr_graph_tree_exact.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -16,6 +17,7 @@ on:
       - "benchmarks/experiments/qgr_graph_sample_quality.py"
       - "benchmarks/experiments/qgr_graph_classical_candidate.py"
       - "benchmarks/experiments/qgr_graph_exact_greedy_basins.py"
+      - "benchmarks/experiments/qgr_graph_tree_exact.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -42,6 +44,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_classical_candidate.py
       - name: Run exact greedy basin and conditional restart controls
         run: python benchmarks/experiments/qgr_graph_exact_greedy_basins.py
+      - name: Run constructive signed-tree exact CPU comparator
+        run: python benchmarks/experiments/qgr_graph_tree_exact.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
