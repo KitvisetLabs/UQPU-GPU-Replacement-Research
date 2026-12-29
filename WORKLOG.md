@@ -2741,3 +2741,5 @@ Research-Sync: main
 - 17:55 TH cubic inverse counterexample actual V8 kernel 2032 eigenvalues /28 endpoint+scale checks; N1024 optimum residual ~.999999999983454.
 
 - 18:00 TH [observable cutoff](docs/QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) staged; actual diagnostics pending.
+
+- 18:03 TH actual cutoff 52506577643 success: strict .001 no low-mode omission all7; N1024 relaxed .01 degree106937 vs2256027, .05 4367 vs1570469, no change to strict target or QSVT.

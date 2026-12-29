@@ -134,3 +134,5 @@ Observed actual 52505095876 SDK success, raw retained, 16 normalized cubic contr
 
 ## 18:00 TH
 [Observable cutoff](QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) staged to distinguish strict target and relaxed sensitivity, actual diagnostic logs required. EXP01 measured baseline and QSVT phase open.
+
+Observed 52506577643 cutoff diagnostic: strict .001 no gain all7, relaxed .01/.05 degree reductions only sensitivity. Do not relax gate silently; next measured CPU scalar comparator/inverse-specific path, phase/readout/physical blocked.

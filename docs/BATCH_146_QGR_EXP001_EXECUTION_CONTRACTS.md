@@ -209,3 +209,5 @@ Observed actual 52505095876 normalized cubic p(B)/2 all16 correct; missing sign/
 [Cubic inverse residual counterexample](QGR_EXP05_CUBIC_INVERSE_RESIDUAL_2026-12-29.md) actual minimax residual near1, correct cubic not useful uniform inverse; no phase/hardware.
 
 [Observable-specific cutoff budget](QGR_EXP05_OBSERVABLE_CUTOFF_2026-12-29.md) staged, strict .001 unchanged; no phase/native claim.
+
+Observed actual 52506577643 observable cutoff strict .001 q0 all7, no degree benefit; relaxed sensitivity only, no phase/native.
