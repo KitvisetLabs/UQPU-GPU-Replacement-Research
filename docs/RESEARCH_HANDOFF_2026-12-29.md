@@ -307,3 +307,5 @@ Observed actual52544243466 sixteen precision ladder cases. N512 exact-rational R
 
 ## 21:50 TH
 [Fixed-grid RHS quantization](QGR_EXP05_RHS_FIXED_GRID_QUANTIZATION_2026-12-29.md) staged separate exact input effects, strict inverse unchanged.
+
+Observed actual52545602776 48 fixed-grid cases; [scaled input quantization](QGR_EXP05_RHS_SCALED_QUANTIZATION_2026-12-29.md) staged exact scale sensitivity, strict gate unchanged.
