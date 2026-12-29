@@ -1063,3 +1063,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Weighted logical CX cap sensitivity](docs/QGR_EXP00_WEIGHTED_GATE_PROXY_2026-12-29.md): universal star proxy improvement fails at higher CX weight; [synthetic SDK basis](docs/QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) actual CI passed, no physical target.
 
 - [Fixed-angle synthetic basis quality proxy](docs/QGR_EXP00_SYNTHETIC_BASIS_QUALITY_PROXY_2026-12-29.md): adverse countercases; [all-angle SDK proxy](docs/QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md), actual synthetic-basis CI passed.
+
+[EXP00 static synthetic line routing control](docs/QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) — staged; SDK result pending.

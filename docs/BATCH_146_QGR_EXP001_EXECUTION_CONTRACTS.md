@@ -171,3 +171,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Actual synthetic-basis transpilation control](QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) verified 14 ideal equivalent circuits and 14 negative controls under no coupling map. Resource counts synthetic unrouted, not native physical costs or equal-budget winner.
 
 [Actual all-angle synthetic Qiskit proxy](QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md): 448 translations, 14 selected-point SDK equivalence/score and 84 cap checks; no target map/native cost or final comparison.
+
+[17:10 EXP00 static synthetic line routing](QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) staged; no actual hardware or holdout; expect layout-aware controls and routing counts.

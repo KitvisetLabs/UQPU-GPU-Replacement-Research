@@ -2703,3 +2703,5 @@ Research-Sync: main
 [Observed CI](docs/QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md) run 52496981598/job 162408991298 SUCCESS, 448 translated circuits, 14 selected-point equivalence and acceptance checks, 84 prefix checks, star higher all 28 orders at each synthetic CX weight. Distinct from weighted logical/fixed angle prior results, no native target or winner.
 
 Research-Sync: main
+
+- 2026-12-29 17:10 TH: [static synthetic routing](docs/QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) staged; exact SDK logs needed before claims.
