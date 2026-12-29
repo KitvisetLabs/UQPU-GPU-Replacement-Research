@@ -50,6 +50,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_staged_publication_budget.py"
       - "benchmarks/experiments/qgr_exp05_staged_alias_mutation.py"
       - "benchmarks/experiments/qgr_exp05_alias_open_descriptor.py"
+      - "benchmarks/experiments/qgr_exp05_sealed_wire_snapshot.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -100,6 +101,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_staged_publication_budget.py"
       - "benchmarks/experiments/qgr_exp05_staged_alias_mutation.py"
       - "benchmarks/experiments/qgr_exp05_alias_open_descriptor.py"
+      - "benchmarks/experiments/qgr_exp05_sealed_wire_snapshot.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -212,6 +214,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_staged_alias_mutation.py
       - name: Test staged alias open descriptor lifetime
         run: python benchmarks/experiments/qgr_exp05_alias_open_descriptor.py
+      - name: Test exact sealed wire snapshot
+        run: python benchmarks/experiments/qgr_exp05_sealed_wire_snapshot.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

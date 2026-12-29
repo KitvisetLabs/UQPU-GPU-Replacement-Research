@@ -1,0 +1,3 @@
+# Actual sealed wire snapshot — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual host memfd write/grow/shrink/seal flags and attempted mutations, consumed exact pinned wire output unchanged if supported. Does not establish trusted selector, device capability or hardware advantage. [Prior live descriptor](QGR_EXP05_ALIAS_OPEN_DESCRIPTOR_2026-12-30.md), CPython/PSF3.12.16 [fcntl](https://docs.python.org/3.12/library/fcntl.html) [os](https://docs.python.org/3.12/library/os.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): PT actual capability, YA mutation attempts, DS no physical or selector claim. [Runner](../benchmarks/experiments/qgr_exp05_sealed_wire_snapshot.py). Actual CI pending.
