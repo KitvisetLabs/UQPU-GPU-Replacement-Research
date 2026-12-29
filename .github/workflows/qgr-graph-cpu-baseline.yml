@@ -33,6 +33,7 @@ on:
       - "benchmarks/experiments/qgr_graph_checkpoint_anchor.py"
       - "benchmarks/experiments/qgr_graph_fresh_attempt.py"
       - "benchmarks/experiments/qgr_graph_one_use_challenge.py"
+      - "benchmarks/experiments/qgr_graph_sealed_anchor.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -68,6 +69,7 @@ on:
       - "benchmarks/experiments/qgr_graph_checkpoint_anchor.py"
       - "benchmarks/experiments/qgr_graph_fresh_attempt.py"
       - "benchmarks/experiments/qgr_graph_one_use_challenge.py"
+      - "benchmarks/experiments/qgr_graph_sealed_anchor.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -146,6 +148,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_fresh_attempt.py
       - name: Run one-use graph challenge and rollback controls
         run: python benchmarks/experiments/qgr_graph_one_use_challenge.py
+      - name: Run sealed graph checkpoint anchor capability controls
+        run: python benchmarks/experiments/qgr_graph_sealed_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

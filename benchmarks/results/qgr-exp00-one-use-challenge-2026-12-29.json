@@ -1,0 +1,50 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_ONE_USE_CHALLENGE",
+  "rows": [
+    {
+      "case": "wrong-scope",
+      "status": "blocked-replay-or-scope",
+      "visible": false
+    },
+    {
+      "case": "no-approval",
+      "status": "blocked-approval",
+      "visible": false
+    },
+    {
+      "case": "first",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "replay",
+      "status": "blocked-replay-or-scope",
+      "visible": false
+    },
+    {
+      "case": "ledger-rollback",
+      "status": "resumed-whole-host-receipt",
+      "visible": true
+    },
+    {
+      "case": "late-revoked",
+      "status": "blocked-final-permit",
+      "visible": false
+    },
+    {
+      "case": "retry-after-revoke",
+      "status": "blocked-replay-or-scope",
+      "visible": false
+    },
+    {
+      "case": "missing-ledger",
+      "status": "blocked-unknown-ledger",
+      "visible": false
+    }
+  ],
+  "actual_sqlite_version": "3.46.1",
+  "ordinary_ledger_rollback_replay_succeeded": true,
+  "secure_monotonic_storage": false,
+  "production_owner_authority": false,
+  "native_devices": 0
+}

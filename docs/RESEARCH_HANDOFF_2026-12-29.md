@@ -258,3 +258,5 @@ Observed actual52532090829 ten fresh attempt cases; matching explicit fixture ap
 
 ## 20:40 TH
 [One-use challenge](QGR_EXP00_ONE_USE_CHALLENGE_2026-12-29.md) staged R09 actual conditional SQLite redeem and rollback, no physical gate advance.
+
+Observed actual52533063198 eight one-use challenge cases; ordinary DB rollback replay adverse. [Sealed anchor capability](QGR_EXP00_SEALED_ANCHOR_CAPABILITY_2026-12-29.md) staged actual volatile seals vs selector freshness, no physical.
