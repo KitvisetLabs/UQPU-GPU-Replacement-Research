@@ -1135,3 +1135,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Persistent selector and independent final permit ledger](docs/QGR_EXP00_INDEPENDENT_FINAL_PERMIT_LEDGER_2026-12-29.md): actual host normal restart and correlated rollback controls, no native/physical proof. Research owner: Kanutsanan Pongpanna.
 
 - [Protected capability fail-closed and read-only receipt evidence](docs/QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md): actual host controls, positive review never grants action, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
+
+- [EXP05 conjugate gradient scalar versus full vector](docs/QGR_EXP05_CG_TRUNCATION_EXACT_CONTROL_2026-12-29.md): actual host and exact rational counterexample, no strict gate relaxation or hardware claim. Research owner: Kanutsanan Pongpanna.

@@ -283,3 +283,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Persistent selector ledger](QGR_EXP00_PERSISTENT_SELECTOR_LEDGER_2026-12-29.md) actual52536872176 and [separate final permit](QGR_EXP00_INDEPENDENT_FINAL_PERMIT_LEDGER_2026-12-29.md) actual52537229037; ordinary persistence not protected freshness, no QPU/GPU/heldout/full EXP01.
 
 [Fail-closed capability](QGR_EXP00_PROTECTED_CAPABILITY_FAIL_CLOSED_2026-12-29.md) actual52538479391 and [read-only receipt](QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md) actual52538812756; audit evidence not authority, no protected native freshness/QPU/GPU/heldout/full EXP01.
+
+[Actual host CG](QGR_EXP05_CG_SCALAR_VS_RESIDUAL_2026-12-29.md) actual52540280471 and [exact rational truncation](QGR_EXP05_CG_TRUNCATION_EXACT_CONTROL_2026-12-29.md) actual52540644359; scalar acceptance is not full residual/forward, strict inverse unchanged. No hardware/heldout/full EXP01.

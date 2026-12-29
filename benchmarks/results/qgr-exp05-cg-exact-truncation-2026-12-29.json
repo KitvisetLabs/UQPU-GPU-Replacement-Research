@@ -1,0 +1,204 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXACT_RATIONAL_CG_TRUNCATION_CONTROL",
+  "rows": [
+    {
+      "n": 16,
+      "actual_cg_early_match": true,
+      "controls": [
+        {
+          "threshold": "1/100",
+          "scalar_first": 14,
+          "joint_first": 16,
+          "scalar_first_forward": "2/17",
+          "scalar_first_residual": "1/15"
+        },
+        {
+          "threshold": "1/1000",
+          "scalar_first": 16,
+          "joint_first": 16,
+          "scalar_first_forward": "0",
+          "scalar_first_residual": "0"
+        },
+        {
+          "threshold": "1/10000",
+          "scalar_first": 16,
+          "joint_first": 16,
+          "scalar_first_forward": "0",
+          "scalar_first_residual": "0"
+        }
+      ],
+      "forged_scalar_vector_rejected": true
+    },
+    {
+      "n": 32,
+      "actual_cg_early_match": true,
+      "controls": [
+        {
+          "threshold": "1/100",
+          "scalar_first": 24,
+          "joint_first": 32,
+          "scalar_first_forward": "8/33",
+          "scalar_first_residual": "1/25"
+        },
+        {
+          "threshold": "1/1000",
+          "scalar_first": 31,
+          "joint_first": 32,
+          "scalar_first_forward": "1/33",
+          "scalar_first_residual": "1/32"
+        },
+        {
+          "threshold": "1/10000",
+          "scalar_first": 32,
+          "joint_first": 32,
+          "scalar_first_forward": "0",
+          "scalar_first_residual": "0"
+        }
+      ],
+      "forged_scalar_vector_rejected": true
+    },
+    {
+      "n": 64,
+      "actual_cg_early_match": true,
+      "controls": [
+        {
+          "threshold": "1/100",
+          "scalar_first": 39,
+          "joint_first": 64,
+          "scalar_first_forward": "5/13",
+          "scalar_first_residual": "1/40"
+        },
+        {
+          "threshold": "1/1000",
+          "scalar_first": 61,
+          "joint_first": 64,
+          "scalar_first_forward": "3/65",
+          "scalar_first_residual": "1/62"
+        },
+        {
+          "threshold": "1/10000",
+          "scalar_first": 64,
+          "joint_first": 64,
+          "scalar_first_forward": "0",
+          "scalar_first_residual": "0"
+        }
+      ],
+      "forged_scalar_vector_rejected": true
+    },
+    {
+      "n": 128,
+      "actual_cg_early_match": true,
+      "controls": [
+        {
+          "threshold": "1/100",
+          "scalar_first": 56,
+          "joint_first": 127,
+          "scalar_first_forward": "24/43",
+          "scalar_first_residual": "1/57"
+        },
+        {
+          "threshold": "1/1000",
+          "scalar_first": 114,
+          "joint_first": 128,
+          "scalar_first_forward": "14/129",
+          "scalar_first_residual": "1/115"
+        },
+        {
+          "threshold": "1/10000",
+          "scalar_first": 127,
+          "joint_first": 128,
+          "scalar_first_forward": "1/129",
+          "scalar_first_residual": "1/128"
+        }
+      ],
+      "forged_scalar_vector_rejected": true
+    },
+    {
+      "n": 256,
+      "actual_cg_early_match": true,
+      "controls": [
+        {
+          "threshold": "1/100",
+          "scalar_first": 71,
+          "joint_first": 254,
+          "scalar_first_forward": "185/257",
+          "scalar_first_residual": "1/72"
+        },
+        {
+          "threshold": "1/1000",
+          "scalar_first": 204,
+          "joint_first": 256,
+          "scalar_first_forward": "52/257",
+          "scalar_first_residual": "1/205"
+        },
+        {
+          "threshold": "1/10000",
+          "scalar_first": 250,
+          "joint_first": 256,
+          "scalar_first_forward": "6/257",
+          "scalar_first_residual": "1/251"
+        }
+      ],
+      "forged_scalar_vector_rejected": true
+    },
+    {
+      "n": 512,
+      "actual_cg_early_match": true,
+      "controls": [
+        {
+          "threshold": "1/100",
+          "scalar_first": 83,
+          "joint_first": 507,
+          "scalar_first_forward": "143/171",
+          "scalar_first_residual": "1/84"
+        },
+        {
+          "threshold": "1/1000",
+          "scalar_first": 339,
+          "joint_first": 512,
+          "scalar_first_forward": "173/513",
+          "scalar_first_residual": "1/340"
+        },
+        {
+          "threshold": "1/10000",
+          "scalar_first": 487,
+          "joint_first": 512,
+          "scalar_first_forward": "25/513",
+          "scalar_first_residual": "1/488"
+        }
+      ],
+      "forged_scalar_vector_rejected": true
+    },
+    {
+      "n": 1024,
+      "actual_cg_early_match": true,
+      "controls": [
+        {
+          "threshold": "1/100",
+          "scalar_first": 91,
+          "joint_first": 1014,
+          "scalar_first_forward": "933/1025",
+          "scalar_first_residual": "1/92"
+        },
+        {
+          "threshold": "1/1000",
+          "scalar_first": 506,
+          "joint_first": 1023,
+          "scalar_first_forward": "518/1025",
+          "scalar_first_residual": "1/507"
+        },
+        {
+          "threshold": "1/10000",
+          "scalar_first": 929,
+          "joint_first": 1024,
+          "scalar_first_forward": "19/205",
+          "scalar_first_residual": "1/930"
+        }
+      ],
+      "forged_scalar_vector_rejected": true
+    }
+  ],
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0,
+  "gpu_runs": 0
+}
