@@ -36,6 +36,8 @@ jobs:
           python -m pip check
       - name: Execute independent pinned ideal statevector and basis-key controls
         run: python benchmarks/experiments/qgr_exp00_qiskit_crosscheck.py
+      - name: Run fixed-angle SDK acceptance contrast
+        run: python benchmarks/experiments/qgr_exp00_qiskit_acceptance_contrast.py
       - name: Verify clean tracked checkout
         run: |
           git diff --exit-code

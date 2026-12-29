@@ -1053,3 +1053,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP00 composed star gate controls](docs/QGR_EXP00_COMPOSED_STAR_GADGETS_2026-12-29.md): 7 abstract composed H/RZ/CX statevectors and 7 missing-inverse defects; no native SDK.
 
 - [EXP00 dedicated pinned SDK control](docs/QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md): actual pinned Qiskit ideal CI verified; hardware/target and heldout gates open.
+
+- [EXP00 pinned SDK fixed-angle acceptance contrast](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md): actual CI pending; not equal-budget performance.

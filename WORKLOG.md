@@ -2655,3 +2655,9 @@ Research-Sync: main
 Qiskit 2.5.2 [exact SDK control](docs/QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) run 52490437749/job 162386936611 SUCCESS, seven train/validation, 14 negative controls, max SDK component error 3.342e−16, dirty/infeasible roundoff max 3.957e−32. [Raw log JSON](benchmarks/results/qgr-exp00-qiskit-crosscheck-2026-12-29.json). No physical/target/provider result, test split untouched.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:30 TH — SDK acceptance contrast staged
+[Executable fixed-angle ordinary/star acceptance diagnostic](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md), syntax passed, actual CI pending. Separate feasibility and exact accepted regret, no test split/optimizer or hardware. Prior actual star SDK result retained.
+
+Research-Sync: main
