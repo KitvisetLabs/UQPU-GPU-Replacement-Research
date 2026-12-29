@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this research, please cite it as below."
 title: "UQPU: Universal Quantum Processing Unit — A Research Blueprint for Functional Replacement of General-Purpose GPUs"
-type: report
+# Repository contains executable research software; historical report is the preferred citation.
+type: software
 authors:
   - family-names: "Pongpanna"
     given-names: "Kanutsanan"
@@ -15,3 +16,12 @@ keywords:
   - computer architecture
   - quantum accelerator
   - semantic compiler
+# Historical report citation; date/version do not assert a new current release.
+preferred-citation:
+  type: report
+  title: "UQPU: Universal Quantum Processing Unit — A Research Blueprint for Functional Replacement of General-Purpose GPUs"
+  authors:
+    - family-names: "Pongpanna"
+      given-names: "Kanutsanan"
+  date-released: 2026-09-09
+  version: "0.2"
