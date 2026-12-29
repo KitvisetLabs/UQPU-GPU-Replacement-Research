@@ -227,3 +227,6 @@ Observed actual52523079566 six scoped reconciliation cases: exact expected task/
 Observed actual52524484105 six path identity cases, transient restore adverse retained. [Consumed bytes gate](QGR_EXP00_CONSUMED_BYTES_GATE_2026-12-29.md) staged bounded immutable snapshot, no peak/device claim.
 
 Observed actual52524778294 eight graph consumed-byte controls; normal and mutate-after-copy deliver same1848 bytes verified exact digest, six negatives deliver zero including mutate/read/restore. Bounded cap+1 request not measured peak, private full copy not suitable by default for huge output. No native/physical claim.
+
+## 20:00 TH
+[Indexed graph chunks](QGR_EXP00_INDEXED_CHUNK_COMMITMENT_2026-12-29.md) staged R05 trusted fixture and whole coverage, no hardware or heldout.
