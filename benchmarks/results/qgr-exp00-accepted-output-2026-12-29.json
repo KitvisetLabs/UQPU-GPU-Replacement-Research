@@ -1,0 +1,120 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXACT_OUTPUT_GRAPH_BINDING_CONTROL",
+  "rows": [
+    {
+      "id": "train-star5",
+      "graph_sha256": "3063cf3baec586128a696e22bbacfbc2904e3943b092d5620b9a571f567dda1a",
+      "exact_objective": "5",
+      "outcomes": [
+        "accepted-exact-output",
+        "accepted-exact-output",
+        "wrong-graph",
+        "wrong-mode",
+        "wrong-multiplicity",
+        "wrong-objective",
+        "incomplete-optima",
+        "duplicate-output",
+        "invalid-output"
+      ]
+    },
+    {
+      "id": "train-cycle4",
+      "graph_sha256": "f58c9560fac360279106d2450a727d9129ecee583a9ce8eb85a041da5015611c",
+      "exact_objective": "5/2",
+      "outcomes": [
+        "accepted-exact-output",
+        "accepted-exact-output",
+        "wrong-graph",
+        "wrong-mode",
+        "wrong-multiplicity",
+        "wrong-objective",
+        "incomplete-optima",
+        "duplicate-output",
+        "invalid-output"
+      ]
+    },
+    {
+      "id": "train-path6",
+      "graph_sha256": "8edfbe57d15305c00d86dc16cc140a10471eff0217e7886899ff8a3ca9e5454a",
+      "exact_objective": "6",
+      "outcomes": [
+        "accepted-exact-output",
+        "accepted-exact-output",
+        "wrong-graph",
+        "wrong-mode",
+        "wrong-multiplicity",
+        "wrong-objective",
+        "incomplete-optima",
+        "duplicate-output",
+        "invalid-output"
+      ]
+    },
+    {
+      "id": "train-branch6",
+      "graph_sha256": "8d678c6fd1e9078d673f3fa34783a9684c4287f544095dcc4d25a8cf5269e6a7",
+      "exact_objective": "21/5",
+      "outcomes": [
+        "accepted-exact-output",
+        "accepted-exact-output",
+        "wrong-graph",
+        "wrong-mode",
+        "wrong-multiplicity",
+        "wrong-objective",
+        "incomplete-optima",
+        "duplicate-output",
+        "invalid-output"
+      ]
+    },
+    {
+      "id": "validation-grid2x4",
+      "graph_sha256": "b8b43d800008c6ed07bb60100713c9ab787aa4414fd41a34d53efa17bb2728ea",
+      "exact_objective": "8",
+      "outcomes": [
+        "accepted-exact-output",
+        "accepted-exact-output",
+        "wrong-graph",
+        "wrong-mode",
+        "wrong-multiplicity",
+        "wrong-objective",
+        "incomplete-optima",
+        "duplicate-output",
+        "invalid-output"
+      ]
+    },
+    {
+      "id": "validation-prism6",
+      "graph_sha256": "13444737ad25580e0df4c2f8b98575d78630a82d5110681fa672b0b29bd98cc5",
+      "exact_objective": "53/10",
+      "outcomes": [
+        "accepted-exact-output",
+        "accepted-exact-output",
+        "wrong-graph",
+        "wrong-mode",
+        "wrong-multiplicity",
+        "wrong-objective",
+        "incomplete-optima",
+        "duplicate-output",
+        "invalid-output"
+      ]
+    },
+    {
+      "id": "validation-k23",
+      "graph_sha256": "49fa129bea9db252a85c6272fe5e67f03c48be82c6e17f4be5abc81ad0c4198a",
+      "exact_objective": "7/2",
+      "outcomes": [
+        "accepted-exact-output",
+        "accepted-exact-output",
+        "wrong-graph",
+        "wrong-mode",
+        "wrong-multiplicity",
+        "wrong-objective",
+        "incomplete-optima",
+        "duplicate-output",
+        "invalid-output"
+      ]
+    }
+  ],
+  "test_split_touched": false,
+  "qpu_runs": 0,
+  "gpu_runs": 0
+}

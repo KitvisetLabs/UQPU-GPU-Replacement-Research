@@ -202,3 +202,5 @@ Observed actual 52518022903 four budget arithmetic rows; N64 packed one-witness 
 
 ## 19:20 TH
 [Exact accepted output validation](QGR_EXP00_ACCEPTED_OUTPUT_VALIDATION_2026-12-29.md) staged; R01 linked, actual CI pending, physical gates unchanged.
+
+Observed 52519526944 63 exact acceptance controls. [Streamed output](QGR_EXP00_STREAMING_OUTPUT_2026-12-29.md) staged two-pass count/digest, no peak memory or hardware claim.
