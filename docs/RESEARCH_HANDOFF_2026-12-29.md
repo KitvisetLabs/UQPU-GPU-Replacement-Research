@@ -283,3 +283,6 @@ Observed actual52537229037 seven separate ledger cases: normal pre-revoke receip
 Observed actual52538479391 11 fail-closed controls. [Read-only receipt evidence](QGR_EXP00_READONLY_RECEIPT_EVIDENCE_2026-12-29.md) staged actual SQLite RO and external stale snapshot, no authority.
 
 Observed actual52538812756 seven receipt review cases, SQLite3.46.1 read-only UPDATE denied whenever DB exists. Current revoked receipt review-only; unknown pin/scope/missing/external writer/stale-current-pin held; stale snapshot+old pin reviews permitted fixture only, no action authorized. No independently protected freshness/actual authority.
+
+## 21:20 TH
+[EXP05 CG scalar vs residual](QGR_EXP05_CG_SCALAR_VS_RESIDUAL_2026-12-29.md) staged canonical matrix computation priority, no native/GPU/QPU or strict gate reduction.

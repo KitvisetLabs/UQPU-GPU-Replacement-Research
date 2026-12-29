@@ -4,10 +4,12 @@ on:
     branches: [main]
     paths:
       - "benchmarks/experiments/qgr_exp05_host_cpu_scalar_baseline.py"
+      - "benchmarks/experiments/qgr_exp05_cg_scalar_control.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
       - "benchmarks/experiments/qgr_exp05_host_cpu_scalar_baseline.py"
+      - "benchmarks/experiments/qgr_exp05_cg_scalar_control.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -28,6 +30,8 @@ jobs:
         env:
           PYTHONDONTWRITEBYTECODE: "1"
         run: python benchmarks/experiments/qgr_exp05_host_cpu_scalar_baseline.py
+      - name: Run CG scalar and full residual diagnostics
+        run: python benchmarks/experiments/qgr_exp05_cg_scalar_control.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
