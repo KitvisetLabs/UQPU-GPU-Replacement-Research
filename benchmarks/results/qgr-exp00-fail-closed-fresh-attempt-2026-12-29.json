@@ -1,0 +1,73 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_FAIL_CLOSED_FRESH_ATTEMPT",
+  "rows": [
+    {
+      "case": "fresh-approved",
+      "status": "resumed-whole-host-receipt",
+      "visible": true,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "known-head",
+      "status": "blocked-known-head",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "no-approval",
+      "status": "blocked-explicit-approval",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "unknown-challenge",
+      "status": "blocked-unknown-challenge",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope-or-challenge",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "wrong-challenge",
+      "status": "blocked-scope-or-challenge",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "reused-attempt",
+      "status": "blocked-reused-attempt",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "unknown-quota",
+      "status": "blocked-quota",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "short-quota",
+      "status": "blocked-quota",
+      "visible": false,
+      "old_prefix_preserved": true
+    },
+    {
+      "case": "late-revoke",
+      "status": "blocked-final-permit",
+      "visible": false,
+      "old_prefix_preserved": true
+    }
+  ],
+  "old_prefix_bytes": 384,
+  "fresh_start_prefix_bytes": 0,
+  "synthetic_explicit_authority": true,
+  "secure_fresh_challenge": false,
+  "actual_native_owner_auth": false,
+  "native_devices": 0,
+  "actual_user_data_deleted": false,
+  "actual_crash_durability": false
+}

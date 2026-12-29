@@ -253,3 +253,5 @@ Observed actual52529877626 eight checkpoint identity cases. Current exact head r
 [Independent checkpoint anchor](QGR_EXP00_INDEPENDENT_CHECKPOINT_ANCHOR_2026-12-29.md) staged R08 actual host SQLite persistence vs secure freshness, no hardware.
 
 Observed actual52531744416 SQLite head rollback counterexample. [Fail-closed fresh attempt](QGR_EXP00_FAIL_CLOSED_FRESH_ATTEMPT_2026-12-29.md) staged no blind reuse, preserve prior prefix, no physical proof.
+
+Observed actual52532090829 ten fresh attempt cases; matching explicit fixture approval/challenge starts index0, known head/no approval/unknown or wrong scope/challenge/reused attempt/unknown or short quota/late revoke deny. Old384-byte prefix preserved in every case, fresh prefix0, no actual secure challenge/owner auth/durable freshness.

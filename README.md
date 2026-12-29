@@ -1125,3 +1125,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Manifest provenance and scoped checkpoint resume](docs/QGR_EXP00_SCOPED_CHECKPOINT_RESUME_2026-12-29.md): actual host synthetic trust and preserved prefix, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
 
 - [Resumed publication sync and checkpoint freshness](docs/QGR_EXP00_CHECKPOINT_FRESHNESS_BOUNDARY_2026-12-29.md): actual host post-link uncertainty and co-rollback counterexample, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
+
+- [Independent checkpoint anchor and fail-closed fresh attempt](docs/QGR_EXP00_FAIL_CLOSED_FRESH_ATTEMPT_2026-12-29.md): actual SQLite co-rollback and non-destructive restart controls, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.

@@ -273,3 +273,5 @@ Observed 52515372686 signed consistency 7 frozen train/validation and rank55 sep
 [Independent manifest provenance](QGR_EXP00_MANIFEST_PROVENANCE_2026-12-29.md) actual52527816820 and [scoped resume](QGR_EXP00_SCOPED_CHECKPOINT_RESUME_2026-12-29.md) actual52528166237; host fixture only, no trusted production publisher, hardware, heldout or full EXP01.
 
 [Resumed sync uncertainty](QGR_EXP00_RESUMED_PUBLICATION_SYNC_2026-12-29.md) actual52529570550 and [checkpoint freshness](QGR_EXP00_CHECKPOINT_FRESHNESS_BOUNDARY_2026-12-29.md) actual52529877626; no production trust/actual crash/physical or heldout/full EXP01.
+
+[Independent checkpoint anchor](QGR_EXP00_INDEPENDENT_CHECKPOINT_ANCHOR_2026-12-29.md) actual52531744416 and [fresh attempt](QGR_EXP00_FAIL_CLOSED_FRESH_ATTEMPT_2026-12-29.md) actual52532090829; host fixture only, no protected head/authority or hardware/heldout/full EXP01.
