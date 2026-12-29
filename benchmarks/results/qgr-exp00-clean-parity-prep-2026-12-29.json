@@ -1,0 +1,103 @@
+{
+  "evidence_class": "EXACT_ABSTRACT_CLEAN_PARITY_PREPARATION",
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "cases": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "edge_register_width": 4,
+      "logical_scratch_width": 4,
+      "basis_columns": 16,
+      "logical_H": 4,
+      "logical_compute_CNOT": 4,
+      "logical_uncompute_CNOT": 4,
+      "support_equal_feasible": true,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "edge_register_width": 4,
+      "logical_scratch_width": 3,
+      "basis_columns": 8,
+      "logical_H": 3,
+      "logical_compute_CNOT": 6,
+      "logical_uncompute_CNOT": 4,
+      "support_equal_feasible": true,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "edge_register_width": 5,
+      "logical_scratch_width": 5,
+      "basis_columns": 32,
+      "logical_H": 5,
+      "logical_compute_CNOT": 9,
+      "logical_uncompute_CNOT": 15,
+      "support_equal_feasible": true,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "edge_register_width": 5,
+      "logical_scratch_width": 5,
+      "basis_columns": 32,
+      "logical_H": 5,
+      "logical_compute_CNOT": 8,
+      "logical_uncompute_CNOT": 8,
+      "support_equal_feasible": true,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "edge_register_width": 10,
+      "logical_scratch_width": 7,
+      "basis_columns": 128,
+      "logical_H": 7,
+      "logical_compute_CNOT": 18,
+      "logical_uncompute_CNOT": 16,
+      "support_equal_feasible": true,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "edge_register_width": 9,
+      "logical_scratch_width": 5,
+      "basis_columns": 32,
+      "logical_H": 5,
+      "logical_compute_CNOT": 15,
+      "logical_uncompute_CNOT": 7,
+      "support_equal_feasible": true,
+      "native_gate_count": null,
+      "physical_qubits": null
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "edge_register_width": 6,
+      "logical_scratch_width": 4,
+      "basis_columns": 16,
+      "logical_H": 4,
+      "logical_compute_CNOT": 9,
+      "logical_uncompute_CNOT": 5,
+      "support_equal_feasible": true,
+      "native_gate_count": null,
+      "physical_qubits": null
+    }
+  ],
+  "basis_columns": 264,
+  "omitted_uncompute_defects_detected": 7,
+  "test_split_touched": false,
+  "qpu_runs": 0,
+  "sdk_runs": 0,
+  "performance_claim": false
+}

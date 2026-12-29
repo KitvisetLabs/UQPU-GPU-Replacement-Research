@@ -2631,3 +2631,9 @@ Research-Sync: main
 [Feasibility-preserving vertex-star](docs/QGR_EXP00_STAR_MIXER_CONTROL_2026-12-29.md) 7 model cases, zero infeasible mass under feasible prep and 4 single-edge leakage controls. Logical quotient equivalent, no advantage, native or state-prep resources. Revise candidate after prior adverse RX.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:10 TH — clean parity state prep
+[Explicit gauge-fixed forest CNOT construction](docs/QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md), 264 basis columns/inverse and all feasible supports, 7 omitted-uncompute defects, actual abstract H/CNOT counts. Native stage missing, test untouched.
+
+Research-Sync: main

@@ -60,3 +60,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [EXP00 abstract QAOA phase/mixer](QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md) 7 train/validation, 1,696 basis states, 7 sign defects; fixed angles show infeasible mass on cycles, do not treat as optimizer result or accepted output. Actual pinned SDK/measurement still open, EXP01 physical/EXP05 distinct.
 
 [Supplemental parity-preserving star mixer](QGR_EXP00_STAR_MIXER_CONTROL_2026-12-29.md) 7 train/validation zero model leakage, 4 one-edge defects, logical quotient equivalence; revised candidate after prior fixed RX infeasibility. Next actual SDK feasible preparation and native star decomposition, equal-budget train/validation optimization only.
+
+## 16:10 TH cycle
+[Explicit clean parity preparation](QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md) 264 basis/inverse checks, 7 omitted-uncompute controls, exact logical H/CNOT list counts, train/validation only. Next explicit star phase gadget/composition and actual SDK target, EXP01 physical baseline.

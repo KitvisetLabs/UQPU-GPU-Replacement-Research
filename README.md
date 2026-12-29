@@ -1047,3 +1047,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP00 provider-neutral QAOA control](docs/QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md): seven training/validation semantic statevectors; actual SDK/target still open.
 
 - [EXP00 abstract parity-preserving star mixer](docs/QGR_EXP00_STAR_MIXER_CONTROL_2026-12-29.md): 7 training/validation fixtures, 4 leakage defects; no optimization or native circuit.
+
+- [EXP00 feasible clean-scratch preparation](docs/QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md): 264 basis columns and 7 uncompute defects; logical primitives only.

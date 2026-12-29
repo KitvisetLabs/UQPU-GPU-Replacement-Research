@@ -155,3 +155,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [EXP00 portable phase/mixer controls](QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md): actual repository provider-neutral abstract statevectors matched independent model on seven training/validation fixtures, test untouched, actual SDK decoding pending.
 
 [Abstract feasible star mixer control](QGR_EXP00_STAR_MIXER_CONTROL_2026-12-29.md) demonstrates quotient support conditional on feasible initial preparation; actual target SDK, prep/compilation cost and optimized comparison still open.
+
+[Explicit clean parity prep](QGR_EXP00_CLEAN_PARITY_PREP_2026-12-29.md) verifies abstract gauge-fixed H/CNOT preparation and logical scratch uncompute, no SDK hardware or measured comparison.
