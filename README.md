@@ -1054,4 +1054,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [EXP00 dedicated pinned SDK control](docs/QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md): actual pinned Qiskit ideal CI verified; hardware/target and heldout gates open.
 
-- [EXP00 pinned SDK fixed-angle acceptance contrast](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md): actual CI pending; not equal-budget performance.
+- [EXP00 pinned SDK fixed-angle acceptance contrast](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md): actual SDK contrast passed; feasible star not consistently better quality at fixed angles.

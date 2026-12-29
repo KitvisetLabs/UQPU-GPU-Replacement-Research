@@ -161,3 +161,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Composed abstract H/RZ/CX star circuit](QGR_EXP00_COMPOSED_STAR_GADGETS_2026-12-29.md) verifies full modeled prep/phase/mixer and actual logical gate-list counts, without SDK/native/physical claim or test tuning.
 
 [Actual pinned Qiskit ideal control](QGR_EXP00_PINNED_QISKIT_CONTROL_2026-12-29.md) run 52490437749 PASS; seven train/validation composed fixtures and 14 key/inverse defects. SDK ideal evidence, not physical target or full heldout EXP00 completion.
+
+[Actual SDK fixed-angle acceptance](QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md) seven train/validation/18 controls, feasible star not consistently better accepted quality. No equal-budget performance or heldout test conclusion.

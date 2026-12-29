@@ -2661,3 +2661,9 @@ Research-Sync: main
 [Executable fixed-angle ordinary/star acceptance diagnostic](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md), syntax passed, actual CI pending. Separate feasibility and exact accepted regret, no test split/optimizer or hardware. Prior actual star SDK result retained.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:33 TH — actual SDK acceptance contrast
+[Qiskit actual run](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md) 52492051578/job 162392386454 success, 7 cases/18 rejects. Star feasibility ~1 but joint accepted quality worse 5/7 at fixed angles; retain adverse result, no fair budget or optimizer winner.
+
+Research-Sync: main

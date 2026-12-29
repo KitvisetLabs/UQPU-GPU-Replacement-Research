@@ -1,0 +1,147 @@
+{
+  "evidence_class": "PINNED_SDK_FIXED_ANGLE_ACCEPTANCE_DIAGNOSTIC_NOT_FAIR_COMPARISON",
+  "qiskit_version": "2.5.2",
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "reference_sha256": "573ad3150cff7032d9325c864417b9c08f57ceda7777796f0f8d0abc9cbd52ee",
+  "cases": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "ordinary": {
+        "feasible_probability": 0.9999999999999989,
+        "accepted_quality_probability": 0.027242503598052935,
+        "optimal_probability": 0.027242503598052935,
+        "conditional_quality_given_feasible": 0.027242503598052966,
+        "conditional_score_given_feasible": 0.17085955406719164
+      },
+      "star": {
+        "feasible_probability": 0.999999999999996,
+        "accepted_quality_probability": 0.0057790539758593535,
+        "optimal_probability": 0.0057790539758593535,
+        "conditional_quality_given_feasible": 0.005779053975859377,
+        "conditional_score_given_feasible": -0.2714701134781162
+      },
+      "ordinary_portable_state_max_error": 0.0
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "ordinary": {
+        "feasible_probability": 0.15187475204791306,
+        "accepted_quality_probability": 0.02894249406056379,
+        "optimal_probability": 0.02894249406056379,
+        "conditional_quality_given_feasible": 0.19056817324997563,
+        "conditional_score_given_feasible": 0.8745887935022674
+      },
+      "star": {
+        "feasible_probability": 0.9999999999999968,
+        "accepted_quality_probability": 0.05457725985244024,
+        "optimal_probability": 0.05457725985244024,
+        "conditional_quality_given_feasible": 0.05457725985244041,
+        "conditional_score_given_feasible": -0.07100893091884786
+      },
+      "ordinary_portable_state_max_error": 0.0
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "ordinary": {
+        "feasible_probability": 0.9999999999999988,
+        "accepted_quality_probability": 0.012332358348569947,
+        "optimal_probability": 0.012332358348569947,
+        "conditional_quality_given_feasible": 0.012332358348569963,
+        "conditional_score_given_feasible": 0.6235476964834181
+      },
+      "star": {
+        "feasible_probability": 0.9999999999999951,
+        "accepted_quality_probability": 0.004094253806099981,
+        "optimal_probability": 0.004094253806099981,
+        "conditional_quality_given_feasible": 0.004094253806100001,
+        "conditional_score_given_feasible": 0.09044019344440773
+      },
+      "ordinary_portable_state_max_error": 0.0
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "ordinary": {
+        "feasible_probability": 0.9999999999999988,
+        "accepted_quality_probability": 0.017061730772765096,
+        "optimal_probability": 0.017061730772765096,
+        "conditional_quality_given_feasible": 0.017061730772765116,
+        "conditional_score_given_feasible": 0.8081250928039662
+      },
+      "star": {
+        "feasible_probability": 0.9999999999999953,
+        "accepted_quality_probability": 0.008934430382469247,
+        "optimal_probability": 0.008934430382469247,
+        "conditional_quality_given_feasible": 0.008934430382469289,
+        "conditional_score_given_feasible": 0.5620325641620911
+      },
+      "ordinary_portable_state_max_error": 0.0
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "ordinary": {
+        "feasible_probability": 0.7106976705397495,
+        "accepted_quality_probability": 0.02967587408424545,
+        "optimal_probability": 0.006358206867944422,
+        "conditional_quality_given_feasible": 0.0417559748883202,
+        "conditional_score_given_feasible": 3.3015148262005547
+      },
+      "star": {
+        "feasible_probability": 0.9999999999999918,
+        "accepted_quality_probability": 0.005934362892477912,
+        "optimal_probability": 0.0010193511661893992,
+        "conditional_quality_given_feasible": 0.005934362892477961,
+        "conditional_score_given_feasible": 1.9191688370340536
+      },
+      "ordinary_portable_state_max_error": 0.0
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "ordinary": {
+        "feasible_probability": 0.0907096605365848,
+        "accepted_quality_probability": 0.006960063456207264,
+        "optimal_probability": 0.0034925328193895306,
+        "conditional_quality_given_feasible": 0.07672902108811384,
+        "conditional_score_given_feasible": 1.0233008945186615
+      },
+      "star": {
+        "feasible_probability": 0.9999999999999928,
+        "accepted_quality_probability": 0.006841236879374556,
+        "optimal_probability": 0.0032686983865903517,
+        "conditional_quality_given_feasible": 0.006841236879374606,
+        "conditional_score_given_feasible": -0.40962510774216315
+      },
+      "ordinary_portable_state_max_error": 0.0
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "ordinary": {
+        "feasible_probability": 0.25620576413470714,
+        "accepted_quality_probability": 0.03397702562124717,
+        "optimal_probability": 0.03397702562124717,
+        "conditional_quality_given_feasible": 0.13261616394931236,
+        "conditional_score_given_feasible": 1.1152258267817938
+      },
+      "star": {
+        "feasible_probability": 0.9999999999999951,
+        "accepted_quality_probability": 0.04572995010234501,
+        "optimal_probability": 0.04572995010234501,
+        "conditional_quality_given_feasible": 0.045729950102345235,
+        "conditional_score_given_feasible": 0.06045568732326493
+      },
+      "ordinary_portable_state_max_error": 0.0
+    }
+  ],
+  "negative_controls_detected": 18,
+  "test_split_touched": false,
+  "qpu_runs": 0,
+  "provider_jobs": 0,
+  "hardware_measurements": 0,
+  "performance_claim": false
+}

@@ -73,3 +73,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 16:30 TH round
 [Pinned SDK fixed-angle acceptance contrast](QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md) staged, syntax checked, awaiting actual CI logs; train/validation only, exact score/feasibility gate. Observe result before promotion. EXP01 physical still open.
+
+[Observed fixed-angle SDK contrast](QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md) actual 52492051578 success, raw records retained; star accepted quality worse 5/7 despite near-perfect feasibility. Next preregister equivalent budget and train/validation only, target resource accounting, EXP01 baseline; no heldout tuning or advantage claim.
