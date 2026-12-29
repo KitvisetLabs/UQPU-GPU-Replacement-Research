@@ -2685,3 +2685,9 @@ Research-Sync: main
 [Weighted proxy](docs/QGR_EXP00_WEIGHTED_GATE_PROXY_2026-12-29.md) 84 prefixes, star higher 28/28,26/28,22/28 at 1/5/10 weights. [Synthetic basis](docs/QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) syntax checked, actual CI pending; no native work claim.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:54 TH — actual synthetic basis SDK
+[Qiskit run](docs/QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) 52495502169/job 162404009370 success, 14 equivalences/14 omitted SX defects. Basis rz/sx/x/cx without coupling map; star larger all 7 fixed-angle synthetic lists, no target/native hardware or actual cost.
+
+Research-Sync: main

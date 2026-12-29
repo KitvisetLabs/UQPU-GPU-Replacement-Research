@@ -83,3 +83,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 16:50 TH
 [Weighted gate proxy](QGR_EXP00_WEIGHTED_GATE_PROXY_2026-12-29.md) reversals under CX weight 5/10, no universal winner. [Synthetic Qiskit basis](QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) staged, get actual run logs before recording result. EXP01 actual physical/heldout premature.
+
+[Observed synthetic Qiskit basis](QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) CI success, raw result 14 equivalence/14 defects; star larger synthetic list/depth/width in all fixed-angle cases. Next actual saved target-aware transpilation, resource-aware benchmark, no heldout/physical result. EXP01 baseline pending.

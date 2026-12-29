@@ -167,3 +167,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Matched ideal evaluation-count grid](QGR_EXP00_MATCHED_IDEAL_GRID_2026-12-29.md): 32 identical points per method per case, exact training/validation optimum scoring, unequal logical gate counts; not matched physical work or heldout conclusion.
 
 [Equal abstract gate cap replay](QGR_EXP00_EQUAL_GATE_CAP_REPLAY_2026-12-29.md) 28 order cases, stored ideal results only; not matched target execution or equal physical resource contract.
+
+[Actual synthetic-basis transpilation control](QGR_EXP00_SYNTHETIC_BASIS_CONTROL_2026-12-29.md) verified 14 ideal equivalent circuits and 14 negative controls under no coupling map. Resource counts synthetic unrouted, not native physical costs or equal-budget winner.
