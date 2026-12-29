@@ -22,6 +22,10 @@ def packet(data,expected,scope,manifest_pin,evidence):
     conn,proc=start(nh)
     try:
         captured=ask(conn,scope,"nonce-before-revoke")
+        with tempfile.TemporaryDirectory() as d:
+            status,visible=use(Path(d),m,records,new,nt,np,captured,nh,"nonce-before-revoke",True)
+            assert status=="resumed-whole-host-receipt" and visible
+            rows.append({"case":"current-fresh-approved-before-revoke","status":status,"visible":visible})
         conn.send({"op":"revoke"});assert conn.poll(5) and conn.recv()["status"]=="revoked"
         revoked=ask(conn,scope,"nonce-after-revoke");assert verify(revoked,scope,"nonce-after-revoke",nh)=="blocked-revoked"
     finally:stop(conn,proc)
@@ -35,7 +39,6 @@ def packet(data,expected,scope,manifest_pin,evidence):
     try:old_reply=ask(conn,scope,"fresh-nonce-old-state")
     finally:stop(conn,proc)
     for case,body,tag,prefix,response,anchor,nonce,permit,want in [
-        ("current-fresh-approved",new,nt,np,captured,nh,"nonce-before-revoke",True,"resumed-whole-host-receipt"),
         ("captured-before-revoke",new,nt,np,captured,nh,"nonce-before-revoke",False,"blocked-final-permit"),
         ("restart-lost-revocation-reused-nonce",new,nt,np,restarted,nh,"nonce-before-revoke",False,"blocked-final-permit"),
         ("fresh-nonce-old-state",old,ot,op,old_reply,nh,"fresh-nonce-old-state",True,"blocked-head"),
