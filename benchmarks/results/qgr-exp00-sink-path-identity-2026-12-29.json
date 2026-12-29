@@ -1,0 +1,43 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_SINK_PATH_IDENTITY_CONTROL",
+  "bytes": 1848,
+  "expected_sha256": "dac7ce11f8b4bcbeb267c97f0ebc9492e3a2d6056a70b81657a510309088eb93",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "host-check-passed",
+      "transient_read": null
+    },
+    {
+      "case": "replace-other",
+      "status": "blocked-path-identity",
+      "transient_read": null
+    },
+    {
+      "case": "replace-identical",
+      "status": "blocked-path-identity",
+      "transient_read": null
+    },
+    {
+      "case": "symlink",
+      "status": "blocked-open",
+      "transient_read": null
+    },
+    {
+      "case": "mutate-in-place",
+      "status": "blocked-final-digest",
+      "transient_read": null
+    },
+    {
+      "case": "mutate-restore",
+      "status": "host-check-passed",
+      "transient_read": "0ee9920305f71531e20e1d2f501639825e1e74b411a5af5c3f1022ea62445439"
+    }
+  ],
+  "actual_concurrent_process_race": false,
+  "deterministic_interposition": true,
+  "continuous_immutability_proven": false,
+  "native_devices": 0,
+  "actual_crash_durability": false,
+  "real_user_data": 0
+}

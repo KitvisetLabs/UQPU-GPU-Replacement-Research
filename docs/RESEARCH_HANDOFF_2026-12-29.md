@@ -223,3 +223,5 @@ Observed actual52523079566 six scoped reconciliation cases: exact expected task/
 
 ## 19:50 TH
 [Graph path identity](QGR_EXP00_SINK_PATH_IDENTITY_2026-12-29.md) staged R04 deterministic interposition, no physical gates advanced.
+
+Observed actual52524484105 six path identity cases, transient restore adverse retained. [Consumed bytes gate](QGR_EXP00_CONSUMED_BYTES_GATE_2026-12-29.md) staged bounded immutable snapshot, no peak/device claim.
