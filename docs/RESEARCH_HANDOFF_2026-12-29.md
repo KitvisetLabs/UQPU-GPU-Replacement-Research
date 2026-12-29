@@ -127,3 +127,5 @@ Observed actual 52503881970 SDK independent label products B² 16 correct, naive
 
 ## 17:50 TH
 [Bounded cubic ideal LCU](QGR_EXP05_CUBIC_LCU_CONTROL_2026-12-29.md) staged; exact SDK logs required, no inverse/phase/native claim; EXP00 constraints and measured EXP01 open.
+
+Observed actual 52505095876 SDK success, raw retained, 16 normalized cubic controls +32 adverse sign/scale; next spectral residual inverse counterexample, measured EXP01 and QSVT phases open.

@@ -1080,4 +1080,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP05 independent label product](docs/QGR_EXP05_INDEPENDENT_LABEL_PRODUCT_2026-12-29.md) actual SDK 16 correct independent and 16 incorrect shared label columns.
 
-[EXP05 bounded cubic ideal LCU](docs/QGR_EXP05_CUBIC_LCU_CONTROL_2026-12-29.md) staged; actual SDK pending.
+[EXP05 bounded cubic ideal LCU](docs/QGR_EXP05_CUBIC_LCU_CONTROL_2026-12-29.md) actual 16 projected columns plus 32 sign/scale negatives, normalized cubic only.
