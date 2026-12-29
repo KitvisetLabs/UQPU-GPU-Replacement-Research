@@ -183,3 +183,5 @@ Observed actual 52513761130 eight synthetic rank scaling controls, rank fixed ve
 Observed actual 52514857125 one-witness/full-output comparison, 15 exact witnesses with same states; rank6 output multiplicity cost dramatic. Match output task before comparison; next signed preference consistency filter, strict inverse and actual GPU/QPU open.
 
 [Signed preference consistency](QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; actual seven train/validation and high-rank synthetic controls. Workload rank/frustration/output separate, strict inverse/physical gates unchanged.
+
+Observed actual 52515372686 signed preference filter and high-rank easy vs conflict controls, exact raw retained. Rank alone insufficient hardness; preregister graph strata by frustration/rank/size/output rather than choose easy examples; strict inverse and physical gates open.

@@ -2785,3 +2785,5 @@ Research-Sync: main
 - 18:53 TH actual 52514857125 one-witness/full-output 15 exact controls; r6 synthetic 1458 optima full6.98ms vs one0.191ms, unequal output scopes; no hardware.
 
 - 18:55 TH [signed preference consistency](docs/QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; actual host controls pending.
+
+- 18:57 TH actual 52515372686 sign-preference filter exact7 cases plus rank55 satisfiable vs one-flip conflict; rank alone not hardness, no hardware.

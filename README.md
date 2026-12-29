@@ -1106,4 +1106,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [EXP00 one-witness exact syndrome DP](docs/QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) actual15 exact witness/full-output controls, different output costs; no heldout/hardware.
 
-[Signed graph preference consistency](docs/QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; high rank alone not hardness, no heldout.
+[Signed graph preference consistency](docs/QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) actual seven signed consistency and rank55 synthetic controls, high rank alone not hardness.

@@ -253,3 +253,5 @@ Observed actual 52513761130 separate synthetic rank scaling 8/8, state/output gr
 Observed 52514857125 actual 15 one-witness/full-output cases, separate output work, no hardware/heldout.
 
 [Signed preference consistency](QGR_EXP00_SIGNED_CONSISTENCY_CONTROL_2026-12-29.md) staged; separate synthetic high-rank satisfiable/one flip conflict, frozen split unchanged.
+
+Observed 52515372686 signed consistency 7 frozen train/validation and rank55 separate synthetic controls; workload classification rank+frustration/output, no holdout or hardware.
