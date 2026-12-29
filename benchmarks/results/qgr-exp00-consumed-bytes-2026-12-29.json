@@ -1,0 +1,61 @@
+{
+  "evidence_class": "ACTUAL_HOST_GRAPH_CONSUMED_BYTES_GATE",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "verified-private-bytes",
+      "delivered_bytes": 1848,
+      "delivered_sha256": "dac7ce11f8b4bcbeb267c97f0ebc9492e3a2d6056a70b81657a510309088eb93"
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "unknown-record",
+      "status": "blocked-no-record",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "unknown-cap",
+      "status": "blocked-unknown-cap",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "short-cap",
+      "status": "blocked-cap",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "oversize-source",
+      "status": "blocked-cap",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "mutate-during-copy",
+      "status": "blocked-consumed-bytes",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "mutate-after-copy",
+      "status": "verified-private-bytes",
+      "delivered_bytes": 1848,
+      "delivered_sha256": "dac7ce11f8b4bcbeb267c97f0ebc9492e3a2d6056a70b81657a510309088eb93"
+    }
+  ],
+  "fixture_bytes": 1848,
+  "cap_bytes": 1848,
+  "actual_peak_memory": null,
+  "continuous_source_immutability": false,
+  "native_devices": 0,
+  "real_user_data": 0,
+  "actual_concurrent_process_race": false,
+  "trusted_scope_fixture_only": true
+}

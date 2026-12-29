@@ -1117,3 +1117,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Matched host output resource and application batching](docs/QGR_EXP00_SINK_BATCHING_2026-12-29.md): actual host file sink/peak observations, unchanged physical gates, reciprocal Kitviset acceptance methodology.
 
 - [Graph output visibility and scoped reconciliation](docs/QGR_EXP00_SCOPED_SINK_RECONCILIATION_2026-12-29.md): actual host injected sync uncertainty, scope-bound no-overwrite recovery, reciprocal local methodology. Research owner: Kanutsanan Pongpanna.
+
+- [Graph artifact identity and consumed bytes](docs/QGR_EXP00_CONSUMED_BYTES_GATE_2026-12-29.md): actual host mutation counterexample and bounded private byte gate, reciprocal local-only method. Research owner: Kanutsanan Pongpanna.
