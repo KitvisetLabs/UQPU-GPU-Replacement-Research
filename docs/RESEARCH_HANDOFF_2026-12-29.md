@@ -188,3 +188,5 @@ Observed actual 52515372686 signed preference filter and high-rank easy vs confl
 
 ## 19:00 TH
 [Exact branch-bound comparator](QGR_EXP00_BRANCH_BOUND_2026-12-29.md) staged, actual CI pending; all physical gates and strict inverse unchanged.
+
+Observed actual 52516424198 seven exact witnesses plus five synthetic cases; positive clique node growth adverse. [Uniform clique structure](QGR_EXP00_CLIQUE_STRUCTURE_2026-12-29.md) staged, actual CI pending; no physical gates advanced.
