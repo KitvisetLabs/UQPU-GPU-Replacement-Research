@@ -1,0 +1,3 @@
+# Staged alias with live writable descriptor — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual stage pathname unlinked while writable fd remains, hardlink candidate digest changes through fd, independent copy stays intact in fixture. Exact consumed-byte candidate gate denies altered alias, no production publication or protected immutability. [Prior alias mutation](QGR_EXP05_STAGED_ALIAS_MUTATION_2026-12-30.md), CPython/PSF3.12.16 [os](https://docs.python.org/3.12/library/os.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): PT reference lifetime, YA missing path insufficient, DS no blind release. [Runner](../benchmarks/experiments/qgr_exp05_alias_open_descriptor.py). Actual CI pending.
