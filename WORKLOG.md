@@ -2595,3 +2595,9 @@ Research-Sync: main
 [Diagnostic](docs/QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md) seven spectra and previous-degree endpoint falsifiers; classical residual degrees 41..2480 at diagnostic ε=0.001. Parity/full-domain bound and phases not certified; QSVT degree null, no hardware.
 
 Research-Sync: main
+
+
+## 2026-12-29 15:40 TH — bounded odd polynomial diagnostic
+[Geometric inverse candidate](docs/QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md) odd bounded analytic family, seven spectral sizes, 14 falsifiers. Degree/expectation burden causes candidate deprioritization, not a universal no-go. No phases, hardware or comparative claim.
+
+Research-Sync: main

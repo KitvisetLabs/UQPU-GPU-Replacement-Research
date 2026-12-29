@@ -143,3 +143,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Logical clean-ancilla SELECT](QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md) verified exact primitive X/Z/CCX operation lists; native decomposition, full QSVT and comparative timing remain open.
 
 [Classical inverse residual polynomial candidate](QGR_EXP05_CHEBYSHEV_RESIDUAL_2026-12-29.md) seven spectral diagnostics under declared illustrative residual ε=0.001; not comparative precision freeze, QSVT degree or phase synthesis.
+
+[Bounded odd inverse family](QGR_EXP05_BOUNDED_ODD_INVERSE_2026-12-29.md) satisfies parity and analytic bound but severe candidate degree/scale, negative feasibility retained. No realized QSVT degree or physical result.
