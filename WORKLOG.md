@@ -2747,3 +2747,5 @@ Research-Sync: main
 - 18:04 TH [EXP05 host CPU baseline](docs/QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) staged; actual CI timings required.
 
 - 18:07 TH actual shared CPU scalar 52507227069 success seven sizes, resident vs accepted Thomas and analytic scalar timing; all raw repetitions, no GPU/phone/QPU/full EXP01.
+
+- 18:10 TH [conditional iid readout CPU budget](docs/QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) staged, actual arithmetic pending.

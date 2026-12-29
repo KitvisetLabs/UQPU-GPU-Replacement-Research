@@ -140,3 +140,6 @@ Observed 52506577643 cutoff diagnostic: strict .001 no gain all7, relaxed .01/.0
 [EXP05 shared-host CPU scalar diagnostic](QGR_EXP05_HOST_CPU_SCALAR_BASELINE_2026-12-29.md) staged; exact actual timings needed; no GPU/phone/QPU or full EXP01 gate.
 
 Observed actual 52507227069 CPU scalar timing, raw samples/environment/validations retained; strong classical structured baseline, no GPU or full EXP01. Next matched accepted-task quantum target only after gates, actual optimized GPU and physical metadata pending.
+
+## 18:10 TH
+[Conditional iid readout CPU budget](QGR_EXP05_IID_READOUT_CPU_BUDGET_2026-12-29.md) staged; exact actual Decimal output pending. Strict inverse gate unchanged; no hardware comparison or QPU claims.
