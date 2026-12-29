@@ -36,6 +36,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_input_observation_pin.py"
       - "benchmarks/experiments/qgr_exp05_independent_digest_admission.py"
       - "benchmarks/experiments/qgr_exp05_archive_pin_provenance.py"
+      - "benchmarks/experiments/qgr_exp05_archive_gate_cost.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -72,6 +73,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_input_observation_pin.py"
       - "benchmarks/experiments/qgr_exp05_independent_digest_admission.py"
       - "benchmarks/experiments/qgr_exp05_archive_pin_provenance.py"
+      - "benchmarks/experiments/qgr_exp05_archive_gate_cost.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -156,6 +158,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_independent_digest_admission.py
       - name: Test exact observation archive pin provenance
         run: python benchmarks/experiments/qgr_exp05_archive_pin_provenance.py
+      - name: Measure exact archive gate route cost
+        run: python benchmarks/experiments/qgr_exp05_archive_gate_cost.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
