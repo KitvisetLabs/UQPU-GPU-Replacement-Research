@@ -1,0 +1,67 @@
+{
+  "evidence_class": "ACTUAL_HOST_ARCHIVE_PIN_PROVENANCE",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "pressure": 0,
+      "exact_blob_pin": true,
+      "wire_manifest_match": true,
+      "diagnostic_ceiling": 54350,
+      "observed_peaks": [
+        46399,
+        46223,
+        46223
+      ],
+      "within_ceiling": true,
+      "strict_error": 6.508535477874453e-17
+    },
+    {
+      "shape": "mixed-quarter",
+      "pressure": 262144,
+      "exact_blob_pin": true,
+      "wire_manifest_match": true,
+      "diagnostic_ceiling": 316495,
+      "observed_peaks": [
+        308368,
+        308368,
+        308368
+      ],
+      "within_ceiling": true,
+      "strict_error": 6.508535477874453e-17
+    },
+    {
+      "shape": "dense-alternating",
+      "pressure": 0,
+      "exact_blob_pin": true,
+      "wire_manifest_match": true,
+      "diagnostic_ceiling": 155754,
+      "observed_peaks": [
+        147227,
+        147227,
+        147227
+      ],
+      "within_ceiling": true,
+      "strict_error": 6.459501329255849e-19
+    },
+    {
+      "shape": "dense-alternating",
+      "pressure": 262144,
+      "exact_blob_pin": true,
+      "wire_manifest_match": true,
+      "diagnostic_ceiling": 417499,
+      "observed_peaks": [
+        409372,
+        409372,
+        409372
+      ],
+      "within_ceiling": true,
+      "strict_error": 6.459501329255849e-19
+    }
+  ],
+  "git_blob_sha1": "1f70c7b6511e1f8f24c052f52cc00b789ee35816",
+  "raw_bytes": 3010,
+  "altered_archive_denied": true,
+  "owner_signature_claimed": false,
+  "physical_enforcement": false,
+  "qpu_runs": 0
+}

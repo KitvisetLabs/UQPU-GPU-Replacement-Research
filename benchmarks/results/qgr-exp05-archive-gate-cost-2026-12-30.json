@@ -1,0 +1,41 @@
+{
+  "evidence_class": "ACTUAL_HOST_ARCHIVE_GATE_COST",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "pressure": 0,
+      "archive_read_bytes": 3010,
+      "archive_route_median_ns": 4739650,
+      "literal_route_median_ns": 4701424,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "pressure": 262144,
+      "archive_read_bytes": 3010,
+      "archive_route_median_ns": 4737447,
+      "literal_route_median_ns": 4682315,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "pressure": 0,
+      "archive_read_bytes": 3010,
+      "archive_route_median_ns": 8170778,
+      "literal_route_median_ns": 8050068,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "pressure": 262144,
+      "archive_read_bytes": 3010,
+      "archive_route_median_ns": 8086112,
+      "literal_route_median_ns": 8041025,
+      "same_output_and_receipt": true
+    }
+  ],
+  "trials": 5,
+  "filesystem_cache_uncontrolled": true,
+  "external_authority": false,
+  "qpu_runs": 0
+}
