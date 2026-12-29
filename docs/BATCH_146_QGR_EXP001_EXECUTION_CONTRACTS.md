@@ -231,3 +231,5 @@ Observed 52510005857 sample acceptance/optimum/coverage diagnostic; complete exa
 [Objective-only CPU single candidate](QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) staged; quality audit after generation, no heldout.
 
 Observed 52510582520 objective-only CPU single candidates, actual raw quality and candidate timing, not full accepted-task equivalence; no heldout/GPU/QPU.
+
+[Exact greedy basin controls](QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged; no actual sample/hardware comparison.

@@ -1095,3 +1095,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [EXP00 sample acceptance/optimum coverage](docs/QGR_EXP00_SAMPLE_ACCEPTANCE_OPTIMUM_2026-12-29.md) actual exact/stored ideal quality and coverage negative; no physical samples or heldout.
 
 [EXP00 objective-only CPU single candidate](docs/QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) actual fixed-seed single-candidate quality/timing, no heldout or hardware comparison.
+
+[EXP00 exact greedy basins](docs/QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged; no heldout/hardware.

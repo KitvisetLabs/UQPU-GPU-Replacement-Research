@@ -158,3 +158,6 @@ Observed actual 52510005857 graph quality reanalysis, seven graph conditional dr
 [Objective-only CPU single candidate](QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) staged; actual quality/timing evidence required, full accepted-task timing still distinct, no heldout/physical.
 
 Observed actual 52510582520 single-candidate 128×7 fixed seeds and 896 local improvement checks; grid128 accepted/72 optimum, local stalls retained. Next matched accepted-task budget with frozen target and larger graphs, strict inverse unchanged. No heldout/GPU/QPU.
+
+## 18:30 TH
+[Exact greedy basins](QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged; actual CI and seed replays required. Common corpus map retained; strict inverse and physical gates untouched.

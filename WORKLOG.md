@@ -2763,3 +2763,5 @@ Research-Sync: main
 - 18:25 TH [objective-only CPU single candidate](docs/QGR_EXP00_CLASSICAL_SINGLE_CANDIDATE_2026-12-29.md) staged, actual CI pending.
 
 - 18:27 TH actual 52510582520 shared graph single-candidate success, 896 local improvement controls; grid128 accepted/72 optimum illustrates difference, no physical sample or heldout.
+
+- 18:30 TH [exact greedy basins](docs/QGR_EXP00_EXACT_GREEDY_BASINS_2026-12-29.md) staged, actual CI pending.
