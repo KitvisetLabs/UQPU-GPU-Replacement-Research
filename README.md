@@ -1141,3 +1141,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Manufactured exact error bounds and precision ladder](docs/QGR_EXP05_INPUT_PRECISION_LADDER_2026-12-29.md): actual independently verified input-vs-solver error, no strict relaxation or hardware comparison. Research owner: Kanutsanan Pongpanna.
 
 - [Exact fixed-grid and scaled RHS quantization](docs/QGR_EXP05_RHS_SCALED_QUANTIZATION_2026-12-29.md): actual host shape-dependent counterexample, exact ideal scale not stored-bit proof. Research owner: Kanutsanan Pongpanna.
+
+- [Finite serialized scale and grouped payload](docs/QGR_EXP05_GROUPED_SCALE_PAYLOAD_2026-12-29.md): actual exact host quantized-input controls and scale overhead, no physical claims. Research owner: Kanutsanan Pongpanna.

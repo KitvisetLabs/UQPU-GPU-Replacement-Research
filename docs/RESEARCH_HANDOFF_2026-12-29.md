@@ -319,3 +319,5 @@ Research owner: Kanutsanan Pongpanna. Historical CITATION.cff root type report i
 [Serialized scale precision](QGR_EXP05_SERIALIZED_SCALE_PRECISION_2026-12-29.md) staged finite representation, strict joint gate, no physical claim.
 
 Observed actual52547898264 96 serialized scale controls. [Grouped scale payload](QGR_EXP05_GROUPED_SCALE_PAYLOAD_2026-12-29.md) staged total scale bits cost, strict inverse unchanged.
+
+Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N512 alternating all strict joint passes require code56, global scale32 payload28704 bits versus group16 scale32 29696; N1024 alternating global code56/scale32 payload57376 vs group64 57856; group16 scale32 fails (scale64 61440 passes). Smooth global code8/scale64 passes 4160/8256 bits at N512/1024 respectively; grouping adds scale overhead with no lower code width in tested grid. Metadata excluded, no general result or strict relaxation.
