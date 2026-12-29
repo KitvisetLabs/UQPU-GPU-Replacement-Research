@@ -2553,3 +2553,9 @@ Research-Sync: main
 - EXP00 actual SDK/QAOA still open; Qiskit unavailable here. No hardware or price/energy results; next access model, precision and matched CPU/GPU protocol.
 
 Research-Sync: main
+
+
+## 2026-12-29 supplemental B/D/G archived target audit
+[ER6 geometry audit](docs/ER6_ARCHIVED_TARGET_GEOMETRY_2026-12-29.md): 156 archived target vertices / 352 directed edges, 10 active / 18 induced edges; graph diameters 32 and 9, historical route counts checked, 5 corrupt archive controls rejected; no circuit execution, hardware, cost, energy or EXP00 completion.
+
+Research-Sync: main

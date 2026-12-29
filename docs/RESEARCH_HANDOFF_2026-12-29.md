@@ -28,3 +28,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 15:00 TH research cycle
 [EXP-05 classical reference packet](QGR_EXP05_POISSON_REFERENCE_2026-12-29.md) seven exact/binary64 scalar sizes, six negative controls, condition-spectrum model and explicit quantum accounting nulls. [Integration](../integration/INT-20261229-EXP05-POISSON-REFERENCE.json) records A–H, FND/EQN, 28 pairs and blockers. Next actual pinned SDK decoder/QAOA energy EXP00, matched GPU EXP01, and frozen precision/access model for EXP05. No paid job, hardware or quantum advantage.
+
+[Supplemental ER6 B/D/G audit](ER6_ARCHIVED_TARGET_GEOMETRY_2026-12-29.md) independently checks archived target hash, route/probe consistency and induced reachability (5 tamper controls). Historical only; EXP00/01 and Poisson quantum resources remain blocked. E/H unknown energy/cost.

@@ -1,0 +1,36 @@
+{
+  "evidence_class": "DERIVED_ARCHIVED_TARGET_GEOMETRY_AND_RESOURCE_CONSISTENCY_ONLY",
+  "artifact_sha256": {
+    "cycle008-delta15-er6-qsvt-target-snapshot-identity.json": "06fa59ffd50202a3b6846ae1beb0fdacf6a81fcf129af01765e5ade3ad685612",
+    "cycle008-delta16-er6-qsvt-target-transpile.json": "5e3612dc420b3763655e26aac7f1388073f7228a913179d605c66895601332ff",
+    "cycle008-delta18-er6-qsvt-routed-probe.json": "bcb7618ac7d4bfc20ed03c5aa9d5d4481b5da1b86d267878a1bb9cda998c7640",
+    "cycle008-delta20-er6-qsvt-independent-routed-probe.json": "601d551079b223ed42cd21ad77d74972ee6b5bdb2e727890280b8b617ede17c1"
+  },
+  "target_identity": "88419f3cb82b6d2bf21cb40ef59ae3ac9fbca0c37b0425bd0d8f561cb905ca4e",
+  "graph": {
+    "vertices": 156,
+    "directed_reachable_pairs": 24180,
+    "diameter_over_reachable_pairs": 32,
+    "strongly_connected": true,
+    "induced_directed_edges": 352
+  },
+  "induced_active_graph": {
+    "vertices": 10,
+    "directed_reachable_pairs": 90,
+    "diameter_over_reachable_pairs": 9,
+    "strongly_connected": true,
+    "induced_directed_edges": 18
+  },
+  "active_width": 10,
+  "route_size": 187979,
+  "two_qubit_count": 41798,
+  "two_qubit_fraction": 0.22235462471871859,
+  "route_depth": 86783,
+  "historical_probes_per_sdk": 4,
+  "new_qpu_runs": 0,
+  "new_simulations": 0,
+  "hardware_fidelity": null,
+  "cost": null,
+  "energy": null,
+  "negative_controls_rejected": 5
+}
