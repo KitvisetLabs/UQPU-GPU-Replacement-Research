@@ -40,3 +40,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [EXP05 exact ideal PREP/SELECT](QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md), 2,032 basis columns and 14 defects, [cross-lane record](../integration/INT-20261229-EXP05-IDEAL-BLOCK.json). Next explicit native synthesis, independently verified target, precision and scalar estimator. EXP00 actual SDK and EXP01 measured baseline unresolved. No hardware or advantage result.
 
 [Supplemental reversible SELECT](QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md): exact basis/inverse and full composed block; new abstract B/D/G gate interface, no native resource claims. Next native decomposition, independent SDK and QSVT scalar measurement; EXP00/01 open.
+
+## 15:30 TH research packet
+[Logical clean-ancilla SELECT decomposition](QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md): 16,256 basis plus inverse tests, 7 omitted-uncompute negatives, clean workspace and primitive counts; no native, hardware, or cost/speed claim. Next independent native decomposition, precision and scalar output; EXP00 SDK and EXP01 measured baseline pending.

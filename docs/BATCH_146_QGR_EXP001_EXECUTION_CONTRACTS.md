@@ -139,3 +139,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Exact ideal PREP/SELECT block extraction](QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md) verifies abstract A/4 block, 2,032 frozen columns/14 defect controls, not native synthesis, QSVT inverse or measured scalar.
 
 [Abstract reversible SELECT synthesis](QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md) gives 22..46 high-level conditioned operations, not native gate count; 16,256 basis/inverse checks and all 2,032 composed block columns.
+
+[Logical clean-ancilla SELECT](QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md) verified exact primitive X/Z/CCX operation lists; native decomposition, full QSVT and comparative timing remain open.

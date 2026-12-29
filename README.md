@@ -1031,3 +1031,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP05 exact ideal PREP/SELECT block](docs/QGR_EXP05_IDEAL_PREP_SELECT_2026-12-29.md): 2,032 columns, 14 defect controls; no native circuit or measured scalar.
 
 - [EXP05 reversible abstract SELECT synthesis](docs/QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md) — 16,256 inputs/inverses and 2,032 composed block columns, no native resource claims.
+
+- [EXP05 clean-ancilla logical SELECT](docs/QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md): actual X/Z/CCX primitive-count verification, not native gates.

@@ -2583,3 +2583,9 @@ Research-Sync: main
 [Reversible abstract SELECT](docs/QGR_EXP05_REVERSIBLE_SELECT_2026-12-29.md): 16,256 basis and inverse checks, 2,032 composed block columns, 14 defects; patterned-operation schedule only. Native decomposition, target routes, QSVT inverse scalar, EXP00 SDK and EXP01 baseline open.
 
 Research-Sync: main
+
+
+## 2026-12-29 15:30 TH — logical clean-ancilla SELECT
+[Exact decomposition](docs/QGR_EXP05_CLEAN_ANCILLA_SELECT_2026-12-29.md) 16,256 basis/inverse checks, 7 missing uncompute defects; explicit X/Z/CCX counts and clean ancilla, not native target resources. A/C/D/F progress only, other lanes explicit limitations; EXP00/01 unresolved.
+
+Research-Sync: main

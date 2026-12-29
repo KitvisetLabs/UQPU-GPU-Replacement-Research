@@ -1,0 +1,124 @@
+{
+  "evidence_class": "EXACT_CLEAN_ANCILLA_LOGICAL_X_Z_CCX_DECOMPOSITION",
+  "rows": [
+    {
+      "N": 16,
+      "basis_inputs": 128,
+      "inverse_checks": 128,
+      "clean_ancilla_workspace": 6,
+      "logical_X_Z_CCX_counts": {
+        "x": 50,
+        "z": 6,
+        "ccx": 136
+      },
+      "explicit_abstract_op_count": 192,
+      "native_gate_count": null,
+      "physical_qubits": null,
+      "routing": null,
+      "depth": null
+    },
+    {
+      "N": 32,
+      "basis_inputs": 256,
+      "inverse_checks": 256,
+      "clean_ancilla_workspace": 7,
+      "logical_X_Z_CCX_counts": {
+        "x": 60,
+        "z": 6,
+        "ccx": 184
+      },
+      "explicit_abstract_op_count": 250,
+      "native_gate_count": null,
+      "physical_qubits": null,
+      "routing": null,
+      "depth": null
+    },
+    {
+      "N": 64,
+      "basis_inputs": 512,
+      "inverse_checks": 512,
+      "clean_ancilla_workspace": 8,
+      "logical_X_Z_CCX_counts": {
+        "x": 70,
+        "z": 6,
+        "ccx": 240
+      },
+      "explicit_abstract_op_count": 316,
+      "native_gate_count": null,
+      "physical_qubits": null,
+      "routing": null,
+      "depth": null
+    },
+    {
+      "N": 128,
+      "basis_inputs": 1024,
+      "inverse_checks": 1024,
+      "clean_ancilla_workspace": 9,
+      "logical_X_Z_CCX_counts": {
+        "x": 80,
+        "z": 6,
+        "ccx": 304
+      },
+      "explicit_abstract_op_count": 390,
+      "native_gate_count": null,
+      "physical_qubits": null,
+      "routing": null,
+      "depth": null
+    },
+    {
+      "N": 256,
+      "basis_inputs": 2048,
+      "inverse_checks": 2048,
+      "clean_ancilla_workspace": 10,
+      "logical_X_Z_CCX_counts": {
+        "x": 90,
+        "z": 6,
+        "ccx": 376
+      },
+      "explicit_abstract_op_count": 472,
+      "native_gate_count": null,
+      "physical_qubits": null,
+      "routing": null,
+      "depth": null
+    },
+    {
+      "N": 512,
+      "basis_inputs": 4096,
+      "inverse_checks": 4096,
+      "clean_ancilla_workspace": 11,
+      "logical_X_Z_CCX_counts": {
+        "x": 100,
+        "z": 6,
+        "ccx": 456
+      },
+      "explicit_abstract_op_count": 562,
+      "native_gate_count": null,
+      "physical_qubits": null,
+      "routing": null,
+      "depth": null
+    },
+    {
+      "N": 1024,
+      "basis_inputs": 8192,
+      "inverse_checks": 8192,
+      "clean_ancilla_workspace": 12,
+      "logical_X_Z_CCX_counts": {
+        "x": 110,
+        "z": 6,
+        "ccx": 544
+      },
+      "explicit_abstract_op_count": 660,
+      "native_gate_count": null,
+      "physical_qubits": null,
+      "routing": null,
+      "depth": null
+    }
+  ],
+  "basis_inputs": 16256,
+  "inverse_checks": 16256,
+  "negative_controls_detected": 7,
+  "native_sdk_runs": 0,
+  "qpu_runs": 0,
+  "energy": null,
+  "cost": null
+}
