@@ -1065,3 +1065,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Fixed-angle synthetic basis quality proxy](docs/QGR_EXP00_SYNTHETIC_BASIS_QUALITY_PROXY_2026-12-29.md): adverse countercases; [all-angle SDK proxy](docs/QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md), actual synthetic-basis CI passed.
 
 [EXP00 static synthetic line routing control](docs/QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) — actual SDK success, synthetic line layout/cost controls.
+
+[EXP00 equal allocated width topology](docs/QGR_EXP00_EQUAL_WIDTH_TOPOLOGY_2026-12-29.md) staged; SDK result pending.
