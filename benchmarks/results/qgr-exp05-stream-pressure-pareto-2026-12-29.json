@@ -1,0 +1,172 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAM_PRESSURE_PARETO",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 0,
+      "candidates": [
+        {
+          "route": "direct",
+          "joint_median_ns": 36491647,
+          "traced_peak_bytes": 47094
+        },
+        {
+          "route": "sparse",
+          "joint_median_ns": 13323340,
+          "traced_peak_bytes": 56238
+        },
+        {
+          "route": "prefix",
+          "joint_median_ns": 4854529,
+          "traced_peak_bytes": 273382
+        },
+        {
+          "route": "full",
+          "joint_median_ns": 7981457,
+          "traced_peak_bytes": 420616
+        },
+        {
+          "route": "stream",
+          "joint_median_ns": 6213410,
+          "traced_peak_bytes": 46158
+        }
+      ],
+      "pareto_routes": [
+        "prefix",
+        "stream"
+      ],
+      "fastest_observed_fitting": {
+        "131072": "stream",
+        "524288": "prefix"
+      },
+      "strict_scalar_error": 6.508535477874453e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 262144,
+      "candidates": [
+        {
+          "route": "direct",
+          "joint_median_ns": 35853348,
+          "traced_peak_bytes": 309143
+        },
+        {
+          "route": "sparse",
+          "joint_median_ns": 12980608,
+          "traced_peak_bytes": 318359
+        },
+        {
+          "route": "prefix",
+          "joint_median_ns": 4708770,
+          "traced_peak_bytes": 535527
+        },
+        {
+          "route": "full",
+          "joint_median_ns": 7838015,
+          "traced_peak_bytes": 682761
+        },
+        {
+          "route": "stream",
+          "joint_median_ns": 6220824,
+          "traced_peak_bytes": 308239
+        }
+      ],
+      "pareto_routes": [
+        "prefix",
+        "stream"
+      ],
+      "fastest_observed_fitting": {
+        "131072": null,
+        "524288": "stream"
+      },
+      "strict_scalar_error": 6.508535477874453e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 0,
+      "candidates": [
+        {
+          "route": "direct",
+          "joint_median_ns": 52064560,
+          "traced_peak_bytes": 147806
+        },
+        {
+          "route": "sparse",
+          "joint_median_ns": 51950110,
+          "traced_peak_bytes": 178082
+        },
+        {
+          "route": "prefix",
+          "joint_median_ns": 8232530,
+          "traced_peak_bytes": 436342
+        },
+        {
+          "route": "full",
+          "joint_median_ns": 12303582,
+          "traced_peak_bytes": 580724
+        },
+        {
+          "route": "stream",
+          "joint_median_ns": 10498904,
+          "traced_peak_bytes": 147526
+        }
+      ],
+      "pareto_routes": [
+        "prefix",
+        "stream"
+      ],
+      "fastest_observed_fitting": {
+        "131072": null,
+        "524288": "prefix"
+      },
+      "strict_scalar_error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 262144,
+      "candidates": [
+        {
+          "route": "direct",
+          "joint_median_ns": 52528378,
+          "traced_peak_bytes": 410015
+        },
+        {
+          "route": "sparse",
+          "joint_median_ns": 52427909,
+          "traced_peak_bytes": 440291
+        },
+        {
+          "route": "prefix",
+          "joint_median_ns": 8248814,
+          "traced_peak_bytes": 698551
+        },
+        {
+          "route": "full",
+          "joint_median_ns": 12266878,
+          "traced_peak_bytes": 842933
+        },
+        {
+          "route": "stream",
+          "joint_median_ns": 10617670,
+          "traced_peak_bytes": 409307
+        }
+      ],
+      "pareto_routes": [
+        "prefix",
+        "stream"
+      ],
+      "fastest_observed_fitting": {
+        "131072": null,
+        "524288": "stream"
+      },
+      "strict_scalar_error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    }
+  ],
+  "trials": 3,
+  "python_traced_only": true,
+  "qpu_runs": 0
+}
