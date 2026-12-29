@@ -48,3 +48,6 @@ Include acquisition and depreciation, electricity, power conversion, cooling/fac
 ## Open questions
 
 Which devices can contributors measure? Which tasks represent actual demand? Which costs are measured versus estimated? What quality threshold applies to each workload?
+
+## 2026-12-29 correctness increment
+[UACE-W01-001](../../research_lanes/A_quantum_programming_runtime/uace_w01/README.md) adds a fixed 12-case synthetic fixture, exact deterministic runner, and schema-validated experiment record. Actual 60/60 acceptance over five repetitions; no performance or price measurements yet.

@@ -1,3 +1,7 @@
+## 2026-12-29 — UACE-W01-001 synthetic correctness baseline
+
+Lane A: [experiment record and reproduction](research_lanes/A_quantum_programming_runtime/uace_w01/README.md); actual 60/60 cases accepted over five deterministic repetitions. Negative schema mutations rejected. Evidence SOFTWARE_TEST; no hardware/model/performance/cost test. Next: authorized device inventory, independent holdout and matched baseline. Root commitments and other lanes unchanged.
+
 ## 2026-12-14 — Batch 148: integrated quantum-photonic smartphone AI architecture
 
 Added a cross-technology architecture and literature record for quantum photonics, classical photonic AI, neuromorphic computing, digital accelerators, memory-centric compute and heterogeneous runtime. Sources include Nature 2025 manufacturable photonic quantum platform; 2025 logical quantum photonic neural-network proposal; 2026 programmable quantum photonics and integrated quantum photonics reviews; 2025 photonic quantum-kernel ML experiment; Nature 2025 photonic AI acceleration; and 2026 integrated photonic tensor processor.

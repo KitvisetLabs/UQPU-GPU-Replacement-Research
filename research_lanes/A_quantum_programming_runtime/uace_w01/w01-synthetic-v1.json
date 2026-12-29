@@ -1,0 +1,135 @@
+{
+  "dataset_id": "UACE-W01-SYNTHETIC-v1",
+  "license": "Apache-2.0 (original project-created synthetic data)",
+  "privacy": "synthetic",
+  "cases": [
+    {
+      "id": "W01-001",
+      "operation": "add",
+      "args": [
+        "0.1",
+        "0.2"
+      ],
+      "expected": {
+        "value": "0.3"
+      }
+    },
+    {
+      "id": "W01-002",
+      "operation": "add",
+      "args": [
+        "-2.75",
+        "1.25"
+      ],
+      "expected": {
+        "value": "-1.5"
+      }
+    },
+    {
+      "id": "W01-003",
+      "operation": "multiply",
+      "args": [
+        "3.5",
+        "2"
+      ],
+      "expected": {
+        "value": "7"
+      }
+    },
+    {
+      "id": "W01-004",
+      "operation": "multiply",
+      "args": [
+        "0",
+        "100.004"
+      ],
+      "expected": {
+        "value": "0"
+      }
+    },
+    {
+      "id": "W01-005",
+      "operation": "celsius_to_fahrenheit",
+      "args": [
+        "0"
+      ],
+      "expected": {
+        "value": "32"
+      }
+    },
+    {
+      "id": "W01-006",
+      "operation": "celsius_to_fahrenheit",
+      "args": [
+        "-40"
+      ],
+      "expected": {
+        "value": "-40"
+      }
+    },
+    {
+      "id": "W01-007",
+      "operation": "km_to_m",
+      "args": [
+        "1.25"
+      ],
+      "expected": {
+        "value": "1250"
+      }
+    },
+    {
+      "id": "W01-008",
+      "operation": "km_to_m",
+      "args": [
+        "0.001"
+      ],
+      "expected": {
+        "value": "1"
+      }
+    },
+    {
+      "id": "W01-009",
+      "operation": "json_field",
+      "args": [
+        "{\"เมือง\":\"ขอนแก่น\",\"n\":1}",
+        "เมือง"
+      ],
+      "expected": {
+        "value": "ขอนแก่น"
+      }
+    },
+    {
+      "id": "W01-010",
+      "operation": "json_field",
+      "args": [
+        "{\"n\":1,\"active\":true}",
+        "active"
+      ],
+      "expected": {
+        "value": true
+      }
+    },
+    {
+      "id": "W01-011",
+      "operation": "json_field",
+      "args": [
+        "{\"n\":1}",
+        "missing"
+      ],
+      "expected": {
+        "error": "missing_field"
+      }
+    },
+    {
+      "id": "W01-012",
+      "operation": "json_field",
+      "args": [
+        "{broken}",
+        "x"
+      ],
+      "expected": {
+        "error": "invalid_json"
+      }
+    }
+  ]
+}

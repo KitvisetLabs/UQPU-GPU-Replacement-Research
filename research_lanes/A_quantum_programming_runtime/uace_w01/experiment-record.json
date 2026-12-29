@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "UACE-W01-001",
+  "work_package": "UACE-001-T01",
+  "title": "Deterministic utility correctness baseline on synthetic W01",
+  "status": "completed",
+  "hypothesis": "A deterministic utility baseline can produce exact accepted outputs for the selected W01 cases without model inference.",
+  "falsifier": "Any non-matching fixture output is a correctness failure; lower cost compared with AI remains untested.",
+  "owner": "Lane A",
+  "workload": {
+    "workload_id": "W01",
+    "task_description": "Exact arithmetic, unit conversion and JSON field extraction/error handling.",
+    "dataset_or_trace": "research_lanes/A_quantum_programming_runtime/uace_w01/w01-synthetic-v1.json",
+    "dataset_version_or_hash": "ed79a062aedc61d0fc6fa97d6e5aef48c06e35bbbc21eff6c340048484f673b0",
+    "license_and_provenance": "Original synthetic project fixture, Apache-2.0; no external/private data.",
+    "privacy_classification": "synthetic",
+    "input_profile": {
+      "cases": 12,
+      "language": "language-independent except Thai JSON text"
+    },
+    "output_acceptance": "Exact canonical JSON equality against each fixture expectation.",
+    "test_split_and_contamination_controls": "Public synthetic correctness fixture, not an unseen model benchmark."
+  },
+  "baseline": {
+    "baseline_id": "W01-PY-STD",
+    "configuration": "CPython Decimal and JSON; no model inference",
+    "measurement_boundary": "Correctness only; no physical performance/price measurement",
+    "baseline_artifact_or_commit": "40af3134d23a0faf9e00defac8cb697010b5fd0b"
+  },
+  "environment": {
+    "hardware": [],
+    "software": [
+      {
+        "name": "CPython",
+        "version": "3.12.16"
+      },
+      {
+        "name": "jsonschema",
+        "version": "4.26.0",
+        "license": "MIT",
+        "source": "https://github.com/python-jsonschema/jsonschema/tree/a7277432b0f7bcd0551f6e589d30457017125df4"
+      }
+    ],
+    "power_and_thermal_telemetry": "unavailable"
+  },
+  "method": {
+    "steps": [
+      "Freeze 12-case fixture and record SHA-256.",
+      "Run exact-output comparison for 5 repetitions.",
+      "Validate the experiment record against JSON Schema Draft 2020-12 and reject deliberate invalid changes."
+    ],
+    "variables_changed": [],
+    "repetitions": 5,
+    "cache_state": "not_applicable",
+    "commands": [
+      "python research_lanes/A_quantum_programming_runtime/uace_w01/run_w01.py"
+    ]
+  },
+  "metrics": {
+    "accepted_tasks": 60,
+    "failed_tasks": 0,
+    "quality_score": 1,
+    "quality_metric_name": "fraction of exact accepted fixture outputs",
+    "latency_ms_p50": null,
+    "latency_ms_p95": null,
+    "energy_joules_per_accepted_task": null,
+    "total_cost_per_accepted_task": null,
+    "cost_currency": null,
+    "cost_boundary_and_amortization": "Not measured."
+  },
+  "quality_gates": {
+    "criteria": [
+      "12 fixed synthetic cases × 5 repetitions; exact JSON equality",
+      "Schema validation succeeds",
+      "Invalid status and negative failed-task count rejected"
+    ],
+    "passed": true
+  },
+  "results": {
+    "dataset_id": "UACE-W01-SYNTHETIC-v1",
+    "cases": 12,
+    "repetitions": 5,
+    "total": 60,
+    "accepted": 60,
+    "failed": 0,
+    "failures": []
+  },
+  "evidence": {
+    "class": "SOFTWARE_TEST",
+    "artifacts": [
+      "research_lanes/A_quantum_programming_runtime/uace_w01/w01-synthetic-v1.json",
+      "research_lanes/A_quantum_programming_runtime/uace_w01/run_w01.py",
+      "research_lanes/A_quantum_programming_runtime/uace_w01/experiment-record.json"
+    ],
+    "independent_reproduction": "not_attempted"
+  },
+  "limitations": [
+    "Correctness suite is authored synthetic data; no independent holdout, model baseline, hardware inventory or cost comparison.",
+    "Five repeats are repeated deterministic correctness checks, not five hardware experiments."
+  ],
+  "next_actions": [
+    "Freeze separate held-out model cases; inventory actual device and cost boundaries before timing comparisons.",
+    "Add measured cold/warm latency and accepted-task resource data only after authorization and device access."
+  ]
+}
