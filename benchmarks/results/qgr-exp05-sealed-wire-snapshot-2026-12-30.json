@@ -1,0 +1,32 @@
+{
+  "evidence_class": "ACTUAL_HOST_SEALED_WIRE_SNAPSHOT",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "supported": true,
+      "seal_mask": 15,
+      "wire_bytes": 2064,
+      "mutations_rejected": [
+        "pwrite",
+        "grow",
+        "shrink"
+      ],
+      "same_consumed_output": true
+    },
+    {
+      "shape": "dense-alternating",
+      "supported": true,
+      "seal_mask": 15,
+      "wire_bytes": 7440,
+      "mutations_rejected": [
+        "pwrite",
+        "grow",
+        "shrink"
+      ],
+      "same_consumed_output": true
+    }
+  ],
+  "selector_authority": false,
+  "native_devices": 0,
+  "qpu_runs": 0
+}
