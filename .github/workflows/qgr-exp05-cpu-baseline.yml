@@ -31,6 +31,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_stream_pressure_pareto.py"
       - "benchmarks/experiments/qgr_exp05_paired_route_uncertainty.py"
       - "benchmarks/experiments/qgr_exp05_cap_choice_replication.py"
+      - "benchmarks/experiments/qgr_exp05_cap_margin_shape_control.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -62,6 +63,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_stream_pressure_pareto.py"
       - "benchmarks/experiments/qgr_exp05_paired_route_uncertainty.py"
       - "benchmarks/experiments/qgr_exp05_cap_choice_replication.py"
+      - "benchmarks/experiments/qgr_exp05_cap_margin_shape_control.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -136,6 +138,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_paired_route_uncertainty.py
       - name: Replicate frozen diagnostic cap choices
         run: python benchmarks/experiments/qgr_exp05_cap_choice_replication.py
+      - name: Test new synthetic shape calibration boundary
+        run: python benchmarks/experiments/qgr_exp05_cap_margin_shape_control.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
