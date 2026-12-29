@@ -151,3 +151,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Conditional readout budget](QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md) derives conservative sufficient independent-binary trials for two prior scales; not measured shots, actual estimator or universal lower bound.
 
 [Restricted iid necessary bound](QGR_EXP05_IID_READOUT_LOWER_BOUND_2026-12-29.md) conditional on two unknown-mean hypotheses, independent binary trials; prior sufficient JSON exact integers corrected, no actual resource claim.
+
+[EXP00 portable phase/mixer controls](QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md): actual repository provider-neutral abstract statevectors matched independent model on seven training/validation fixtures, test untouched, actual SDK decoding pending.

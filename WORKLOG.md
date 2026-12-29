@@ -2619,3 +2619,9 @@ Research-Sync: main
 [Conditional necessary bound](docs/QGR_EXP05_IID_READOUT_LOWER_BOUND_2026-12-29.md), 14 records and 28 counterconditions, explicit unknown-mean/iid assumption; previous sufficient JSON large ints corrected from raw Python output (binary64 intermediary rounding). No measured shots or universal quantum lower bound.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:00 TH — portable QAOA control
+[Actual abstract statevector cross-check](docs/QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md) 7 training/validation, 1,696 basis states, 7 RZ sign defects. High infeasible probability at fixed diagnostic angles; no optimizer/test split/SDK or quantum advantage.
+
+Research-Sync: main

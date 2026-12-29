@@ -1043,3 +1043,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [EXP05 conditional independent readout bound](docs/QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md): 14 model cases and 28 counterexamples, not actual shots or universal lower bound.
 
 - [Restricted iid readout necessary bound](docs/QGR_EXP05_IID_READOUT_LOWER_BOUND_2026-12-29.md) plus exact prior JSON integer correction; not universal query/shot requirement.
+
+- [EXP00 provider-neutral QAOA control](docs/QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md): seven training/validation semantic statevectors; actual SDK/target still open.

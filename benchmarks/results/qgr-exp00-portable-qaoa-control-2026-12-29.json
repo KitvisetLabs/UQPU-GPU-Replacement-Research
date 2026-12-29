@@ -1,0 +1,78 @@
+{
+  "evidence_class": "SDK_FREE_PORTABLE_QAOA_ABSTRACT_STATEVECTOR_CONTROL",
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "angles_fixed_not_optimized": [
+    0.173,
+    0.291
+  ],
+  "cases": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "edge_register_width": 4,
+      "basis_states": 16,
+      "max_amplitude_abs_difference": 2.0014830212433605e-16,
+      "energy_expectation": -0.1708595540671914,
+      "infeasible_probability_diagnostic": 0
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "edge_register_width": 4,
+      "basis_states": 16,
+      "max_amplitude_abs_difference": 1.6653345369377348e-16,
+      "energy_expectation": 8.714778474021324,
+      "infeasible_probability_diagnostic": 0.848125247952086
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "edge_register_width": 5,
+      "basis_states": 32,
+      "max_amplitude_abs_difference": 1.1631705747361534e-16,
+      "energy_expectation": -0.6235476964834173,
+      "infeasible_probability_diagnostic": 0
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "edge_register_width": 5,
+      "basis_states": 32,
+      "max_amplitude_abs_difference": 1.1123893155135927e-16,
+      "energy_expectation": -0.8081250928039653,
+      "infeasible_probability_diagnostic": 0
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "edge_register_width": 10,
+      "basis_states": 1024,
+      "max_amplitude_abs_difference": 1.0838898772828417e-16,
+      "energy_expectation": 8.443407099707521,
+      "infeasible_probability_diagnostic": 0.28930232946024853
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "edge_register_width": 9,
+      "basis_states": 512,
+      "max_amplitude_abs_difference": 8.153200337090993e-17,
+      "energy_expectation": 36.17846522251509,
+      "infeasible_probability_diagnostic": 0.9092903394634138
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "edge_register_width": 6,
+      "basis_states": 64,
+      "max_amplitude_abs_difference": 1.0007415106216802e-16,
+      "energy_expectation": 15.936999263858384,
+      "infeasible_probability_diagnostic": 0.7437942358652917
+    }
+  ],
+  "test_split_touched": false,
+  "negative_controls_detected": 7,
+  "qpu_runs": 0,
+  "sdk_runs": 0,
+  "performance_claim": false
+}

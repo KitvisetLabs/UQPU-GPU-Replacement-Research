@@ -55,3 +55,6 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 [Conditional readout model](QGR_EXP05_CONDITIONAL_READOUT_2026-12-29.md) 14 prior cases, 28 insufficiency/bias controls. Revise priority to readout scaling and coherent estimation with independent error certification; no actual shot or QPU resource count, EXP00 SDK and EXP01 physical baseline open.
 
 [Supplemental two-point conditional readout bound](QGR_EXP05_IID_READOUT_LOWER_BOUND_2026-12-29.md) conditional necessary count for fixed iid unknown mean, not all estimators; 14+14 controls. Correct prior JSON integer precision using raw output, preserve historical commit. Next coherent estimator and independent phase/precision; EXP00 SDK and EXP01 physical remain open.
+
+## 16:00 TH round
+[EXP00 abstract QAOA phase/mixer](QGR_EXP00_PORTABLE_QAOA_CONTROL_2026-12-29.md) 7 train/validation, 1,696 basis states, 7 sign defects; fixed angles show infeasible mass on cycles, do not treat as optimizer result or accepted output. Actual pinned SDK/measurement still open, EXP01 physical/EXP05 distinct.
