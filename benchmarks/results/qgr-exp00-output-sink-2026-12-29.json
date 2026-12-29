@@ -1,0 +1,86 @@
+{
+  "evidence_class": "ACTUAL_SHARED_HOST_MATCHED_OUTPUT_FILE_SINK",
+  "n": 20,
+  "optimal_count": 184756,
+  "python": "3.12.16",
+  "system": "Linux",
+  "rows": [
+    {
+      "rep": 0,
+      "mode": "streaming",
+      "count": 184756,
+      "bytes": 554268,
+      "digest": "73eab9166a198cb616ab264a34a31ef95b6469dac66657647421a7e1fe31252c",
+      "fsync_elapsed_ns": 1067055781,
+      "accepted_elapsed_ns": 1067643259,
+      "tracemalloc_peak_python_bytes": 136795,
+      "process_peak_rss_kib": 20480,
+      "process_prior_peak_rss_kib": 20480
+    },
+    {
+      "rep": 1,
+      "mode": "streaming",
+      "count": 184756,
+      "bytes": 554268,
+      "digest": "73eab9166a198cb616ab264a34a31ef95b6469dac66657647421a7e1fe31252c",
+      "fsync_elapsed_ns": 1041671550,
+      "accepted_elapsed_ns": 1042275137,
+      "tracemalloc_peak_python_bytes": 136795,
+      "process_peak_rss_kib": 20480,
+      "process_prior_peak_rss_kib": 20480
+    },
+    {
+      "rep": 2,
+      "mode": "streaming",
+      "count": 184756,
+      "bytes": 554268,
+      "digest": "73eab9166a198cb616ab264a34a31ef95b6469dac66657647421a7e1fe31252c",
+      "fsync_elapsed_ns": 1031856693,
+      "accepted_elapsed_ns": 1032446876,
+      "tracemalloc_peak_python_bytes": 136795,
+      "process_peak_rss_kib": 20480,
+      "process_prior_peak_rss_kib": 20480
+    },
+    {
+      "rep": 0,
+      "mode": "materialized-list",
+      "count": 184756,
+      "bytes": 554268,
+      "digest": "73eab9166a198cb616ab264a34a31ef95b6469dac66657647421a7e1fe31252c",
+      "fsync_elapsed_ns": 1022897792,
+      "accepted_elapsed_ns": 1023511668,
+      "tracemalloc_peak_python_bytes": 8411859,
+      "process_peak_rss_kib": 47664,
+      "process_prior_peak_rss_kib": 20480
+    },
+    {
+      "rep": 1,
+      "mode": "materialized-list",
+      "count": 184756,
+      "bytes": 554268,
+      "digest": "73eab9166a198cb616ab264a34a31ef95b6469dac66657647421a7e1fe31252c",
+      "fsync_elapsed_ns": 1023030764,
+      "accepted_elapsed_ns": 1023686068,
+      "tracemalloc_peak_python_bytes": 8411859,
+      "process_peak_rss_kib": 47624,
+      "process_prior_peak_rss_kib": 20480
+    },
+    {
+      "rep": 2,
+      "mode": "materialized-list",
+      "count": 184756,
+      "bytes": 554268,
+      "digest": "73eab9166a198cb616ab264a34a31ef95b6469dac66657647421a7e1fe31252c",
+      "fsync_elapsed_ns": 1043479585,
+      "accepted_elapsed_ns": 1044142193,
+      "tracemalloc_peak_python_bytes": 8411859,
+      "process_peak_rss_kib": 47720,
+      "process_prior_peak_rss_kib": 20480
+    }
+  ],
+  "test_split_touched": false,
+  "qpu_runs": 0,
+  "gpu_runs": 0,
+  "energy": null,
+  "mobile_device": false
+}

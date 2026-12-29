@@ -209,3 +209,5 @@ Observed actual 52519829912 seven exact streamed optimum counts/digests, twenty-
 
 ## 19:30 TH
 [Matched full-output sink](QGR_EXP00_OUTPUT_SINK_RESOURCE_2026-12-29.md) staged actual host RSS/allocation/file sink; R02 linked, no physical QPU.
+
+Observed actual52521135373 matched six workers, measured host memory difference, not speed advantage. [Sink batching](QGR_EXP00_SINK_BATCHING_2026-12-29.md) staged untraced rotating repeats, no peak/device measurement.
