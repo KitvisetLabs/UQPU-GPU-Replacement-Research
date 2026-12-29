@@ -2667,3 +2667,9 @@ Research-Sync: main
 [Qiskit actual run](docs/QGR_EXP00_QISKIT_ACCEPTANCE_CONTRAST_2026-12-29.md) 52492051578/job 162392386454 success, 7 cases/18 rejects. Star feasibility ~1 but joint accepted quality worse 5/7 at fixed angles; retain adverse result, no fair budget or optimizer winner.
 
 Research-Sync: main
+
+
+## 2026-12-29 16:40 TH — matched ideal evaluation grid
+[32 grid points per case/method](docs/QGR_EXP00_MATCHED_IDEAL_GRID_2026-12-29.md), 448 ideal evaluations and 14 truncated-grid rejects; star best-grid accepted higher all 7 but 1.85–4.53× abstract gate lists. Prior fixed-angle adverse finding retained; equal resource/native comparison and heldout remain open.
+
+Research-Sync: main
