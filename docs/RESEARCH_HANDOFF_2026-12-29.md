@@ -195,3 +195,5 @@ Observed actual 52516751073 uniform clique: 7 analytic witnesses, Gray independe
 
 ## 19:10 TH
 [Nonuniform signed strata](QGR_EXP00_NONUNIFORM_STRATA_2026-12-29.md) staged fixed seed synthetic-only; actual CI pending, all physical gates unchanged.
+
+Observed actual 52517739057 nine exact nonuniform witnesses. [Output resource admission](QGR_EXP00_OUTPUT_RESOURCE_ADMISSION_2026-12-29.md) staged shared accepted-task methodology with local-only Kitviset; no native resource claim or cloud substitution.
