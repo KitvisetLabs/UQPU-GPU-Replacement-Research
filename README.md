@@ -1104,4 +1104,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 [Separate synthetic cycle-rank scaling](docs/QGR_EXP00_CYCLE_RANK_SCALING_2026-12-29.md) actual 8 synthetic rank/output cases, not frozen workload/heldout.
 
-[EXP00 one-witness exact syndrome DP](docs/QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged; output contracts separate, no heldout/hardware.
+[EXP00 one-witness exact syndrome DP](docs/QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) actual15 exact witness/full-output controls, different output costs; no heldout/hardware.

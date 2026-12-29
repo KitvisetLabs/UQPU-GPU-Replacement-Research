@@ -179,3 +179,5 @@ Observed actual 52513761130 eight synthetic rank scaling controls, rank fixed ve
 
 ## 18:50 TH
 [One exact witness vs full output DP](QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged, actual 15-case host controls pending. Output distinction and strict inverse gate unchanged; common corpus map remains pinned.
+
+Observed actual 52514857125 one-witness/full-output comparison, 15 exact witnesses with same states; rank6 output multiplicity cost dramatic. Match output task before comparison; next signed preference consistency filter, strict inverse and actual GPU/QPU open.

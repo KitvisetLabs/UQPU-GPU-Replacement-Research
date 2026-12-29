@@ -249,3 +249,5 @@ Observed 52513186608 exact cycle-syndrome CPU comparator 7/7, actual states/timi
 Observed actual 52513761130 separate synthetic rank scaling 8/8, state/output growth adverse, frozen split unchanged, no hardware.
 
 [One exact witness DP](QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged; not full argmax, no hardware comparison.
+
+Observed 52514857125 actual 15 one-witness/full-output cases, separate output work, no hardware/heldout.

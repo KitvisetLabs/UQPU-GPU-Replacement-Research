@@ -1,0 +1,658 @@
+{
+  "evidence_class": "ACTUAL_SHARED_HOST_EXACT_SINGLE_WITNESS_VS_FULL_OUTPUT",
+  "rows": [
+    {
+      "id": "train-star5",
+      "scope": "frozen-train-validation",
+      "cycle_rank": 0,
+      "state_transitions": 8,
+      "peak_states": 1,
+      "full_argmax_count": 2,
+      "single_witness_count": 1,
+      "optimum_exact": "5",
+      "witness": "01010",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          10866.2,
+          10185.0,
+          9844.6,
+          9740.4,
+          9902.8,
+          9838.6,
+          9798.4,
+          9756.4,
+          9742.4,
+          9730.6,
+          9678.4
+        ],
+        "median_ns": 9798.4
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          9107.4,
+          11180.6,
+          8681.0,
+          8534.8,
+          8879.2,
+          8737.0,
+          8626.8,
+          8687.0,
+          8680.8,
+          8875.2,
+          8640.8
+        ],
+        "median_ns": 8687.0
+      }
+    },
+    {
+      "id": "train-cycle4",
+      "scope": "frozen-train-validation",
+      "cycle_rank": 1,
+      "state_transitions": 14,
+      "peak_states": 2,
+      "full_argmax_count": 2,
+      "single_witness_count": 1,
+      "optimum_exact": "5/2",
+      "witness": "0110",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          11461.0,
+          11200.6,
+          11006.4,
+          11094.4,
+          10912.4,
+          10974.4,
+          10966.2,
+          10940.2,
+          12877.2,
+          10972.2,
+          11032.6
+        ],
+        "median_ns": 11006.4
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          9896.8,
+          9438.2,
+          9420.0,
+          9418.0,
+          9426.0,
+          9406.0,
+          9420.0,
+          9472.2,
+          9498.2,
+          9478.0,
+          9464.0
+        ],
+        "median_ns": 9438.2
+      }
+    },
+    {
+      "id": "train-path6",
+      "scope": "frozen-train-validation",
+      "cycle_rank": 0,
+      "state_transitions": 10,
+      "peak_states": 1,
+      "full_argmax_count": 2,
+      "single_witness_count": 1,
+      "optimum_exact": "6",
+      "witness": "001001",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          11200.6,
+          11038.4,
+          11471.0,
+          13870.6,
+          11050.4,
+          11098.4,
+          11156.6,
+          11256.6,
+          10992.2,
+          11180.6,
+          11152.6
+        ],
+        "median_ns": 11156.6
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          9982.8,
+          9880.6,
+          9900.8,
+          9886.8,
+          9934.8,
+          9894.8,
+          9884.8,
+          9856.6,
+          9860.6,
+          9844.8,
+          9834.6
+        ],
+        "median_ns": 9884.8
+      }
+    },
+    {
+      "id": "train-branch6",
+      "scope": "frozen-train-validation",
+      "cycle_rank": 0,
+      "state_transitions": 10,
+      "peak_states": 1,
+      "full_argmax_count": 2,
+      "single_witness_count": 1,
+      "optimum_exact": "21/5",
+      "witness": "010011",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          11126.6,
+          11040.4,
+          11142.6,
+          11042.4,
+          11016.4,
+          11032.4,
+          12082.0,
+          11076.4,
+          11212.6,
+          11290.8,
+          11068.4
+        ],
+        "median_ns": 11076.4
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          9916.8,
+          9942.8,
+          10000.8,
+          9948.8,
+          9932.8,
+          11807.6,
+          9981.0,
+          9920.8,
+          9940.8,
+          9984.8,
+          9944.8
+        ],
+        "median_ns": 9944.8
+      }
+    },
+    {
+      "id": "validation-grid2x4",
+      "scope": "frozen-train-validation",
+      "cycle_rank": 3,
+      "state_transitions": 106,
+      "peak_states": 8,
+      "full_argmax_count": 2,
+      "single_witness_count": 1,
+      "optimum_exact": "8",
+      "witness": "01101001",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          39566.8,
+          39156.2,
+          40891.0,
+          39244.4,
+          39238.4,
+          39378.6,
+          39759.2,
+          41101.2,
+          39082.2,
+          39348.6,
+          54589.2
+        ],
+        "median_ns": 39378.6
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          47542.8,
+          42202.8,
+          34687.6,
+          41429.6,
+          29788.4,
+          29718.2,
+          33469.8,
+          30960.0,
+          29702.2,
+          29479.8,
+          29557.8
+        ],
+        "median_ns": 30960.0
+      }
+    },
+    {
+      "id": "validation-prism6",
+      "scope": "frozen-train-validation",
+      "cycle_rank": 4,
+      "state_transitions": 134,
+      "peak_states": 16,
+      "full_argmax_count": 2,
+      "single_witness_count": 1,
+      "optimum_exact": "53/10",
+      "witness": "011110",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          49509.6,
+          47725.0,
+          45884.4,
+          46216.8,
+          49561.8,
+          45646.0,
+          45253.4,
+          45349.6,
+          49193.2,
+          45555.8,
+          45645.8
+        ],
+        "median_ns": 45884.4
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          33283.6,
+          33019.2,
+          47985.6,
+          33061.2,
+          33794.4,
+          33085.2,
+          33011.0,
+          37501.8,
+          33680.0,
+          33457.8,
+          33952.6
+        ],
+        "median_ns": 33457.8
+      }
+    },
+    {
+      "id": "validation-k23",
+      "scope": "frozen-train-validation",
+      "cycle_rank": 2,
+      "state_transitions": 38,
+      "peak_states": 4,
+      "full_argmax_count": 4,
+      "single_witness_count": 1,
+      "optimum_exact": "7/2",
+      "witness": "01101",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          22637.8,
+          22417.4,
+          24993.2,
+          22331.4,
+          22539.4,
+          22459.4,
+          22685.8,
+          22387.4,
+          22501.4,
+          22489.4,
+          22479.4
+        ],
+        "median_ns": 22489.4
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          14884.0,
+          14810.0,
+          14816.0,
+          14784.0,
+          14772.0,
+          14718.0,
+          14768.0,
+          14822.0,
+          14866.2,
+          14822.0,
+          14964.2
+        ],
+        "median_ns": 14816.0
+      }
+    },
+    {
+      "id": "synthetic-cactus-r0-tail16",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 0,
+      "state_transitions": 32,
+      "peak_states": 1,
+      "full_argmax_count": 2,
+      "single_witness_count": 1,
+      "optimum_exact": "8",
+      "witness": "01100110011001100",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          28232.0,
+          26675.6,
+          26713.8,
+          26539.6,
+          26461.4,
+          26325.2,
+          26295.2,
+          27823.4,
+          26331.2,
+          26653.6,
+          26269.2
+        ],
+        "median_ns": 26539.6
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          24021.8,
+          23837.6,
+          24168.0,
+          25287.6,
+          23743.4,
+          23801.4,
+          23731.4,
+          23757.4,
+          23773.4,
+          23775.4,
+          23767.2
+        ],
+        "median_ns": 23775.4
+      }
+    },
+    {
+      "id": "synthetic-cactus-r1-tail0",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 1,
+      "state_transitions": 10,
+      "peak_states": 2,
+      "full_argmax_count": 6,
+      "single_witness_count": 1,
+      "optimum_exact": "2",
+      "witness": "011",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          17836.6,
+          15366.8,
+          15336.8,
+          15284.8,
+          15366.8,
+          15298.8,
+          15310.8,
+          15402.8,
+          15314.8,
+          15284.6,
+          15332.8
+        ],
+        "median_ns": 15332.8
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          7987.8,
+          7875.6,
+          7933.8,
+          7861.6,
+          9386.0,
+          7952.0,
+          7891.6,
+          7909.6,
+          7863.6,
+          7943.8,
+          7889.8
+        ],
+        "median_ns": 7909.6
+      }
+    },
+    {
+      "id": "synthetic-cactus-r2-tail0",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 2,
+      "state_transitions": 34,
+      "peak_states": 4,
+      "full_argmax_count": 18,
+      "single_witness_count": 1,
+      "optimum_exact": "4",
+      "witness": "01111",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          49932.2,
+          50076.4,
+          51152.2,
+          49531.8,
+          50118.6,
+          49531.6,
+          50978.0,
+          49611.8,
+          50244.6,
+          49966.4,
+          51184.2
+        ],
+        "median_ns": 50076.4
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          13854.6,
+          13708.4,
+          13798.6,
+          13690.4,
+          13786.4,
+          13834.6,
+          14022.8,
+          13892.8,
+          13812.6,
+          13814.6,
+          15463.2
+        ],
+        "median_ns": 13814.6
+      }
+    },
+    {
+      "id": "synthetic-cactus-r4-tail0",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 4,
+      "state_transitions": 218,
+      "peak_states": 16,
+      "full_argmax_count": 162,
+      "single_witness_count": 1,
+      "optimum_exact": "8",
+      "witness": "011111111",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          683783.6,
+          600317.4,
+          601519.2,
+          669566.6,
+          603336.0,
+          611860.6,
+          681688.4,
+          597092.6,
+          594620.8,
+          688829.0,
+          603269.8
+        ],
+        "median_ns": 603336.0
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          50635.4,
+          46407.2,
+          46034.6,
+          46411.0,
+          45870.4,
+          62449.0,
+          46433.0,
+          47494.8,
+          46649.4,
+          50419.0,
+          45902.4
+        ],
+        "median_ns": 46433.0
+      }
+    },
+    {
+      "id": "synthetic-cactus-r6-tail0",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 6,
+      "state_transitions": 1146,
+      "peak_states": 64,
+      "full_argmax_count": 1458,
+      "single_witness_count": 1,
+      "optimum_exact": "12",
+      "witness": "0111111111111",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          7644304.0,
+          7749773.0,
+          7679346.2,
+          7544275.2,
+          8118874.2,
+          6982328.8,
+          6738730.4,
+          6758553.8,
+          6763733.6,
+          6843985.0,
+          6967945.6
+        ],
+        "median_ns": 6982328.8
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          310850.6,
+          315425.4,
+          237483.4,
+          190341.2,
+          187152.4,
+          189682.2,
+          189774.4,
+          190397.4,
+          210028.6,
+          191160.4,
+          190573.6
+        ],
+        "median_ns": 190573.6
+      }
+    },
+    {
+      "id": "synthetic-cactus-r2-tail16",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 2,
+      "state_transitions": 162,
+      "peak_states": 4,
+      "full_argmax_count": 18,
+      "single_witness_count": 1,
+      "optimum_exact": "12",
+      "witness": "011111100110011001100",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          162714.0,
+          163811.8,
+          165690.6,
+          180242.2,
+          165895.0,
+          165222.0,
+          161694.6,
+          161864.8,
+          161720.6,
+          161015.6,
+          161101.8
+        ],
+        "median_ns": 162714.0
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          47901.2,
+          44302.0,
+          44145.6,
+          44219.8,
+          46278.8,
+          44288.0,
+          44330.0,
+          44163.8,
+          44278.0,
+          47158.2,
+          44117.8
+        ],
+        "median_ns": 44288.0
+      }
+    },
+    {
+      "id": "synthetic-cactus-r2-tail64",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 2,
+      "state_transitions": 546,
+      "peak_states": 4,
+      "full_argmax_count": 18,
+      "single_witness_count": 1,
+      "optimum_exact": "36",
+      "witness": "011111100110011001100110011001100110011001100110011001100110011001100",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          564778.6,
+          562835.6,
+          558152.8,
+          563130.0,
+          560091.4,
+          579528.4,
+          563725.0,
+          559450.6,
+          562409.0,
+          566112.4,
+          558873.6
+        ],
+        "median_ns": 562835.6
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          152875.6,
+          151497.4,
+          154383.6,
+          153346.2,
+          155469.4,
+          153804.8,
+          159186.8,
+          206799.8,
+          154459.8,
+          150293.6,
+          152821.6
+        ],
+        "median_ns": 153804.8
+      }
+    },
+    {
+      "id": "synthetic-cactus-r4-tail64",
+      "scope": "separate-synthetic-control",
+      "cycle_rank": 4,
+      "state_transitions": 2266,
+      "peak_states": 16,
+      "full_argmax_count": 162,
+      "single_witness_count": 1,
+      "optimum_exact": "40",
+      "witness": "0111111111100110011001100110011001100110011001100110011001100110011001100",
+      "full_output_resident": {
+        "all_batch_mean_ns": [
+          5256322.4,
+          5339045.4,
+          5197955.4,
+          5295394.4,
+          5272135.8,
+          5522500.4,
+          5474893.6,
+          5532100.8,
+          5239104.8,
+          5213759.0,
+          5223110.8
+        ],
+        "median_ns": 5272135.8
+      },
+      "single_witness_resident": {
+        "all_batch_mean_ns": [
+          448830.0,
+          447930.8,
+          450334.2,
+          444938.2,
+          448066.8,
+          474386.0,
+          450947.2,
+          446250.0,
+          447043.2,
+          444810.0,
+          443243.6
+        ],
+        "median_ns": 447930.8
+      }
+    }
+  ],
+  "repetitions": 11,
+  "calls_per_batch": 5,
+  "exact_witness_controls": 15,
+  "one_witness_is_full_argmax": false,
+  "test_split_touched": false,
+  "gpu_runs": 0,
+  "qpu_runs": 0,
+  "matched_physical_work_claim": false
+}

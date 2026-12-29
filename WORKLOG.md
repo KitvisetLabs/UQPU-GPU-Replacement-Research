@@ -2781,3 +2781,5 @@ Research-Sync: main
 - 18:47 TH actual 52513761130 synthetic rank scaling eight analytic checks, rank2 tail64 keeps4 states/18 optima, rank6 gives64/1458; not hardware benchmark.
 
 - 18:50 TH [single-witness versus all-optima DP](docs/QGR_EXP00_SINGLE_WITNESS_SYNDROME_DP_2026-12-29.md) staged; actual timing pending.
+
+- 18:53 TH actual 52514857125 one-witness/full-output 15 exact controls; r6 synthetic 1458 optima full6.98ms vs one0.191ms, unequal output scopes; no hardware.
