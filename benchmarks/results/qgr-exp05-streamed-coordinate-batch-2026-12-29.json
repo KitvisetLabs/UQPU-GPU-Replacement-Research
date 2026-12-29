@@ -1,0 +1,72 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_COORDINATE_BATCH",
+  "rows": [
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 1,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 1838994,
+          "traced_peak_bytes": 44555
+        },
+        "prefix": {
+          "joint_median_ns": 3469055,
+          "traced_peak_bytes": 271067
+        }
+      },
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "mixed-quarter",
+      "count": 16,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 4449358,
+          "traced_peak_bytes": 46102
+        },
+        "prefix": {
+          "joint_median_ns": 3324187,
+          "traced_peak_bytes": 273326
+        }
+      },
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 1,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 3841525,
+          "traced_peak_bytes": 145387
+        },
+        "prefix": {
+          "joint_median_ns": 5934901,
+          "traced_peak_bytes": 434091
+        }
+      },
+      "same_output_and_receipt": true
+    },
+    {
+      "n": 1024,
+      "shape": "dense-alternating",
+      "count": 16,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 7691712,
+          "traced_peak_bytes": 147106
+        },
+        "prefix": {
+          "joint_median_ns": 5952107,
+          "traced_peak_bytes": 436350
+        }
+      },
+      "same_output_and_receipt": true
+    }
+  ],
+  "trials": 3,
+  "python_traced_only": true,
+  "qpu_runs": 0
+}
