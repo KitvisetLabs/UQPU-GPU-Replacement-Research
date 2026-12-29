@@ -220,3 +220,6 @@ Observed actual52521432289 nine rotated same-output sink runs, caps3/192/12288B,
 Observed actual52522803936 three publication states. [Scoped sink reconciliation](QGR_EXP00_SCOPED_SINK_RECONCILIATION_2026-12-29.md) staged no overwrite, exact scope/digest, no hardware.
 
 Observed actual52523079566 six scoped reconciliation cases: exact expected task/digest with host sync accepted; same bytes wrong task, unknown receipt, missing/corrupt target, repeated sync failure not accepted; visible bytes preserved and no overwrite. Synthetic isolated directory, no hostile path or actual power-loss proof.
+
+## 19:50 TH
+[Graph path identity](QGR_EXP00_SINK_PATH_IDENTITY_2026-12-29.md) staged R04 deterministic interposition, no physical gates advanced.

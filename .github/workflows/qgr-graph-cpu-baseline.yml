@@ -22,6 +22,7 @@ on:
       - "benchmarks/experiments/qgr_graph_sink_batching.py"
       - "benchmarks/experiments/qgr_graph_sink_receipt.py"
       - "benchmarks/experiments/qgr_graph_sink_reconcile.py"
+      - "benchmarks/experiments/qgr_graph_sink_identity.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
       - "benchmarks/manifests/qaoa-parity-heldout-2026-10-30.json"
       - "benchmarks/references/qaoa-parity-exact-references-2026-10-30.json"
@@ -46,6 +47,7 @@ on:
       - "benchmarks/experiments/qgr_graph_sink_batching.py"
       - "benchmarks/experiments/qgr_graph_sink_receipt.py"
       - "benchmarks/experiments/qgr_graph_sink_reconcile.py"
+      - "benchmarks/experiments/qgr_graph_sink_identity.py"
       - ".github/workflows/qgr-graph-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -102,6 +104,8 @@ jobs:
         run: python benchmarks/experiments/qgr_graph_sink_receipt.py
       - name: Run scoped exact output sink reconciliation
         run: python benchmarks/experiments/qgr_graph_sink_reconcile.py
+      - name: Run graph sink path identity and mutation controls
+        run: python benchmarks/experiments/qgr_graph_sink_identity.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
