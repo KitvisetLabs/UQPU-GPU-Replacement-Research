@@ -46,6 +46,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_staged_route_benchmark.py"
       - "benchmarks/experiments/qgr_exp05_staged_weighted_scan.py"
       - "benchmarks/experiments/qgr_exp05_weighted_staged_e2e.py"
+      - "benchmarks/experiments/qgr_exp05_staged_exchange_storage.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -92,6 +93,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_staged_route_benchmark.py"
       - "benchmarks/experiments/qgr_exp05_staged_weighted_scan.py"
       - "benchmarks/experiments/qgr_exp05_weighted_staged_e2e.py"
+      - "benchmarks/experiments/qgr_exp05_staged_exchange_storage.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -196,6 +198,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_staged_weighted_scan.py
       - name: Measure weighted staged end-to-end route
         run: python benchmarks/experiments/qgr_exp05_weighted_staged_e2e.py
+      - name: Test staged exchange retained storage
+        run: python benchmarks/experiments/qgr_exp05_staged_exchange_storage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

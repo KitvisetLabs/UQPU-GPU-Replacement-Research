@@ -1,0 +1,3 @@
+# Actual staged exchange storage — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual same-partition compressed source retained, expanded stage and serialized output+receipt file, predeclared exact logical total; unknown/short deny created stage/output. Not physical capacity or protection. [Prior weighted route](QGR_EXP05_WEIGHTED_STAGED_E2E_2026-12-30.md), CPython/PSF3.12.16 [pathlib](https://docs.python.org/3.12/library/pathlib.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): PT all retained representations, YA cap adverse, DS no physical claims. [Runner](../benchmarks/experiments/qgr_exp05_staged_exchange_storage.py). Actual CI pending.
