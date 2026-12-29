@@ -2705,3 +2705,5 @@ Research-Sync: main
 Research-Sync: main
 
 - 2026-12-29 17:10 TH: [static synthetic routing](docs/QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) staged; exact SDK logs needed before claims.
+
+- 17:14 TH actual run 52498434153 passed, 14 layout-aware equivalences, 14 omitted SX and illegal-edge negative; synthetic line CX adverse all7; raw record retained.

@@ -173,3 +173,5 @@ The next agent should implement the independent EXP-00 evaluator and tests first
 [Actual all-angle synthetic Qiskit proxy](QGR_EXP00_ALL_ANGLE_BASIS_PROXY_2026-12-29.md): 448 translations, 14 selected-point SDK equivalence/score and 84 cap checks; no target map/native cost or final comparison.
 
 [17:10 EXP00 static synthetic line routing](QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) staged; no actual hardware or holdout; expect layout-aware controls and routing counts.
+
+Observed 52498434153 SDK success; 14 equivalences, all star fixed-angle synthetic line CX larger, actual hardware and heldout absent.

@@ -93,3 +93,5 @@ See [canonical scope audit and exact source links](RESEARCH_SCOPE_AUDIT_2026-12-
 
 ## 17:10 TH
 [Static synthetic line routing](QGR_EXP00_STATIC_LINE_ROUTING_2026-12-29.md) staged; inspect exact SDK output before claims. Actual saved target and measured EXP01 remain open.
+
+Observed actual static line run 52498434153 passed; 14 exact controls, raw statevector mismatches without layout ten, adverse star line CX all 7. No actual calibrated target. Next equal-width synthetic graph and saved topology subset, EXP01 baseline.

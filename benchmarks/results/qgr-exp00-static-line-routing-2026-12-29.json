@@ -1,0 +1,417 @@
+{
+  "evidence_class": "PINNED_SDK_SYNTHETIC_STATIC_LINE_ROUTING_ONLY",
+  "qiskit_version": "2.5.2",
+  "basis": [
+    "rz",
+    "sx",
+    "x",
+    "cx"
+  ],
+  "coupling": "bidirectional line of each circuit width; identity initial layout",
+  "optimization_level": 0,
+  "seed_transpiler": 42,
+  "manifest_sha256": "b38bd65557b011a5519eae7a1360ed72cc31d9f141f16ad1f7bfa72a5c72ef7d",
+  "rows": [
+    {
+      "id": "train-star5",
+      "split": "train",
+      "ordinary": {
+        "width": 4,
+        "line_counts": {
+          "rz": 24,
+          "sx": 12
+        },
+        "line_depth": 9,
+        "unrouted_counts": {
+          "rz": 24,
+          "sx": 12
+        },
+        "unrouted_depth": 9,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw_statevector_matches": true
+      },
+      "star": {
+        "width": 8,
+        "line_counts": {
+          "rz": 49,
+          "cx": 44,
+          "sx": 20
+        },
+        "line_depth": 41,
+        "unrouted_counts": {
+          "rz": 49,
+          "sx": 20,
+          "cx": 14
+        },
+        "unrouted_depth": 26,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          7,
+          3,
+          4,
+          5,
+          6
+        ],
+        "raw_statevector_matches": false
+      }
+    },
+    {
+      "id": "train-cycle4",
+      "split": "train",
+      "ordinary": {
+        "width": 4,
+        "line_counts": {
+          "rz": 25,
+          "sx": 12,
+          "cx": 6
+        },
+        "line_depth": 16,
+        "unrouted_counts": {
+          "rz": 25,
+          "sx": 12,
+          "cx": 6
+        },
+        "unrouted_depth": 16,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw_statevector_matches": true
+      },
+      "star": {
+        "width": 7,
+        "line_counts": {
+          "cx": 81,
+          "rz": 46,
+          "sx": 19
+        },
+        "line_depth": 93,
+        "unrouted_counts": {
+          "rz": 46,
+          "sx": 19,
+          "cx": 18
+        },
+        "unrouted_depth": 46,
+        "final_index_layout": [
+          0,
+          1,
+          6,
+          2,
+          3,
+          5,
+          4
+        ],
+        "raw_statevector_matches": false
+      }
+    },
+    {
+      "id": "train-path6",
+      "split": "train",
+      "ordinary": {
+        "width": 5,
+        "line_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "line_depth": 9,
+        "unrouted_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "unrouted_depth": 9,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "raw_statevector_matches": true
+      },
+      "star": {
+        "width": 10,
+        "line_counts": {
+          "cx": 215,
+          "rz": 61,
+          "sx": 25
+        },
+        "line_depth": 157,
+        "unrouted_counts": {
+          "rz": 61,
+          "cx": 32,
+          "sx": 25
+        },
+        "unrouted_depth": 64,
+        "final_index_layout": [
+          8,
+          0,
+          1,
+          2,
+          3,
+          9,
+          7,
+          4,
+          5,
+          6
+        ],
+        "raw_statevector_matches": false
+      }
+    },
+    {
+      "id": "train-branch6",
+      "split": "train",
+      "ordinary": {
+        "width": 5,
+        "line_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "line_depth": 9,
+        "unrouted_counts": {
+          "rz": 30,
+          "sx": 15
+        },
+        "unrouted_depth": 9,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "raw_statevector_matches": true
+      },
+      "star": {
+        "width": 10,
+        "line_counts": {
+          "cx": 135,
+          "rz": 61,
+          "sx": 25
+        },
+        "line_depth": 97,
+        "unrouted_counts": {
+          "rz": 61,
+          "sx": 25,
+          "cx": 24
+        },
+        "unrouted_depth": 37,
+        "final_index_layout": [
+          5,
+          9,
+          0,
+          1,
+          8,
+          4,
+          6,
+          3,
+          2,
+          7
+        ],
+        "raw_statevector_matches": false
+      }
+    },
+    {
+      "id": "validation-grid2x4",
+      "split": "validation",
+      "ordinary": {
+        "width": 10,
+        "line_counts": {
+          "cx": 75,
+          "rz": 63,
+          "sx": 30
+        },
+        "line_depth": 59,
+        "unrouted_counts": {
+          "rz": 63,
+          "sx": 30,
+          "cx": 18
+        },
+        "unrouted_depth": 28,
+        "final_index_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          8,
+          7
+        ],
+        "raw_statevector_matches": false
+      },
+      "star": {
+        "width": 17,
+        "line_counts": {
+          "cx": 631,
+          "rz": 112,
+          "sx": 47
+        },
+        "line_depth": 304,
+        "unrouted_counts": {
+          "rz": 112,
+          "cx": 58,
+          "sx": 47
+        },
+        "unrouted_depth": 63,
+        "final_index_layout": [
+          1,
+          0,
+          2,
+          16,
+          3,
+          4,
+          5,
+          14,
+          15,
+          6,
+          13,
+          9,
+          7,
+          10,
+          12,
+          8,
+          11
+        ],
+        "raw_statevector_matches": false
+      }
+    },
+    {
+      "id": "validation-prism6",
+      "split": "validation",
+      "ordinary": {
+        "width": 9,
+        "line_counts": {
+          "cx": 78,
+          "rz": 58,
+          "sx": 27
+        },
+        "line_depth": 75,
+        "unrouted_counts": {
+          "rz": 58,
+          "sx": 27,
+          "cx": 24
+        },
+        "unrouted_depth": 37,
+        "final_index_layout": [
+          1,
+          2,
+          5,
+          0,
+          3,
+          4,
+          8,
+          7,
+          6
+        ],
+        "raw_statevector_matches": false
+      },
+      "star": {
+        "width": 14,
+        "line_counts": {
+          "cx": 394,
+          "rz": 97,
+          "sx": 41
+        },
+        "line_depth": 191,
+        "unrouted_counts": {
+          "rz": 97,
+          "cx": 46,
+          "sx": 41
+        },
+        "unrouted_depth": 55,
+        "final_index_layout": [
+          0,
+          5,
+          13,
+          1,
+          12,
+          2,
+          3,
+          11,
+          4,
+          6,
+          10,
+          7,
+          9,
+          8
+        ],
+        "raw_statevector_matches": false
+      }
+    },
+    {
+      "id": "validation-k23",
+      "split": "validation",
+      "ordinary": {
+        "width": 6,
+        "line_counts": {
+          "rz": 38,
+          "cx": 33,
+          "sx": 18
+        },
+        "line_depth": 45,
+        "unrouted_counts": {
+          "rz": 38,
+          "sx": 18,
+          "cx": 12
+        },
+        "unrouted_depth": 23,
+        "final_index_layout": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "raw_statevector_matches": false
+      },
+      "star": {
+        "width": 10,
+        "line_counts": {
+          "cx": 160,
+          "rz": 67,
+          "sx": 28
+        },
+        "line_depth": 115,
+        "unrouted_counts": {
+          "rz": 67,
+          "sx": 28,
+          "cx": 28
+        },
+        "unrouted_depth": 29,
+        "final_index_layout": [
+          1,
+          0,
+          4,
+          9,
+          2,
+          5,
+          7,
+          3,
+          6,
+          8
+        ],
+        "raw_statevector_matches": false
+      }
+    }
+  ],
+  "layout_aware_equivalence_checks": 14,
+  "missing_sx_defects_detected": 14,
+  "nonadjacent_CX_defect_detected": true,
+  "test_split_touched": false,
+  "provider_jobs": 0,
+  "qpu_runs": 0,
+  "actual_target": null,
+  "physical_native_claim": false
+}
