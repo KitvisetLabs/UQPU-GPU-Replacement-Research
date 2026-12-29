@@ -1,0 +1,61 @@
+{
+  "evidence_class": "ACTUAL_HOST_STAGED_EXCHANGE_STORAGE",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "mode": "exact",
+      "retained_source": 1372,
+      "expanded_stage": 2064,
+      "required_logical": 3803,
+      "created_bytes": 2431,
+      "accepted": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "mode": "short",
+      "retained_source": 1372,
+      "expanded_stage": 2064,
+      "required_logical": 3803,
+      "created_bytes": 0,
+      "accepted": false
+    },
+    {
+      "shape": "mixed-quarter",
+      "mode": "unknown",
+      "retained_source": 1372,
+      "expanded_stage": 2064,
+      "required_logical": 3803,
+      "created_bytes": 0,
+      "accepted": false
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "exact",
+      "retained_source": 4838,
+      "expanded_stage": 7440,
+      "required_logical": 12645,
+      "created_bytes": 7807,
+      "accepted": true
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "short",
+      "retained_source": 4838,
+      "expanded_stage": 7440,
+      "required_logical": 12645,
+      "created_bytes": 0,
+      "accepted": false
+    },
+    {
+      "shape": "dense-alternating",
+      "mode": "unknown",
+      "retained_source": 4838,
+      "expanded_stage": 7440,
+      "required_logical": 12645,
+      "created_bytes": 0,
+      "accepted": false
+    }
+  ],
+  "physical_capacity_authoritative": false,
+  "qpu_runs": 0
+}

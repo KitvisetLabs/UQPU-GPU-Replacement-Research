@@ -1,0 +1,90 @@
+{
+  "evidence_class": "ACTUAL_HOST_WEIGHTED_STAGED_E2E",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "chunk_size": 128,
+      "frame_bytes": 1372,
+      "routes": {
+        "weighted": {
+          "joint_median_ns": 4982416,
+          "traced_peak_bytes": 22136
+        },
+        "direct-staged": {
+          "joint_median_ns": 13313656,
+          "traced_peak_bytes": 22096
+        },
+        "retained": {
+          "joint_median_ns": 6397292,
+          "traced_peak_bytes": 48264
+        }
+      },
+      "same_output_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "chunk_size": 2048,
+      "frame_bytes": 274,
+      "routes": {
+        "weighted": {
+          "joint_median_ns": 4887545,
+          "traced_peak_bytes": 22942
+        },
+        "direct-staged": {
+          "joint_median_ns": 13115060,
+          "traced_peak_bytes": 23062
+        },
+        "retained": {
+          "joint_median_ns": 6195301,
+          "traced_peak_bytes": 48264
+        }
+      },
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "chunk_size": 128,
+      "frame_bytes": 4838,
+      "routes": {
+        "weighted": {
+          "joint_median_ns": 7973969,
+          "traced_peak_bytes": 25458
+        },
+        "direct-staged": {
+          "joint_median_ns": 52142370,
+          "traced_peak_bytes": 25418
+        },
+        "retained": {
+          "joint_median_ns": 10817591,
+          "traced_peak_bytes": 154644
+        }
+      },
+      "same_output_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "chunk_size": 2048,
+      "frame_bytes": 585,
+      "routes": {
+        "weighted": {
+          "joint_median_ns": 8296138,
+          "traced_peak_bytes": 23193
+        },
+        "direct-staged": {
+          "joint_median_ns": 51020788,
+          "traced_peak_bytes": 23193
+        },
+        "retained": {
+          "joint_median_ns": 10491189,
+          "traced_peak_bytes": 154580
+        }
+      },
+      "same_output_receipt": true
+    }
+  ],
+  "trials": 3,
+  "input_frame_prebuilt": true,
+  "python_traced_only": true,
+  "filesystem_cache_uncontrolled": true,
+  "qpu_runs": 0
+}
