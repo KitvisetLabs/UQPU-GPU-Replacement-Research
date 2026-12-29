@@ -1,0 +1,3 @@
+# Staged wire candidate storage — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual compressed source retained, expanded file stage and hardlink versus independent copy candidate, unique inode logical budget vs path sum, short copy deny. No production publication or native capacity. [Prior exchange](QGR_EXP05_STAGED_EXCHANGE_STORAGE_2026-12-30.md), CPython/PSF3.12.16 [os](https://docs.python.org/3.12/library/os.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md): PT retained/alias identity, YA short cap, DS no publication. [Runner](../benchmarks/experiments/qgr_exp05_staged_publication_budget.py). Actual CI pending.
