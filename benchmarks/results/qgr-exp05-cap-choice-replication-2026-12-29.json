@@ -1,0 +1,168 @@
+{
+  "evidence_class": "ACTUAL_HOST_CAP_CHOICE_REPLICATION",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 0,
+      "calibration_max_peak": {
+        "stream": 46158,
+        "prefix": 273382
+      },
+      "repetition_peaks": {
+        "stream": [
+          46158,
+          46158,
+          46158
+        ],
+        "prefix": [
+          273382,
+          273382,
+          273382
+        ]
+      },
+      "max_times_ns": {
+        "stream": 8103368,
+        "prefix": 6582510
+      },
+      "choices": {
+        "131072": {
+          "frozen_choice": "stream",
+          "observed_choice": "stream",
+          "chosen_fits": true,
+          "agreement": true
+        },
+        "524288": {
+          "frozen_choice": "prefix",
+          "observed_choice": "prefix",
+          "chosen_fits": true,
+          "agreement": true
+        }
+      },
+      "strict_scalar_error": 6.508535477874453e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "retained_synthetic_bytes": 262144,
+      "calibration_max_peak": {
+        "stream": 308303,
+        "prefix": 535527
+      },
+      "repetition_peaks": {
+        "stream": [
+          308303,
+          308303,
+          308303
+        ],
+        "prefix": [
+          535527,
+          535527,
+          535527
+        ]
+      },
+      "max_times_ns": {
+        "stream": 8209817,
+        "prefix": 6092125
+      },
+      "choices": {
+        "131072": {
+          "frozen_choice": null,
+          "observed_choice": null,
+          "chosen_fits": true,
+          "agreement": true
+        },
+        "524288": {
+          "frozen_choice": "stream",
+          "observed_choice": "stream",
+          "chosen_fits": true,
+          "agreement": true
+        }
+      },
+      "strict_scalar_error": 6.508535477874453e-17,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 0,
+      "calibration_max_peak": {
+        "stream": 147562,
+        "prefix": 436518
+      },
+      "repetition_peaks": {
+        "stream": [
+          147098,
+          147098,
+          147098
+        ],
+        "prefix": [
+          436342,
+          436342,
+          436342
+        ]
+      },
+      "max_times_ns": {
+        "stream": 14149066,
+        "prefix": 10948815
+      },
+      "choices": {
+        "131072": {
+          "frozen_choice": null,
+          "observed_choice": null,
+          "chosen_fits": true,
+          "agreement": true
+        },
+        "524288": {
+          "frozen_choice": "prefix",
+          "observed_choice": "prefix",
+          "chosen_fits": true,
+          "agreement": true
+        }
+      },
+      "strict_scalar_error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "retained_synthetic_bytes": 262144,
+      "calibration_max_peak": {
+        "stream": 409307,
+        "prefix": 698551
+      },
+      "repetition_peaks": {
+        "stream": [
+          409307,
+          409307,
+          409307
+        ],
+        "prefix": [
+          698551,
+          698551,
+          698551
+        ]
+      },
+      "max_times_ns": {
+        "stream": 13488484,
+        "prefix": 12121373
+      },
+      "choices": {
+        "131072": {
+          "frozen_choice": null,
+          "observed_choice": null,
+          "chosen_fits": true,
+          "agreement": true
+        },
+        "524288": {
+          "frozen_choice": "stream",
+          "observed_choice": "stream",
+          "chosen_fits": true,
+          "agreement": true
+        }
+      },
+      "strict_scalar_error": 6.459501329255849e-19,
+      "same_output_and_receipt": true
+    }
+  ],
+  "calibration_source": "501e341613a5cc347f49c7b771cdd9e2ccb12d3a",
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}

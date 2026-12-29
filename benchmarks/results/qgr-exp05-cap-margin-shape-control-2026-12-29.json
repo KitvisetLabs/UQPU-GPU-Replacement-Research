@@ -1,0 +1,81 @@
+{
+  "evidence_class": "ACTUAL_HOST_CAP_MARGIN_SHAPE_CONTROL",
+  "rows": [
+    {
+      "shape": "mixed-half",
+      "retained_synthetic_bytes": 0,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 6507144,
+          "traced_peak_bytes": 79734
+        },
+        "prefix": {
+          "joint_median_ns": 4836741,
+          "traced_peak_bytes": 328226
+        }
+      },
+      "calibration_scope_match": false,
+      "advance_admission": false,
+      "post_run_fitting_131072": [
+        "stream"
+      ],
+      "strict_scalar_error": 5.3002367630300375e-17
+    },
+    {
+      "shape": "mixed-half",
+      "retained_synthetic_bytes": 262144,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 6386965,
+          "traced_peak_bytes": 341879
+        },
+        "prefix": {
+          "joint_median_ns": 4953333,
+          "traced_peak_bytes": 590347
+        }
+      },
+      "calibration_scope_match": false,
+      "advance_admission": false,
+      "post_run_fitting_131072": [],
+      "strict_scalar_error": 5.3002367630300375e-17
+    },
+    {
+      "shape": "dense-nonperiodic",
+      "retained_synthetic_bytes": 0,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 8693105,
+          "traced_peak_bytes": 147154
+        },
+        "prefix": {
+          "joint_median_ns": 6775175,
+          "traced_peak_bytes": 437614
+        }
+      },
+      "calibration_scope_match": false,
+      "advance_admission": false,
+      "post_run_fitting_131072": [],
+      "strict_scalar_error": 5.395044103770526e-18
+    },
+    {
+      "shape": "dense-nonperiodic",
+      "retained_synthetic_bytes": 262144,
+      "routes": {
+        "stream": {
+          "joint_median_ns": 8572419,
+          "traced_peak_bytes": 409299
+        },
+        "prefix": {
+          "joint_median_ns": 6803361,
+          "traced_peak_bytes": 699759
+        }
+      },
+      "calibration_scope_match": false,
+      "advance_admission": false,
+      "post_run_fitting_131072": [],
+      "strict_scalar_error": 5.395044103770526e-18
+    }
+  ],
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
