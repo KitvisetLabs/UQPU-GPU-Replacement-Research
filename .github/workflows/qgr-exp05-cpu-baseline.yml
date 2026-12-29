@@ -33,6 +33,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_cap_choice_replication.py"
       - "benchmarks/experiments/qgr_exp05_cap_margin_shape_control.py"
       - "benchmarks/experiments/qgr_exp05_scoped_cap_admission.py"
+      - "benchmarks/experiments/qgr_exp05_input_observation_pin.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -66,6 +67,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_cap_choice_replication.py"
       - "benchmarks/experiments/qgr_exp05_cap_margin_shape_control.py"
       - "benchmarks/experiments/qgr_exp05_scoped_cap_admission.py"
+      - "benchmarks/experiments/qgr_exp05_input_observation_pin.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -144,6 +146,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_cap_margin_shape_control.py
       - name: Test scoped diagnostic cap admission
         run: python benchmarks/experiments/qgr_exp05_scoped_cap_admission.py
+      - name: Publish observed scoped input digests
+        run: python benchmarks/experiments/qgr_exp05_input_observation_pin.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
