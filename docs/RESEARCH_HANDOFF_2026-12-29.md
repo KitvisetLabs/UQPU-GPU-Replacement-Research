@@ -192,3 +192,6 @@ Observed actual 52515372686 signed preference filter and high-rank easy vs confl
 Observed actual 52516424198 seven exact witnesses plus five synthetic cases; positive clique node growth adverse. [Uniform clique structure](QGR_EXP00_CLIQUE_STRUCTURE_2026-12-29.md) staged, actual CI pending; no physical gates advanced.
 
 Observed actual 52516751073 uniform clique: 7 analytic witnesses, Gray independent 5 sizes, 5 structure defects refused. N64 rank1953 optimum3072, exact combinatorial multiplicity1832624140942590534, resident median584.457µs one witness/count only. High rank+frustration still not hardness, no heldout or hardware.
+
+## 19:10 TH
+[Nonuniform signed strata](QGR_EXP00_NONUNIFORM_STRATA_2026-12-29.md) staged fixed seed synthetic-only; actual CI pending, all physical gates unchanged.
