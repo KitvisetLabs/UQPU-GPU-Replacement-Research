@@ -1,0 +1,46 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_RESISTANCE_COORDINATE",
+  "rows": [
+    {
+      "case": "weighted",
+      "operator_sha256": "f7124de68965f4e16a98f06206bdd1291862e26052f68ed2c74a3cec414548c5",
+      "residual_sha256": "716957cd1bcc4fc49afde780f57473c3a0e0c080782bd6d430f671daa86b038c",
+      "operator_bytes": 36,
+      "residual_bytes": 32,
+      "all_read_bytes": 172,
+      "max_parser_read": 8,
+      "exact_forward_inf": "213/772",
+      "nodes": 2,
+      "mutation_short_negative_denied": true
+    },
+    {
+      "case": "contrast",
+      "operator_sha256": "89f38c468f09549bf2daaf331c6e920eb5ca2316e59c0f3d341e5082de99ded9",
+      "residual_sha256": "464753fd71ec1fddcb5c46ec17172d3a5b7a3f49f13b41a28f63d587dcc2559d",
+      "operator_bytes": 36,
+      "residual_bytes": 32,
+      "all_read_bytes": 172,
+      "max_parser_read": 8,
+      "exact_forward_inf": "2003001/2001500",
+      "nodes": 1,
+      "mutation_short_negative_denied": true
+    },
+    {
+      "case": "fractional",
+      "operator_sha256": "52906aebaf6537e58f50a9cea887bfb52d9033d3434f603ca62eba278542e7da",
+      "residual_sha256": "00fdee24ba28df59219f53a299e1f8a955cb374d980c075f2126241ad92f6bb6",
+      "operator_bytes": 24,
+      "residual_bytes": 20,
+      "all_read_bytes": 112,
+      "max_parser_read": 8,
+      "exact_forward_inf": "87/59",
+      "nodes": 2,
+      "mutation_short_negative_denied": true
+    }
+  ],
+  "positive_conductance_zero_reaction_format_only": true,
+  "exact_rational_width_not_bounded": true,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
