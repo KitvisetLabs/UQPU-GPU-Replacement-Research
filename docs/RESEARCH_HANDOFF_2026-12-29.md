@@ -546,3 +546,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 ### 2026-12-31 ICT — R116 (Kanutsanan Pongpanna)
 [EXP05 chunk index order](QGR_EXP05_CHUNK_INDEX_ORDER_SCOPE_2026-12-31.md) and [SCM coupling quantifier budget](SCM_GATE002_COUPLING_QUANTIFIER_BUDGET_SCOPE_2026-12-31.md), all earlier canonical lanes retained, strict gate unchanged, no physical claim. Actual CPU CI52826145430 success; source-linked raw chunk and SCM artifacts. Identical byte/bag coverage hides duplicate or swapped indices, strict framed order denies; SCM existential vs universal budget differs at k1,2. No actual sensing, hardware or authority.
+
+### 2026-12-31 ICT — R117 (Kanutsanan Pongpanna)
+[EXP05 frame length metadata](QGR_EXP05_FRAME_LENGTH_METADATA_SCOPE_2026-12-31.md) and [SCM missing marginal](SCM_GATE002_MISSING_MARGINAL_SCOPE_2026-12-31.md); canonical lanes and strict gate unchanged, no physical claim. Source staged for actual host CI; no result yet.
