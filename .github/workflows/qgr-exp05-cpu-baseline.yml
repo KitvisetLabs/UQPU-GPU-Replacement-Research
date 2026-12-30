@@ -81,6 +81,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_full_pair_division_boundary.py"
       - "benchmarks/experiments/qgr_exp05_guarded_strict_gate_trace.py"
       - "benchmarks/experiments/qgr_exp05_isolated_guard_cost_pairs.py"
+      - "benchmarks/experiments/qgr_exp05_canonical_zero_guard_shortcut.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -162,6 +163,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_full_pair_division_boundary.py"
       - "benchmarks/experiments/qgr_exp05_guarded_strict_gate_trace.py"
       - "benchmarks/experiments/qgr_exp05_isolated_guard_cost_pairs.py"
+      - "benchmarks/experiments/qgr_exp05_canonical_zero_guard_shortcut.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -336,6 +338,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_guarded_strict_gate_trace.py
       - name: Test isolated guard cost pairs
         run: python benchmarks/experiments/qgr_exp05_isolated_guard_cost_pairs.py
+      - name: Test canonical zero guard shortcut
+        run: python benchmarks/experiments/qgr_exp05_canonical_zero_guard_shortcut.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

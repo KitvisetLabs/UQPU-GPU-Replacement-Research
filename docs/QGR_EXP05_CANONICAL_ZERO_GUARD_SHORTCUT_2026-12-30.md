@@ -1,0 +1,6 @@
+# Canonical zero guard shortcuts — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R70 isolated exact guard cost](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/74bb10e3317304841f4fd96963e161329fc945ae) observed costly explicit divisions. In R69's verified pair route, use exact canonical zero identities for add/multiply and zero/equal maximum, retaining operand width checks before shortcut and unchanged nontrivial operations. Test prior pinned N2048, zero and nonzero N64; same exact outputs and quality decisions as baseline, compare operation-specific division counts and one timing pair; observed new exact count replays and one less denies. Skipped operations are not executed, so division budget changes with route; no claim same policy cost or universal speedup. No host allocation measurement here.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_canonical_zero_guard_shortcut.py`. Raw after actual execution. Canonical quality gates and held-out unchanged; all lanes retained. Abhidhamma conditional lens: exact identity requires canonical operand condition, compare affected work and deny unsupported inference. Doctrine not proof. Next: independent dense/sparse route transfer and repeated matched cost measurements.
