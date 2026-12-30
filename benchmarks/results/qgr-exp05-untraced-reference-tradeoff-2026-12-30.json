@@ -1,0 +1,93 @@
+{
+  "evidence_class": "ACTUAL_HOST_UNTRACED_REFERENCE_TRADEOFF",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "certified": 1,
+      "untraced_median_ns": {
+        "retained": 9623708,
+        "streamed": 10299498
+      },
+      "untraced_pairs": 5,
+      "traced_max_bytes": {
+        "retained": 462310,
+        "streamed": 281502
+      },
+      "diagnostic_cap_fits": {
+        "retained": false,
+        "streamed": true
+      },
+      "trace_pairs": 3,
+      "same_output": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "certified": 16,
+      "untraced_median_ns": {
+        "retained": 9743524,
+        "streamed": 10399966
+      },
+      "untraced_pairs": 5,
+      "traced_max_bytes": {
+        "retained": 464106,
+        "streamed": 281598
+      },
+      "diagnostic_cap_fits": {
+        "retained": false,
+        "streamed": true
+      },
+      "trace_pairs": 3,
+      "same_output": true
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 32,
+      "certified": 4,
+      "untraced_median_ns": {
+        "retained": 14768956,
+        "streamed": 15314945
+      },
+      "untraced_pairs": 5,
+      "traced_max_bytes": {
+        "retained": 655574,
+        "streamed": 282986
+      },
+      "diagnostic_cap_fits": {
+        "retained": false,
+        "streamed": true
+      },
+      "trace_pairs": 3,
+      "same_output": true
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 56,
+      "certified": 16,
+      "untraced_median_ns": {
+        "retained": 14977852,
+        "streamed": 15489878
+      },
+      "untraced_pairs": 5,
+      "traced_max_bytes": {
+        "retained": 663686,
+        "streamed": 285070
+      },
+      "diagnostic_cap_fits": {
+        "retained": false,
+        "streamed": true
+      },
+      "trace_pairs": 3,
+      "same_output": true
+    }
+  ],
+  "pressure_fixture_bytes": 262144,
+  "synthetic_traced_cap_bytes": 300000,
+  "cap_enforced": false,
+  "physical_memory_peak": null,
+  "stage_prebuilt": true,
+  "fixture_buffers_outside_trace": true,
+  "cache_uncontrolled": true,
+  "qpu_runs": 0
+}
