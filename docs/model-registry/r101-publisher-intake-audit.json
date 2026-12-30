@@ -1,0 +1,149 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31 ICT",
+  "publisher_lists": [
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Alibaba-NLP/models",
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/Wan-AI/models"
+  ],
+  "publisher_list_pages_visible": 5,
+  "previous_count": 304,
+  "current_count": 307,
+  "admitted_count": 3,
+  "new": [
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
+      "modality": "image-text-to-text",
+      "revision": "f982a07559d4a2f6c8744d840bf6fccab30eea96",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/commit/f982a07559d4a2f6c8744d840bf6fccab30eea96",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-VL-8B-Instruct-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/commits/main",
+      "last_modified_observed": "2025-11-01",
+      "license_label": "apache-2.0",
+      "license_note": "Exact upstream card Apache-2.0 label, README-only change. Main tree listed Q4_K_M 5.03 GB, projector752 MB/1.16 GB; not resident memory or actual bytes. Historical catalog, not new release; artifact and dependency rights remain to check.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-VL-8B-Thinking-GGUF",
+      "modality": "image-text-to-text",
+      "revision": "bca5838231f8cc1303cf8810afffcfbdc41bc75a",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking-GGUF/commit/bca5838231f8cc1303cf8810afffcfbdc41bc75a",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-VL-8B-Thinking-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking-GGUF/commits/main",
+      "last_modified_observed": "2025-11-01",
+      "license_label": "apache-2.0",
+      "license_note": "Exact upstream card Apache-2.0 label, README-only change. Main tree listed Q4_K_M 5.03 GB, projector752 MB/1.16 GB; not resident memory or actual bytes. Historical catalog, not new release; artifact and dependency rights remain to check.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-VL-32B-Instruct-GGUF",
+      "modality": "image-text-to-text",
+      "revision": "e3e1fe0c76de7ee58ea65db420c643adfe2e457c",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct-GGUF/commit/e3e1fe0c76de7ee58ea65db420c643adfe2e457c",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-VL-32B-Instruct-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct-GGUF/commits/main",
+      "last_modified_observed": "2025-11-01",
+      "license_label": "apache-2.0",
+      "license_note": "Exact upstream card Apache-2.0 label, README-only change. Main tree listed Q4_K_M 19.8 GB, projector772 MB/1.2 GB; not resident memory or actual bytes. Historical catalog, not new release; artifact and dependency rights remain to check.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    }
+  ],
+  "held": [
+    {
+      "id": "nvidia/MiniMax-H3-NVFP4",
+      "sha": "b0f44f37fd76614f31270c0ba40944aab95340c5",
+      "lastModified": "2026-12-10T00:37:29.000Z",
+      "pipeline_tag": "text-to-video",
+      "source": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4/tree/b0f44f37fd76614f31270c0ba40944aab95340c5",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-8B-instruct",
+      "sha": "cd032e1bb5e3890d285b0e30ea189ebd1f889f12",
+      "lastModified": "2026-12-06T01:21:01.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/tree/cd032e1bb5e3890d285b0e30ea189ebd1f889f12",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-8B",
+      "sha": "1ce07d33fb6af06b6d2bf8a60decd360f114caa8",
+      "lastModified": "2026-12-06T01:20:58.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B/tree/1ce07d33fb6af06b6d2bf8a60decd360f114caa8",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-3B",
+      "sha": "a1ce62ecb9fcc25e5cfba7eff81e3e6ee5173ebd",
+      "lastModified": "2026-12-06T01:20:54.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B/tree/a1ce62ecb9fcc25e5cfba7eff81e3e6ee5173ebd",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebWatcher-7B",
+      "sha": "ec5b221ce6b922701c1c02c0fca55abd7a81a633",
+      "lastModified": "2025-09-01T08:52:26.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/Alibaba-NLP/WebWatcher-7B/tree/ec5b221ce6b922701c1c02c0fca55abd7a81a633",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebSailor",
+      "sha": "6861cb8d4e3e7879c0158c2588bc678ff759acad",
+      "lastModified": "2025-07-02T09:24:58.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/Alibaba-NLP/WebSailor/tree/6861cb8d4e3e7879c0158c2588bc678ff759acad",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebDancer-32B",
+      "sha": "6426e232d3837ba438676cc8f22de2d9b637f1e3",
+      "lastModified": "2025-06-26T07:28:16.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/Alibaba-NLP/WebDancer-32B/tree/6426e232d3837ba438676cc8f22de2d9b637f1e3",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/gte-Qwen1.5-7B-instruct",
+      "sha": "e2f771ba1aba0666210c7fa446fdcf467fb49108",
+      "lastModified": "2025-01-11T07:10:24.000Z",
+      "pipeline_tag": "sentence-similarity",
+      "source": "https://huggingface.co/Alibaba-NLP/gte-Qwen1.5-7B-instruct/tree/e2f771ba1aba0666210c7fa446fdcf467fb49108",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Cosmos-1.0-Guardrail",
+      "sha": "785b9e17cfe13046c27c6b9f1fc611e979409622",
+      "source": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/discussions/3",
+      "exact_commit": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/commit/785b9e17cfe13046c27c6b9f1fc611e979409622",
+      "license_label": "nvidia-open-model-license",
+      "reason": "Main tree explicitly gated with custom NVIDIA terms and information-sharing access requirement. Distinct main merge link 64eb7a... observed, exact commit and PR tree inaccessible. No access/terms accepted, no bytes or admission.",
+      "merge_commit_link": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/commit/64eb7a042677d5003d02d49c0559f3fdba15c862",
+      "main_tree": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/tree/main",
+      "license_version_observed": "2025-01-06",
+      "gated": true
+    }
+  ],
+  "existing_exact_recheck": [],
+  "weight_bytes_verified": null,
+  "execution": null,
+  "decision": "Five publisher lists visible; three historical Qwen VL GGUF releases exact commit cards; no current release or weight/inference claims, nine held.",
+  "round": "R101",
+  "scope": "Research reference only; no weights, inference, training, surveillance, or execution."
+}
