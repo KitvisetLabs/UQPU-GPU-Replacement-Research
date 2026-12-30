@@ -1,0 +1,49 @@
+{
+  "evidence_class": "ACTUAL_HOST_OPERATOR_ONLY_PRECOMPUTE_SCOPE",
+  "rows": [
+    {
+      "rhs_case": 0,
+      "candidate_case": 0,
+      "exact_residual_inf": "0",
+      "exact_forward_inf": "0",
+      "strict_forward_pass": true,
+      "plain_stream_bytes": 284,
+      "cached_stream_bytes": 248,
+      "wrong_expected_cache_pin_denied": true,
+      "self_rehashed_fake_forward": "0",
+      "self_rehash_is_not_provenance": true
+    },
+    {
+      "rhs_case": 1,
+      "candidate_case": 1,
+      "exact_residual_inf": "1/549755813888",
+      "exact_forward_inf": "1/4398046511104",
+      "strict_forward_pass": true,
+      "plain_stream_bytes": 284,
+      "cached_stream_bytes": 248,
+      "wrong_expected_cache_pin_denied": true,
+      "self_rehashed_fake_forward": "1/4398046511104",
+      "self_rehash_is_not_provenance": true
+    },
+    {
+      "rhs_case": 0,
+      "candidate_case": 1,
+      "exact_residual_inf": "5/64",
+      "exact_forward_inf": "1/128",
+      "strict_forward_pass": false,
+      "plain_stream_bytes": 284,
+      "cached_stream_bytes": 248,
+      "wrong_expected_cache_pin_denied": true,
+      "self_rehashed_fake_forward": "491/26880",
+      "self_rehash_is_not_provenance": true
+    }
+  ],
+  "operator_prep_read_bytes": 36,
+  "cached_capsule_bytes": 144,
+  "operator_sha256": "f7124de68965f4e16a98f06206bdd1291862e26052f68ed2c74a3cec414548c5",
+  "capsule_sha256": "7dfd31b1f7eaef241c8af7a0e0f6d81f4e22e119410eb9d0509b169d69748623",
+  "full_operator_rhs_candidate_scans_still_validated": true,
+  "fixture_expected_pin_not_external_authority": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
