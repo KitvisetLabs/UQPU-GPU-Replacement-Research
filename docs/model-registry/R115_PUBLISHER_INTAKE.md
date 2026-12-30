@@ -1,0 +1,7 @@
+# R115 model intake
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+347 exact historical-inclusive references. Fresh five publisher lists https://huggingface.co/nvidia/models, https://huggingface.co/Alibaba-NLP/models, https://huggingface.co/Qwen/models, https://huggingface.co/deepseek-ai/models, https://huggingface.co/Wan-AI/models. Additions:
+- Qwen [Qwen/Qwen2.5-7B-Instruct-GPTQ-Int8](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GPTQ-Int8/commit/6711f2b6fc95545efe6018c469eca6832e28cefd) 2024-10-18: Official Apache-2.0 card; tokenizer config-only historical change, no weight data or runtime evidence; artifact/dependency rights remain to check.
+- Qwen [Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8](https://huggingface.co/Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8/commit/801d1799b049765aebe175acb5d529c372e7b1b9) 2024-10-09: Official Apache-2.0 card; README-only historical change, no weight data or runtime evidence; artifact/dependency rights remain to check.
+- Qwen [Qwen/Qwen2.5-32B-Instruct-GPTQ-Int8](https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GPTQ-Int8/commit/eddc13f573fd3648cc8a4741fdf1b70e8d6fc5c1) 2024-10-09: Official Apache-2.0 card; README-only historical change, no weight data or runtime evidence; artifact/dependency rights remain to check.
+13 inherited holds, Coder32B Int4 tree inaccessible not admitted. Previous current exact revisions retained (not newly reopened). No weights/native device/authority. Next reopen exact publisher heads. Kit validator python docs/model-registry/validate_registry.py.
