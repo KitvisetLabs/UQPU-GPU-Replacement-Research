@@ -10,3 +10,6 @@
 
 ## R73 official retrieval and compact comparator intake
 217 full metadata refs (+10). NVIDIA Context-Aware Rerank-4B CC BY-NC 4.0 (not commercial permission), Nemotron-3 Embed 8B/1B BF16 and 1B NVFP4 (OpenMDW1.1 custom); Alibaba GME 7B/2B vision-language, Qwen3.5 0.8B/9B base, DeepSeek R1 Distill Qwen 1.5B/7B. All exact URLs, artifact/base terms held; official top-80 publisher metadata reviewed, not exhaustive. No weights or runtime. Host validation pending.
+
+## R74 official draft/compact and tabular comparator intake
+225 full metadata refs (+8). NVIDIA Kumo tabular-language predictor OpenMDW1.1 and three speculative draft model candidates custom NVIDIA agreement, multiple underlying base terms. Alibaba simulation wiki 7B/3B config-only, unknown rights. DeepSeek R1 distill Qwen14B/32B MIT card labels not dependent artifact authorization. Top-80 publisher metadata surveyed; no weights/runtime. Host validation pending.
