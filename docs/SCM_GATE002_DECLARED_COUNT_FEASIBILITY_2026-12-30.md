@@ -1,0 +1,6 @@
+# SCM GATE-002 declared count feasibility (2026-12-30 ICT)
+Research owner: Kanutsanan Pongpanna.
+
+[Roadmap](SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md), [R98 finite partial identification](SCM_GATE002_PARTIAL_IDENTIFICATION_SCOPE_2026-12-30.md) exact a19eedf14b85f31ab64f46e70c993e97dd8aee9b, [GATE-004](SCM_GATE_004_INDEPENDENT_REPLICATION_CONTRACT_2026-09-28.md). Cropper et al. (2020-10-07), Journal of Vision20(10):11 [DOI10.1167/jov.20.10.11](https://pmc.ncbi.nlm.nih.gov/articles/PMC7545083/pdf/#page=1), CC BY4.0; Williams & Blagrove (2022-09-14), PLOS ONE17(9):e0274595 [DOI10.1371/journal.pone.0274595](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0274595), CC BY; source read R93 no human data. Reuse exact eight synthetic groups from R98 and enumerate independently declared count range including infeasible2/7, feasible3–6, uncertain4–5 and2–7. Empty feasible set means contradiction/hold, never zero flag or evidence. Missing-score flags remain unknown. Abhidhamma conditional reverse test, no doctrine as proof. E0/E1 only no actual sensing/source/entity/communication. Next test group-specific coupled declarations without treating omitted source as zero.
+
+Run `python benchmarks/experiments/scm_gate002_declared_count_feasibility.py`. Proposed until immutable CI.

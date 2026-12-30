@@ -492,3 +492,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Transcript early EOF admission](QGR_EXP05_TRANSCRIPT_EARLY_EOF_ADMISSION_2026-12-30.md) and [SCM partial identification scope](SCM_GATE002_PARTIAL_IDENTIFICATION_SCOPE_2026-12-30.md). Actual immutable CPU CI52794448228 passed: cap100 late100 requested/7 arithmetic vs early72/0, cap101 exact T2 and trailing denied. Logical requests only, strict inverse unchanged. Actual immutable CPU CI52794448228 passed: eight groups, 32 unrestricted assignments flags2–6 => [1/4,3/4]; independent declared high count5 leaves12 assignments flags2–5 => [1/4,5/8]. Complete case1/2 from4 groups not point identification. Declared count synthetic only, no actual source/entity/sensing/communication, E0/E1. Raw linked. Canonical lanes unchanged, SCM each cycle.
+
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Fragmented transcript request scope](QGR_EXP05_FRAGMENTED_TRANSCRIPT_REQUEST_SCOPE_2026-12-30.md) and [SCM declared count feasibility](SCM_GATE002_DECLARED_COUNT_FEASIBILITY_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.
