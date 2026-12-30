@@ -1,0 +1,73 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_RELIABILITY_WEIGHT_INTERVAL_SCOPE",
+  "full_bounds": null,
+  "rows": [
+    {
+      "case": "G1_A1",
+      "weight_scenarios": 9,
+      "feasible_weight_scenarios": 9,
+      "contradictory_weight_scenarios": 0,
+      "possible_minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "common_among_feasible": [
+        [
+          "G",
+          "A"
+        ]
+      ],
+      "conditional_union_bounds": [
+        "1/4",
+        "3/4"
+      ],
+      "unresolved_contradictions_prevent_unconditional_bound": false
+    },
+    {
+      "case": "G1_D1",
+      "weight_scenarios": 9,
+      "feasible_weight_scenarios": 5,
+      "contradictory_weight_scenarios": 4,
+      "possible_minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "D",
+          "B"
+        ]
+      ],
+      "common_among_feasible": [],
+      "conditional_union_bounds": [
+        "1/4",
+        "3/4"
+      ],
+      "unresolved_contradictions_prevent_unconditional_bound": true
+    }
+  ],
+  "weights_integer_stipulated_only": true,
+  "no_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
