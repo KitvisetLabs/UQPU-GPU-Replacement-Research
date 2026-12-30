@@ -1,0 +1,6 @@
+# Operator-only resistance total precompute scope — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R81 distinct RHS/candidate scope](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/74b98f1b17f36b0da3013e8fbad5d0723b8b10ab) denies quality reuse across task pairs. Reuse only exact resistance total T computed once from complete verified WOP1 operator. Canonical fixture capsule binds operator pin, n and T, expected capsule pin independently observed at preparation. Cached route still reads/verifies both full operator, RHS and candidate streams on each task and computes exact residual/forward. Compare independent R80 baseline; count preparation bytes, saved per-task operator scan and capsule overhead. Altered cache against expected pin denied; caller self-rehashed false T demonstrates byte digest alone is not provenance. No external authentication or arbitrary operator, exact rational resource width unbounded.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_operator_only_precompute_scope.py`. Raw after execution. Strict gates and canonical held-out unchanged, all lanes retained. Abhidhamma conditional lens: shared immutable operator condition distinct from task quality and provenance. Doctrine not proof. Next: independent trusted derivation receipt and measured setup-inclusive costs.
