@@ -392,4 +392,4 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Two-pass paired cost and observed pins](QGR_EXP05_TWO_PASS_PAIRED_COST_2026-12-30.md). Actual CI52714207925 passed: 3 matched untraced pairs, batch16 194.88/773.00ms vs two-pass42.28/54.70ms, same1152/4608B receipts, input127168/508672→31792B; traced both fit cap. Raw includes reference/wire/index/output SHA256 for independent next replication, not external authority. Canonical scope unchanged.
 
-- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Observed-pin receipt replication](QGR_EXP05_TWO_PASS_OBSERVED_PIN_REPLICATION_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Observed-pin receipt replication](QGR_EXP05_TWO_PASS_OBSERVED_PIN_REPLICATION_2026-12-30.md). Actual CI52715509462 passed: prior blob/consumed reference/wire/ordered-index and output SHA matches both128/512 scopes1152/4608B; 12 scope/input negatives plus archive modification denied. No external authority/hardware. Raw linked. Canonical scope unchanged.

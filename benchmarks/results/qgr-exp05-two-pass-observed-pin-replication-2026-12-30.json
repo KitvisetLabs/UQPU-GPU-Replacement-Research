@@ -1,0 +1,32 @@
+{
+  "evidence_class": "ACTUAL_HOST_TWO_PASS_OBSERVED_PIN_REPLICATION",
+  "rows": [
+    {
+      "selected": 128,
+      "exact_archive_git_blob": "ca5f27e50076f92e22104654c957d4963c7b7509",
+      "reference_sha256": "a5b556109cdb44f3efad2dc90d370e1cec07b1ca704226f21a255dbd6137271d",
+      "wire_sha256": "adde6047aef94e3ede5fa0c78f37a257c683dcbdcd6a3818652a8282355f2300",
+      "indices_sha256": "92aac3e392dc4fd560449a6ff4d3450b7e8ce82980b47886e3bb82411ff62c4a",
+      "actual_output_sha256": "ff6d577d37d17f4e6e75004df9c31c4fb3a2ea92f4122e6e2472aeb3865d1491",
+      "output_bytes": 1152,
+      "prior_observation_match": true,
+      "scope_and_input_negatives": 6
+    },
+    {
+      "selected": 512,
+      "exact_archive_git_blob": "ca5f27e50076f92e22104654c957d4963c7b7509",
+      "reference_sha256": "a5b556109cdb44f3efad2dc90d370e1cec07b1ca704226f21a255dbd6137271d",
+      "wire_sha256": "adde6047aef94e3ede5fa0c78f37a257c683dcbdcd6a3818652a8282355f2300",
+      "indices_sha256": "8304913ebff44b7e5028d67dce05a994bf5b1a397694c7d7ca1869534870d76d",
+      "actual_output_sha256": "61298385f7e389ac58584d8e41a7bda656c48ed3d858ff8ef65dcbdff2d87ba0",
+      "output_bytes": 4608,
+      "prior_observation_match": true,
+      "scope_and_input_negatives": 6
+    }
+  ],
+  "archive_tamper_denied": true,
+  "expected_pins_from_prior_git_blob": true,
+  "external_authority": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
