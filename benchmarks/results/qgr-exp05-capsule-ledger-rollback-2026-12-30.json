@@ -1,0 +1,29 @@
+{
+  "evidence_class": "ACTUAL_HOST_CAPSULE_LEDGER_ROLLBACK",
+  "rows": [
+    {
+      "selected": 128,
+      "actual_snapshot_restore": true,
+      "normal_replay_historical": true,
+      "unknown_witness_denied": true,
+      "retained_witness_detects_rollback": true,
+      "naive_rollback_allows_new": true,
+      "co_rollback_allows_new": true,
+      "real_permission": false
+    },
+    {
+      "selected": 512,
+      "actual_snapshot_restore": true,
+      "normal_replay_historical": true,
+      "unknown_witness_denied": true,
+      "retained_witness_detects_rollback": true,
+      "naive_rollback_allows_new": true,
+      "co_rollback_allows_new": true,
+      "real_permission": false
+    }
+  ],
+  "protected_witness": false,
+  "protected_ledger": false,
+  "external_authority": false,
+  "qpu_runs": 0
+}
