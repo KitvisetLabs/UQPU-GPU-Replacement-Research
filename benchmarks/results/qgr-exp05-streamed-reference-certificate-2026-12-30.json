@@ -1,0 +1,62 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_REFERENCE_CERTIFICATE",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "reference_bytes": 4104,
+      "wire_bytes": 1296,
+      "certified": 1,
+      "same_selected_output": true,
+      "largest_parser_read": 16,
+      "saved_moment_sets": 16,
+      "packed_route_traced_peak": 198812,
+      "streamed_route_traced_peak": 20357,
+      "adverse_rejected": 3
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "reference_bytes": 4104,
+      "wire_bytes": 2064,
+      "certified": 16,
+      "same_selected_output": true,
+      "largest_parser_read": 16,
+      "saved_moment_sets": 16,
+      "packed_route_traced_peak": 199808,
+      "streamed_route_traced_peak": 19397,
+      "adverse_rejected": 3
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 32,
+      "reference_bytes": 4104,
+      "wire_bytes": 4368,
+      "certified": 4,
+      "same_selected_output": true,
+      "largest_parser_read": 16,
+      "saved_moment_sets": 16,
+      "packed_route_traced_peak": 388972,
+      "streamed_route_traced_peak": 20785,
+      "adverse_rejected": 3
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 56,
+      "reference_bytes": 4104,
+      "wire_bytes": 7440,
+      "certified": 16,
+      "same_selected_output": true,
+      "largest_parser_read": 16,
+      "saved_moment_sets": 16,
+      "packed_route_traced_peak": 392708,
+      "streamed_route_traced_peak": 20997,
+      "adverse_rejected": 3
+    }
+  ],
+  "fixture_buffers_retained_outside_trace": true,
+  "physical_memory_peak": null,
+  "fixture_generated_pins": true,
+  "full_inverse_certified": false,
+  "qpu_runs": 0
+}
