@@ -1,0 +1,53 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_NUISANCE_CALIBRATION_TRANSFER",
+  "seed": 95002,
+  "calibration_null_groups_per_nuisance": 10000,
+  "held_groups_per_class_per_nuisance": 10000,
+  "distinct_calibration_and_holdout": true,
+  "rows": [
+    {
+      "route": "pooled",
+      "rates": [
+        {
+          "nuisance": 0,
+          "threshold": 1.4443802976093423,
+          "false_alarm": 0.072,
+          "hit": 0.3353
+        },
+        {
+          "nuisance": 1,
+          "threshold": 1.4443802976093423,
+          "false_alarm": 0.2438,
+          "hit": 0.6262
+        }
+      ],
+      "balanced_false_alarm": 0.15789999999999998,
+      "held_scope_high_nuisance_false_alarm": 0.22662
+    },
+    {
+      "route": "conditional",
+      "rates": [
+        {
+          "nuisance": 0,
+          "threshold": 0.9883762936248218,
+          "false_alarm": 0.1558,
+          "hit": 0.5111
+        },
+        {
+          "nuisance": 1,
+          "threshold": 1.7136654019171884,
+          "false_alarm": 0.1635,
+          "hit": 0.5229
+        }
+      ],
+      "balanced_false_alarm": 0.15965000000000001,
+      "held_scope_high_nuisance_false_alarm": 0.16272999999999999
+    }
+  ],
+  "nuisance_id_declared_synthetic_only": true,
+  "unknown_nuisance_requires_hold": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}

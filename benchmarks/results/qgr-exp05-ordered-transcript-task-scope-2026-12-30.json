@@ -1,0 +1,33 @@
+{
+  "evidence_class": "ACTUAL_HOST_ORDERED_TRANSCRIPT_TASK_SCOPE",
+  "rows": [
+    {
+      "case": "A",
+      "unscoped_digest": true,
+      "scoped_digest": true
+    },
+    {
+      "case": "B",
+      "unscoped_digest": true,
+      "scoped_digest": false
+    },
+    {
+      "case": "other_domain",
+      "unscoped_digest": true,
+      "scoped_digest": false
+    },
+    {
+      "case": "trailing",
+      "unscoped_digest": false,
+      "scoped_digest": false
+    }
+  ],
+  "operator_bytes": 14,
+  "transcript_bytes": 28,
+  "scope_header_bytes": 72,
+  "exact_resistance_total": "2",
+  "operator_only_reuse_still_valid_for_T": true,
+  "task_identity_not_proof_of_candidate_quality": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
