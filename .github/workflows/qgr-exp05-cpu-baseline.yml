@@ -78,6 +78,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_predecode_residual_width.py"
       - "benchmarks/experiments/qgr_exp05_euclidean_admission.py"
       - "benchmarks/experiments/qgr_exp05_integrated_moment_euclidean.py"
+      - "benchmarks/experiments/qgr_exp05_full_pair_division_boundary.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -156,6 +157,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_predecode_residual_width.py"
       - "benchmarks/experiments/qgr_exp05_euclidean_admission.py"
       - "benchmarks/experiments/qgr_exp05_integrated_moment_euclidean.py"
+      - "benchmarks/experiments/qgr_exp05_full_pair_division_boundary.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -324,6 +326,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_euclidean_admission.py
       - name: Test integrated moment Euclidean admission
         run: python benchmarks/experiments/qgr_exp05_integrated_moment_euclidean.py
+      - name: Test full pair division boundary
+        run: python benchmarks/experiments/qgr_exp05_full_pair_division_boundary.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

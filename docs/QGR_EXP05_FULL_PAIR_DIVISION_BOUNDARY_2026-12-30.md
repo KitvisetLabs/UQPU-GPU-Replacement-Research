@@ -1,0 +1,6 @@
+# Full pair predecode/residual/moment division boundary — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R67 moment arithmetic guard](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/523ff8aaec8986644f204d5729a69f27d2ce0001) excluded scanner residual construction. Combine R65 binary64 bit predecode and explicit pair residual with R67 signed moments, guard exact quotient divisions as well as Euclidean gcd/compare, across both pinned full streams. Exact final rational conversion/threshold check and Python internal workspace remain excluded; fixed bit extraction is not full machine operation accounting. Test prior N2048 and independent tiny/mixed N1 controls; wide and cap128, then replay exact observed total division count vs one less (post-observation diagnostic, not predeclared resource prediction). No result at denial. Reference exact full application and Green solve compare both outputs; no held-out or hardware.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_full_pair_division_boundary.py`. Raw after actual execution. Strict residual and manufactured forward unchanged; all canonical lanes retained. Abhidhamma conditional method: same fixture and exact budget, adverse one-less, no doctrine as proof. Next: measure real host allocation/timing under same exact provenance with a separately predeclared cap.
