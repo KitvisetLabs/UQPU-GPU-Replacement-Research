@@ -534,3 +534,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Event in-place identity scope](QGR_EXP05_EVENT_INPLACE_IDENTITY_SCOPE_2026-12-31.md) and [SCM alternative minimum budget scope](SCM_GATE002_ALTERNATIVE_MINIMUM_BUDGET_SCOPE_2026-12-31.md). Actual immutable CPU CI52819361053 passed: in-place reversal same inode/event digest, changed payload digest; independent expected payload detects, caller substitution not proof. Ephemeral local file, protected source null, strict inverse unchanged. Actual immutable CPU CI52819361053 passed: G1A1 existential/all-weight budgets GA0/0, GB1/3, DA1/3, DB2/6; G1D1 each of four1/3. Stipulated costs not reliable-source evidence, full null/no adopted repair; E0/E1. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Event restored file history scope](QGR_EXP05_EVENT_RESTORED_FILE_HISTORY_SCOPE_2026-12-31.md) and [SCM joint alternative budget scope](SCM_GATE002_JOINT_ALTERNATIVE_BUDGET_SCOPE_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.

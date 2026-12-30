@@ -145,6 +145,8 @@ on:
       - "benchmarks/experiments/scm_gate002_weight_error_budget_sensitivity.py"
       - "benchmarks/experiments/qgr_exp05_event_inplace_identity_scope.py"
       - "benchmarks/experiments/scm_gate002_alternative_minimum_budget_scope.py"
+      - "benchmarks/experiments/qgr_exp05_event_restored_file_history_scope.py"
+      - "benchmarks/experiments/scm_gate002_joint_alternative_budget_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -290,6 +292,8 @@ on:
       - "benchmarks/experiments/scm_gate002_weight_error_budget_sensitivity.py"
       - "benchmarks/experiments/qgr_exp05_event_inplace_identity_scope.py"
       - "benchmarks/experiments/scm_gate002_alternative_minimum_budget_scope.py"
+      - "benchmarks/experiments/qgr_exp05_event_restored_file_history_scope.py"
+      - "benchmarks/experiments/scm_gate002_joint_alternative_budget_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -592,6 +596,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_event_inplace_identity_scope.py
       - name: Test SCM alternative minimum budget scope
         run: python benchmarks/experiments/scm_gate002_alternative_minimum_budget_scope.py
+      - name: Test event restored file history scope
+        run: python benchmarks/experiments/qgr_exp05_event_restored_file_history_scope.py
+      - name: Test SCM joint alternative budget scope
+        run: python benchmarks/experiments/scm_gate002_joint_alternative_budget_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
