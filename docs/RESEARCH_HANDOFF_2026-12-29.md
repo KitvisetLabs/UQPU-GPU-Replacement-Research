@@ -401,3 +401,5 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Concurrent capsule context consumption](QGR_EXP05_CONCURRENT_CAPSULE_CONTEXT_2026-12-30.md). Actual CI52720371583 passed six paired races: exact one new/one historical, conflicting one new/one conflict; both stale denied, ledger4 across128/512 scopes. No real authority. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Capsule context crash recovery](QGR_EXP05_CAPSULE_CONTEXT_CRASH_RECOVERY_2026-12-30.md). Actual CI52721760741 passed: four actual child exit17 cases before commit rollback/current retry new, after commit persisted/historical retry, all stale deny and second replay historical; ledger4. No power loss/authority. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Capsule ledger rollback boundary](QGR_EXP05_CAPSULE_LEDGER_ROLLBACK_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
