@@ -1,0 +1,200 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31 ICT",
+  "publisher_lists": [
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Alibaba-NLP/models",
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/Wan-AI/models"
+  ],
+  "publisher_list_pages_visible": null,
+  "previous_count": 357,
+  "current_count": 361,
+  "admitted_count": 4,
+  "new": [
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen2.5-14B",
+      "modality": "text-generation",
+      "revision": "97e1e76335b7017d8f67c08a19d103c0504298c9",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen2.5-14B/commit/97e1e76335b7017d8f67c08a19d103c0504298c9",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen2.5-14B",
+      "history": "https://huggingface.co/Qwen/Qwen2.5-14B/commits/main",
+      "last_modified_observed": "2024-09-20",
+      "license_label": "apache-2.0",
+      "license_note": "Historical official Apache-2.0 base model card; tokenizer config-only +1/-1; artifact/dependency rights remain to check, no weight bytes/runtime.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen2.5-32B",
+      "modality": "text-generation",
+      "revision": "1818d35814b8319459f4bd55ed1ac8709630f003",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen2.5-32B/commit/1818d35814b8319459f4bd55ed1ac8709630f003",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen2.5-32B",
+      "history": "https://huggingface.co/Qwen/Qwen2.5-32B/commits/main",
+      "last_modified_observed": "2024-09-20",
+      "license_label": "apache-2.0",
+      "license_note": "Historical official Apache-2.0 base model card; tokenizer config-only +1/-1; artifact/dependency rights remain to check, no weight bytes/runtime.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen2.5-Coder-0.5B",
+      "modality": "text-generation",
+      "revision": "8123ea2e9354afb7ffcc6c8641d1b2f5ecf18301",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B/commit/8123ea2e9354afb7ffcc6c8641d1b2f5ecf18301",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-0.5B",
+      "history": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B/commits/main",
+      "last_modified_observed": "2024-11-18",
+      "license_label": "apache-2.0",
+      "license_note": "Historical official Apache-2.0 base model card; three config files +5/-6; artifact/dependency rights remain to check, no weight bytes/runtime.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+      "modality": "text-generation",
+      "revision": "df3ce67c0e24480f20468b6ef2894622d69eb73b",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B/commit/df3ce67c0e24480f20468b6ef2894622d69eb73b",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-1.5B",
+      "history": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B/commits/main",
+      "last_modified_observed": "2024-11-18",
+      "license_label": "apache-2.0",
+      "license_note": "Historical official Apache-2.0 base model card; three config files +5/-5; artifact/dependency rights remain to check, no weight bytes/runtime.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    }
+  ],
+  "held": [
+    {
+      "id": "nvidia/MiniMax-H3-NVFP4",
+      "sha": "b0f44f37fd76614f31270c0ba40944aab95340c5",
+      "lastModified": "2026-12-10T00:37:29.000Z",
+      "pipeline_tag": "text-to-video",
+      "source": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4/tree/b0f44f37fd76614f31270c0ba40944aab95340c5",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-8B-instruct",
+      "sha": "cd032e1bb5e3890d285b0e30ea189ebd1f889f12",
+      "lastModified": "2026-12-06T01:21:01.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/tree/cd032e1bb5e3890d285b0e30ea189ebd1f889f12",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-8B",
+      "sha": "1ce07d33fb6af06b6d2bf8a60decd360f114caa8",
+      "lastModified": "2026-12-06T01:20:58.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B/tree/1ce07d33fb6af06b6d2bf8a60decd360f114caa8",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-3B",
+      "sha": "a1ce62ecb9fcc25e5cfba7eff81e3e6ee5173ebd",
+      "lastModified": "2026-12-06T01:20:54.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B/tree/a1ce62ecb9fcc25e5cfba7eff81e3e6ee5173ebd",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebWatcher-7B",
+      "sha": "ec5b221ce6b922701c1c02c0fca55abd7a81a633",
+      "lastModified": "2025-09-01T08:52:26.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/Alibaba-NLP/WebWatcher-7B/tree/ec5b221ce6b922701c1c02c0fca55abd7a81a633",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebSailor",
+      "sha": "6861cb8d4e3e7879c0158c2588bc678ff759acad",
+      "lastModified": "2025-07-02T09:24:58.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/Alibaba-NLP/WebSailor/tree/6861cb8d4e3e7879c0158c2588bc678ff759acad",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebDancer-32B",
+      "sha": "6426e232d3837ba438676cc8f22de2d9b637f1e3",
+      "lastModified": "2025-06-26T07:28:16.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/Alibaba-NLP/WebDancer-32B/tree/6426e232d3837ba438676cc8f22de2d9b637f1e3",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/gte-Qwen1.5-7B-instruct",
+      "sha": "e2f771ba1aba0666210c7fa446fdcf467fb49108",
+      "lastModified": "2025-01-11T07:10:24.000Z",
+      "pipeline_tag": "sentence-similarity",
+      "source": "https://huggingface.co/Alibaba-NLP/gte-Qwen1.5-7B-instruct/tree/e2f771ba1aba0666210c7fa446fdcf467fb49108",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Cosmos-1.0-Guardrail",
+      "sha": "785b9e17cfe13046c27c6b9f1fc611e979409622",
+      "source": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/discussions/3",
+      "exact_commit": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/commit/785b9e17cfe13046c27c6b9f1fc611e979409622",
+      "license_label": "nvidia-open-model-license",
+      "reason": "Main tree explicitly gated with custom NVIDIA terms and information-sharing access requirement. Distinct main merge link 64eb7a... observed, exact commit and PR tree inaccessible. No access/terms accepted, no bytes or admission.",
+      "merge_commit_link": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/commit/64eb7a042677d5003d02d49c0559f3fdba15c862",
+      "main_tree": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/tree/main",
+      "license_version_observed": "2025-01-06",
+      "gated": true
+    },
+    {
+      "id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "sha": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/commit/7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "license_label": "qwen-research",
+      "reason": "Custom research license, not uniformly open source; excluded pending artifact-specific rights review. No download."
+    },
+    {
+      "id": "Qwen/Qwen2.5-72B-Instruct-GGUF",
+      "sha": "7ca3bc388f97b264c4283bc9bf1055e2abc38441",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-GGUF/commit/7ca3bc388f97b264c4283bc9bf1055e2abc38441",
+      "license_label": "qwen",
+      "reason": "Publisher custom Qwen license label rather than Apache-2.0; hold pending artifact terms and compatibility. No weight download."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "sha": "f74adce6aa16316c625447af059dbebe4983757c",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/commit/f74adce6aa16316c625447af059dbebe4983757c",
+      "license_label": "qwen-research",
+      "reason": "Custom research license label, hold pending exact artifact terms, no weight access."
+    },
+    {
+      "id": "Qwen/Qwen2.5-72B-Instruct-AWQ",
+      "sha": "698703eae6604af048a3d2f509995dc302088217",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-AWQ/commit/698703eae6604af048a3d2f509995dc302088217",
+      "license_label": "qwen",
+      "reason": "Custom Qwen terms, not uniformly open source; held pending compatibility, no weight access."
+    },
+    {
+      "id": "Qwen/Qwen2.5-72B-Instruct-GPTQ-Int8",
+      "sha": "4f953f7634fef56affc59a40656ebe7461f7e545",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-GPTQ-Int8/commit/4f953f7634fef56affc59a40656ebe7461f7e545",
+      "license_label": "qwen",
+      "reason": "Custom Qwen terms, not Apache/MIT; no exact license compatibility or use authorization; no weight access."
+    }
+  ],
+  "existing_exact_recheck": [],
+  "weight_bytes_verified": null,
+  "execution": null,
+  "decision": "Four historical exact Qwen base references; 14 inherited holds. Config-only visible changes, prior inaccessible 14B base resolved. No weights/native runtime.",
+  "round": "R120",
+  "scope": "Research reference only; no weights, inference, training, surveillance, or execution."
+}
