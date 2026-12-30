@@ -1,0 +1,80 @@
+{
+  "evidence_class": "ACTUAL_HOST_RESIDUAL_NODE_EXTREMA_ROUTE",
+  "rows": [
+    {
+      "case": "exact",
+      "residual_nonzero": 0,
+      "skipped_zero_nodes_two_scans": 256,
+      "baseline_divisions": 2556,
+      "node_route_divisions": 708,
+      "cap3000_admitted": true,
+      "exact_result_equal": true,
+      "quality_pass": true
+    },
+    {
+      "case": "first",
+      "residual_nonzero": 3,
+      "skipped_zero_nodes_two_scans": 250,
+      "baseline_divisions": 2866,
+      "node_route_divisions": 1053,
+      "cap3000_admitted": true,
+      "exact_result_equal": true,
+      "quality_pass": true
+    },
+    {
+      "case": "last",
+      "residual_nonzero": 3,
+      "skipped_zero_nodes_two_scans": 250,
+      "baseline_divisions": 2887,
+      "node_route_divisions": 1082,
+      "cap3000_admitted": true,
+      "exact_result_equal": true,
+      "quality_pass": true
+    },
+    {
+      "case": "two-same",
+      "residual_nonzero": 6,
+      "skipped_zero_nodes_two_scans": 244,
+      "baseline_divisions": 3193,
+      "node_route_divisions": 1423,
+      "cap3000_admitted": true,
+      "exact_result_equal": true,
+      "quality_pass": true
+    },
+    {
+      "case": "two-opposite",
+      "residual_nonzero": 6,
+      "skipped_zero_nodes_two_scans": 244,
+      "baseline_divisions": 3193,
+      "node_route_divisions": 1423,
+      "cap3000_admitted": true,
+      "exact_result_equal": true,
+      "quality_pass": true
+    },
+    {
+      "case": "all-alternating",
+      "residual_nonzero": 24,
+      "skipped_zero_nodes_two_scans": 208,
+      "baseline_divisions": 5205,
+      "node_route_divisions": 3711,
+      "cap3000_admitted": false,
+      "exact_result_equal": true,
+      "quality_pass": true
+    },
+    {
+      "case": "edge-adverse",
+      "residual_nonzero": 4,
+      "skipped_zero_nodes_two_scans": 248,
+      "baseline_divisions": 2882,
+      "node_route_divisions": 1074,
+      "cap3000_admitted": true,
+      "exact_result_equal": true,
+      "quality_pass": true
+    }
+  ],
+  "full_residual_and_digest_scans_retained": true,
+  "dirichlet_piecewise_affine_operator_only": true,
+  "physical_memory_peak": null,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
