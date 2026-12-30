@@ -1,0 +1,40 @@
+{
+  "evidence_class": "ACTUAL_HOST_INTEGRATED_MOMENT_EUCLIDEAN_ADMISSION",
+  "rows": [
+    {
+      "case": "prior",
+      "wide_operation_bound_bits": 83,
+      "wide_euclidean_operand_bits": 82,
+      "wide_euclidean_divisions": 357574,
+      "cap128_million_divisions_admitted": true,
+      "cap_reason": null,
+      "tight32_denied": true,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "common",
+      "wide_operation_bound_bits": 17,
+      "wide_euclidean_operand_bits": 16,
+      "wide_euclidean_divisions": 7752,
+      "cap128_million_divisions_admitted": true,
+      "cap_reason": null,
+      "tight32_denied": true,
+      "strict_forward_pass": false
+    },
+    {
+      "case": "distinct",
+      "wide_operation_bound_bits": 664,
+      "wide_euclidean_operand_bits": 663,
+      "wide_euclidean_divisions": 98878,
+      "cap128_million_divisions_admitted": false,
+      "cap_reason": "multiply/add bound",
+      "tight32_denied": true,
+      "strict_forward_pass": false
+    }
+  ],
+  "scanner_residual_not_guarded": true,
+  "python_internal_workspace_unknown": true,
+  "strict_inverse_gate_relaxed": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
