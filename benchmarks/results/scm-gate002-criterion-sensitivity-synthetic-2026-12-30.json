@@ -1,0 +1,36 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_CRITERION_SENSITIVITY_SYNTHETIC",
+  "seed": 93002,
+  "per_class": 20000,
+  "paired_scores": true,
+  "rows": [
+    {
+      "threshold": 1.0,
+      "hit_rate": 0.5019,
+      "false_alarm_rate": 0.15995,
+      "d_prime": 0.9994260136252618,
+      "criterion": 0.49495039508626,
+      "precision_equal_prevalence": 0.7583289264939185,
+      "precision_quarter_prevalence": 0.5112299465240642,
+      "analytic_hit": 0.5,
+      "analytic_false_alarm": 0.15865525393145707
+    },
+    {
+      "threshold": 0.0,
+      "hit_rate": 0.84335,
+      "false_alarm_rate": 0.4983,
+      "d_prime": 1.0125830825506101,
+      "criterion": -0.5020302603120448,
+      "precision_equal_prevalence": 0.6285916595237209,
+      "precision_quarter_prevalence": 0.36067571902063505,
+      "analytic_hit": 0.8413447460685429,
+      "analytic_false_alarm": 0.5
+    }
+  ],
+  "criterion_change_not_discrimination_gain": true,
+  "prevalence_changes_precision_not_fixed_conditional_rates": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
