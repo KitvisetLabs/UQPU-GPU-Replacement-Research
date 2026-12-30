@@ -373,3 +373,5 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Groupwise scalar error certificate](QGR_EXP05_GROUPWISE_SCALAR_CERTIFICATE_2026-12-30.md). Actual CI52699558961: mixed code56 bound1.196e-14→4.902e-15, dense unchanged1.195e-14; both certified all16. Code32 exact pass1/4 but bound certifies0, all8 fail. No strict gate relaxation; raw linked. Canonical research boundaries unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Signed moment scalar certificate](QGR_EXP05_SIGNED_MOMENT_CERTIFICATE_2026-12-30.md). Actual immutable CI52700926274 passed: signed certificate code32 1/16 and4/16 matches exact selected pass, code56 both16, code8 zero; equal zero sums different placement yields ±32/65. Reference input1024 required, no full inverse or gate promotion. Raw linked. Canonical lanes and limits unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Matched certificate route cost](QGR_EXP05_CERTIFICATE_ROUTE_COST_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
