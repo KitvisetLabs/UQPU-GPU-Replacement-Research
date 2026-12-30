@@ -1,6 +1,6 @@
 # Official open-model research registry — 2026-12-30 ICT
 
-Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-registry-2026-12-30.json) contains 31 selected publisher model entries, 21 full observed revisions, 9 abbreviated observed history commits and 1 unresolved model-card discovery, plus 12 exact official code repository head observations. Source freshness checked through publisher Hugging Face model cards, commit histories and API metadata, and GitHub Git ref reads on 2026-12-30 ICT. This is deliberately not a comprehensive inventory or a claim every public model is open source. Revisions are observed source metadata, not downloaded weight hashes. Publisher licenses and code licenses are distinct; custom terms, upstream base models, guardrails, commercial/redistribution rights and research-only limitations must be reviewed before any use. No weights copied, no cloud endpoint, no device or model benchmark, no paid resources, no real trading.
+Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-registry-2026-12-30.json) contains 32 selected publisher model entries, 22 full observed revisions, 9 abbreviated observed history commits and 1 unresolved model-card discovery, plus 12 exact official code repository head observations. Source freshness checked through publisher Hugging Face model cards, commit histories and API metadata, and GitHub Git ref reads on 2026-12-30 ICT. This is deliberately not a comprehensive inventory or a claim every public model is open source. Revisions are observed source metadata, not downloaded weight hashes. Publisher licenses and code licenses are distinct; custom terms, upstream base models, guardrails, commercial/redistribution rights and research-only limitations must be reviewed before any use. No weights copied, no cloud endpoint, no device or model benchmark, no paid resources, no real trading.
 
 ## Current research coverage
 
@@ -49,3 +49,9 @@ Use these model families as future GPU workload definitions for provider-neutral
 ## Follow-up source verification (same date)
 
 Official repository histories supplied abbreviated revisions for Lightning, Wan-Dancer, Janus-Pro-1B and Qwen3.6; official Transcribe model tree supplied OpenMDW-1.1 but its full revision is still unresolved. Resolve abbreviated revisions before any downstream use. Wan-Dancer source code head recorded separately. Research-only model registry is not a music-generation or voice-cloning authorization; use synthetic consented inputs only in future separately approved evaluations.
+
+## Newer Qwen4 release verification
+
+- **Qwen/Qwen4-35B-A3B** — image-text-to-text, Apache-2.0, full observed revision [c93e56b88723044caa5fb44d752795e41f7a0cc8](https://huggingface.co/Qwen/Qwen4-35B-A3B/commit/c93e56b88723044caa5fb44d752795e41f7a0cc8). Official [model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) checked on 2026-12-30 ICT. The commit title refers to the 1207 MTP update; visible diff changes README only, not evidence of downloaded weight bytes. Retain Qwen3.8 and all previous versions for comparison. This newer large model is a research reference, not a replacement for the planned small phone candidate or measured GPU/QPU result.
+
+Read [the interdisciplinary research charter](../../RESEARCH_CONTINUITY.md) for the ten owner-directed disciplines and evidence boundaries.
