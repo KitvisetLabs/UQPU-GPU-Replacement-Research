@@ -1,0 +1,139 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_JOINT_ALTERNATIVE_BUDGET_SCOPE",
+  "full_bounds": null,
+  "rows": [
+    {
+      "declaration": "G1_A1",
+      "budget": 1,
+      "alternatives": [
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "individual_admission_counts": [
+        3,
+        3
+      ],
+      "either_admission": 5,
+      "joint_admission": 1,
+      "all_weights_joint": false
+    },
+    {
+      "declaration": "G1_A1",
+      "budget": 2,
+      "alternatives": [
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "individual_admission_counts": [
+        6,
+        6
+      ],
+      "either_admission": 8,
+      "joint_admission": 4,
+      "all_weights_joint": false
+    },
+    {
+      "declaration": "G1_A1",
+      "budget": 3,
+      "alternatives": [
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "individual_admission_counts": [
+        9,
+        9
+      ],
+      "either_admission": 9,
+      "joint_admission": 9,
+      "all_weights_joint": true
+    },
+    {
+      "declaration": "G1_D1",
+      "budget": 1,
+      "alternatives": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "individual_admission_counts": [
+        3,
+        3
+      ],
+      "either_admission": 5,
+      "joint_admission": 1,
+      "all_weights_joint": false
+    },
+    {
+      "declaration": "G1_D1",
+      "budget": 2,
+      "alternatives": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "individual_admission_counts": [
+        6,
+        6
+      ],
+      "either_admission": 8,
+      "joint_admission": 4,
+      "all_weights_joint": false
+    },
+    {
+      "declaration": "G1_D1",
+      "budget": 3,
+      "alternatives": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "individual_admission_counts": [
+        9,
+        9
+      ],
+      "either_admission": 9,
+      "joint_admission": 9,
+      "all_weights_joint": true
+    }
+  ],
+  "union_not_simultaneous_admission": true,
+  "stipulated_grid_not_probability": true,
+  "no_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
