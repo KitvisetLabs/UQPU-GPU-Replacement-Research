@@ -7,3 +7,6 @@
 
 ## R72 official revision intake and license readback
 207 full metadata references (+10), Qwen image prompt variants under research-label terms, Qwen SAE 9B/2B pairs, DeepSeek V3.2 Exp/Exp-Base, Wan general media variants. Four earlier exact LICENSE file readbacks: Qwen SAE 8B pair identical SHA-256 689f0c220c9b4e857f35ca7d0dca51397e5a545dc4ad3987438c023e24ff0ab6 (Apache2 header, card custom qwen), DeepSeek Prover pair identical SHA-256 1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7 (MIT header, card unknown). Exact URLs per row, no dependency/weight permission, weights or native device. Host validation pending.
+
+## R73 official retrieval and compact comparator intake
+217 full metadata refs (+10). NVIDIA Context-Aware Rerank-4B CC BY-NC 4.0 (not commercial permission), Nemotron-3 Embed 8B/1B BF16 and 1B NVFP4 (OpenMDW1.1 custom); Alibaba GME 7B/2B vision-language, Qwen3.5 0.8B/9B base, DeepSeek R1 Distill Qwen 1.5B/7B. All exact URLs, artifact/base terms held; official top-80 publisher metadata reviewed, not exhaustive. No weights or runtime. Host validation pending.
