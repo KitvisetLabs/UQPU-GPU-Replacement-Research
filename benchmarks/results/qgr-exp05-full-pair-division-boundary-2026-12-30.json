@@ -1,0 +1,40 @@
+{
+  "evidence_class": "ACTUAL_HOST_FULL_PAIR_DIVISION_BOUNDARY",
+  "rows": [
+    {
+      "case": "prior",
+      "wide_operation_bound_bits": 83,
+      "wide_divisions": 800952,
+      "cap128_admitted": true,
+      "cap_denial": null,
+      "exact_division_budget_replay_pass": true,
+      "one_less_denied": true,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "tiny",
+      "wide_operation_bound_bits": 1076,
+      "wide_divisions": 153,
+      "cap128_admitted": false,
+      "cap_denial": "multiply/add bound",
+      "exact_division_budget_replay_pass": true,
+      "one_less_denied": true,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "mixed",
+      "wide_operation_bound_bits": 137,
+      "wide_divisions": 337,
+      "cap128_admitted": false,
+      "cap_denial": "multiply/add bound",
+      "exact_division_budget_replay_pass": true,
+      "one_less_denied": true,
+      "strict_forward_pass": false
+    }
+  ],
+  "predecode_residual_moment_guarded": true,
+  "final_fraction_conversion_and_internal_workspace_excluded": true,
+  "physical_memory_peak": null,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
