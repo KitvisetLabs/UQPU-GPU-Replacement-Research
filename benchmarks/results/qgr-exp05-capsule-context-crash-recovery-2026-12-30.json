@@ -1,0 +1,50 @@
+{
+  "evidence_class": "ACTUAL_HOST_CAPSULE_CONTEXT_CRASH_RECOVERY",
+  "rows": [
+    {
+      "selected": 128,
+      "phase": "before-commit",
+      "child_exit": 17,
+      "persisted_after_exit": false,
+      "retry": "synthetic-new",
+      "replay": "historical-existing",
+      "stale_denied": true,
+      "real_permission": false
+    },
+    {
+      "selected": 128,
+      "phase": "after-commit",
+      "child_exit": 17,
+      "persisted_after_exit": true,
+      "retry": "historical-existing",
+      "replay": "historical-existing",
+      "stale_denied": true,
+      "real_permission": false
+    },
+    {
+      "selected": 512,
+      "phase": "before-commit",
+      "child_exit": 17,
+      "persisted_after_exit": false,
+      "retry": "synthetic-new",
+      "replay": "historical-existing",
+      "stale_denied": true,
+      "real_permission": false
+    },
+    {
+      "selected": 512,
+      "phase": "after-commit",
+      "child_exit": 17,
+      "persisted_after_exit": true,
+      "retry": "historical-existing",
+      "replay": "historical-existing",
+      "stale_denied": true,
+      "real_permission": false
+    }
+  ],
+  "ledger_rows": 4,
+  "protected_ledger_or_selector": false,
+  "power_loss_tested": false,
+  "external_authority": false,
+  "qpu_runs": 0
+}
