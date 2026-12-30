@@ -1,0 +1,66 @@
+{
+  "evidence_class": "ACTUAL_HOST_MATCHED_SUPPORT_RESIDUAL_COST",
+  "rows": [
+    {
+      "case": "exact",
+      "delta": "0",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2556,
+      "shortcut_hits": 2368,
+      "operation_bound_bits": 10,
+      "resource_cap3000_admitted": true,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "tiny",
+      "delta": "1/17592186044416",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2864,
+      "shortcut_hits": 2345,
+      "operation_bound_bits": 51,
+      "resource_cap3000_admitted": true,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "below",
+      "delta": "1/4398046511104",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2866,
+      "shortcut_hits": 2345,
+      "operation_bound_bits": 49,
+      "resource_cap3000_admitted": true,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "above",
+      "delta": "1/549755813888",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2876,
+      "shortcut_hits": 2345,
+      "operation_bound_bits": 46,
+      "resource_cap3000_admitted": true,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": false
+    }
+  ],
+  "division_count_variation_observed": true,
+  "predeclared_cap3000": true,
+  "strict_inverse_gate_relaxed": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
