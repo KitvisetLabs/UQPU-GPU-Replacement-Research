@@ -555,3 +555,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 ### 2026-12-31 ICT — R119 (Kanutsanan Pongpanna)
 [EXP05 frame manifest version/epoch](QGR_EXP05_FRAME_MANIFEST_VERSION_EPOCH_SCOPE_2026-12-31.md) and [SCM partial lower support](SCM_GATE002_PARTIAL_LOWER_SUPPORT_SCOPE_2026-12-31.md); all canonical lanes and strict gates unchanged. Actual CPU CI52831024621 success; linked raw version/epoch and SCM controls. Independent scope denies cross version/epoch; extra stipulated lower support restores budget2 minimum1 in18 scenarios. No actual sensing, hardware or authority.
+
+### 2026-12-31 ICT — R120 (Kanutsanan Pongpanna)
+[EXP05 frame continuity](QGR_EXP05_FRAME_MANIFEST_CONTINUITY_SCOPE_2026-12-31.md) and [SCM lower support count uncertainty](SCM_GATE002_LOWER_SUPPORT_COUNT_UNCERTAINTY_2026-12-31.md); canonical lanes and strict gates unchanged. Source staged for actual host CI; no result yet.
