@@ -1,0 +1,33 @@
+{
+  "evidence_class": "ACTUAL_HOST_FULL_SIGNED_RESIDUAL_GREEN_CERTIFICATE",
+  "rows": [
+    {
+      "case": "good",
+      "exact_residual_inf": 7.407425837318497e-16,
+      "signed_full_forward_inf": 2.2551964109457367e-16,
+      "worst_index": 504,
+      "strict_forward_pass": true,
+      "canonical_residual_pass": true,
+      "input_bytes_two_scans": 49184,
+      "reference_sha256": "a5b556109cdb44f3efad2dc90d370e1cec07b1ca704226f21a255dbd6137271d",
+      "vector_sha256": "b6d54613b37258fc1a2538f09a3ee306c6627bede09beed3c7e59ee2428a02f6"
+    },
+    {
+      "case": "corrupt",
+      "exact_residual_inf": 0.02,
+      "signed_full_forward_inf": 0.01,
+      "worst_index": 1,
+      "strict_forward_pass": false,
+      "canonical_residual_pass": false,
+      "input_bytes_two_scans": 49184,
+      "reference_sha256": "a5b556109cdb44f3efad2dc90d370e1cec07b1ca704226f21a255dbd6137271d",
+      "vector_sha256": "aed088c07217fb54a894e544220ea67214ba3fd620df054fa37a696c2549210e"
+    }
+  ],
+  "between_pass_mutation_trailing_short_denied": true,
+  "streamed_certificate_fixed_number_of_rational_accumulators": true,
+  "physical_memory_peak": null,
+  "canonical_heldout_touched": false,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
