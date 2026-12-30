@@ -3,7 +3,11 @@
 Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-registry-2026-12-30.json) contains 286 selected publisher model entries, 286 full observed revisions, 0 abbreviated revisions, plus 12 exact official code repository head observations. Source freshness checked through publisher Hugging Face model cards, commit histories and API metadata, and GitHub Git ref reads on 2026-12-30 ICT. This is deliberately not a comprehensive inventory or a claim every public model is open source. Revisions are observed source metadata, not downloaded weight hashes. Publisher licenses and code licenses are distinct; custom terms, upstream base models, guardrails, commercial/redistribution rights and research-only limitations must be reviewed before any use. No weights copied, no cloud endpoint, no device or model benchmark, no paid resources, no real trading.
 
 
-## R84 current intake — 286/286 full revision refs
+## R85 current intake — 286/286 full revision refs unchanged
+All five official publisher listings reopened; 19 historical candidate exact tree/API observations unavailable (not admitted), [intake audit](r85-publisher-intake-audit.json). No expansion without verified source; prior registry byte-identical, no weights or runtime.
+
+
+## R84 historical intake — 286/286 full revision refs
 Historical research metadata: [deepseek-ai/ESFT-token-translation-lite](https://huggingface.co/deepseek-ai/ESFT-token-translation-lite/tree/e3cfcfaea21c025c926deebdcd2188bbae9d02d9) — unknown; [deepseek-ai/ESFT-gate-intent-lite](https://huggingface.co/deepseek-ai/ESFT-gate-intent-lite/tree/da99a788d41bd561f9efcd35e2b3e5cf61bfc792) — unknown; [deepseek-ai/ESFT-token-intent-lite](https://huggingface.co/deepseek-ai/ESFT-token-intent-lite/tree/2a243bd148bb0988808fb70bc0fbc7030816fce0) — unknown; [deepseek-ai/ESFT-gate-summary-lite](https://huggingface.co/deepseek-ai/ESFT-gate-summary-lite/tree/d14f06ea06044721a4d40349fecf751d5a56e23d) — unknown. [Intake audit](r84-publisher-intake-audit.json), 6 exact trees unavailable; unclear custom-code/base/artifact license, no weights, entitlement or runtime.
 
 
