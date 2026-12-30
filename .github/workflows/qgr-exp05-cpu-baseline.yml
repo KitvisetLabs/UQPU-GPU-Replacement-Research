@@ -87,6 +87,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_matched_support_residual_cost.py"
       - "benchmarks/experiments/qgr_exp05_matched_max_error_support_cost.py"
       - "benchmarks/experiments/qgr_exp05_residual_node_extrema_route.py"
+      - "benchmarks/experiments/qgr_exp05_weighted_maximum_principle_boundary.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -174,6 +175,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_matched_support_residual_cost.py"
       - "benchmarks/experiments/qgr_exp05_matched_max_error_support_cost.py"
       - "benchmarks/experiments/qgr_exp05_residual_node_extrema_route.py"
+      - "benchmarks/experiments/qgr_exp05_weighted_maximum_principle_boundary.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -360,6 +362,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_matched_max_error_support_cost.py
       - name: Test residual node extrema route
         run: python benchmarks/experiments/qgr_exp05_residual_node_extrema_route.py
+      - name: Test weighted maximum principle boundary
+        run: python benchmarks/experiments/qgr_exp05_weighted_maximum_principle_boundary.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
