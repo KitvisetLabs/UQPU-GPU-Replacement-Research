@@ -107,6 +107,8 @@ on:
       - "benchmarks/experiments/scm_gate002_grouped_ordinary_artifact.py"
       - "benchmarks/experiments/qgr_exp05_packed_operator_transient_scope.py"
       - "benchmarks/experiments/scm_gate002_criterion_sensitivity_synthetic.py"
+      - "benchmarks/experiments/qgr_exp05_ordered_index_value_scope.py"
+      - "benchmarks/experiments/scm_gate002_grouped_calibration_shift.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -214,6 +216,8 @@ on:
       - "benchmarks/experiments/scm_gate002_grouped_ordinary_artifact.py"
       - "benchmarks/experiments/qgr_exp05_packed_operator_transient_scope.py"
       - "benchmarks/experiments/scm_gate002_criterion_sensitivity_synthetic.py"
+      - "benchmarks/experiments/qgr_exp05_ordered_index_value_scope.py"
+      - "benchmarks/experiments/scm_gate002_grouped_calibration_shift.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -440,6 +444,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_packed_operator_transient_scope.py
       - name: Test SCM criterion sensitivity
         run: python benchmarks/experiments/scm_gate002_criterion_sensitivity_synthetic.py
+      - name: Test ordered index value scope
+        run: python benchmarks/experiments/qgr_exp05_ordered_index_value_scope.py
+      - name: Test SCM grouped calibration shift
+        run: python benchmarks/experiments/scm_gate002_grouped_calibration_shift.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
