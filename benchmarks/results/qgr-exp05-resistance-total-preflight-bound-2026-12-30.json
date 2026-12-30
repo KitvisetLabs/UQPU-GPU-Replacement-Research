@@ -1,0 +1,65 @@
+{
+  "evidence_class": "ACTUAL_HOST_RESISTANCE_TOTAL_PREFLIGHT_BOUND",
+  "rows": [
+    {
+      "case": "common",
+      "edges": 65,
+      "cap": 128,
+      "pre_admitted": true,
+      "denial": null,
+      "bound_max_bits": 11,
+      "explicit_divisions": 196,
+      "exact_normalized_bits": 10,
+      "conservative_false_rejection": false
+    },
+    {
+      "case": "distinct",
+      "edges": 65,
+      "cap": 128,
+      "pre_admitted": false,
+      "denial": "lcm preproduct",
+      "bound_max_bits": 132,
+      "explicit_divisions": 100,
+      "exact_normalized_bits": 667,
+      "conservative_false_rejection": false
+    },
+    {
+      "case": "repeated-mixed",
+      "edges": 64,
+      "cap": 128,
+      "pre_admitted": true,
+      "denial": null,
+      "bound_max_bits": 11,
+      "explicit_divisions": 195,
+      "exact_normalized_bits": 9,
+      "conservative_false_rejection": false
+    },
+    {
+      "case": "conservative-small",
+      "edges": 3,
+      "cap": 2,
+      "pre_admitted": false,
+      "denial": "lcm preproduct",
+      "bound_max_bits": 3,
+      "explicit_divisions": 3,
+      "exact_normalized_bits": 1,
+      "conservative_false_rejection": true
+    },
+    {
+      "case": "nonpositive",
+      "edges": 2,
+      "cap": 128,
+      "pre_admitted": false,
+      "denial": "nonpositive",
+      "bound_max_bits": 0,
+      "explicit_divisions": 0,
+      "exact_normalized_bits": null,
+      "conservative_false_rejection": false
+    }
+  ],
+  "positive_conductance_only": true,
+  "bounds_unreduced_sum_and_lcm_not_full_certificate": true,
+  "internal_workspace_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
