@@ -1,0 +1,22 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_GROUPED_ORDINARY_ARTIFACT",
+  "seed": 92002,
+  "trials": 6000,
+  "groups": 4,
+  "repeated_records_per_group": 3,
+  "naive_record_tail": "6571/16777216",
+  "exact_group_tail": "13/256",
+  "exact_group_all_four_tail": "1/256",
+  "counts": {
+    "naive": 304,
+    "group_strict": 22,
+    "heldout_shared_artifact": 6000,
+    "heldout_independent_label": 22
+  },
+  "shared_artifact_not_anomalous": true,
+  "independent_unit": "group",
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
