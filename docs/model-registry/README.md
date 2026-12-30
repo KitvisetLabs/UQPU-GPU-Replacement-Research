@@ -3,7 +3,11 @@
 Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-registry-2026-12-30.json) contains 286 selected publisher model entries, 286 full observed revisions, 0 abbreviated revisions, plus 12 exact official code repository head observations. Source freshness checked through publisher Hugging Face model cards, commit histories and API metadata, and GitHub Git ref reads on 2026-12-30 ICT. This is deliberately not a comprehensive inventory or a claim every public model is open source. Revisions are observed source metadata, not downloaded weight hashes. Publisher licenses and code licenses are distinct; custom terms, upstream base models, guardrails, commercial/redistribution rights and research-only limitations must be reviewed before any use. No weights copied, no cloud endpoint, no device or model benchmark, no paid resources, no real trading.
 
 
-## R85 current intake — 286/286 full revision refs unchanged
+## R86 current intake — 286/286 full revision refs unchanged
+Five publisher lists refreshed; [Qwen release note](https://huggingface.co/blog/qwen4), safe December family already registered. Two existing Qwen exact trees reopened; five registered refs currently inaccessible; prior nineteen source holds retained. [Intake audit](r86-publisher-intake-audit.json). No novel exact revision or weights/runtime.
+
+
+## R85 historical intake — 286/286 full revision refs unchanged
 All five official publisher listings reopened; 19 historical candidate exact tree/API observations unavailable (not admitted), [intake audit](r85-publisher-intake-audit.json). No expansion without verified source; prior registry byte-identical, no weights or runtime.
 
 
