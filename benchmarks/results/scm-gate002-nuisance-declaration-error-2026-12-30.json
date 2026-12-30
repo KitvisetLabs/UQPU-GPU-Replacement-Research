@@ -1,0 +1,117 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_NUISANCE_DECLARATION_ERROR",
+  "seed": 96002,
+  "groups_per_nuisance": 10000,
+  "thresholds": [
+    0.9867667257704795,
+    1.7658852942018668
+  ],
+  "rows": [
+    {
+      "case": "correct",
+      "groups": [
+        {
+          "true_nuisance": 0,
+          "admitted": 10000,
+          "unknown": 0,
+          "wrong_declarations": 0,
+          "flags": 1710,
+          "conditional_false_alarm": 0.171,
+          "all_group_flag_rate": 0.171
+        },
+        {
+          "true_nuisance": 1,
+          "admitted": 10000,
+          "unknown": 0,
+          "wrong_declarations": 0,
+          "flags": 1536,
+          "conditional_false_alarm": 0.1536,
+          "all_group_flag_rate": 0.1536
+        }
+      ],
+      "high_nuisance_90pct_conditional": 0.15534,
+      "high_nuisance_90pct_coverage": 1.0
+    },
+    {
+      "case": "wrong_20pct",
+      "groups": [
+        {
+          "true_nuisance": 0,
+          "admitted": 10000,
+          "unknown": 0,
+          "wrong_declarations": 1996,
+          "flags": 1452,
+          "conditional_false_alarm": 0.1452,
+          "all_group_flag_rate": 0.1452
+        },
+        {
+          "true_nuisance": 1,
+          "admitted": 10000,
+          "unknown": 0,
+          "wrong_declarations": 1996,
+          "flags": 2011,
+          "conditional_false_alarm": 0.2011,
+          "all_group_flag_rate": 0.2011
+        }
+      ],
+      "high_nuisance_90pct_conditional": 0.19551000000000002,
+      "high_nuisance_90pct_coverage": 1.0
+    },
+    {
+      "case": "wrong_100pct",
+      "groups": [
+        {
+          "true_nuisance": 0,
+          "admitted": 10000,
+          "unknown": 0,
+          "wrong_declarations": 10000,
+          "flags": 413,
+          "conditional_false_alarm": 0.0413,
+          "all_group_flag_rate": 0.0413
+        },
+        {
+          "true_nuisance": 1,
+          "admitted": 10000,
+          "unknown": 0,
+          "wrong_declarations": 10000,
+          "flags": 4066,
+          "conditional_false_alarm": 0.4066,
+          "all_group_flag_rate": 0.4066
+        }
+      ],
+      "high_nuisance_90pct_conditional": 0.37007000000000007,
+      "high_nuisance_90pct_coverage": 1.0
+    },
+    {
+      "case": "missing_20pct",
+      "groups": [
+        {
+          "true_nuisance": 0,
+          "admitted": 8004,
+          "unknown": 1996,
+          "wrong_declarations": 0,
+          "flags": 1368,
+          "conditional_false_alarm": 0.17091454272863568,
+          "all_group_flag_rate": 0.1368
+        },
+        {
+          "true_nuisance": 1,
+          "admitted": 8004,
+          "unknown": 1996,
+          "wrong_declarations": 0,
+          "flags": 1233,
+          "conditional_false_alarm": 0.154047976011994,
+          "all_group_flag_rate": 0.1233
+        }
+      ],
+      "high_nuisance_90pct_conditional": 0.15573463268365817,
+      "high_nuisance_90pct_coverage": 0.8004
+    }
+  ],
+  "unknown_not_negative_or_positive": true,
+  "nuisance_labels_synthetic_only": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}

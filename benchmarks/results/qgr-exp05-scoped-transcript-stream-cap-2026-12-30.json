@@ -1,0 +1,19 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCOPED_TRANSCRIPT_STREAM_CAP",
+  "wire_bytes": 100,
+  "header_bytes": 72,
+  "exact_total": "2",
+  "positive": {
+    "read": 100,
+    "max_read": 72
+  },
+  "one_less_cap_header_only": {
+    "read": 72,
+    "max_read": 72
+  },
+  "malformed_rehashed_and_wrong_pin_denied": true,
+  "cap_only_counts_serialized_expected_wire": true,
+  "operator_provenance_fixture_only": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
