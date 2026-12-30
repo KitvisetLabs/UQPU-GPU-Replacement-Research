@@ -1,0 +1,47 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": "R80",
+  "publisher_listings": [
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Wan-AI/models",
+    "https://huggingface.co/Alibaba-NLP/models"
+  ],
+  "admitted": [
+    "Qwen/Qwen3.5-397B-A17B",
+    "Qwen/Qwen3.5-397B-A17B-FP8",
+    "Qwen/Qwen3.5-122B-A10B",
+    "deepseek-ai/deepseek-vl2",
+    "deepseek-ai/DeepSeek-V2.5",
+    "deepseek-ai/DeepSeek-V2.5-1210",
+    "deepseek-ai/DeepSeek-Prover-V1"
+  ],
+  "exact_tree_unavailable": [
+    {
+      "id": "Qwen/Qwen3.5-122B-A10B-FP8",
+      "prior_revision": "a099dee70ccfcd8d5dda56aaa0b60cb8ecadabc9"
+    },
+    {
+      "id": "Qwen/Qwen3.5-397B-A17B-GPTQ-Int4",
+      "prior_revision": "df333de344e06b492063d1ca04e2d4ee878f7595"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V1.5-Base",
+      "prior_revision": "0b260a2db7a4f491c9e412e4f0ccf5c34947a067"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V1.5-SFT",
+      "prior_revision": "e9a6e6fbb67620d4e9c4944bc51ff7c435af12da"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V1.5-RL",
+      "prior_revision": "40a760138c68038d9869a436077c16b654b1cc72"
+    },
+    {
+      "id": "deepseek-ai/Janus-1.3B",
+      "prior_revision": "56c70f4d34ca802c96254aea598b7d8e58e73840"
+    }
+  ],
+  "scope": "Historical comparators only; two exact license pages reopened; prior candidate holds remain separate."
+}
