@@ -1,0 +1,50 @@
+{
+  "evidence_class": "ACTUAL_HOST_CANONICAL_ZERO_GUARD_SHORTCUT",
+  "rows": [
+    {
+      "case": "prior",
+      "baseline_divisions": 800960,
+      "shortcut_divisions": 741426,
+      "shortcut_hits": 6617,
+      "baseline_elapsed_ns": 1448380520,
+      "shortcut_elapsed_ns": 1376742087,
+      "strict_forward_pass": true,
+      "residual_pass": true,
+      "exact_result_equal": true,
+      "exact_new_budget_replays": true,
+      "one_less_denied": true
+    },
+    {
+      "case": "zero",
+      "baseline_divisions": 8708,
+      "shortcut_divisions": 964,
+      "shortcut_hits": 1216,
+      "baseline_elapsed_ns": 18345029,
+      "shortcut_elapsed_ns": 3455475,
+      "strict_forward_pass": true,
+      "residual_pass": true,
+      "exact_result_equal": true,
+      "exact_new_budget_replays": true,
+      "one_less_denied": true
+    },
+    {
+      "case": "nonzero",
+      "baseline_divisions": 14544,
+      "shortcut_divisions": 10903,
+      "shortcut_hits": 582,
+      "baseline_elapsed_ns": 27744411,
+      "shortcut_elapsed_ns": 21351495,
+      "strict_forward_pass": false,
+      "residual_pass": false,
+      "exact_result_equal": true,
+      "exact_new_budget_replays": true,
+      "one_less_denied": true
+    }
+  ],
+  "operand_checks_retained": true,
+  "shortcut_counts_route_specific": true,
+  "single_timing_pair_only": true,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
