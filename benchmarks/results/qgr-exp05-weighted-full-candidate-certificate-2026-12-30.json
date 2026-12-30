@@ -1,0 +1,49 @@
+{
+  "evidence_class": "ACTUAL_HOST_WEIGHTED_FULL_CANDIDATE_CERTIFICATE",
+  "rows": [
+    {
+      "case": "weighted",
+      "operator_sha256": "f7124de68965f4e16a98f06206bdd1291862e26052f68ed2c74a3cec414548c5",
+      "rhs_sha256": "868a8fc0a83c9bf5c5cf707a6d295d2fa4d4d4fbba897be03ad22c8fae100a4f",
+      "candidate_sha256": "02cef8cb84390ec1114cfcda909f03fedf2656fd54a38899211d88625180cb21",
+      "all_read_bytes": 284,
+      "max_parser_read": 8,
+      "exact_residual_inf": "5/2199023255552",
+      "exact_forward_inf": "1/4398046511104",
+      "strict_forward_pass": true,
+      "canonical_residual_pass": true,
+      "all_three_mutations_denied": true
+    },
+    {
+      "case": "contrast",
+      "operator_sha256": "89f38c468f09549bf2daaf331c6e920eb5ca2316e59c0f3d341e5082de99ded9",
+      "rhs_sha256": "b4cef415238863cde64fea5da87a02c8c7b31e02c1e5e9d2fac0ce40d29edf15",
+      "candidate_sha256": "74eae89104d63032ae764dbf794758941ba907a1b5b6846980f8a954e87034c7",
+      "all_read_bytes": 284,
+      "max_parser_read": 8,
+      "exact_residual_inf": "0",
+      "exact_forward_inf": "0",
+      "strict_forward_pass": true,
+      "canonical_residual_pass": true,
+      "all_three_mutations_denied": true
+    },
+    {
+      "case": "fractional",
+      "operator_sha256": "52906aebaf6537e58f50a9cea887bfb52d9033d3434f603ca62eba278542e7da",
+      "rhs_sha256": "2df4b7accdba3cb45acd0947d433ea4ffd3351d6dbbdcccd76eebedae764c0ea",
+      "candidate_sha256": "b82ccc5ea76b3c4f74e91edd54c6e85086ca4fcea71ec52dfb7a13d23fceba72",
+      "all_read_bytes": 176,
+      "max_parser_read": 8,
+      "exact_residual_inf": "29/19241453486080",
+      "exact_forward_inf": "1/549755813888",
+      "strict_forward_pass": false,
+      "canonical_residual_pass": true,
+      "all_three_mutations_denied": true
+    }
+  ],
+  "positive_conductance_zero_reaction_only": true,
+  "exact_rational_width_not_bounded": true,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
