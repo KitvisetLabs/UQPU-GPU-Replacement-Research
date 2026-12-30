@@ -537,3 +537,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Event restored file history scope](QGR_EXP05_EVENT_RESTORED_FILE_HISTORY_SCOPE_2026-12-31.md) and [SCM joint alternative budget scope](SCM_GATE002_JOINT_ALTERNATIVE_BUDGET_SCOPE_2026-12-31.md). Actual immutable CPU CI52820899817 passed: restored pre/post inode+digest match despite consumed transient bytes differing; independent expected consumed digest denies, caller substitution revives. Protected read source null, ephemeral local only, strict inverse unchanged. Actual immutable CPU CI52820899817 passed: both alternative pairs budget1 individual3/9 each, either5/9, joint1/9; budget2 each6/9, either8/9, joint4/9; budget3 all9. Grid counts not probability or simultaneous truth, no repair selected/full null, E0/E1. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Sampled read history scope](QGR_EXP05_SAMPLED_READ_HISTORY_SCOPE_2026-12-31.md) and [SCM shared weight coupling admission](SCM_GATE002_SHARED_WEIGHT_COUPLING_ADMISSION_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.
