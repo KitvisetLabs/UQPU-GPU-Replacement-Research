@@ -109,6 +109,8 @@ on:
       - "benchmarks/experiments/scm_gate002_criterion_sensitivity_synthetic.py"
       - "benchmarks/experiments/qgr_exp05_ordered_index_value_scope.py"
       - "benchmarks/experiments/scm_gate002_grouped_calibration_shift.py"
+      - "benchmarks/experiments/qgr_exp05_ordered_transcript_task_scope.py"
+      - "benchmarks/experiments/scm_gate002_nuisance_calibration_transfer.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -218,6 +220,8 @@ on:
       - "benchmarks/experiments/scm_gate002_criterion_sensitivity_synthetic.py"
       - "benchmarks/experiments/qgr_exp05_ordered_index_value_scope.py"
       - "benchmarks/experiments/scm_gate002_grouped_calibration_shift.py"
+      - "benchmarks/experiments/qgr_exp05_ordered_transcript_task_scope.py"
+      - "benchmarks/experiments/scm_gate002_nuisance_calibration_transfer.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -448,6 +452,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_ordered_index_value_scope.py
       - name: Test SCM grouped calibration shift
         run: python benchmarks/experiments/scm_gate002_grouped_calibration_shift.py
+      - name: Test ordered transcript task scope
+        run: python benchmarks/experiments/qgr_exp05_ordered_transcript_task_scope.py
+      - name: Test SCM nuisance calibration transfer
+        run: python benchmarks/experiments/scm_gate002_nuisance_calibration_transfer.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
