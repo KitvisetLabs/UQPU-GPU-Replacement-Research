@@ -1,0 +1,24 @@
+{
+  "evidence_class": "ACTUAL_HOST_FRAME_LENGTH_METADATA_SCOPE",
+  "payload_bytes": 10,
+  "framed_bytes": 28,
+  "declared_count": 3,
+  "declared_total": 10,
+  "expected_lengths": [
+    3,
+    4,
+    3
+  ],
+  "alternate_lengths": [
+    4,
+    3,
+    3
+  ],
+  "whole_payload_count_total_match": true,
+  "independent_length_vector_denies": true,
+  "independent_frame_digest_denies": true,
+  "co_replaced_length_digest_accepts": true,
+  "protected_source": null,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
