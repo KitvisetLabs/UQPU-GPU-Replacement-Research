@@ -1,0 +1,62 @@
+{
+  "evidence_class": "ACTUAL_HOST_CERTIFICATE_ROUTE_COST",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "reference_bytes": 5249,
+      "wire_bytes": 1296,
+      "coordinates": 16,
+      "certified": 1,
+      "full_median_ns": 15503929,
+      "selected_median_ns": 10796618,
+      "matched_output": true,
+      "reference_tamper_denied": true,
+      "wire_tamper_denied": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "reference_bytes": 5249,
+      "wire_bytes": 2064,
+      "coordinates": 16,
+      "certified": 16,
+      "full_median_ns": 15792975,
+      "selected_median_ns": 10859754,
+      "matched_output": true,
+      "reference_tamper_denied": true,
+      "wire_tamper_denied": true
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 32,
+      "reference_bytes": 8705,
+      "wire_bytes": 4368,
+      "coordinates": 16,
+      "certified": 4,
+      "full_median_ns": 20761680,
+      "selected_median_ns": 15959286,
+      "matched_output": true,
+      "reference_tamper_denied": true,
+      "wire_tamper_denied": true
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 56,
+      "reference_bytes": 8705,
+      "wire_bytes": 7440,
+      "coordinates": 16,
+      "certified": 16,
+      "full_median_ns": 20960969,
+      "selected_median_ns": 16242481,
+      "matched_output": true,
+      "reference_tamper_denied": true,
+      "wire_tamper_denied": true
+    }
+  ],
+  "trials": 5,
+  "reference_and_wire_pins_fixture_generated": true,
+  "cache_uncontrolled": true,
+  "full_inverse_certified": false,
+  "qpu_runs": 0
+}
