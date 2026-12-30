@@ -543,3 +543,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 ### 2026-12-31 ICT — R115 (Kanutsanan Pongpanna)
 [EXP05 chunk expectation](QGR_EXP05_CHUNK_EXPECTATION_SCOPE_2026-12-31.md) and [SCM coupling permutation budgets](SCM_GATE002_COUPLING_PERMUTATION_BUDGET_SCOPE_2026-12-31.md), all prior lanes retained, strict gate unchanged, no physical claim. Actual CPU CI52824537455 success, source-linked raw chunk and SCM artifacts; edge sample misses mutation, independent full manifest denies, SCM conditional joint range varies with coupling. No actual sensing, hardware or authority.
+
+### 2026-12-31 ICT — R116 (Kanutsanan Pongpanna)
+[EXP05 chunk index order](QGR_EXP05_CHUNK_INDEX_ORDER_SCOPE_2026-12-31.md) and [SCM coupling quantifier budget](SCM_GATE002_COUPLING_QUANTIFIER_BUDGET_SCOPE_2026-12-31.md), all earlier canonical lanes retained, strict gate unchanged, no physical claim. Source staged for actual host CI; no result yet.
