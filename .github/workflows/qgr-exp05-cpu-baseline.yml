@@ -68,6 +68,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_scoped_receipt_capsule.py"
       - "benchmarks/experiments/qgr_exp05_capsule_context_replay.py"
       - "benchmarks/experiments/qgr_exp05_concurrent_capsule_context.py"
+      - "benchmarks/experiments/qgr_exp05_capsule_context_crash_recovery.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -136,6 +137,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_scoped_receipt_capsule.py"
       - "benchmarks/experiments/qgr_exp05_capsule_context_replay.py"
       - "benchmarks/experiments/qgr_exp05_concurrent_capsule_context.py"
+      - "benchmarks/experiments/qgr_exp05_capsule_context_crash_recovery.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -284,6 +286,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_capsule_context_replay.py
       - name: Test concurrent capsule context consumption
         run: python benchmarks/experiments/qgr_exp05_concurrent_capsule_context.py
+      - name: Test capsule context crash recovery
+        run: python benchmarks/experiments/qgr_exp05_capsule_context_crash_recovery.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
