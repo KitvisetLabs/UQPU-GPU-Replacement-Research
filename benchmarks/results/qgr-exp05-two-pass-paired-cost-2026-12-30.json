@@ -1,0 +1,65 @@
+{
+  "evidence_class": "ACTUAL_HOST_TWO_PASS_PAIRED_COST",
+  "rows": [
+    {
+      "selected": 128,
+      "indices_sha256": "92aac3e392dc4fd560449a6ff4d3450b7e8ce82980b47886e3bb82411ff62c4a",
+      "reference_sha256": "a5b556109cdb44f3efad2dc90d370e1cec07b1ca704226f21a255dbd6137271d",
+      "wire_sha256": "adde6047aef94e3ede5fa0c78f37a257c683dcbdcd6a3818652a8282355f2300",
+      "output_sha256": "ff6d577d37d17f4e6e75004df9c31c4fb3a2ea92f4122e6e2472aeb3865d1491",
+      "output_bytes": 1152,
+      "input_bytes_read": {
+        "batch16": 127168,
+        "two-pass": 31792
+      },
+      "untraced_median_ns": {
+        "batch16": 194883453,
+        "two-pass": 42276398
+      },
+      "traced_peak_bytes": {
+        "batch16": 288106,
+        "two-pass": 278421
+      },
+      "cap_fits": {
+        "batch16": true,
+        "two-pass": true
+      },
+      "same_exact_output": true
+    },
+    {
+      "selected": 512,
+      "indices_sha256": "8304913ebff44b7e5028d67dce05a994bf5b1a397694c7d7ca1869534870d76d",
+      "reference_sha256": "a5b556109cdb44f3efad2dc90d370e1cec07b1ca704226f21a255dbd6137271d",
+      "wire_sha256": "adde6047aef94e3ede5fa0c78f37a257c683dcbdcd6a3818652a8282355f2300",
+      "output_sha256": "61298385f7e389ac58584d8e41a7bda656c48ed3d858ff8ef65dcbdff2d87ba0",
+      "output_bytes": 4608,
+      "input_bytes_read": {
+        "batch16": 508672,
+        "two-pass": 31792
+      },
+      "untraced_median_ns": {
+        "batch16": 772995200,
+        "two-pass": 54697226
+      },
+      "traced_peak_bytes": {
+        "batch16": 288142,
+        "two-pass": 278457
+      },
+      "cap_fits": {
+        "batch16": true,
+        "two-pass": true
+      },
+      "same_exact_output": true
+    }
+  ],
+  "paired_untraced_trials": 3,
+  "traced_runs_per_route": 1,
+  "pressure_fixture_bytes": 262144,
+  "synthetic_traced_cap_bytes": 300000,
+  "cap_enforced": false,
+  "stage_prebuilt": true,
+  "fixture_expected_output_outside_trace": true,
+  "observed_pins_for_future_independent_replication": true,
+  "physical_memory_peak": null,
+  "qpu_runs": 0
+}
