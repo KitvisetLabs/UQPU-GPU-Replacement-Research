@@ -155,6 +155,8 @@ on:
       - "benchmarks/experiments/scm_gate002_coupling_quantifier_budget_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_length_metadata_scope.py"
       - "benchmarks/experiments/scm_gate002_missing_marginal_scope.py"
+      - "benchmarks/experiments/qgr_exp05_frame_manifest_identity_scope.py"
+      - "benchmarks/experiments/scm_gate002_partial_multiplicity_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -310,6 +312,8 @@ on:
       - "benchmarks/experiments/scm_gate002_coupling_quantifier_budget_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_length_metadata_scope.py"
       - "benchmarks/experiments/scm_gate002_missing_marginal_scope.py"
+      - "benchmarks/experiments/qgr_exp05_frame_manifest_identity_scope.py"
+      - "benchmarks/experiments/scm_gate002_partial_multiplicity_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -632,6 +636,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_frame_length_metadata_scope.py
       - name: Test SCM missing marginal scope
         run: python benchmarks/experiments/scm_gate002_missing_marginal_scope.py
+      - name: Test frame manifest identity scope
+        run: python benchmarks/experiments/qgr_exp05_frame_manifest_identity_scope.py
+      - name: Test SCM partial multiplicity scope
+        run: python benchmarks/experiments/scm_gate002_partial_multiplicity_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

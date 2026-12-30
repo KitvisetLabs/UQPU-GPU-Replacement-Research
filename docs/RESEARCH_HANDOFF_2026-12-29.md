@@ -549,3 +549,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 ### 2026-12-31 ICT — R117 (Kanutsanan Pongpanna)
 [EXP05 frame length metadata](QGR_EXP05_FRAME_LENGTH_METADATA_SCOPE_2026-12-31.md) and [SCM missing marginal](SCM_GATE002_MISSING_MARGINAL_SCOPE_2026-12-31.md); canonical lanes and strict gate unchanged, no physical claim. Actual CPU CI52827503644 success; linked raw length and SCM controls. Independent lengths/digest deny altered split; missing second marginal drops budget2 joint minimum to zero. No actual sensing, hardware or authority.
+
+### 2026-12-31 ICT — R118 (Kanutsanan Pongpanna)
+[EXP05 frame manifest identity](QGR_EXP05_FRAME_MANIFEST_IDENTITY_SCOPE_2026-12-31.md) and [SCM partial multiplicity](SCM_GATE002_PARTIAL_MULTIPLICITY_SCOPE_2026-12-31.md); canonical lanes and strict gates unchanged, no physical claim. Source staged for actual host CI; no result yet.
