@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_BATCHED_REFERENCE_RECEIPT",
+  "rows": [
+    {
+      "selected": 128,
+      "batch_size": 16,
+      "scans": 8,
+      "input_bytes_read": 127168,
+      "output_bytes": 1152,
+      "same_exact_output": true,
+      "traced_peak_bytes": 290023,
+      "diagnostic_cap_fits": true,
+      "instrumented_ns": 1385515302
+    },
+    {
+      "selected": 128,
+      "batch_size": 32,
+      "scans": 4,
+      "input_bytes_read": 63584,
+      "output_bytes": 1152,
+      "same_exact_output": true,
+      "traced_peak_bytes": 301022,
+      "diagnostic_cap_fits": false,
+      "instrumented_ns": 674283706
+    },
+    {
+      "selected": 512,
+      "batch_size": 16,
+      "scans": 32,
+      "input_bytes_read": 508672,
+      "output_bytes": 4608,
+      "same_exact_output": true,
+      "traced_peak_bytes": 288174,
+      "diagnostic_cap_fits": true,
+      "instrumented_ns": 5293248731
+    },
+    {
+      "selected": 512,
+      "batch_size": 32,
+      "scans": 16,
+      "input_bytes_read": 254336,
+      "output_bytes": 4608,
+      "same_exact_output": true,
+      "traced_peak_bytes": 299818,
+      "diagnostic_cap_fits": true,
+      "instrumented_ns": 2691210828
+    }
+  ],
+  "pressure_fixture_bytes": 262144,
+  "synthetic_traced_cap_bytes": 300000,
+  "cap_enforced": false,
+  "fixture_expected_output_retained_outside_trace": true,
+  "wrong_output_digest_cleanup": true,
+  "collision_preserved": true,
+  "physical_memory_peak": null,
+  "qpu_runs": 0
+}
