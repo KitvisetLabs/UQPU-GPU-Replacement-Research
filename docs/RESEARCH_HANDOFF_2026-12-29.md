@@ -486,3 +486,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Scoped transcript stream cap](QGR_EXP05_SCOPED_TRANSCRIPT_STREAM_CAP_2026-12-30.md) and [SCM nuisance declaration error](SCM_GATE002_NUISANCE_DECLARATION_ERROR_2026-12-30.md). Actual immutable CPU CI52790602947 passed: tagged100B wire, 72B header, exact T2; one-less cap denies after header72B, rehashed malformed and wrong expected digest deny. Serialized cap only, no physical resource or strict inverse change. Actual immutable CPU CI52790602947 passed: 90% high-nuisance mixture conditional false alarm correct .15534, wrong20% .19551, wrong100% .37007. Missing20% admits .8004 of groups, conditional false alarm .155735; missing not negative or positive. Synthetic declaration only; source/entity not identified, no actual sensing/communication, E0/E1. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Transcript EOF request scope](QGR_EXP05_TRANSCRIPT_EOF_REQUEST_SCOPE_2026-12-30.md) and [SCM unequal missingness scope](SCM_GATE002_UNEQUAL_MISSINGNESS_SCOPE_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM each cycle.

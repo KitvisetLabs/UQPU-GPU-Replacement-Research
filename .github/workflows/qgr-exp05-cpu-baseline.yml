@@ -113,6 +113,8 @@ on:
       - "benchmarks/experiments/scm_gate002_nuisance_calibration_transfer.py"
       - "benchmarks/experiments/qgr_exp05_scoped_transcript_stream_cap.py"
       - "benchmarks/experiments/scm_gate002_nuisance_declaration_error.py"
+      - "benchmarks/experiments/qgr_exp05_transcript_eof_request_scope.py"
+      - "benchmarks/experiments/scm_gate002_unequal_missingness_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -226,6 +228,8 @@ on:
       - "benchmarks/experiments/scm_gate002_nuisance_calibration_transfer.py"
       - "benchmarks/experiments/qgr_exp05_scoped_transcript_stream_cap.py"
       - "benchmarks/experiments/scm_gate002_nuisance_declaration_error.py"
+      - "benchmarks/experiments/qgr_exp05_transcript_eof_request_scope.py"
+      - "benchmarks/experiments/scm_gate002_unequal_missingness_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -464,6 +468,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_scoped_transcript_stream_cap.py
       - name: Test SCM nuisance declaration errors
         run: python benchmarks/experiments/scm_gate002_nuisance_declaration_error.py
+      - name: Test transcript EOF request scope
+        run: python benchmarks/experiments/qgr_exp05_transcript_eof_request_scope.py
+      - name: Test SCM unequal missingness scope
+        run: python benchmarks/experiments/scm_gate002_unequal_missingness_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
