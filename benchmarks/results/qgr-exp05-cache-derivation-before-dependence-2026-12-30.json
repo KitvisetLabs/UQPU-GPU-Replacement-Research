@@ -1,0 +1,48 @@
+{
+  "evidence_class": "ACTUAL_HOST_CACHE_DERIVATION_BEFORE_DEPENDENCE",
+  "rows": [
+    {
+      "rhs_case": 0,
+      "candidate_case": 0,
+      "exact_residual_inf": "0",
+      "exact_forward_inf": "0",
+      "valid_stream_bytes": 248,
+      "fake_double_half_bytes_to_deny": [
+        124,
+        124
+      ],
+      "oversize_capsule_denied_before_parse": true,
+      "derived_total_admitted_before_dependent_arithmetic": true
+    },
+    {
+      "rhs_case": 1,
+      "candidate_case": 1,
+      "exact_residual_inf": "1/549755813888",
+      "exact_forward_inf": "1/4398046511104",
+      "valid_stream_bytes": 248,
+      "fake_double_half_bytes_to_deny": [
+        124,
+        124
+      ],
+      "oversize_capsule_denied_before_parse": true,
+      "derived_total_admitted_before_dependent_arithmetic": true
+    },
+    {
+      "rhs_case": 0,
+      "candidate_case": 1,
+      "exact_residual_inf": "5/64",
+      "exact_forward_inf": "1/128",
+      "valid_stream_bytes": 248,
+      "fake_double_half_bytes_to_deny": [
+        124,
+        124
+      ],
+      "oversize_capsule_denied_before_parse": true,
+      "derived_total_admitted_before_dependent_arithmetic": true
+    }
+  ],
+  "capsule_cap_bytes": 256,
+  "remaining_fraction_arithmetic_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
