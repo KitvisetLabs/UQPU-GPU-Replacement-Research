@@ -1,0 +1,3 @@
+# R116 model reference intake
+
+Owner: Kanutsanan Pongpanna. 348 unique exact reference revisions. Qwen developer source https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int8/commit/bcd6406cc59774942c7af2be22da9aa458717947 (Apache-2.0 card, 2024-11-18); three configuration files only. Main trees of both NVIDIA Local variants match prior short heads; distinct NVFP4 exact pointer diff https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4/tree/00b1f612ea8c24739c2fc38d010d92ce54349e22, no bytes verified. 13 held candidates, plus unresolved Coder14B/0.5/1.5 history. Research reference only; no use approval, downloads, inference, training or device fit. Next verify exact artifact licenses and newest heads; run structural validator.
