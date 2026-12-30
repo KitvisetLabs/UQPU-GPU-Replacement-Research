@@ -1,0 +1,72 @@
+{
+  "evidence_class": "ACTUAL_HOST_REFERENCE_CAP_SCOPE_TRANSFER",
+  "rows": [
+    {
+      "scope": "new-half-active",
+      "n": 2048,
+      "selected": 16,
+      "bits": 56,
+      "reference_bytes": 8200,
+      "wire_bytes": 7696,
+      "certified": 16,
+      "max_traced_peak": {
+        "retained": 790498,
+        "streamed": 282642
+      },
+      "diagnostic_cap_fits": {
+        "retained": false,
+        "streamed": true
+      },
+      "same_output": true,
+      "largest_parser_read": 16,
+      "saved_moment_sets": 16
+    },
+    {
+      "scope": "new-half-active",
+      "n": 2048,
+      "selected": 128,
+      "bits": 56,
+      "reference_bytes": 8200,
+      "wire_bytes": 7696,
+      "certified": 128,
+      "max_traced_peak": {
+        "retained": 865954,
+        "streamed": 354558
+      },
+      "diagnostic_cap_fits": {
+        "retained": false,
+        "streamed": false
+      },
+      "same_output": true,
+      "largest_parser_read": 16,
+      "saved_moment_sets": 128
+    },
+    {
+      "scope": "new-half-active",
+      "n": 2048,
+      "selected": 512,
+      "bits": 56,
+      "reference_bytes": 8200,
+      "wire_bytes": 7696,
+      "certified": 512,
+      "max_traced_peak": {
+        "retained": 1128278,
+        "streamed": 609201
+      },
+      "diagnostic_cap_fits": {
+        "retained": false,
+        "streamed": false
+      },
+      "same_output": true,
+      "largest_parser_read": 16,
+      "saved_moment_sets": 512
+    }
+  ],
+  "pressure_fixture_bytes": 262144,
+  "synthetic_traced_cap_bytes": 300000,
+  "cap_enforced": false,
+  "fixture_buffers_outside_trace": true,
+  "canonical_heldout_touched": false,
+  "physical_memory_peak": null,
+  "qpu_runs": 0
+}
