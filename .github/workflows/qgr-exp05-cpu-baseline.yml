@@ -63,6 +63,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_reference_cap_scope_transfer.py"
       - "benchmarks/experiments/qgr_exp05_batched_reference_receipt.py"
       - "benchmarks/experiments/qgr_exp05_two_pass_reference_receipt.py"
+      - "benchmarks/experiments/qgr_exp05_two_pass_paired_cost.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -126,6 +127,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_reference_cap_scope_transfer.py"
       - "benchmarks/experiments/qgr_exp05_batched_reference_receipt.py"
       - "benchmarks/experiments/qgr_exp05_two_pass_reference_receipt.py"
+      - "benchmarks/experiments/qgr_exp05_two_pass_paired_cost.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -264,6 +266,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_batched_reference_receipt.py
       - name: Test two-pass bounded reference receipt
         run: python benchmarks/experiments/qgr_exp05_two_pass_reference_receipt.py
+      - name: Measure matched two-pass paired costs
+        run: python benchmarks/experiments/qgr_exp05_two_pass_paired_cost.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
