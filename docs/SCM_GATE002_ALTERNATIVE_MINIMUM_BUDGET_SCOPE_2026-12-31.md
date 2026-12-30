@@ -1,0 +1,6 @@
+# SCM GATE-002 alternative minimum budget scope (2026-12-31 ICT)
+Research owner: Kanutsanan Pongpanna.
+
+[Roadmap](SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md), [R111 weight error budgets](SCM_GATE002_WEIGHT_ERROR_BUDGET_SENSITIVITY_2026-12-31.md) exact feaf255bf3baa8e9f13d1bde617a2d5ea6c6fa61, [GATE-004](SCM_GATE_004_INDEPENDENT_REPLICATION_CONTRACT_2026-09-28.md). Cropper et al. (2020-10-07) Journal of Vision20(10):11 [DOI10.1167/jov.20.10.11](https://pmc.ncbi.nlm.nih.gov/articles/PMC7545083/pdf/#page=1), CC BY4.0; Williams & Blagrove (2022-09-14) PLOS ONE17(9):e0274595 [DOI10.1371/journal.pone.0274595](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0274595), CC BY, read R93, no human data. For each of four synthetic cost coupling alternatives, exact minimum existential admission budget and minimum budget admitting across all nine independently stipulated weights. Distinguish feasibility from guaranteed inclusion under assumed weights, not probability or actual reliability. Full null/no chosen repair. Abhidhamma conditional/reverse method not doctrine evidence. E0/E1 only no real source/entity/sensing/communication/surveillance. Next compare shared budget robust admission vs alternative-specific assumptions.
+
+Run `python benchmarks/experiments/scm_gate002_alternative_minimum_budget_scope.py`. Proposed until immutable CI.
