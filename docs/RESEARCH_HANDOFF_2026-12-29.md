@@ -395,3 +395,5 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Observed-pin receipt replication](QGR_EXP05_TWO_PASS_OBSERVED_PIN_REPLICATION_2026-12-30.md). Actual CI52715509462 passed: prior blob/consumed reference/wire/ordered-index and output SHA matches both128/512 scopes1152/4608B; 12 scope/input negatives plus archive modification denied. No external authority/hardware. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Scoped receipt capsule](QGR_EXP05_SCOPED_RECEIPT_CAPSULE_2026-12-30.md). Actual CI52717285719 passed: QSR1 header184B, selected128/512 payload1152/4608B, total1336/4792B; exact capsule SHA in raw, all14 crossed/tampered/short/trailing negatives denied. No full inverse/authority. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Scoped capsule context replay](QGR_EXP05_CAPSULE_CONTEXT_REPLAY_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
