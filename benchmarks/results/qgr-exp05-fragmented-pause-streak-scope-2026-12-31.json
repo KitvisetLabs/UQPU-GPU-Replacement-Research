@@ -1,0 +1,36 @@
+{
+  "evidence_class": "ACTUAL_HOST_FRAGMENTED_PAUSE_STREAK_SCOPE",
+  "spread": {
+    "calls": 29,
+    "requested": 113,
+    "returned": 100,
+    "pauses": 3,
+    "max_consecutive": 1
+  },
+  "burst_consecutive2": {
+    "calls": 3,
+    "requested": 12,
+    "returned": 0,
+    "pauses": 3,
+    "max_consecutive": 3
+  },
+  "burst_consecutive3": {
+    "calls": 29,
+    "requested": 113,
+    "returned": 100,
+    "pauses": 3,
+    "max_consecutive": 3
+  },
+  "spread_total2": {
+    "calls": 5,
+    "requested": 20,
+    "returned": 8,
+    "pauses": 3,
+    "max_consecutive": 1
+  },
+  "exact_total": "2",
+  "simulated_stream_only": true,
+  "clock_or_network_not_tested": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}

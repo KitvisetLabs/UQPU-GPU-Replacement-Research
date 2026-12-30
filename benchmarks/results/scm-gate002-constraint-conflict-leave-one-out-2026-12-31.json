@@ -1,0 +1,77 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_CONSTRAINT_CONFLICT_LEAVE_ONE_OUT",
+  "full": {
+    "constraints": [
+      "G",
+      "A",
+      "B",
+      "C"
+    ],
+    "feasible": 0,
+    "bounds": null
+  },
+  "leave_one_out": [
+    {
+      "removed": "G",
+      "constraints": [
+        "A",
+        "B",
+        "C"
+      ],
+      "feasible": 0,
+      "bounds": null
+    },
+    {
+      "removed": "A",
+      "constraints": [
+        "G",
+        "B",
+        "C"
+      ],
+      "feasible": 4,
+      "bounds": [
+        "1/4",
+        "1/2"
+      ]
+    },
+    {
+      "removed": "B",
+      "constraints": [
+        "G",
+        "A",
+        "C"
+      ],
+      "feasible": 4,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "removed": "C",
+      "constraints": [
+        "G",
+        "A",
+        "B"
+      ],
+      "feasible": 4,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ]
+    }
+  ],
+  "minimal_incompatible_sets": [
+    [
+      "A",
+      "B",
+      "C"
+    ]
+  ],
+  "conflict_not_culpability": true,
+  "missing_score_flags_unknown": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
