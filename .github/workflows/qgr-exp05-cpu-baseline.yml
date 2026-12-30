@@ -83,6 +83,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_isolated_guard_cost_pairs.py"
       - "benchmarks/experiments/qgr_exp05_canonical_zero_guard_shortcut.py"
       - "benchmarks/experiments/qgr_exp05_matched_shape_guard_transfer.py"
+      - "benchmarks/experiments/qgr_exp05_matched_support_cost_transfer.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -166,6 +167,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_isolated_guard_cost_pairs.py"
       - "benchmarks/experiments/qgr_exp05_canonical_zero_guard_shortcut.py"
       - "benchmarks/experiments/qgr_exp05_matched_shape_guard_transfer.py"
+      - "benchmarks/experiments/qgr_exp05_matched_support_cost_transfer.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -344,6 +346,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_canonical_zero_guard_shortcut.py
       - name: Test matched shape guard transfer
         run: python benchmarks/experiments/qgr_exp05_matched_shape_guard_transfer.py
+      - name: Test matched support cost transfer
+        run: python benchmarks/experiments/qgr_exp05_matched_support_cost_transfer.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
