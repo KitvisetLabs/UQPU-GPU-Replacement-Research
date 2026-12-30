@@ -1,0 +1,6 @@
+# Weighted distinct RHS/candidate task scope — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R80 weighted full candidate certificate](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/072f52934c937e62916af3ed5277f71e97a6b880) verifies complete operator/RHS/candidate. Same positive zero-reaction operator, two distinct exact dyadic solutions and RHS. Test both matched and cross pairs over identical byte lengths; independent exact forward from known solutions; canonical residual/forward gates unchanged. Fixture receipt digest includes all three input pins, n, scope and gate thresholds with exact residual/forward. Wrong candidate expected pin denies; recomputed cross-pair can be valid byte identity but fails joint numerical quality. Same operator does not authorize reusing prior task quality. No external authority or reusable precompute performance claim.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_weighted_distinct_task_scope.py`. Raw after execution. Canonical held-out and all lanes unchanged. Abhidhamma conditional lens: shared operator and distinct task inputs independent conditions. Doctrine not proof. Next: independently verify operator-only precomputation reuse with separate task-bound validation and full input costs.
