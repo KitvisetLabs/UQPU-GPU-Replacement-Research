@@ -99,6 +99,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_resistance_total_preflight_bound.py"
       - "benchmarks/experiments/qgr_exp05_refined_bounded_resistance_precheck.py"
       - "benchmarks/experiments/qgr_exp05_incremental_bounded_resistance_sum.py"
+      - "benchmarks/experiments/qgr_exp05_resistance_sum_order_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -198,6 +199,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_resistance_total_preflight_bound.py"
       - "benchmarks/experiments/qgr_exp05_refined_bounded_resistance_precheck.py"
       - "benchmarks/experiments/qgr_exp05_incremental_bounded_resistance_sum.py"
+      - "benchmarks/experiments/qgr_exp05_resistance_sum_order_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -408,6 +410,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_refined_bounded_resistance_precheck.py
       - name: Test incremental bounded resistance sum
         run: python benchmarks/experiments/qgr_exp05_incremental_bounded_resistance_sum.py
+      - name: Test resistance sum order scope
+        run: python benchmarks/experiments/qgr_exp05_resistance_sum_order_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

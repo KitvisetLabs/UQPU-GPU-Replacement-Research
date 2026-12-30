@@ -30,3 +30,14 @@ A progressive symbolic-regression workflow could be useful for EQN-001–EQN-006
 ## Closure rule
 
 Do not close this gap on publisher acceptance alone, an abstract, or a fit score. Close only after source-status reconciliation and the independent reproduction gate. Until then, classification remains LITERATURE_ONLY; no new physical law or mission-level advantage is inferred.
+
+
+## 2026-12-30 ICT — final bibliographic record, method hold remains
+
+Research owner: Kanutsanan Pongpanna.
+
+Independent recheck of official sources: Mingkun Xia and Weiwei Zhang, “Data-driven progressive discovery of physical laws,” [Physical Review Research 8, 043120 (2026)](https://journals.aps.org/prresearch/abstract/10.1103/f2kp-pp4q), DOI [10.1103/f2kp-pp4q](https://doi.org/10.1103/f2kp-pp4q). APS final PDF front matter states received 2026-03-18, accepted 2026-10-06, published 2026-11-02; article CC BY 4.0 with separately licensed third-party figures caveat. [APS final front matter](https://journals.aps.org/prresearch/pdf/10.1103/f2kp-pp4q#page=1). Bibliographic publication status is now FINAL rather than only accepted.
+
+The authors' [arXiv:2603.13727v2](https://arxiv.org/abs/2603.13727v2), revised 2026-05-29 after v1 2026-03-14, still explicitly records withdrawal by Mingkun Xia and a methodological flaw in the Rayleigh–Bénard case; v2 lacks a license due to withdrawal. Publication does not establish whether or how that methodological concern was repaired. No full-text version-diff, author clarification, code/data audit or independent reproduction was performed in this bibliographic recheck. No protected code/data was copied or executed. No engineering transfer.
+
+State remains **OPEN / LITERATURE_ONLY / SOURCE_VERSION_UNRESOLVED** for method use. The prior accepted-only observation is historical, not overwritten. All six existing unlock conditions and closure rule remain in force; no physical, device or system claim. Independent numerical toy controls in this round are not CoSR replication.

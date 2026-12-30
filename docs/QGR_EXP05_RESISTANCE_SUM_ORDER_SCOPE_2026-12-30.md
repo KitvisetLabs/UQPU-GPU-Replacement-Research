@@ -1,0 +1,6 @@
+# Resistance total accumulation order versus spatial operator order — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R88 incremental bounded sum](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/abc041d190d066393ab7aac50d5cae3f6b427cd3) retained prefix-intermediate false rejection. Three original positive edge multisets at cap3, change only accumulation schedule for commutative exact total, compare independent Fraction result. Original schedules deny while rearranged schedules admit; preserve original spatial operator order and pin for all candidate checks. Actually reordering physical edge positions changes operator and can change exact forward maximum; independent exact solve confirms, original pin denies reordered operator. This is a synthetic arithmetic order counterexample, not a new physical law or CoSR reproduction. No hardware/physical resource bound.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_resistance_sum_order_scope.py`. Raw after execution. Canonical strict gates and lanes unchanged. Abhidhamma conditional lens: algebraic commutativity of total does not authorize changing spatial dependencies, preserve adverse scope. Doctrine not proof. Next: validate an index permutation schedule separately and account for memory/index overhead.
