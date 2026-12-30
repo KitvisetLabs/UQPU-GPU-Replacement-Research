@@ -119,6 +119,8 @@ on:
       - "benchmarks/experiments/scm_gate002_partial_identification_scope.py"
       - "benchmarks/experiments/qgr_exp05_fragmented_transcript_request_scope.py"
       - "benchmarks/experiments/scm_gate002_declared_count_feasibility.py"
+      - "benchmarks/experiments/qgr_exp05_fragmented_pause_eof_scope.py"
+      - "benchmarks/experiments/scm_gate002_group_constraint_intersection.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -238,6 +240,8 @@ on:
       - "benchmarks/experiments/scm_gate002_partial_identification_scope.py"
       - "benchmarks/experiments/qgr_exp05_fragmented_transcript_request_scope.py"
       - "benchmarks/experiments/scm_gate002_declared_count_feasibility.py"
+      - "benchmarks/experiments/qgr_exp05_fragmented_pause_eof_scope.py"
+      - "benchmarks/experiments/scm_gate002_group_constraint_intersection.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -488,6 +492,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_fragmented_transcript_request_scope.py
       - name: Test SCM declared count feasibility
         run: python benchmarks/experiments/scm_gate002_declared_count_feasibility.py
+      - name: Test fragmented pause EOF scope
+        run: python benchmarks/experiments/qgr_exp05_fragmented_pause_eof_scope.py
+      - name: Test SCM group constraint intersection
+        run: python benchmarks/experiments/scm_gate002_group_constraint_intersection.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

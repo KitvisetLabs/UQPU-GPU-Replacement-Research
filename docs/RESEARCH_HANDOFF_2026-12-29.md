@@ -495,3 +495,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Fragmented transcript request scope](QGR_EXP05_FRAGMENTED_TRANSCRIPT_REQUEST_SCOPE_2026-12-30.md) and [SCM declared count feasibility](SCM_GATE002_DECLARED_COUNT_FEASIBILITY_2026-12-30.md). Actual immutable CPU CI52796246400 passed: wide cap101 requests72/returns4 and holds; ≤4B chunk cap101 requests101/returns100 in26 calls T2; wide cap1000 requests797/returns100 in26 calls, T2. Simulated stream only, strict inverse unchanged. Actual immutable CPU CI52796246400 passed: count2/7 contradiction holds with null bounds; counts3/4/5/6 respectively [1/2,3/4], [3/8,3/4], [1/4,5/8], [1/4,1/2]. Uncertain4–5 yields24 assignments and restores [1/4,3/4]; unknown score flags not resolved. E0/E1 only, no actual source/entity/sensing/communication. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Fragmented pause/EOF scope](QGR_EXP05_FRAGMENTED_PAUSE_EOF_SCOPE_2026-12-31.md) and [SCM group constraint intersection](SCM_GATE002_GROUP_CONSTRAINT_INTERSECTION_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM each cycle.
