@@ -1,0 +1,55 @@
+{
+  "evidence_class": "ACTUAL_HOST_RESISTANCE_COORDINATE_CERTIFICATE",
+  "rows": [
+    {
+      "case": "uniform",
+      "operator_sha256": "b4c0052ad78dcc987009e70905943ad980eafd19c8487e07ae46eed0156a9e0d",
+      "exact_residual_inf": "1",
+      "exact_forward_inf": "6/7",
+      "nodes": 2,
+      "independent_full_solve_agrees": true,
+      "wrong_operator_pin_and_nonzero_reaction_negative_edge_denied": true
+    },
+    {
+      "case": "weighted",
+      "operator_sha256": "432a00a2d21d61590616e0ef5f78c9462eee1b9da75cc1e07a5ac03df96cf4a5",
+      "exact_residual_inf": "1",
+      "exact_forward_inf": "213/772",
+      "nodes": 2,
+      "independent_full_solve_agrees": true,
+      "wrong_operator_pin_and_nonzero_reaction_negative_edge_denied": true
+    },
+    {
+      "case": "weighted-edge",
+      "operator_sha256": "432a00a2d21d61590616e0ef5f78c9462eee1b9da75cc1e07a5ac03df96cf4a5",
+      "exact_residual_inf": "1",
+      "exact_forward_inf": "88/193",
+      "nodes": 2,
+      "independent_full_solve_agrees": true,
+      "wrong_operator_pin_and_nonzero_reaction_negative_edge_denied": true
+    },
+    {
+      "case": "contrast",
+      "operator_sha256": "878ef51b42423c60b5d8717c1cef35adcec704a4cd919b879108de696af89972",
+      "exact_residual_inf": "1",
+      "exact_forward_inf": "2003001/2001500",
+      "nodes": 1,
+      "independent_full_solve_agrees": true,
+      "wrong_operator_pin_and_nonzero_reaction_negative_edge_denied": true
+    },
+    {
+      "case": "zero",
+      "operator_sha256": "432a00a2d21d61590616e0ef5f78c9462eee1b9da75cc1e07a5ac03df96cf4a5",
+      "exact_residual_inf": "0",
+      "exact_forward_inf": "0",
+      "nodes": 0,
+      "independent_full_solve_agrees": true,
+      "wrong_operator_pin_and_nonzero_reaction_negative_edge_denied": true
+    }
+  ],
+  "positive_conductance_zero_reaction_only": true,
+  "full_guarded_stream_not_integrated": true,
+  "fixture_operator_pin_not_external_authority": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
