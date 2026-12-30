@@ -1,0 +1,95 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_UNEQUAL_MISSINGNESS_SCOPE",
+  "seed": 97002,
+  "groups_per_stratum": 10000,
+  "preselection_weights": [
+    0.1,
+    0.9
+  ],
+  "rows": [
+    {
+      "case": "complete",
+      "strata": [
+        {
+          "nuisance": 0,
+          "admitted": 10000,
+          "unknown": 0,
+          "flags": 1660,
+          "conditional_rate": 0.166,
+          "coverage": 1.0
+        },
+        {
+          "nuisance": 1,
+          "admitted": 10000,
+          "unknown": 0,
+          "flags": 1630,
+          "conditional_rate": 0.163,
+          "coverage": 1.0
+        }
+      ],
+      "coverage": 1.0,
+      "conditional_among_admitted": 0.1633,
+      "preselection_standardized_stratum_rate": 0.1633,
+      "all_groups_observed_flags": 0.1633,
+      "missing_outcome_worst_case_upper": 0.1633
+    },
+    {
+      "case": "unequal_random",
+      "strata": [
+        {
+          "nuisance": 0,
+          "admitted": 9006,
+          "unknown": 994,
+          "flags": 1496,
+          "conditional_rate": 0.1661114812347324,
+          "coverage": 0.9006
+        },
+        {
+          "nuisance": 1,
+          "admitted": 4008,
+          "unknown": 5992,
+          "flags": 636,
+          "conditional_rate": 0.15868263473053892,
+          "coverage": 0.4008
+        }
+      ],
+      "coverage": 0.45077999999999996,
+      "conditional_among_admitted": 0.16016682195305915,
+      "preselection_standardized_stratum_rate": 0.15942551938095828,
+      "all_groups_observed_flags": 0.0722,
+      "missing_outcome_worst_case_upper": 0.6214200000000001
+    },
+    {
+      "case": "score_dependent",
+      "strata": [
+        {
+          "nuisance": 0,
+          "admitted": 10000,
+          "unknown": 0,
+          "flags": 1660,
+          "conditional_rate": 0.166,
+          "coverage": 1.0
+        },
+        {
+          "nuisance": 1,
+          "admitted": 8370,
+          "unknown": 1630,
+          "flags": 0,
+          "conditional_rate": 0.0,
+          "coverage": 0.837
+        }
+      ],
+      "coverage": 0.8533,
+      "conditional_among_admitted": 0.019453884917379587,
+      "preselection_standardized_stratum_rate": 0.0166,
+      "all_groups_observed_flags": 0.0166,
+      "missing_outcome_worst_case_upper": 0.1633
+    }
+  ],
+  "unknown_not_negative": true,
+  "source_identification_not_established": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
