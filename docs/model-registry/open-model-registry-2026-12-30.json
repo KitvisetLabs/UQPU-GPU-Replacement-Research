@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "Kanutsanan Pongpanna",
-  "checked_date": "2026-12-30 ICT",
+  "checked_date": "2026-12-30",
   "scope": "Selected official publisher model families; not exhaustive; no weights copied, no deployment.",
   "models": [
     {
@@ -5050,6 +5050,54 @@
       "last_modified_observed": "2026-06-25T07:24:16.000Z",
       "license_label": "apache-2.0",
       "license_note": "Exact tree labels Apache-2.0 and exact LICENSE document visible; tag also lists image-text-to-text; environment-simulation reference metadata only, no weight/use/runtime eligibility. Historical June 2026, not a newly released model.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-1.7B-GGUF",
+      "modality": "text-generation",
+      "revision": "90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/commit/90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-1.7B-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/commits/main",
+      "last_modified_observed": "2025-05-09",
+      "license_label": "apache-2.0",
+      "license_note": "Publisher exact commit card Apache-2.0 metadata; Exact history update README; main listed one Q8_0 1.83 GB; rounded file metadata, no bytes. Verify artifact license/dependencies separately; historic catalog expansion, not new release or deployment approval.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-4B-GGUF",
+      "modality": "text-generation",
+      "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/commit/bc640142c66e1fdd12af0bd68f40445458f3869b",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-4B-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/commits/main",
+      "last_modified_observed": "2025-05-21",
+      "license_label": "apache-2.0",
+      "license_note": "Publisher exact commit card Apache-2.0 metadata; Exact history README-only; main repo 15.8 GB across variants, not resident memory. Verify artifact license/dependencies separately; historic catalog expansion, not new release or deployment approval.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+      "modality": "feature-extraction",
+      "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF/commit/370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF/commits/main",
+      "last_modified_observed": "2025-07-14",
+      "license_label": "apache-2.0",
+      "license_note": "Publisher exact commit card Apache-2.0 metadata; Exact history deletes configuration.json; Q8_0 listed 639 MB, f16 alternative; no bytes or tested embeddings. Verify artifact license/dependencies separately; historic catalog expansion, not new release or deployment approval.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only"
