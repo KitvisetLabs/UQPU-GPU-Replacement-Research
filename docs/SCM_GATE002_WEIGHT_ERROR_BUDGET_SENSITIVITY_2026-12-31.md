@@ -1,0 +1,6 @@
+# SCM GATE-002 weight error-budget sensitivity (2026-12-31 ICT)
+Research owner: Kanutsanan Pongpanna.
+
+[Roadmap](SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md), [R110 reliability weight intervals](SCM_GATE002_RELIABILITY_WEIGHT_INTERVAL_SCOPE_2026-12-31.md) exact 3e74a7ef948c158099dcc560a70e44b04cf6b9e7, [GATE-004](SCM_GATE_004_INDEPENDENT_REPLICATION_CONTRACT_2026-09-28.md). Cropper et al. (2020-10-07), Journal of Vision20(10):11 [DOI10.1167/jov.20.10.11](https://pmc.ncbi.nlm.nih.gov/articles/PMC7545083/pdf/#page=1), CC BY4.0; Williams & Blagrove (2022-09-14), PLOS ONE17(9):e0274595 [DOI10.1371/journal.pone.0274595](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0274595), CC BY, read R93, no human data. Exact nine independently stipulated weight scenarios, budget0–3, feasible vs contradictory separately, union only among feasible. A larger hypothetical error budget making scenarios feasible does not establish actual measurement reliability or source. Original full null, no adopted repair. Abhidhamma conditional/reverse method not doctrine proof. E0/E1 only no actual sensing/source/entity/communication/surveillance. Next compare independent budget declarations with uncertainty/hold.
+
+Run `python benchmarks/experiments/scm_gate002_weight_error_budget_sensitivity.py`. Proposed until immutable CI.

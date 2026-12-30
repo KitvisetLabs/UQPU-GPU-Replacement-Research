@@ -141,6 +141,8 @@ on:
       - "benchmarks/experiments/scm_gate002_weighted_declaration_reliability.py"
       - "benchmarks/experiments/qgr_exp05_event_payload_scope.py"
       - "benchmarks/experiments/scm_gate002_reliability_weight_interval_scope.py"
+      - "benchmarks/experiments/qgr_exp05_event_file_identity_scope.py"
+      - "benchmarks/experiments/scm_gate002_weight_error_budget_sensitivity.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -282,6 +284,8 @@ on:
       - "benchmarks/experiments/scm_gate002_weighted_declaration_reliability.py"
       - "benchmarks/experiments/qgr_exp05_event_payload_scope.py"
       - "benchmarks/experiments/scm_gate002_reliability_weight_interval_scope.py"
+      - "benchmarks/experiments/qgr_exp05_event_file_identity_scope.py"
+      - "benchmarks/experiments/scm_gate002_weight_error_budget_sensitivity.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -576,6 +580,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_event_payload_scope.py
       - name: Test SCM reliability weight interval scope
         run: python benchmarks/experiments/scm_gate002_reliability_weight_interval_scope.py
+      - name: Test event file identity scope
+        run: python benchmarks/experiments/qgr_exp05_event_file_identity_scope.py
+      - name: Test SCM weight error budget sensitivity
+        run: python benchmarks/experiments/scm_gate002_weight_error_budget_sensitivity.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
