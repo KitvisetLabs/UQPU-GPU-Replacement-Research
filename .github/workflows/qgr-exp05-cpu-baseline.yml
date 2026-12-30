@@ -56,6 +56,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_groupwise_scalar_certificate.py"
       - "benchmarks/experiments/qgr_exp05_signed_moment_certificate.py"
       - "benchmarks/experiments/qgr_exp05_certificate_route_cost.py"
+      - "benchmarks/experiments/qgr_exp05_packed_reference_codec.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -112,6 +113,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_groupwise_scalar_certificate.py"
       - "benchmarks/experiments/qgr_exp05_signed_moment_certificate.py"
       - "benchmarks/experiments/qgr_exp05_certificate_route_cost.py"
+      - "benchmarks/experiments/qgr_exp05_packed_reference_codec.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -236,6 +238,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_signed_moment_certificate.py
       - name: Measure matched certificate route costs
         run: python benchmarks/experiments/qgr_exp05_certificate_route_cost.py
+      - name: Test packed fixture reference codec
+        run: python benchmarks/experiments/qgr_exp05_packed_reference_codec.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
