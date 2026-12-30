@@ -1,0 +1,51 @@
+{
+  "evidence_class": "ACTUAL_HOST_PREDECODE_RESIDUAL_WIDTH",
+  "rows": [
+    {
+      "case": "prior",
+      "wide_bound_peak_bits": 65,
+      "cap128_admitted": true,
+      "cap128_max_attempted_bound_bits": 65,
+      "denial_stage": null,
+      "canonical_residual_pass": true
+    },
+    {
+      "case": "zero",
+      "wide_bound_peak_bits": 2,
+      "cap128_admitted": true,
+      "cap128_max_attempted_bound_bits": 2,
+      "denial_stage": null,
+      "canonical_residual_pass": true
+    },
+    {
+      "case": "min-subnormal",
+      "wide_bound_peak_bits": 1076,
+      "cap128_admitted": false,
+      "cap128_max_attempted_bound_bits": 1075,
+      "denial_stage": "decode",
+      "canonical_residual_pass": true
+    },
+    {
+      "case": "max-finite",
+      "wide_bound_peak_bits": 1026,
+      "cap128_admitted": false,
+      "cap128_max_attempted_bound_bits": 1024,
+      "denial_stage": "decode",
+      "canonical_residual_pass": false
+    },
+    {
+      "case": "mixed-rhs",
+      "wide_bound_peak_bits": 136,
+      "cap128_admitted": false,
+      "cap128_max_attempted_bound_bits": 136,
+      "denial_stage": "residual",
+      "canonical_residual_pass": true
+    }
+  ],
+  "guarded_products_additions_and_binary64_shift_only": true,
+  "rational_comparison_and_gcd_workspace_not_bounded": true,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
