@@ -1,0 +1,87 @@
+{
+  "evidence_class": "ACTUAL_HOST_SIGNED_MOMENT_CERTIFICATE",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "bits": 8,
+      "coordinates": 16,
+      "wire_bytes": 528,
+      "signed_certified": 0,
+      "exact_pass": 0,
+      "max_bound": 0.0035366479696435603,
+      "max_error": 0.0035366479696434545,
+      "reference_elements_read": 1024,
+      "certificate_compute_ns": 5222180
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "coordinates": 16,
+      "wire_bytes": 1296,
+      "signed_certified": 1,
+      "exact_pass": 1,
+      "max_bound": 2.0915377932578437e-10,
+      "max_error": 2.0915377932578437e-10,
+      "reference_elements_read": 1024,
+      "certificate_compute_ns": 5454751
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "coordinates": 16,
+      "wire_bytes": 2064,
+      "signed_certified": 16,
+      "exact_pass": 16,
+      "max_bound": 6.508535477874453e-17,
+      "max_error": 6.508535477874453e-17,
+      "reference_elements_read": 1024,
+      "certificate_compute_ns": 5335152
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 8,
+      "coordinates": 16,
+      "wire_bytes": 1296,
+      "signed_certified": 0,
+      "exact_pass": 0,
+      "max_bound": 7.701999796200614e-05,
+      "max_error": 7.701999796200546e-05,
+      "reference_elements_read": 1024,
+      "certificate_compute_ns": 6954893
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 32,
+      "coordinates": 16,
+      "wire_bytes": 4368,
+      "signed_certified": 4,
+      "exact_pass": 4,
+      "max_bound": 4.554884503784007e-12,
+      "max_error": 4.554883924578948e-12,
+      "reference_elements_read": 1024,
+      "certificate_compute_ns": 7523357
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 56,
+      "coordinates": 16,
+      "wire_bytes": 7440,
+      "signed_certified": 16,
+      "exact_pass": 16,
+      "max_bound": 1.0872948156176279e-18,
+      "max_error": 6.459501329255849e-19,
+      "reference_elements_read": 1024,
+      "certificate_compute_ns": 7475710
+    }
+  ],
+  "zero_sum_control": {
+    "sum_a": 0,
+    "sum_b": 0,
+    "value_a": "-32/65",
+    "value_b": "32/65"
+  },
+  "reference_input_required": true,
+  "full_inverse_certified": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
