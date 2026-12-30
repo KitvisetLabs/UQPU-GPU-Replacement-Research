@@ -65,6 +65,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_two_pass_reference_receipt.py"
       - "benchmarks/experiments/qgr_exp05_two_pass_paired_cost.py"
       - "benchmarks/experiments/qgr_exp05_two_pass_observed_pin_replication.py"
+      - "benchmarks/experiments/qgr_exp05_scoped_receipt_capsule.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -130,6 +131,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_two_pass_reference_receipt.py"
       - "benchmarks/experiments/qgr_exp05_two_pass_paired_cost.py"
       - "benchmarks/experiments/qgr_exp05_two_pass_observed_pin_replication.py"
+      - "benchmarks/experiments/qgr_exp05_scoped_receipt_capsule.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -272,6 +274,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_two_pass_paired_cost.py
       - name: Replicate observed two-pass pins
         run: python benchmarks/experiments/qgr_exp05_two_pass_observed_pin_replication.py
+      - name: Test exact scoped receipt capsule
+        run: python benchmarks/experiments/qgr_exp05_scoped_receipt_capsule.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
