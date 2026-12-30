@@ -96,6 +96,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_operator_cache_derivation_revalidated.py"
       - "benchmarks/experiments/qgr_exp05_cache_derivation_before_dependence.py"
       - "benchmarks/experiments/qgr_exp05_weighted_resistance_width_admission.py"
+      - "benchmarks/experiments/qgr_exp05_resistance_total_preflight_bound.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -192,6 +193,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_operator_cache_derivation_revalidated.py"
       - "benchmarks/experiments/qgr_exp05_cache_derivation_before_dependence.py"
       - "benchmarks/experiments/qgr_exp05_weighted_resistance_width_admission.py"
+      - "benchmarks/experiments/qgr_exp05_resistance_total_preflight_bound.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -396,6 +398,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_cache_derivation_before_dependence.py
       - name: Test weighted resistance width admission
         run: python benchmarks/experiments/qgr_exp05_weighted_resistance_width_admission.py
+      - name: Test resistance total preflight bound
+        run: python benchmarks/experiments/qgr_exp05_resistance_total_preflight_bound.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
