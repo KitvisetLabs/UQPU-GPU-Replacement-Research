@@ -1,0 +1,32 @@
+{
+  "evidence_class": "ACTUAL_HOST_DUAL_CHECKPOINT_COUNTER_SCOPE",
+  "checkpoint_bytes": 88,
+  "rows": {
+    "correct": {
+      "result": null,
+      "disposition": "pause",
+      "independent_pin_disposition": "pause"
+    },
+    "byte_reset": {
+      "result": null,
+      "disposition": "pause",
+      "independent_pin_disposition": "pin"
+    },
+    "pause_reset": {
+      "result": null,
+      "disposition": "byte",
+      "independent_pin_disposition": "pin"
+    },
+    "both_reset": {
+      "result": "2",
+      "disposition": "complete",
+      "independent_pin_disposition": "pin"
+    }
+  },
+  "individual_reset_other_cap_denies": true,
+  "co_reset_self_rehash_revives": true,
+  "protected_counters": null,
+  "simulated_stream_only": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}

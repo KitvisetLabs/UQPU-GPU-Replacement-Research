@@ -1,0 +1,43 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_UNCERTAIN_COUPLING_UNION",
+  "full_bounds": null,
+  "alternative_count": 2,
+  "allowed_minimizers_union": [
+    [
+      "D",
+      "A"
+    ],
+    [
+      "D",
+      "B"
+    ],
+    [
+      "G",
+      "A"
+    ],
+    [
+      "G",
+      "B"
+    ]
+  ],
+  "minimizer_intersection": [],
+  "conditional_robust_union": [
+    "1/4",
+    "3/4"
+  ],
+  "interval_intersection": [
+    "3/8",
+    "5/8"
+  ],
+  "intersection_excludes_feasible_extrema": true,
+  "excluded_witness_extrema": [
+    "1/4",
+    "3/4"
+  ],
+  "independent_support_union_matches": true,
+  "no_coupling_or_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
