@@ -1,0 +1,129 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_DECLARED_COUNT_FEASIBILITY",
+  "groups": 8,
+  "rows": [
+    {
+      "declared_high_interval": [
+        2,
+        2
+      ],
+      "feasible_assignments": 0,
+      "flag_bounds": null,
+      "rate_bounds": null,
+      "disposition": "contradiction_hold"
+    },
+    {
+      "declared_high_interval": [
+        3,
+        3
+      ],
+      "feasible_assignments": 4,
+      "flag_bounds": [
+        4,
+        6
+      ],
+      "rate_bounds": [
+        "1/2",
+        "3/4"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "declared_high_interval": [
+        4,
+        4
+      ],
+      "feasible_assignments": 12,
+      "flag_bounds": [
+        3,
+        6
+      ],
+      "rate_bounds": [
+        "3/8",
+        "3/4"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "declared_high_interval": [
+        5,
+        5
+      ],
+      "feasible_assignments": 12,
+      "flag_bounds": [
+        2,
+        5
+      ],
+      "rate_bounds": [
+        "1/4",
+        "5/8"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "declared_high_interval": [
+        6,
+        6
+      ],
+      "feasible_assignments": 4,
+      "flag_bounds": [
+        2,
+        4
+      ],
+      "rate_bounds": [
+        "1/4",
+        "1/2"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "declared_high_interval": [
+        7,
+        7
+      ],
+      "feasible_assignments": 0,
+      "flag_bounds": null,
+      "rate_bounds": null,
+      "disposition": "contradiction_hold"
+    },
+    {
+      "declared_high_interval": [
+        4,
+        5
+      ],
+      "feasible_assignments": 24,
+      "flag_bounds": [
+        2,
+        6
+      ],
+      "rate_bounds": [
+        "1/4",
+        "3/4"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "declared_high_interval": [
+        2,
+        7
+      ],
+      "feasible_assignments": 32,
+      "flag_bounds": [
+        2,
+        6
+      ],
+      "rate_bounds": [
+        "1/4",
+        "3/4"
+      ],
+      "disposition": "bounded"
+    }
+  ],
+  "missing_score_flags_unresolved": true,
+  "infeasible_not_zero_or_confirmation": true,
+  "declared_count_not_empirical_identity": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}

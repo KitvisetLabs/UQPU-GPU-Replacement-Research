@@ -1,0 +1,24 @@
+{
+  "evidence_class": "ACTUAL_HOST_FRAGMENTED_TRANSCRIPT_REQUEST_SCOPE",
+  "wire_bytes": 100,
+  "wide_cap101": {
+    "requested": 72,
+    "returned": 4,
+    "calls": 1
+  },
+  "chunk4_cap101": {
+    "requested": 101,
+    "returned": 100,
+    "calls": 26
+  },
+  "wide_cap1000": {
+    "requested": 797,
+    "returned": 100,
+    "calls": 26
+  },
+  "exact_total": "2",
+  "simulated_fragmented_stream_only": true,
+  "buffer_and_physical_io_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
