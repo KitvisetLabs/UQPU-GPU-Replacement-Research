@@ -1,0 +1,65 @@
+{
+  "evidence_class": "ACTUAL_HOST_INCREMENTAL_BOUNDED_RESISTANCE_SUM",
+  "rows": [
+    {
+      "case": "prior-T1",
+      "cap": 2,
+      "prior_admitted": true,
+      "incremental_admitted": true,
+      "denial": null,
+      "guarded_divisions": 40,
+      "exact_total": "1",
+      "normalized_bits": 1,
+      "remaining_false_rejection": false
+    },
+    {
+      "case": "recovered-T2",
+      "cap": 2,
+      "prior_admitted": false,
+      "incremental_admitted": true,
+      "denial": null,
+      "guarded_divisions": 52,
+      "exact_total": "2",
+      "normalized_bits": 2,
+      "remaining_false_rejection": false
+    },
+    {
+      "case": "true-oversize",
+      "cap": 2,
+      "prior_admitted": false,
+      "incremental_admitted": false,
+      "denial": "normalized presummation",
+      "guarded_divisions": 53,
+      "exact_total": "4/3",
+      "normalized_bits": 3,
+      "remaining_false_rejection": false
+    },
+    {
+      "case": "prefix-adverse",
+      "cap": 3,
+      "prior_admitted": false,
+      "incremental_admitted": false,
+      "denial": "preproduct",
+      "guarded_divisions": 23,
+      "exact_total": "2",
+      "normalized_bits": 2,
+      "remaining_false_rejection": true
+    },
+    {
+      "case": "common",
+      "cap": 128,
+      "prior_admitted": true,
+      "incremental_admitted": true,
+      "denial": null,
+      "guarded_divisions": 1059,
+      "exact_total": "65/997",
+      "normalized_bits": 10,
+      "remaining_false_rejection": false
+    }
+  ],
+  "modular_gcd_without_oversize_sum": true,
+  "thresholds_unchanged": true,
+  "internal_workspace_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
