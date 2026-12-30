@@ -1,0 +1,6 @@
+# Revalidate operator-cache derived resistance — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R82 operator-only cache](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/54d5ef2d05b6d5892a326defff12b0395a542fb1) demonstrated self-rehashed false T altered cross-task result. While existing verified operator stream is consumed, cumulative resistance t plus last boundary edge resistance must equal cached T; independently verify on both passes before result. Same fixture capsule format/pin, no extra operator scan or trusted external authority claim. Compare exact R80 baseline, self-rehashed double/half T denial even exact zero residual. This is derived-value verification, not a resource bound: untrusted T is used for intermediate arithmetic before mismatch denial, exact rational width unbounded. No hardware.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_operator_cache_derivation_revalidated.py`. Raw after execution. Strict residual/forward and canonical held-out unchanged; all lanes retained. Abhidhamma conditional lens: independently verify derived dependency, retain R82 adverse behavior as distinct prior route. Doctrine not proof. Next: move derivation admission before dependent arithmetic or apply explicit bounded rational guard, with setup/read costs recorded.
