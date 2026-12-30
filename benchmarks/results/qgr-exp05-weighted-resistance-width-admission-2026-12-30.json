@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_WEIGHTED_RESISTANCE_WIDTH_ADMISSION",
+  "rows": [
+    {
+      "case": "common-zero",
+      "n": 64,
+      "wide_operation_bound_bits": 11,
+      "wide_operand_bits": 10,
+      "wide_divisions": 3733,
+      "cap128_admitted": true,
+      "denial_stage": null,
+      "denial_reason": null,
+      "exact_residual_inf": "0",
+      "exact_forward_inf": "0"
+    },
+    {
+      "case": "distinct-zero",
+      "n": 64,
+      "wide_operation_bound_bits": 668,
+      "wide_operand_bits": 667,
+      "wide_divisions": 53295,
+      "cap128_admitted": false,
+      "denial_stage": "T",
+      "denial_reason": "preop width",
+      "exact_residual_inf": "0",
+      "exact_forward_inf": "0"
+    },
+    {
+      "case": "common-impulse",
+      "n": 64,
+      "wide_operation_bound_bits": 21,
+      "wide_operand_bits": 20,
+      "wide_divisions": 4004,
+      "cap128_admitted": true,
+      "denial_stage": null,
+      "denial_reason": null,
+      "exact_residual_inf": "1",
+      "exact_forward_inf": "1056/64805"
+    },
+    {
+      "case": "distinct-impulse",
+      "n": 64,
+      "wide_operation_bound_bits": 668,
+      "wide_operand_bits": 667,
+      "wide_divisions": 62399,
+      "cap128_admitted": false,
+      "denial_stage": "T",
+      "denial_reason": "preop width",
+      "exact_residual_inf": "1",
+      "exact_forward_inf": "6255794578413860548939546866290691886545426020385678419544983081646089946477449763512967904786019228076376865029940383007603144619324506981378428346928999000386724120864881663344635809578519611164/473659934365845062757772459912513724808320728334640699639586099470641834806712347581034775221285189035477273964048262459353956359638646423766629612491820093189662535640266807277605763620715993865709"
+    }
+  ],
+  "exact_supplied_residual_only": true,
+  "python_workspace_unbounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
