@@ -1,0 +1,6 @@
+# Matched maximum error and residual support resource cost — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R74 same support residual magnitude](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/1729712fb2dca3afbed584b03310f2f74f0c9eed) produced extra work with tiny perturbations. Keep exact RHS and eight separated nonzero output locations; fixed delta2^-42 across first/last, two same/opposite sign, all alternating. Exact independent max residual2delta and forward delta equal, both quality gates pass. Same support24/8 and wire lengths520/1032B, but residual/forward support differs. Observe explicit guarded divisions and predeclared cap3000; hypothesis that work varies despite equal max errors, not forced as assertion. No physical memory or hardware.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_matched_max_error_support_cost.py`. Raw after actual execution. Canonical held-out unchanged; all lanes retained. Abhidhamma conditional lens: magnitude bound alone does not characterize dependencies, evaluate distributed perturbations while retaining prior negative. Doctrine not proof. Next: test independently predeclared componentwise residual envelope as resource proxy.

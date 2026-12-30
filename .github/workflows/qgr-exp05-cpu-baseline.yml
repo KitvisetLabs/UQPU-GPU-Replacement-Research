@@ -85,6 +85,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_matched_shape_guard_transfer.py"
       - "benchmarks/experiments/qgr_exp05_matched_support_cost_transfer.py"
       - "benchmarks/experiments/qgr_exp05_matched_support_residual_cost.py"
+      - "benchmarks/experiments/qgr_exp05_matched_max_error_support_cost.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -170,6 +171,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_matched_shape_guard_transfer.py"
       - "benchmarks/experiments/qgr_exp05_matched_support_cost_transfer.py"
       - "benchmarks/experiments/qgr_exp05_matched_support_residual_cost.py"
+      - "benchmarks/experiments/qgr_exp05_matched_max_error_support_cost.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -352,6 +354,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_matched_support_cost_transfer.py
       - name: Test matched support residual cost
         run: python benchmarks/experiments/qgr_exp05_matched_support_residual_cost.py
+      - name: Test matched max error support cost
+        run: python benchmarks/experiments/qgr_exp05_matched_max_error_support_cost.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
