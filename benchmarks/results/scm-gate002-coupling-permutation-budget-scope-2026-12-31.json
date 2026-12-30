@@ -1,0 +1,288 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_COUPLING_PERMUTATION_BUDGET_SCOPE",
+  "rows": [
+    {
+      "budget": 0,
+      "permutations": [
+        {
+          "permutation": [
+            1,
+            2,
+            3
+          ],
+          "joint": 0,
+          "either": 0
+        },
+        {
+          "permutation": [
+            1,
+            3,
+            2
+          ],
+          "joint": 0,
+          "either": 0
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            3
+          ],
+          "joint": 0,
+          "either": 0
+        },
+        {
+          "permutation": [
+            2,
+            3,
+            1
+          ],
+          "joint": 0,
+          "either": 0
+        },
+        {
+          "permutation": [
+            3,
+            1,
+            2
+          ],
+          "joint": 0,
+          "either": 0
+        },
+        {
+          "permutation": [
+            3,
+            2,
+            1
+          ],
+          "joint": 0,
+          "either": 0
+        }
+      ],
+      "joint_count_range": [
+        0,
+        0
+      ],
+      "either_count_range": [
+        0,
+        0
+      ],
+      "individual_count": 0,
+      "denominator": 3
+    },
+    {
+      "budget": 1,
+      "permutations": [
+        {
+          "permutation": [
+            1,
+            2,
+            3
+          ],
+          "joint": 1,
+          "either": 1
+        },
+        {
+          "permutation": [
+            1,
+            3,
+            2
+          ],
+          "joint": 1,
+          "either": 1
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            3
+          ],
+          "joint": 0,
+          "either": 2
+        },
+        {
+          "permutation": [
+            2,
+            3,
+            1
+          ],
+          "joint": 0,
+          "either": 2
+        },
+        {
+          "permutation": [
+            3,
+            1,
+            2
+          ],
+          "joint": 0,
+          "either": 2
+        },
+        {
+          "permutation": [
+            3,
+            2,
+            1
+          ],
+          "joint": 0,
+          "either": 2
+        }
+      ],
+      "joint_count_range": [
+        0,
+        1
+      ],
+      "either_count_range": [
+        1,
+        2
+      ],
+      "individual_count": 1,
+      "denominator": 3
+    },
+    {
+      "budget": 2,
+      "permutations": [
+        {
+          "permutation": [
+            1,
+            2,
+            3
+          ],
+          "joint": 2,
+          "either": 2
+        },
+        {
+          "permutation": [
+            1,
+            3,
+            2
+          ],
+          "joint": 1,
+          "either": 3
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            3
+          ],
+          "joint": 2,
+          "either": 2
+        },
+        {
+          "permutation": [
+            2,
+            3,
+            1
+          ],
+          "joint": 1,
+          "either": 3
+        },
+        {
+          "permutation": [
+            3,
+            1,
+            2
+          ],
+          "joint": 1,
+          "either": 3
+        },
+        {
+          "permutation": [
+            3,
+            2,
+            1
+          ],
+          "joint": 1,
+          "either": 3
+        }
+      ],
+      "joint_count_range": [
+        1,
+        2
+      ],
+      "either_count_range": [
+        2,
+        3
+      ],
+      "individual_count": 2,
+      "denominator": 3
+    },
+    {
+      "budget": 3,
+      "permutations": [
+        {
+          "permutation": [
+            1,
+            2,
+            3
+          ],
+          "joint": 3,
+          "either": 3
+        },
+        {
+          "permutation": [
+            1,
+            3,
+            2
+          ],
+          "joint": 3,
+          "either": 3
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            3
+          ],
+          "joint": 3,
+          "either": 3
+        },
+        {
+          "permutation": [
+            2,
+            3,
+            1
+          ],
+          "joint": 3,
+          "either": 3
+        },
+        {
+          "permutation": [
+            3,
+            1,
+            2
+          ],
+          "joint": 3,
+          "either": 3
+        },
+        {
+          "permutation": [
+            3,
+            2,
+            1
+          ],
+          "joint": 3,
+          "either": 3
+        }
+      ],
+      "joint_count_range": [
+        3,
+        3
+      ],
+      "either_count_range": [
+        3,
+        3
+      ],
+      "individual_count": 3,
+      "denominator": 3
+    }
+  ],
+  "full_bounds": null,
+  "counts_not_probabilities": true,
+  "coupling_or_repair_selected": false,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
