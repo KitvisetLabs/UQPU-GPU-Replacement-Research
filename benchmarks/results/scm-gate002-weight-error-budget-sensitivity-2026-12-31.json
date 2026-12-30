@@ -1,0 +1,97 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_WEIGHT_ERROR_BUDGET_SENSITIVITY",
+  "full_bounds": null,
+  "rows": [
+    {
+      "case": "G1_A1",
+      "error_budget": 0,
+      "feasible_weight_scenarios": 9,
+      "contradictory_weight_scenarios": 0,
+      "conditional_union": [
+        "1/2",
+        "3/4"
+      ],
+      "all_weight_scenarios_feasible": true
+    },
+    {
+      "case": "G1_A1",
+      "error_budget": 1,
+      "feasible_weight_scenarios": 9,
+      "contradictory_weight_scenarios": 0,
+      "conditional_union": [
+        "1/4",
+        "3/4"
+      ],
+      "all_weight_scenarios_feasible": true
+    },
+    {
+      "case": "G1_A1",
+      "error_budget": 2,
+      "feasible_weight_scenarios": 9,
+      "contradictory_weight_scenarios": 0,
+      "conditional_union": [
+        "1/4",
+        "3/4"
+      ],
+      "all_weight_scenarios_feasible": true
+    },
+    {
+      "case": "G1_A1",
+      "error_budget": 3,
+      "feasible_weight_scenarios": 9,
+      "contradictory_weight_scenarios": 0,
+      "conditional_union": [
+        "1/4",
+        "3/4"
+      ],
+      "all_weight_scenarios_feasible": true
+    },
+    {
+      "case": "G1_D1",
+      "error_budget": 0,
+      "feasible_weight_scenarios": 0,
+      "contradictory_weight_scenarios": 9,
+      "conditional_union": null,
+      "all_weight_scenarios_feasible": false
+    },
+    {
+      "case": "G1_D1",
+      "error_budget": 1,
+      "feasible_weight_scenarios": 5,
+      "contradictory_weight_scenarios": 4,
+      "conditional_union": [
+        "1/4",
+        "3/4"
+      ],
+      "all_weight_scenarios_feasible": false
+    },
+    {
+      "case": "G1_D1",
+      "error_budget": 2,
+      "feasible_weight_scenarios": 8,
+      "contradictory_weight_scenarios": 1,
+      "conditional_union": [
+        "1/4",
+        "3/4"
+      ],
+      "all_weight_scenarios_feasible": false
+    },
+    {
+      "case": "G1_D1",
+      "error_budget": 3,
+      "feasible_weight_scenarios": 9,
+      "contradictory_weight_scenarios": 0,
+      "conditional_union": [
+        "1/4",
+        "3/4"
+      ],
+      "all_weight_scenarios_feasible": true
+    }
+  ],
+  "budget_stipulated_not_measured": true,
+  "no_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
