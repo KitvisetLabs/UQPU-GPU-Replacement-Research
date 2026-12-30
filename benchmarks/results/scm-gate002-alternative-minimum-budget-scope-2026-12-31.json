@@ -1,0 +1,117 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_ALTERNATIVE_MINIMUM_BUDGET_SCOPE",
+  "full_bounds": null,
+  "rows": [
+    {
+      "declaration": "G1_A1",
+      "minimizer": [
+        "G",
+        "A"
+      ],
+      "minimum_possible_budget": 0,
+      "minimum_all_weights_budget": 0,
+      "conditional_bounds": [
+        "1/2",
+        "3/4"
+      ]
+    },
+    {
+      "declaration": "G1_A1",
+      "minimizer": [
+        "G",
+        "B"
+      ],
+      "minimum_possible_budget": 1,
+      "minimum_all_weights_budget": 3,
+      "conditional_bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "declaration": "G1_A1",
+      "minimizer": [
+        "D",
+        "A"
+      ],
+      "minimum_possible_budget": 1,
+      "minimum_all_weights_budget": 3,
+      "conditional_bounds": [
+        "1/4",
+        "1/2"
+      ]
+    },
+    {
+      "declaration": "G1_A1",
+      "minimizer": [
+        "D",
+        "B"
+      ],
+      "minimum_possible_budget": 2,
+      "minimum_all_weights_budget": 6,
+      "conditional_bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "declaration": "G1_D1",
+      "minimizer": [
+        "G",
+        "A"
+      ],
+      "minimum_possible_budget": 1,
+      "minimum_all_weights_budget": 3,
+      "conditional_bounds": [
+        "1/2",
+        "3/4"
+      ]
+    },
+    {
+      "declaration": "G1_D1",
+      "minimizer": [
+        "G",
+        "B"
+      ],
+      "minimum_possible_budget": 1,
+      "minimum_all_weights_budget": 3,
+      "conditional_bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "declaration": "G1_D1",
+      "minimizer": [
+        "D",
+        "A"
+      ],
+      "minimum_possible_budget": 1,
+      "minimum_all_weights_budget": 3,
+      "conditional_bounds": [
+        "1/4",
+        "1/2"
+      ]
+    },
+    {
+      "declaration": "G1_D1",
+      "minimizer": [
+        "D",
+        "B"
+      ],
+      "minimum_possible_budget": 1,
+      "minimum_all_weights_budget": 3,
+      "conditional_bounds": [
+        "3/8",
+        "5/8"
+      ]
+    }
+  ],
+  "existential_vs_all_weight_admission_distinct": true,
+  "budget_stipulated_not_measured": true,
+  "no_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
