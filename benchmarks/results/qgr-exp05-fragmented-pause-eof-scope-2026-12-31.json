@@ -1,0 +1,27 @@
+{
+  "evidence_class": "ACTUAL_HOST_FRAGMENTED_PAUSE_EOF_SCOPE",
+  "byte_cap101": {
+    "requested": 100,
+    "returned": 96,
+    "calls": 25,
+    "pauses": 1
+  },
+  "byte_cap106": {
+    "requested": 106,
+    "returned": 100,
+    "calls": 28,
+    "pauses": 2
+  },
+  "call_cap27": {
+    "requested": 105,
+    "returned": 100,
+    "calls": 27,
+    "pauses": 2
+  },
+  "exact_total": "2",
+  "pause_without_retry_short_trailing_denied": true,
+  "simulated_stream_only": true,
+  "physical_io_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}

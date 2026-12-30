@@ -1,0 +1,64 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_GROUP_CONSTRAINT_INTERSECTION",
+  "groups": 8,
+  "rows": [
+    {
+      "case": "global5",
+      "feasible_assignments": 12,
+      "bounds": [
+        "1/4",
+        "5/8"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "case": "A1",
+      "feasible_assignments": 16,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "case": "B1",
+      "feasible_assignments": 16,
+      "bounds": [
+        "1/4",
+        "3/4"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "case": "intersection",
+      "feasible_assignments": 4,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "case": "A0",
+      "feasible_assignments": 8,
+      "bounds": [
+        "1/2",
+        "3/4"
+      ],
+      "disposition": "bounded"
+    },
+    {
+      "case": "contradiction",
+      "feasible_assignments": 0,
+      "bounds": null,
+      "disposition": "contradiction_hold"
+    }
+  ],
+  "individual_feasibility_not_joint_feasibility": true,
+  "missing_score_flags_unknown": true,
+  "declared_constraints_not_empirical_source": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
