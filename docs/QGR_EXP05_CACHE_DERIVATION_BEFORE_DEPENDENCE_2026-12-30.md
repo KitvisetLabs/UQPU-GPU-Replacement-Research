@@ -1,0 +1,6 @@
+# Admit resistance derivation before dependence — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R83 cache derivation](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/52e7a808b529cbef439ed8ad96bc86fc492d6ca9) denied false cached T after dependent arithmetic. Here first verified operator/RHS/candidate scan accumulates S=sum r and M=sum t_i*r_i without using cached T. Derive T from all consumed edges, compare before computing right=T*S−M and second-pass moments; second operator scan also verifies total. Preparse capsule bytes cap256 limits one input only, not whole rational work. Double/half self-rehash deny after first scan even zero residual; oversized cache denied before parse. Compare exact full baseline and record bytes to denial, no external provenance or physical memory claim.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_cache_derivation_before_dependence.py`. Raw after execution. Canonical gates unchanged and all lanes retained. Abhidhamma conditional lens: verified derivation precedes dependent operations; prior adverse case retained. Doctrine not proof. Next: guarded exact pair arithmetic for first and second scan with explicit denominator-width/iteration budget.

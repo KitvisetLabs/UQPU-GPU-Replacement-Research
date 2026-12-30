@@ -94,6 +94,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_weighted_distinct_task_scope.py"
       - "benchmarks/experiments/qgr_exp05_operator_only_precompute_scope.py"
       - "benchmarks/experiments/qgr_exp05_operator_cache_derivation_revalidated.py"
+      - "benchmarks/experiments/qgr_exp05_cache_derivation_before_dependence.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -188,6 +189,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_weighted_distinct_task_scope.py"
       - "benchmarks/experiments/qgr_exp05_operator_only_precompute_scope.py"
       - "benchmarks/experiments/qgr_exp05_operator_cache_derivation_revalidated.py"
+      - "benchmarks/experiments/qgr_exp05_cache_derivation_before_dependence.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -388,6 +390,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_operator_only_precompute_scope.py
       - name: Test operator cache derivation revalidation
         run: python benchmarks/experiments/qgr_exp05_operator_cache_derivation_revalidated.py
+      - name: Test cache derivation before dependence
+        run: python benchmarks/experiments/qgr_exp05_cache_derivation_before_dependence.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
