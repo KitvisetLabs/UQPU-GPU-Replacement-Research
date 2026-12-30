@@ -1,0 +1,46 @@
+{
+  "evidence_class": "ACTUAL_HOST_RATIONAL_ACCUMULATOR_WIDTH_ADMISSION",
+  "rows": [
+    {
+      "case": "prior-common",
+      "n": 2048,
+      "reference_bytes": 8200,
+      "vector_bytes": 16392,
+      "max_observed_rational_component_bits": 82,
+      "cap128_admitted": true,
+      "cap_run_peak_bits": 82,
+      "exact_residual_inf": 7.407425837318497e-16,
+      "exact_forward_inf": 2.2551964109457367e-16,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "new-common",
+      "n": 64,
+      "reference_bytes": 264,
+      "vector_bytes": 520,
+      "max_observed_rational_component_bits": 12,
+      "cap128_admitted": true,
+      "cap_run_peak_bits": 12,
+      "exact_residual_inf": 0.0010030090270812437,
+      "exact_forward_inf": 0.5295887662988967,
+      "strict_forward_pass": false
+    },
+    {
+      "case": "new-distinct",
+      "n": 64,
+      "reference_bytes": 264,
+      "vector_bytes": 520,
+      "max_observed_rational_component_bits": 663,
+      "cap128_admitted": false,
+      "cap_run_peak_bits": 131,
+      "exact_residual_inf": 0.0009910802775024777,
+      "exact_forward_inf": 0.43450172075633703,
+      "strict_forward_pass": false
+    }
+  ],
+  "cap_checks_post_operation_not_physical_allocation": true,
+  "no_result_on_cap_breach": true,
+  "strict_inverse_gate_relaxed": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
