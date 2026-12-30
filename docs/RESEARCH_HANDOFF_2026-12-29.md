@@ -519,3 +519,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Checkpoint semantic counter scope](QGR_EXP05_CHECKPOINT_SEMANTIC_COUNTER_SCOPE_2026-12-31.md) and [SCM coupling stipulated restriction](SCM_GATE002_COUPLING_STIPULATED_RESTRICTION_2026-12-31.md). Actual immutable CPU CI52810288135 passed: lower bound denies zero/offset-only, plausible51/0 self-rehash falsely completes T2; independent expected pin denies, correct pause cap denies. Protected state null, simulated stream only, strict inverse unchanged. Actual immutable CPU CI52810288135 passed: four scenarios [1/4,3/4]; G1 restricts to2 [3/8,3/4], G1A1 [1/2,3/4], G1B1 [3/8,5/8], contradictory G1D1 gives empty/null. Stipulated restrictions not proof, no chosen repair, full null E0/E1 only. Raw linked. Canonical lanes unchanged, SCM each cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Event transcript counter provenance](QGR_EXP05_EVENT_TRANSCRIPT_COUNTER_PROVENANCE_2026-12-31.md) and [SCM restriction reliability scope](SCM_GATE002_RESTRICTION_RELIABILITY_SCOPE_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.

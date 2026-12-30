@@ -1,0 +1,6 @@
+# SCM GATE-002 restriction reliability scope (2026-12-31 ICT)
+Research owner: Kanutsanan Pongpanna.
+
+[Roadmap](SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md), [R107 stipulated restriction](SCM_GATE002_COUPLING_STIPULATED_RESTRICTION_2026-12-31.md) exact 821757cfad6255cb0032d0e26378b38135d60320, [GATE-004](SCM_GATE_004_INDEPENDENT_REPLICATION_CONTRACT_2026-09-28.md). Cropper et al. (2020-10-07), Journal of Vision20(10):11 [DOI10.1167/jov.20.10.11](https://pmc.ncbi.nlm.nih.gov/articles/PMC7545083/pdf/#page=1), CC BY4.0; Williams & Blagrove (2022-09-14), PLOS ONE17(9):e0274595 [DOI10.1371/journal.pone.0274595](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0274595), CC BY, read R93 no human data. Compare hypothetical feasible G1/A1 and contradictory G1/D1 at exact, at most1, at most2 declared errors across four synthetic cost scenarios. Conditional union differs with error budget, no empirical reliability or chosen repair; incompatible exact case null. Abhidhamma conditional reverse checks not doctrine proof. E0/E1 only no actual sensing/source/entity/communication/surveillance. Next investigate distinct reliability budgets for independently stipulated observations without probability assignment.
+
+Run `python benchmarks/experiments/scm_gate002_restriction_reliability_scope.py`. Proposed until immutable CI.
