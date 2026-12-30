@@ -504,3 +504,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Fragmented pause segment scope](QGR_EXP05_FRAGMENTED_PAUSE_SEGMENT_SCOPE_2026-12-31.md) and [SCM multiple conflict repair paths](SCM_GATE002_MULTIPLE_CONFLICT_REPAIRS_2026-12-31.md). Actual immutable CPU CI52801399224 passed: local reset and global4 T2, 4 pauses/118 requested/100 returned/2 segments; global3 denies on fourth pause at71 requested/54 returned/1 complete segment. Simulated stream only; strict inverse unchanged. Actual immutable CPU CI52801399224 passed: minimal conflict sets {G,D} and {A,B,C}; six minimal two-deletion alternatives each4 assignments, conditional union [1/4,3/4], full null and no repair selected. No attribution of culpability, actual source/entity/sensing/communication; E0/E1. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Pause checkpoint counter scope](QGR_EXP05_PAUSE_CHECKPOINT_COUNTER_SCOPE_2026-12-31.md) and [SCM stipulated repair-cost sensitivity](SCM_GATE002_STIPULATED_REPAIR_COST_SENSITIVITY_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.
