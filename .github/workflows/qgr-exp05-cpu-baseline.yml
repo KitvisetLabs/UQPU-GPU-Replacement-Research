@@ -70,6 +70,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_concurrent_capsule_context.py"
       - "benchmarks/experiments/qgr_exp05_capsule_context_crash_recovery.py"
       - "benchmarks/experiments/qgr_exp05_capsule_ledger_rollback.py"
+      - "benchmarks/experiments/qgr_exp05_selected_only_full_vector_falsifier.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -140,6 +141,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_concurrent_capsule_context.py"
       - "benchmarks/experiments/qgr_exp05_capsule_context_crash_recovery.py"
       - "benchmarks/experiments/qgr_exp05_capsule_ledger_rollback.py"
+      - "benchmarks/experiments/qgr_exp05_selected_only_full_vector_falsifier.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -292,6 +294,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_capsule_context_crash_recovery.py
       - name: Test capsule ledger rollback boundary
         run: python benchmarks/experiments/qgr_exp05_capsule_ledger_rollback.py
+      - name: Test selected receipt full-vector falsifier
+        run: python benchmarks/experiments/qgr_exp05_selected_only_full_vector_falsifier.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
