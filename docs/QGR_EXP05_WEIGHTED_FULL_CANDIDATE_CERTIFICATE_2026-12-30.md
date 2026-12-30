@@ -1,0 +1,6 @@
+# Weighted full candidate certificate — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R79 streamed exact supplied-residual](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/8388c747bfd8a390843ffb6639f1956615dbfc2e) did not form residual from candidate. In positive conductance/zero-reaction format, full WOP1, R161 RHS and QV64 binary64 candidate local streams bind each exact digest. Compute residual r_i=c_i(z_i-z_{i-1})+c_{i+1}(z_i-z_{i+1})-b_i in three-value window; total resistance operator scan then two full residual scans and exact resistance-node extrema. Independent exact weighted solve checks residual and forward, below/above strict forward controls. Mutations of any of three streams between scans denied. Exact Fraction width/internal workspace not bounded. No arbitrary reaction, native or real QPU.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_weighted_full_candidate_certificate.py`. Raw after execution. Strict residual1e-3 and separate forward1e-12 unchanged; canonical held-out untouched, all lanes retained. Abhidhamma conditional lens: no result before full operator/RHS/output evidence, adverse mutation denies. Doctrine not proof. Next: integrate guarded rational resource admission for this weighted restricted operator.
