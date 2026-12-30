@@ -1,0 +1,70 @@
+{
+  "evidence_class": "ACTUAL_HOST_EUCLIDEAN_WIDTH_ITERATION_ADMISSION",
+  "comparison_rows": [
+    {
+      "case": "wide-product",
+      "unrestricted_result": 1,
+      "cross_product_upper_bits": 201,
+      "euclidean_operand_peak_bits": 101,
+      "euclidean_divisions": 6,
+      "cap128_steps32_result": 1,
+      "denial": null
+    },
+    {
+      "case": "negative",
+      "unrestricted_result": -1,
+      "cross_product_upper_bits": 5,
+      "euclidean_operand_peak_bits": 3,
+      "euclidean_divisions": 6,
+      "cap128_steps32_result": -1,
+      "denial": null
+    },
+    {
+      "case": "equal",
+      "unrestricted_result": 0,
+      "cross_product_upper_bits": 4,
+      "euclidean_operand_peak_bits": 2,
+      "euclidean_divisions": 6,
+      "cap128_steps32_result": 0,
+      "denial": null
+    },
+    {
+      "case": "fibonacci-close",
+      "unrestricted_result": -1,
+      "cross_product_upper_bits": 128,
+      "euclidean_operand_peak_bits": 65,
+      "euclidean_divisions": 184,
+      "cap128_steps32_result": null,
+      "denial": "iteration cap"
+    },
+    {
+      "case": "oversize",
+      "unrestricted_result": -1,
+      "cross_product_upper_bits": 142,
+      "euclidean_operand_peak_bits": 141,
+      "euclidean_divisions": 4,
+      "cap128_steps32_result": null,
+      "denial": "operand width"
+    }
+  ],
+  "gcd_rows": [
+    {
+      "expected_gcd": 1009,
+      "divisions": 3,
+      "operand_peak_bits": 20,
+      "capped_result": 1009,
+      "denial": null
+    },
+    {
+      "expected_gcd": 1,
+      "divisions": 93,
+      "operand_peak_bits": 65,
+      "capped_result": null,
+      "denial": "iteration cap"
+    }
+  ],
+  "python_divmod_internal_workspace_unknown": true,
+  "integrated_stream_guard": false,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
