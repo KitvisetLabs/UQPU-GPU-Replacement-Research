@@ -387,3 +387,5 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Selected-count cap transfer](QGR_EXP05_REFERENCE_CAP_SCOPE_TRANSFER_2026-12-30.md). Actual CI52709318983 passed: fresh N2048 half-active reference8200/wire7696B, all selected16/128/512 certify; streamed max282642/354558/609201B with cap300000 fit16 only; retained all fail. Confirms cap not transferable by parser read size alone. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Batched reference receipt](QGR_EXP05_BATCHED_REFERENCE_RECEIPT_2026-12-30.md). Actual CI52710967155 passed: batch16 128/512 selected8/32 scans, input127168/508672B, same exact receipts1152/4608B, traced290023/288174 fits both; batch32 peaks301022/299818 straddle300000 cap, not robust; wrong digest cleanup/collision preserved. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Two-pass reference receipt](QGR_EXP05_TWO_PASS_REFERENCE_RECEIPT_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
