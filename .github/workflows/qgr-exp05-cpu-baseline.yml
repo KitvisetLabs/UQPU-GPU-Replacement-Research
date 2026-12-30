@@ -54,6 +54,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_seal_live_mapping.py"
       - "benchmarks/experiments/qgr_exp05_future_write_seal.py"
       - "benchmarks/experiments/qgr_exp05_groupwise_scalar_certificate.py"
+      - "benchmarks/experiments/qgr_exp05_signed_moment_certificate.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -108,6 +109,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_seal_live_mapping.py"
       - "benchmarks/experiments/qgr_exp05_future_write_seal.py"
       - "benchmarks/experiments/qgr_exp05_groupwise_scalar_certificate.py"
+      - "benchmarks/experiments/qgr_exp05_signed_moment_certificate.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -228,6 +230,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_future_write_seal.py
       - name: Test groupwise selected scalar certificate
         run: python benchmarks/experiments/qgr_exp05_groupwise_scalar_certificate.py
+      - name: Test signed moment scalar certificate
+        run: python benchmarks/experiments/qgr_exp05_signed_moment_certificate.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
