@@ -101,6 +101,8 @@ on:
       - "benchmarks/experiments/qgr_exp05_incremental_bounded_resistance_sum.py"
       - "benchmarks/experiments/qgr_exp05_resistance_sum_order_scope.py"
       - "benchmarks/experiments/qgr_exp05_index_permutation_schedule_scope.py"
+      - "benchmarks/experiments/qgr_exp05_streamed_index_coverage_quota.py"
+      - "benchmarks/experiments/scm_gate002_multiplicity_leakage_null.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -202,6 +204,8 @@ on:
       - "benchmarks/experiments/qgr_exp05_incremental_bounded_resistance_sum.py"
       - "benchmarks/experiments/qgr_exp05_resistance_sum_order_scope.py"
       - "benchmarks/experiments/qgr_exp05_index_permutation_schedule_scope.py"
+      - "benchmarks/experiments/qgr_exp05_streamed_index_coverage_quota.py"
+      - "benchmarks/experiments/scm_gate002_multiplicity_leakage_null.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -416,6 +420,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_resistance_sum_order_scope.py
       - name: Test index permutation schedule scope
         run: python benchmarks/experiments/qgr_exp05_index_permutation_schedule_scope.py
+      - name: Test streamed index coverage quota
+        run: python benchmarks/experiments/qgr_exp05_streamed_index_coverage_quota.py
+      - name: Test SCM decoder multiplicity leakage null
+        run: python benchmarks/experiments/scm_gate002_multiplicity_leakage_null.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

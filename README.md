@@ -613,6 +613,8 @@ Added `fault_tolerance_memory_log_overhead_term(K,S,epsilon)`, a tested dimensio
 
 **External knowledge + five-volume canon synthesis:** [SCM External Knowledge Synthesis](docs/SCM_EXTERNAL_KNOWLEDGE_SYNTHESIS_AND_FIVE_VOLUME_CANON_2026-09-28.md) — integrates verifiable scientific literature, registers the four supplied YouTube videos as `PENDING_TRANSCRIPT` until their content can be verified, sharpens SCM-1→5 architecture, and maps the research ladder into all five *คำภีร์โลกาธิบดี* volumes including an information-first inter-realm economy and conservation-gated gold transfer.
 
+**SCM 2026-12-30 cycle:** [GATE-002 multiplicity and ordinary leakage null](docs/SCM_GATE002_MULTIPLICITY_LEAKAGE_NULL_2026-12-30.md). Synthetic decoder controls restored every portfolio cycle; no real sensing, entity identification or communication. Actual CI evidence linked in the dated record.
+
 **Permanent evidence boundary:** anomaly ≠ spirit ≠ communication. A dramatic or statistically unusual signal is not accepted as cross-realm communication without recoverable source-dependent information, ordinary-cause controls, blinded testing, falsifiers and independent replication. AI-generated equations remain hypotheses under INV-035. Quantum terminology, Hilbert-space size, entanglement, extra dimensions or consciousness theories are never treated as automatic evidence for spiritual realms.
 
 # 📚 VERIFIED RESEARCH ARTICLES — ROOT-LEVEL PUBLICATION HUB
