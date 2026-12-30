@@ -1,0 +1,33 @@
+{
+  "evidence_class": "ACTUAL_HOST_ORDERED_INDEX_VALUE_SCOPE",
+  "rows": [
+    {
+      "case": "original",
+      "arithmetic_total": "2",
+      "value_digest_matches": true,
+      "index_value_digest_matches": true,
+      "coverage_exact": true
+    },
+    {
+      "case": "equal_value_swap",
+      "arithmetic_total": "2",
+      "value_digest_matches": true,
+      "index_value_digest_matches": false,
+      "coverage_exact": true
+    },
+    {
+      "case": "equal_value_duplicate",
+      "arithmetic_total": "2",
+      "value_digest_matches": true,
+      "index_value_digest_matches": false,
+      "coverage_exact": false
+    }
+  ],
+  "operator_bytes": 14,
+  "value_transcript_bytes": 14,
+  "index_value_transcript_bytes": 28,
+  "expected_digest_independent_fixture_only": true,
+  "preparation_cost_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}

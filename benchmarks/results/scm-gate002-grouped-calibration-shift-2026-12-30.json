@@ -1,0 +1,50 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_GROUPED_CALIBRATION_SHIFT",
+  "seed": 94002,
+  "groups_per_class": 10000,
+  "repeated_records_per_group": 3,
+  "locked_threshold": 1.0,
+  "rows": [
+    {
+      "case": "baseline",
+      "hit": 0.4966,
+      "false_alarm": 0.1596,
+      "d_prime": 0.9875805714579771,
+      "relative_criterion": 0.5023129250358017,
+      "noise_group_hits": 1596,
+      "noise_record_hits": 4788,
+      "group_se": 0.0036623467886042686,
+      "naive_repeated_record_se": 0.002114456904266436,
+      "analytic_d_prime": 1
+    },
+    {
+      "case": "common_shift",
+      "hit": 0.7659,
+      "false_alarm": 0.4035,
+      "d_prime": 0.969708922334887,
+      "relative_criterion": -0.24055641942263511,
+      "noise_group_hits": 4035,
+      "noise_record_hits": 12105,
+      "group_se": 0.004905993783118769,
+      "naive_repeated_record_se": 0.0028324768313262513,
+      "analytic_d_prime": 1.0
+    },
+    {
+      "case": "noise_only_shift",
+      "hit": 0.4966,
+      "false_alarm": 0.4035,
+      "d_prime": 0.2357754024379952,
+      "relative_criterion": 0.12641034052581077,
+      "noise_group_hits": 4035,
+      "noise_record_hits": 12105,
+      "group_se": 0.004905993783118769,
+      "naive_repeated_record_se": 0.0028324768313262513,
+      "analytic_d_prime": 0.25
+    }
+  ],
+  "relative_criterion_not_locked_by_absolute_threshold": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
