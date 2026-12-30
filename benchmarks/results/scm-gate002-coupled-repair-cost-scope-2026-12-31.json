@@ -1,0 +1,138 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_COUPLED_REPAIR_COST_SCOPE",
+  "full_bounds": null,
+  "rows": [
+    {
+      "case": "independent",
+      "scenarios": 16,
+      "marginal_support": {
+        "G": [
+          1,
+          3
+        ],
+        "D": [
+          1,
+          3
+        ],
+        "A": [
+          1,
+          3
+        ],
+        "B": [
+          1,
+          3
+        ],
+        "C": [
+          5
+        ]
+      },
+      "possible_minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "D",
+          "B"
+        ]
+      ],
+      "conditional_union_bounds": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    {
+      "case": "coupled_G_A",
+      "scenarios": 2,
+      "marginal_support": {
+        "G": [
+          1,
+          3
+        ],
+        "D": [
+          1,
+          3
+        ],
+        "A": [
+          1,
+          3
+        ],
+        "B": [
+          1,
+          3
+        ],
+        "C": [
+          5
+        ]
+      },
+      "possible_minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "D",
+          "B"
+        ]
+      ],
+      "conditional_union_bounds": [
+        "3/8",
+        "3/4"
+      ]
+    },
+    {
+      "case": "coupled_G_B",
+      "scenarios": 2,
+      "marginal_support": {
+        "G": [
+          1,
+          3
+        ],
+        "D": [
+          1,
+          3
+        ],
+        "A": [
+          1,
+          3
+        ],
+        "B": [
+          1,
+          3
+        ],
+        "C": [
+          5
+        ]
+      },
+      "possible_minimizers": [
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "conditional_union_bounds": [
+        "1/4",
+        "5/8"
+      ]
+    }
+  ],
+  "identical_marginal_supports_not_joint_constraints": true,
+  "costs_stipulated_not_evidence": true,
+  "no_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
