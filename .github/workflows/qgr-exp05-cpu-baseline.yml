@@ -89,6 +89,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_residual_node_extrema_route.py"
       - "benchmarks/experiments/qgr_exp05_weighted_maximum_principle_boundary.py"
       - "benchmarks/experiments/qgr_exp05_resistance_coordinate_certificate.py"
+      - "benchmarks/experiments/qgr_exp05_streamed_resistance_coordinate.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -178,6 +179,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_residual_node_extrema_route.py"
       - "benchmarks/experiments/qgr_exp05_weighted_maximum_principle_boundary.py"
       - "benchmarks/experiments/qgr_exp05_resistance_coordinate_certificate.py"
+      - "benchmarks/experiments/qgr_exp05_streamed_resistance_coordinate.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -368,6 +370,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_weighted_maximum_principle_boundary.py
       - name: Test resistance coordinate certificate
         run: python benchmarks/experiments/qgr_exp05_resistance_coordinate_certificate.py
+      - name: Test streamed resistance coordinate
+        run: python benchmarks/experiments/qgr_exp05_streamed_resistance_coordinate.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
