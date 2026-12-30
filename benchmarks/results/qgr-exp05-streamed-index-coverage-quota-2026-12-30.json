@@ -1,0 +1,32 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_INDEX_COVERAGE_QUOTA",
+  "rows": [
+    {
+      "case": "seven",
+      "n": 7,
+      "schedule_bytes": 54,
+      "exact_total": "2",
+      "index_bitset_bytes": 1,
+      "largest_parser_read": 40,
+      "all_read_bytes": 54,
+      "bitset_one_less_denied_preallocation": true,
+      "rehashed_duplicate_short_trailing_and_wrong_pin_denied": true
+    },
+    {
+      "case": "nine",
+      "n": 9,
+      "schedule_bytes": 58,
+      "exact_total": "9/2",
+      "index_bitset_bytes": 2,
+      "largest_parser_read": 40,
+      "all_read_bytes": 58,
+      "bitset_one_less_denied_preallocation": true,
+      "rehashed_duplicate_short_trailing_and_wrong_pin_denied": true
+    }
+  ],
+  "complete_schedule_before_result": true,
+  "operator_materialization_and_python_overhead_not_bounded": true,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}

@@ -1,0 +1,34 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_SYNTHETIC_DECODER_MULTIPLICITY_NULL",
+  "trials": 6000,
+  "seed": 91002,
+  "n": 12,
+  "labels": 4,
+  "independent_decoders": 16,
+  "unadjusted_hits": 7,
+  "exact_single_tail": "119561/8388608",
+  "exact_single_probability": 0.014252781867980957,
+  "exact_independent_search_probability": 0.20521628105069803,
+  "exact_perfectly_correlated_search_probability": 0.014252781867980957,
+  "bonferroni_hits": 8,
+  "exact_corrected_independent_probability": 0.04358769264372816,
+  "bonferroni_upper": 0.04450416564941406,
+  "simulated_counts": {
+    "fixed": 84,
+    "searched": 1177,
+    "corrected": 249,
+    "primed": 74,
+    "ordinary_target_leak": 6000
+  },
+  "simulated_rates": {
+    "fixed": 0.014,
+    "searched": 0.19616666666666666,
+    "corrected": 0.0415,
+    "primed": 0.012333333333333333,
+    "ordinary_target_leak": 1.0
+  },
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY",
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false
+}
