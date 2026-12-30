@@ -407,3 +407,5 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Selected-only full-vector falsifier](QGR_EXP05_SELECTED_ONLY_FULL_VECTOR_FALSIFIER_2026-12-30.md). Actual CI52725184163 passed: both128/512 selected receipt SHA same under index1 corruption; full residual7.4074e-16→0.02, forward2.2552e-16→0.01 fails full diagnostics. Selected-only cannot certify full output, strict gate unchanged. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Streamed full residual](QGR_EXP05_STREAMED_FULL_RESIDUAL_2026-12-30.md). Actual CI52726635629 passed: full reference8200/vector16392B, max8B read/3 saved values, good residual7.4074e-16 vs corrupt0.02. Exact good forward2.2552e-16 passes but global bound3.8874e-10 cannot certify1e-12. Prior pin/trailing/short deny; strict unchanged. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Exact streamed signed full certificate](QGR_EXP05_STREAMED_SIGNED_FULL_CERTIFICATE_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
