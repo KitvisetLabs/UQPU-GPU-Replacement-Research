@@ -2184,6 +2184,86 @@
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Alibaba-NLP",
+      "model_id": "Alibaba-NLP/E2Rank-8B",
+      "modality": "feature-extraction",
+      "revision": "b1801330d5b0051ce0357e2a6c534917b1775fe4",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Alibaba-NLP/E2Rank-8B/commit/b1801330d5b0051ce0357e2a6c534917b1775fe4",
+      "metadata_api": "https://huggingface.co/api/models/Alibaba-NLP/E2Rank-8B",
+      "history": "https://huggingface.co/Alibaba-NLP/E2Rank-8B/commits/main",
+      "last_modified_observed": null,
+      "license_label": "apache-2.0",
+      "license_note": "README update; publisher tags include embeddings and reranking, arXiv:2510.22733. Distinct size and no actual measured retrieval. Exact artifact/code/data terms remain independent.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Alibaba-NLP",
+      "model_id": "Alibaba-NLP/E2Rank-0.6B",
+      "modality": "feature-extraction",
+      "revision": "7c82f7c8a74f14edcb5668ebe928d6865874afd5",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Alibaba-NLP/E2Rank-0.6B/commit/7c82f7c8a74f14edcb5668ebe928d6865874afd5",
+      "metadata_api": "https://huggingface.co/api/models/Alibaba-NLP/E2Rank-0.6B",
+      "history": "https://huggingface.co/Alibaba-NLP/E2Rank-0.6B/commits/main",
+      "last_modified_observed": null,
+      "license_label": "apache-2.0",
+      "license_note": "README update; publisher tags include embeddings and reranking; arXiv:2510.22733. No assumed equivalence with 8B. Exact artifact/code/data terms remain independent.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Alibaba-NLP",
+      "model_id": "Alibaba-NLP/E2Rank-4B-Embedding-Only",
+      "modality": "embedding-metadata-only",
+      "revision": "375c02f3fc8c750230460c6d73c825523c6d8db8",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Alibaba-NLP/E2Rank-4B-Embedding-Only/commit/375c02f3fc8c750230460c6d73c825523c6d8db8",
+      "metadata_api": "https://huggingface.co/api/models/Alibaba-NLP/E2Rank-4B-Embedding-Only",
+      "history": "https://huggingface.co/Alibaba-NLP/E2Rank-4B-Embedding-Only/commits/main",
+      "last_modified_observed": null,
+      "license_label": "unknown",
+      "license_note": "Exact folder upload shows two weight shards and config but no README/license in displayed tree; rights unresolved, no admission to download or use. Exact artifact/code/data terms remain independent.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Alibaba-NLP",
+      "model_id": "Alibaba-NLP/ERank-4B",
+      "modality": "model-metadata-only",
+      "revision": "9f300fa613f9e8ca1a5525254e281af052182108",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Alibaba-NLP/ERank-4B/commit/9f300fa613f9e8ca1a5525254e281af052182108",
+      "metadata_api": "https://huggingface.co/api/models/Alibaba-NLP/ERank-4B",
+      "history": "https://huggingface.co/Alibaba-NLP/ERank-4B/commits/main",
+      "last_modified_observed": null,
+      "license_label": "apache-2.0",
+      "license_note": "README link update; arXiv:2509.00520; no claimed measured modality performance. Exact artifact/code/data terms remain independent.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Alibaba-NLP",
+      "model_id": "Alibaba-NLP/ERank-14B",
+      "modality": "model-metadata-only",
+      "revision": "cd9c00a6311b33f528fe1370847bf1f1fb86a139",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Alibaba-NLP/ERank-14B/commit/cd9c00a6311b33f528fe1370847bf1f1fb86a139",
+      "metadata_api": "https://huggingface.co/api/models/Alibaba-NLP/ERank-14B",
+      "history": "https://huggingface.co/Alibaba-NLP/ERank-14B/commits/main",
+      "last_modified_observed": null,
+      "license_label": "apache-2.0",
+      "license_note": "README link update; arXiv:2509.00520; distinct size, no fit/equivalence. Exact artifact/code/data terms remain independent.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
     }
   ],
   "code_repositories": [
@@ -2286,6 +2366,7 @@
     "https://huggingface.co/Qwen/models",
     "https://huggingface.co/deepseek-ai/models",
     "https://huggingface.co/nvidia/models",
-    "https://huggingface.co/Wan-AI/models"
+    "https://huggingface.co/Wan-AI/models",
+    "https://huggingface.co/Alibaba-NLP/models"
   ]
 }
