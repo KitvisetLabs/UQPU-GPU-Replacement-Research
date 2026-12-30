@@ -1,0 +1,94 @@
+{
+  "evidence_class": "ACTUAL_HOST_RESISTANCE_SUM_ORDER_SCOPE",
+  "rows": [
+    {
+      "case": "two-five",
+      "original_operator": [
+        "2",
+        "2",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "sum_schedule": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "2",
+        "2"
+      ],
+      "exact_total": "2",
+      "original_schedule_cap3_denied": "normalized presummation",
+      "alternative_schedule_cap3_admitted": true,
+      "original_operator_forward_inf": "3/8",
+      "physically_reordered_operator_forward_inf": "9/50",
+      "operator_pin_changed": true,
+      "original_pin_rejects_reordered_operator": true
+    },
+    {
+      "case": "three-four",
+      "original_operator": [
+        "3",
+        "3",
+        "4",
+        "3",
+        "4",
+        "4",
+        "4"
+      ],
+      "sum_schedule": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "exact_total": "2",
+      "original_schedule_cap3_denied": "preproduct",
+      "alternative_schedule_cap3_admitted": true,
+      "original_operator_forward_inf": "5/18",
+      "physically_reordered_operator_forward_inf": "5/18",
+      "operator_pin_changed": true,
+      "original_pin_rejects_reordered_operator": true
+    },
+    {
+      "case": "two-three-four",
+      "original_operator": [
+        "2",
+        "2",
+        "3",
+        "3",
+        "3",
+        "4",
+        "4"
+      ],
+      "sum_schedule": [
+        "2",
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "2"
+      ],
+      "exact_total": "5/2",
+      "original_schedule_cap3_denied": "preproduct",
+      "alternative_schedule_cap3_admitted": true,
+      "original_operator_forward_inf": "2/5",
+      "physically_reordered_operator_forward_inf": "2/5",
+      "operator_pin_changed": true,
+      "original_pin_rejects_reordered_operator": true
+    }
+  ],
+  "sum_reordering_not_operator_reordering": true,
+  "predeclared_cap3": true,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
