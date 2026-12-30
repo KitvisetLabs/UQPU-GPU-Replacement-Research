@@ -1,0 +1,59 @@
+{
+  "evidence_class": "ACTUAL_HOST_PACKED_REFERENCE_CODEC",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "json_reference_bytes": 5249,
+      "packed_reference_bytes": 4104,
+      "wire_bytes": 1296,
+      "certified": 1,
+      "same_selected_output": true,
+      "json_median_ns": 14655920,
+      "packed_median_ns": 12968660,
+      "malformed_even_with_matching_digest_denied": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "json_reference_bytes": 5249,
+      "packed_reference_bytes": 4104,
+      "wire_bytes": 2064,
+      "certified": 16,
+      "same_selected_output": true,
+      "json_median_ns": 14672762,
+      "packed_median_ns": 13015357,
+      "malformed_even_with_matching_digest_denied": true
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 32,
+      "json_reference_bytes": 8705,
+      "packed_reference_bytes": 4104,
+      "wire_bytes": 4368,
+      "certified": 4,
+      "same_selected_output": true,
+      "json_median_ns": 21423910,
+      "packed_median_ns": 19570268,
+      "malformed_even_with_matching_digest_denied": true
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 56,
+      "json_reference_bytes": 8705,
+      "packed_reference_bytes": 4104,
+      "wire_bytes": 7440,
+      "certified": 16,
+      "same_selected_output": true,
+      "json_median_ns": 21583969,
+      "packed_median_ns": 19888202,
+      "malformed_even_with_matching_digest_denied": true
+    }
+  ],
+  "overflow_denied": true,
+  "fixture_generated_pins": true,
+  "parser_retains_full_reference": true,
+  "cache_uncontrolled": true,
+  "full_inverse_certified": false,
+  "qpu_runs": 0
+}
