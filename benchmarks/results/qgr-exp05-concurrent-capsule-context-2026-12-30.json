@@ -1,0 +1,64 @@
+{
+  "evidence_class": "ACTUAL_HOST_CONCURRENT_CAPSULE_CONTEXT",
+  "rows": [
+    {
+      "selected": 128,
+      "case": "same-context",
+      "actual_results": [
+        "historical-existing",
+        "synthetic-new"
+      ],
+      "real_permission": false
+    },
+    {
+      "selected": 128,
+      "case": "conflicting-consumers",
+      "actual_results": [
+        "nonce-conflict",
+        "synthetic-new"
+      ],
+      "real_permission": false
+    },
+    {
+      "selected": 128,
+      "case": "both-stale",
+      "actual_results": [
+        "scope-denied",
+        "scope-denied"
+      ],
+      "real_permission": false
+    },
+    {
+      "selected": 512,
+      "case": "same-context",
+      "actual_results": [
+        "historical-existing",
+        "synthetic-new"
+      ],
+      "real_permission": false
+    },
+    {
+      "selected": 512,
+      "case": "conflicting-consumers",
+      "actual_results": [
+        "nonce-conflict",
+        "synthetic-new"
+      ],
+      "real_permission": false
+    },
+    {
+      "selected": 512,
+      "case": "both-stale",
+      "actual_results": [
+        "scope-denied",
+        "scope-denied"
+      ],
+      "real_permission": false
+    }
+  ],
+  "actual_separate_connections": true,
+  "ledger_rows": 4,
+  "protected_ledger_or_selector": false,
+  "external_authority": false,
+  "qpu_runs": 0
+}
