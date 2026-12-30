@@ -404,4 +404,4 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Capsule ledger rollback boundary](QGR_EXP05_CAPSULE_LEDGER_ROLLBACK_2026-12-30.md). Actual CI52723404041 passed: both128/512 SQLite snapshot restores revive naive consumption; retained ordinary witness detects, unknown denies; co-rollback both still revives. No protected state/authority. Raw linked. Canonical scope unchanged.
 
-- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Selected-only full-vector falsifier](QGR_EXP05_SELECTED_ONLY_FULL_VECTOR_FALSIFIER_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Selected-only full-vector falsifier](QGR_EXP05_SELECTED_ONLY_FULL_VECTOR_FALSIFIER_2026-12-30.md). Actual CI52725184163 passed: both128/512 selected receipt SHA same under index1 corruption; full residual7.4074e-16→0.02, forward2.2552e-16→0.01 fails full diagnostics. Selected-only cannot certify full output, strict gate unchanged. Raw linked. Canonical scope unchanged.
