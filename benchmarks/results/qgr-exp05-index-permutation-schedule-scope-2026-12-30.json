@@ -1,0 +1,68 @@
+{
+  "evidence_class": "ACTUAL_HOST_INDEX_PERMUTATION_SCHEDULE_SCOPE",
+  "rows": [
+    {
+      "case": "two-five",
+      "operator_pin": "b82bda260d2600028a8a3e5d154e14fc855f56773ff19b5a8aaace8874b3a083",
+      "schedule_pin": "daeba9e624bc1e1782661d3455498cae33901b3942a191d01336b9b475b70c1e",
+      "schedule_bytes": 54,
+      "indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        0,
+        1
+      ],
+      "exact_total": "2",
+      "guarded_divisions": 95,
+      "original_operator_forward": "3/8",
+      "duplicate_missing_range_trailing_wrong_operator_denied": true
+    },
+    {
+      "case": "three-four",
+      "operator_pin": "70ee22172a8b3c847ce3feb1bea56a74b378be83250ddf7817cc1365f3451aee",
+      "schedule_pin": "a361cef45e03ae48c5388e3496edfe26ea388c2afa19d049482f595cb99c3398",
+      "schedule_bytes": 54,
+      "indices": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6
+      ],
+      "exact_total": "2",
+      "guarded_divisions": 94,
+      "original_operator_forward": "5/18",
+      "duplicate_missing_range_trailing_wrong_operator_denied": true
+    },
+    {
+      "case": "two-three-four",
+      "operator_pin": "2d8d6ce51678be072d7dbf03ab9bd8bfae23080d76bb50f7027455add1bc463e",
+      "schedule_pin": "a0b898cde26a4858d2e102e1642746b343a8c0816a3eac39cfca09da7aaab8e6",
+      "schedule_bytes": 54,
+      "indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1
+      ],
+      "exact_total": "5/2",
+      "guarded_divisions": 97,
+      "original_operator_forward": "2/5",
+      "duplicate_missing_range_trailing_wrong_operator_denied": true
+    }
+  ],
+  "full_unique_index_coverage_required": true,
+  "original_spatial_operator_retained": true,
+  "fixture_schedule_pins_not_external_authority": true,
+  "index_workspace_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
