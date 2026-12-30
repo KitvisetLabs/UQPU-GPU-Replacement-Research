@@ -1,0 +1,6 @@
+# Refined bounded resistance precheck — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R86 conservative preflight](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/8da5afd2e29a5d164604060ace6334671ff63cab) rejected T=1 at cap2 due sum of operand bit upper bound. For positive bounded integers a,b, product fits <=limit=(2^cap)-1 iff a<=floor(limit/b) when b>0. Guard quotient before multiplication; positive sum fits iff S<=limit-term. Compute bounded common denominator and unreduced positive numerator exactly, normalize only if intermediates fit. Compare R86 and independent exact total: common/distinct, recovered three1/3, remaining conservative unreduced sum four1/2, actual oversized four1/3. No oversized product/sum executed at denial, Python internal division/workspace unbounded. Scope resistance total only, not full certificate.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_refined_bounded_resistance_precheck.py`. Raw after execution. Strict quality gates unchanged; all canonical lanes retained. Abhidhamma conditional lens: tighten only justified operation check, retain remaining false rejection; doctrine not proof. Next: bounded incremental reduction to avoid unreduced sum overestimate without exceeding declared intermediate cap.
