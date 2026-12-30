@@ -1,0 +1,35 @@
+{
+  "evidence_class": "ACTUAL_HOST_PREOP_MOMENT_WIDTH_ADMISSION",
+  "rows": [
+    {
+      "case": "prior-common",
+      "wide_bound_peak_bits": 83,
+      "cap128_admitted": true,
+      "first_preoperation_denial_bound_bits": null,
+      "cap128_max_attempted_bound_bits": 83,
+      "strict_forward_pass": true
+    },
+    {
+      "case": "new-common",
+      "wide_bound_peak_bits": 17,
+      "cap128_admitted": true,
+      "first_preoperation_denial_bound_bits": null,
+      "cap128_max_attempted_bound_bits": 17,
+      "strict_forward_pass": false
+    },
+    {
+      "case": "new-distinct",
+      "wide_bound_peak_bits": 664,
+      "cap128_admitted": false,
+      "first_preoperation_denial_bound_bits": 131,
+      "cap128_max_attempted_bound_bits": 131,
+      "strict_forward_pass": false
+    }
+  ],
+  "moment_integer_multiply_add_only": true,
+  "residual_construction_not_prebounded": true,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "canonical_heldout_touched": false,
+  "qpu_runs": 0
+}
