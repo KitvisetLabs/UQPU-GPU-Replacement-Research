@@ -1,0 +1,149 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30 ICT",
+  "publisher_lists": [
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Alibaba-NLP/models",
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/Wan-AI/models"
+  ],
+  "publisher_list_pages_visible": 5,
+  "previous_count": 298,
+  "current_count": 301,
+  "admitted_count": 3,
+  "new": [
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-Embedding-8B-GGUF",
+      "modality": "feature-extraction",
+      "revision": "69d0e58a13e463cd99a9b83e3f5fee7c10265fab",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-Embedding-8B-GGUF/commit/69d0e58a13e463cd99a9b83e3f5fee7c10265fab",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-8B-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-Embedding-8B-GGUF/commits/main",
+      "last_modified_observed": "2025-07-15",
+      "license_label": "apache-2.0",
+      "license_note": "Exact upstream commit card Apache-2.0 label; README-only exact revision, main Q4_K_M 4.68 GB listed, selected variant not benchmark. Historical catalog addition, not latest release or actual execution; exact artifact rights/dependencies remain to check.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+      "modality": "image-text-to-text",
+      "revision": "1cd86afb9a95c410a6038ab3b40d8b578c892266",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/commit/1cd86afb9a95c410a6038ab3b40d8b578c892266",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/commits/main",
+      "last_modified_observed": "2025-11-01",
+      "license_label": "apache-2.0",
+      "license_note": "Exact upstream commit card Apache-2.0 label; README-only exact revision, main text Q4_K_M 2.5 GB and distinct projector files454/836 MB, not device RAM. Historical catalog addition, not latest release or actual execution; exact artifact rights/dependencies remain to check.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    },
+    {
+      "publisher": "Qwen",
+      "model_id": "Qwen/Qwen3-14B-GGUF",
+      "modality": "text-generation",
+      "revision": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+      "revision_status": "full observed revision",
+      "source_card": "https://huggingface.co/Qwen/Qwen3-14B-GGUF/commit/530227a7d994db8eca5ab5ced2fb692b614357fd",
+      "metadata_api": "https://huggingface.co/api/models/Qwen/Qwen3-14B-GGUF",
+      "history": "https://huggingface.co/Qwen/Qwen3-14B-GGUF/commits/main",
+      "last_modified_observed": "2025-05-09",
+      "license_label": "apache-2.0",
+      "license_note": "Exact upstream commit card Apache-2.0 label; README update exact revision, main repo57.6 GB across variants, not resident memory. Historical catalog addition, not latest release or actual execution; exact artifact rights/dependencies remain to check.",
+      "actual_weight_bytes_verified": null,
+      "device_benchmark": null,
+      "admission": "research-reference-only"
+    }
+  ],
+  "held": [
+    {
+      "id": "nvidia/MiniMax-H3-NVFP4",
+      "sha": "b0f44f37fd76614f31270c0ba40944aab95340c5",
+      "lastModified": "2026-12-10T00:37:29.000Z",
+      "pipeline_tag": "text-to-video",
+      "source": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4/tree/b0f44f37fd76614f31270c0ba40944aab95340c5",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-8B-instruct",
+      "sha": "cd032e1bb5e3890d285b0e30ea189ebd1f889f12",
+      "lastModified": "2026-12-06T01:21:01.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/tree/cd032e1bb5e3890d285b0e30ea189ebd1f889f12",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-8B",
+      "sha": "1ce07d33fb6af06b6d2bf8a60decd360f114caa8",
+      "lastModified": "2026-12-06T01:20:58.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B/tree/1ce07d33fb6af06b6d2bf8a60decd360f114caa8",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Sigma-3B",
+      "sha": "a1ce62ecb9fcc25e5cfba7eff81e3e6ee5173ebd",
+      "lastModified": "2026-12-06T01:20:54.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B/tree/a1ce62ecb9fcc25e5cfba7eff81e3e6ee5173ebd",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebWatcher-7B",
+      "sha": "ec5b221ce6b922701c1c02c0fca55abd7a81a633",
+      "lastModified": "2025-09-01T08:52:26.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/Alibaba-NLP/WebWatcher-7B/tree/ec5b221ce6b922701c1c02c0fca55abd7a81a633",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebSailor",
+      "sha": "6861cb8d4e3e7879c0158c2588bc678ff759acad",
+      "lastModified": "2025-07-02T09:24:58.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/Alibaba-NLP/WebSailor/tree/6861cb8d4e3e7879c0158c2588bc678ff759acad",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/WebDancer-32B",
+      "sha": "6426e232d3837ba438676cc8f22de2d9b637f1e3",
+      "lastModified": "2025-06-26T07:28:16.000Z",
+      "pipeline_tag": "text-generation",
+      "source": "https://huggingface.co/Alibaba-NLP/WebDancer-32B/tree/6426e232d3837ba438676cc8f22de2d9b637f1e3",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "Alibaba-NLP/gte-Qwen1.5-7B-instruct",
+      "sha": "e2f771ba1aba0666210c7fa446fdcf467fb49108",
+      "lastModified": "2025-01-11T07:10:24.000Z",
+      "pipeline_tag": "sentence-similarity",
+      "source": "https://huggingface.co/Alibaba-NLP/gte-Qwen1.5-7B-instruct/tree/e2f771ba1aba0666210c7fa446fdcf467fb49108",
+      "reason": "Exact source tree inaccessible; historical prior official metadata, not admitted."
+    },
+    {
+      "id": "nvidia/Cosmos-1.0-Guardrail",
+      "sha": "785b9e17cfe13046c27c6b9f1fc611e979409622",
+      "source": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/discussions/3",
+      "exact_commit": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/commit/785b9e17cfe13046c27c6b9f1fc611e979409622",
+      "license_label": "nvidia-open-model-license",
+      "reason": "Main tree explicitly gated with custom NVIDIA terms and information-sharing access requirement. Distinct main merge link 64eb7a... observed, exact commit and PR tree inaccessible. No access/terms accepted, no bytes or admission.",
+      "merge_commit_link": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/commit/64eb7a042677d5003d02d49c0559f3fdba15c862",
+      "main_tree": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail/tree/main",
+      "license_version_observed": "2025-01-06",
+      "gated": true
+    }
+  ],
+  "existing_exact_recheck": [],
+  "weight_bytes_verified": null,
+  "execution": null,
+  "decision": "Five official publisher lists visible; three historical distinct Qwen full exact commit cards admitted, Apache-2.0 labels, no new release or actual weights/device claim. Prior nine candidate holds unchanged.",
+  "round": "R99",
+  "scope": "Research reference only; no weights, inference, training, surveillance, or execution."
+}
