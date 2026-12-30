@@ -1,0 +1,39 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_FULL_RESIDUAL",
+  "rows": [
+    {
+      "kind": "good",
+      "reference_bytes": 8200,
+      "full_vector_bytes": 16392,
+      "vector_sha256": "b6d54613b37258fc1a2538f09a3ee306c6627bede09beed3c7e59ee2428a02f6",
+      "largest_parser_read": 8,
+      "saved_vector_values": 3,
+      "residual_inf": 7.407425837318497e-16,
+      "canonical_residual_1e3_pass": true,
+      "independent_exact_forward_inf": 2.2551964109457367e-16,
+      "separate_forward_1e12_pass": true,
+      "global_forward_bound": 3.8874170794247473e-10,
+      "global_bound_certifies_1e12": false
+    },
+    {
+      "kind": "unselected-corrupt",
+      "reference_bytes": 8200,
+      "full_vector_bytes": 16392,
+      "vector_sha256": "aed088c07217fb54a894e544220ea67214ba3fd620df054fa37a696c2549210e",
+      "largest_parser_read": 8,
+      "saved_vector_values": 3,
+      "residual_inf": 0.02,
+      "canonical_residual_1e3_pass": false,
+      "independent_exact_forward_inf": 0.01,
+      "separate_forward_1e12_pass": false,
+      "global_forward_bound": 10496.0,
+      "global_bound_certifies_1e12": false
+    }
+  ],
+  "reference_pin_prior_observation": true,
+  "vector_pin_fixture_observation": true,
+  "physical_memory_peak": null,
+  "canonical_heldout_touched": false,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
