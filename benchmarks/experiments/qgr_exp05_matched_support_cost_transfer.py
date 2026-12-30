@@ -21,6 +21,6 @@ def packet():
             capped=route(*args,128,3000);assert (capped[0] is not None)==(wide[3]<=3000)
             rows.append(dict(case=label,rhs_nonzero=sum(y!=0 for y in b),output_nonzero=sum(y!=0 for y in x),reference_bytes=len(rb),output_bytes=len(vb),guarded_divisions=wide[3],shortcut_hits=wide[5],operation_bound_bits=wide[1],cap3000_admitted=capped[0] is not None,exact_quality_pass=True))
     assert {(r["rhs_nonzero"],r["output_nonzero"],r["reference_bytes"],r["output_bytes"]) for r in rows}=={(24,8,520,1032)}
-    assert len({r["guarded_divisions"] for r in rows})>1
-    return dict(evidence_class="ACTUAL_HOST_MATCHED_SUPPORT_COST_TRANSFER",rows=rows,predeclared_cap_divisions=3000,canonical_heldout_touched=False,physical_memory_peak=None,strict_inverse_gate_relaxed=False,qpu_runs=0)
+    hypothesis=len({r["guarded_divisions"] for r in rows})>1
+    return dict(evidence_class="ACTUAL_HOST_MATCHED_SUPPORT_COST_TRANSFER",rows=rows,predeclared_division_count_variation_hypothesis=hypothesis,predeclared_cap_divisions=3000,canonical_heldout_touched=False,physical_memory_peak=None,strict_inverse_gate_relaxed=False,qpu_runs=0)
 if __name__=="__main__":print(json.dumps(packet(),indent=2))
