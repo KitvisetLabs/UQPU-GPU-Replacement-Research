@@ -139,6 +139,8 @@ on:
       - "benchmarks/experiments/scm_gate002_restriction_reliability_scope.py"
       - "benchmarks/experiments/qgr_exp05_event_sequence_provenance_scope.py"
       - "benchmarks/experiments/scm_gate002_weighted_declaration_reliability.py"
+      - "benchmarks/experiments/qgr_exp05_event_payload_scope.py"
+      - "benchmarks/experiments/scm_gate002_reliability_weight_interval_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -278,6 +280,8 @@ on:
       - "benchmarks/experiments/scm_gate002_restriction_reliability_scope.py"
       - "benchmarks/experiments/qgr_exp05_event_sequence_provenance_scope.py"
       - "benchmarks/experiments/scm_gate002_weighted_declaration_reliability.py"
+      - "benchmarks/experiments/qgr_exp05_event_payload_scope.py"
+      - "benchmarks/experiments/scm_gate002_reliability_weight_interval_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -568,6 +572,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_event_sequence_provenance_scope.py
       - name: Test SCM weighted declaration reliability
         run: python benchmarks/experiments/scm_gate002_weighted_declaration_reliability.py
+      - name: Test event payload scope
+        run: python benchmarks/experiments/qgr_exp05_event_payload_scope.py
+      - name: Test SCM reliability weight interval scope
+        run: python benchmarks/experiments/scm_gate002_reliability_weight_interval_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
