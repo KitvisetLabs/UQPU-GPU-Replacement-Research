@@ -1,0 +1,71 @@
+{
+  "evidence_class": "ACTUAL_HOST_MATCHED_SUPPORT_COST_TRANSFER",
+  "rows": [
+    {
+      "case": "same-sign",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2556,
+      "shortcut_hits": 2368,
+      "operation_bound_bits": 10,
+      "cap3000_admitted": true,
+      "exact_quality_pass": true
+    },
+    {
+      "case": "alternate-sign",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2556,
+      "shortcut_hits": 2368,
+      "operation_bound_bits": 10,
+      "cap3000_admitted": true,
+      "exact_quality_pass": true
+    },
+    {
+      "case": "small-amplitude",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2556,
+      "shortcut_hits": 2368,
+      "operation_bound_bits": 17,
+      "cap3000_admitted": true,
+      "exact_quality_pass": true
+    },
+    {
+      "case": "mixed-dyadic",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2556,
+      "shortcut_hits": 2368,
+      "operation_bound_bits": 17,
+      "cap3000_admitted": true,
+      "exact_quality_pass": true
+    },
+    {
+      "case": "shifted",
+      "rhs_nonzero": 24,
+      "output_nonzero": 8,
+      "reference_bytes": 520,
+      "output_bytes": 1032,
+      "guarded_divisions": 2556,
+      "shortcut_hits": 2368,
+      "operation_bound_bits": 10,
+      "cap3000_admitted": true,
+      "exact_quality_pass": true
+    }
+  ],
+  "predeclared_division_count_variation_hypothesis": false,
+  "predeclared_cap_divisions": 3000,
+  "canonical_heldout_touched": false,
+  "physical_memory_peak": null,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
