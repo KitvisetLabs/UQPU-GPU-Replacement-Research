@@ -1,0 +1,3 @@
+# R89 publisher intake
+
+Owner: Kanutsanan Pongpanna. 2026-12-30 ICT. The five publisher API refreshes were inaccessible. Alibaba-NLP's [ZeroSearch collection](https://huggingface.co/collections/Alibaba-NLP/zerosearch) supplies historical candidates, not a new release. Nine exact trees could not be reopened; [audit](r89-publisher-intake-audit.json) preserves prior observed hashes and direct links without promoting them. Registry remains 291 references; no weight verification, runtime or license expansion. Next: retry exact sources and current official lists; distinguish historical checkpoints and current updates.
