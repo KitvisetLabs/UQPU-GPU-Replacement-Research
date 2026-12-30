@@ -501,3 +501,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Fragmented pause streak scope](QGR_EXP05_FRAGMENTED_PAUSE_STREAK_SCOPE_2026-12-31.md) and [SCM constraint conflict leave-one-out](SCM_GATE002_CONSTRAINT_CONFLICT_LEAVE_ONE_OUT_2026-12-31.md). Actual immutable CPU CI52799574198 passed: spread3 total3/consecutive2 and burst3 consecutive3 both T2 (29 calls/113 requested/100 returned); burst consecutive2 denies3 calls/12B/0 returned; spread total2 denies5 calls/20B/8 returned. Simulated stream only, strict inverse unchanged. Actual immutable CPU CI52799574198 passed: full G,A,B,C infeasible null; remove G still null, remove A gives4 assignments [1/4,1/2], remove B/C each4 [3/8,5/8]. Unique minimal incompatible set A,B,C, no attribution of culpability or actual source. E0/E1 only, no sensing/entity/communication. Raw linked. Canonical lanes unchanged, SCM each cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Fragmented pause segment scope](QGR_EXP05_FRAGMENTED_PAUSE_SEGMENT_SCOPE_2026-12-31.md) and [SCM multiple conflict repair paths](SCM_GATE002_MULTIPLE_CONFLICT_REPAIRS_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.

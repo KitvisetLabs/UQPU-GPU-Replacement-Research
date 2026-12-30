@@ -123,6 +123,8 @@ on:
       - "benchmarks/experiments/scm_gate002_group_constraint_intersection.py"
       - "benchmarks/experiments/qgr_exp05_fragmented_pause_streak_scope.py"
       - "benchmarks/experiments/scm_gate002_constraint_conflict_leave_one_out.py"
+      - "benchmarks/experiments/qgr_exp05_fragmented_pause_segment_scope.py"
+      - "benchmarks/experiments/scm_gate002_multiple_conflict_repairs.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -246,6 +248,8 @@ on:
       - "benchmarks/experiments/scm_gate002_group_constraint_intersection.py"
       - "benchmarks/experiments/qgr_exp05_fragmented_pause_streak_scope.py"
       - "benchmarks/experiments/scm_gate002_constraint_conflict_leave_one_out.py"
+      - "benchmarks/experiments/qgr_exp05_fragmented_pause_segment_scope.py"
+      - "benchmarks/experiments/scm_gate002_multiple_conflict_repairs.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -504,6 +508,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_fragmented_pause_streak_scope.py
       - name: Test SCM constraint conflict leave one out
         run: python benchmarks/experiments/scm_gate002_constraint_conflict_leave_one_out.py
+      - name: Test fragmented pause segment scope
+        run: python benchmarks/experiments/qgr_exp05_fragmented_pause_segment_scope.py
+      - name: Test SCM multiple conflict repairs
+        run: python benchmarks/experiments/scm_gate002_multiple_conflict_repairs.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
