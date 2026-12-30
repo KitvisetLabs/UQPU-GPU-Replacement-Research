@@ -1,0 +1,33 @@
+{
+  "evidence_class": "ACTUAL_HOST_FUTURE_WRITE_SEAL",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "wire_bytes": 2064,
+      "future_mask": 16,
+      "blocked": [
+        "pwrite",
+        "new_shared_mapping"
+      ],
+      "old_mapping_mutation_observed": true,
+      "mutated_consumption_denied": true,
+      "strong_mask": 31,
+      "restored_exact_consumption": true
+    },
+    {
+      "shape": "dense-alternating",
+      "wire_bytes": 7440,
+      "future_mask": 16,
+      "blocked": [
+        "pwrite",
+        "new_shared_mapping"
+      ],
+      "old_mapping_mutation_observed": true,
+      "mutated_consumption_denied": true,
+      "strong_mask": 31,
+      "restored_exact_consumption": true
+    }
+  ],
+  "qpu_runs": 0,
+  "selector_authority": false
+}
