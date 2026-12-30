@@ -1,0 +1,70 @@
+{
+  "evidence_class": "ACTUAL_HOST_REFINED_BOUNDED_RESISTANCE_PRECHECK",
+  "rows": [
+    {
+      "case": "common",
+      "cap": 128,
+      "prior_admitted": true,
+      "refined_admitted": true,
+      "refined_denial": null,
+      "guarded_divisions": 333,
+      "admitted_products": 130,
+      "exact_total": "65/997",
+      "normalized_bits": 10,
+      "false_rejection_remaining": false
+    },
+    {
+      "case": "distinct",
+      "cap": 128,
+      "prior_admitted": false,
+      "refined_admitted": false,
+      "refined_denial": "exact preproduct",
+      "guarded_divisions": 113,
+      "admitted_products": 12,
+      "exact_total": "25103976521389788326161940375363227414840998601735957080898063271944017244755754421794843086728115018880295520094557910345759687060848260459631369462066464939052114388934140785713105471897947674882577/469078830940944556703083060709629248865788540181030453112611790586607551724313351934256555009261462517799025215404394073154623558182331226631016962585821420658011689913487001736509119687717172448129821",
+      "normalized_bits": 667,
+      "false_rejection_remaining": false
+    },
+    {
+      "case": "small-recovered",
+      "cap": 2,
+      "prior_admitted": false,
+      "refined_admitted": true,
+      "refined_denial": null,
+      "guarded_divisions": 19,
+      "admitted_products": 6,
+      "exact_total": "1",
+      "normalized_bits": 1,
+      "false_rejection_remaining": false
+    },
+    {
+      "case": "unreduced-still-denied",
+      "cap": 2,
+      "prior_admitted": false,
+      "refined_admitted": false,
+      "refined_denial": "exact presummation",
+      "guarded_divisions": 21,
+      "admitted_products": 8,
+      "exact_total": "2",
+      "normalized_bits": 2,
+      "false_rejection_remaining": true
+    },
+    {
+      "case": "small-oversize",
+      "cap": 2,
+      "prior_admitted": false,
+      "refined_admitted": false,
+      "refined_denial": "exact presummation",
+      "guarded_divisions": 21,
+      "admitted_products": 8,
+      "exact_total": "4/3",
+      "normalized_bits": 3,
+      "false_rejection_remaining": false
+    }
+  ],
+  "exact_product_limit_division_before_multiply": true,
+  "unreduced_positive_sum_limit": true,
+  "internal_workspace_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
