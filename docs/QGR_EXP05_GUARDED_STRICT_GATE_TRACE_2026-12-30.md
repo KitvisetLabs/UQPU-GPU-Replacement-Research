@@ -1,0 +1,6 @@
+# Guarded final strict gate and traced allocation — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R68 full pair division boundary](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/dd09631ae7d069d22670af93ada17f9c6549569a) excluded final Fraction conversion and quality comparison. Retain exact normalized pairs, use shared guarded Euclidean compare against (1,1000) and (1,10^12) without converting to Fraction in the route. Prior exact N2048 and N1 residual equality, forward below/above fixed gate; compare independent exact solve. Replay one-less observed division budget; deny on final compare, unchanged thresholds. Measure untraced elapsed time plus separate traced peak for the same route; exact result/guard counts must match. tracemalloc measures Python traced allocations not process RSS/cap, excludes independent reference, fixture generation, import and prior inputs. No timing advantage or physical claim.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_guarded_strict_gate_trace.py`. Raw after actual execution. Canonical held-out and lanes unchanged. Abhidhamma conditional method: separate quality gate and resource conditions, retain equality and adverse cases, doctrine not proof. Next: independent repeated paired traced/untraced diagnostics and process RSS only under proper isolation.
