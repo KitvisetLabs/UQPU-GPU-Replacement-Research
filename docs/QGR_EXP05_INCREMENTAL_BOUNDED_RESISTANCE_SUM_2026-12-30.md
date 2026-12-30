@@ -1,0 +1,6 @@
+# Incremental bounded resistance sum — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R87 exact preproduct](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/d3d0ef5f541e678b8fd3f3f1b345ce69ed1335dd) recovered normalized T1 yet conservatively rejected T2 because unreduced numerator4 exceeded cap2. Incremental normalized positive rationals: after bounded cross-products X,Y and denominator D, gcd(X+Y,D) equals gcd((X mod D+Y mod D) mod D,D). Form modular sum by subtraction branch to avoid oversized integer. Compute reduced numerator by quotient/remainder of each term by gcd plus carry, bounded final sum. Recover exact cap2 four1/2, retain true oversize and prefix-intermediate adverse where final normalized T2 fits cap3 but LCM35 cannot. Independent exact totals required, no full certificate or physical memory claim. Positive conductance only.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_incremental_bounded_resistance_sum.py`. Raw after execution. Strict canonical quality gates unchanged, all lanes retained. Abhidhamma conditional lens: prove operation transformation, preserve unsupported intermediate hold. Doctrine not proof. Next: compare ordering/decomposition resource admission while preserving exact result and predeclared operator order semantics.
