@@ -129,6 +129,8 @@ on:
       - "benchmarks/experiments/scm_gate002_stipulated_repair_cost_sensitivity.py"
       - "benchmarks/experiments/qgr_exp05_pause_checkpoint_policy_cap_scope.py"
       - "benchmarks/experiments/scm_gate002_interval_repair_cost_scope.py"
+      - "benchmarks/experiments/qgr_exp05_checkpoint_cumulative_byte_scope.py"
+      - "benchmarks/experiments/scm_gate002_coupled_repair_cost_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -258,6 +260,8 @@ on:
       - "benchmarks/experiments/scm_gate002_stipulated_repair_cost_sensitivity.py"
       - "benchmarks/experiments/qgr_exp05_pause_checkpoint_policy_cap_scope.py"
       - "benchmarks/experiments/scm_gate002_interval_repair_cost_scope.py"
+      - "benchmarks/experiments/qgr_exp05_checkpoint_cumulative_byte_scope.py"
+      - "benchmarks/experiments/scm_gate002_coupled_repair_cost_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -528,6 +532,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_pause_checkpoint_policy_cap_scope.py
       - name: Test SCM interval repair cost scope
         run: python benchmarks/experiments/scm_gate002_interval_repair_cost_scope.py
+      - name: Test checkpoint cumulative byte scope
+        run: python benchmarks/experiments/qgr_exp05_checkpoint_cumulative_byte_scope.py
+      - name: Test SCM coupled repair cost scope
+        run: python benchmarks/experiments/scm_gate002_coupled_repair_cost_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

@@ -510,3 +510,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Pause checkpoint policy cap scope](QGR_EXP05_PAUSE_CHECKPOINT_POLICY_CAP_SCOPE_2026-12-31.md) and [SCM interval repair-cost scope](SCM_GATE002_INTERVAL_REPAIR_COST_SCOPE_2026-12-31.md). Actual immutable CPU CI52805133964 passed: legacy44B same pin cap3 deny/cap4 accept; scoped80B independent cap pin denies substitution, co-replacement revives. Protected source null, simulated stream only, strict inverse unchanged. Actual immutable CPU CI52805133964 passed: overlapping108 scenarios four possible/no always [1/4,3/4]; separated72 always D,A [1/4,1/2]; two-way32 two possible/no always [1/4,3/4]. Integer grid of stipulated costs only, full null/no chosen repair; E0/E1 no actual source/entity/sensing/communication. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Checkpoint cumulative requested-byte scope](QGR_EXP05_CHECKPOINT_CUMULATIVE_BYTE_SCOPE_2026-12-31.md) and [SCM coupled repair-cost scope](SCM_GATE002_COUPLED_REPAIR_COST_SCOPE_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.
