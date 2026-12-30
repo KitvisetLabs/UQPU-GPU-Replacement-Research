@@ -73,6 +73,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_selected_only_full_vector_falsifier.py"
       - "benchmarks/experiments/qgr_exp05_streamed_full_residual.py"
       - "benchmarks/experiments/qgr_exp05_streamed_signed_full_certificate.py"
+      - "benchmarks/experiments/qgr_exp05_rational_width_admission.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -146,6 +147,7 @@ on:
       - "benchmarks/experiments/qgr_exp05_selected_only_full_vector_falsifier.py"
       - "benchmarks/experiments/qgr_exp05_streamed_full_residual.py"
       - "benchmarks/experiments/qgr_exp05_streamed_signed_full_certificate.py"
+      - "benchmarks/experiments/qgr_exp05_rational_width_admission.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -304,6 +306,8 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_streamed_full_residual.py
       - name: Test exact streamed signed full certificate
         run: python benchmarks/experiments/qgr_exp05_streamed_signed_full_certificate.py
+      - name: Test rational width admission
+        run: python benchmarks/experiments/qgr_exp05_rational_width_admission.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
