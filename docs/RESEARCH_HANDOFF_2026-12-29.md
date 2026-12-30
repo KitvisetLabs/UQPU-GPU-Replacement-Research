@@ -516,3 +516,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Dual checkpoint counter scope](QGR_EXP05_DUAL_CHECKPOINT_COUNTER_SCOPE_2026-12-31.md) and [SCM uncertain coupling union](SCM_GATE002_UNCERTAIN_COUPLING_UNION_2026-12-31.md). Actual immutable CPU CI52808482148 passed: dual88B checkpoint correct pause denial, byte reset still pause deny, pause reset byte deny, co-reset+self-rehash admits T2; independently expected pin rejects all resets. Protected counters null, simulated stream only, strict inverse unchanged. Actual immutable CPU CI52808482148 passed: two unresolved coupling alternatives robust union[1/4,3/4], four minimizers combined, none common; interval intersection[3/8,5/8] excludes feasible extrema1/4,3/4, unsafe as guarantee. Full null/no chosen repair, E0/E1 no actual source/entity/sensing/communication. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Checkpoint semantic counter scope](QGR_EXP05_CHECKPOINT_SEMANTIC_COUNTER_SCOPE_2026-12-31.md) and [SCM coupling stipulated restriction](SCM_GATE002_COUPLING_STIPULATED_RESTRICTION_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM each cycle.
