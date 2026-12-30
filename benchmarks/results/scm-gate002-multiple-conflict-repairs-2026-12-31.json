@@ -1,0 +1,94 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_MULTIPLE_CONFLICT_REPAIRS",
+  "full_bounds": null,
+  "minimal_conflict_sets": [
+    [
+      "G",
+      "D"
+    ],
+    [
+      "A",
+      "B",
+      "C"
+    ]
+  ],
+  "minimal_repair_candidates": [
+    {
+      "removed": [
+        "G",
+        "A"
+      ],
+      "assignments": 4,
+      "bounds": [
+        "1/2",
+        "3/4"
+      ]
+    },
+    {
+      "removed": [
+        "G",
+        "B"
+      ],
+      "assignments": 4,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "removed": [
+        "G",
+        "C"
+      ],
+      "assignments": 4,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "removed": [
+        "D",
+        "A"
+      ],
+      "assignments": 4,
+      "bounds": [
+        "1/4",
+        "1/2"
+      ]
+    },
+    {
+      "removed": [
+        "D",
+        "B"
+      ],
+      "assignments": 4,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "removed": [
+        "D",
+        "C"
+      ],
+      "assignments": 4,
+      "bounds": [
+        "3/8",
+        "5/8"
+      ]
+    }
+  ],
+  "conditional_repair_union_bounds": [
+    "1/4",
+    "3/4"
+  ],
+  "no_repair_selected": true,
+  "conflict_not_culpability": true,
+  "missing_score_flags_unknown": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}

@@ -1,0 +1,27 @@
+{
+  "evidence_class": "ACTUAL_HOST_FRAGMENTED_PAUSE_SEGMENT_SCOPE",
+  "local_reset_only": {
+    "pauses": 4,
+    "requested": 118,
+    "returned": 100,
+    "completed_segments": 2
+  },
+  "global_cap3": {
+    "pauses": 4,
+    "requested": 71,
+    "returned": 54,
+    "completed_segments": 1
+  },
+  "global_cap4": {
+    "pauses": 4,
+    "requested": 118,
+    "returned": 100,
+    "completed_segments": 2
+  },
+  "exact_total": "2",
+  "local_accept_not_global_budget": true,
+  "simulated_stream_only": true,
+  "physical_io_not_bounded": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
