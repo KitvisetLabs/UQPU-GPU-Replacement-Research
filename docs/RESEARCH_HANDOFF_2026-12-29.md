@@ -465,3 +465,5 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [CoSR publication-status gap](RESEARCH_GAP_COSR_WITHDRAWAL_STATUS_CONFLICT_2026-10-28.md). Official final APS 2026-11-02 vs withdrawn arXiv v2 2026-05-29; bibliographic update only, methodological hold and existing unlock conditions unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Resistance sum order scope](QGR_EXP05_RESISTANCE_SUM_ORDER_SCOPE_2026-12-30.md). Actual CPU CI52773082198 passed: three cap3 original accumulation schedules deny, alternative schedules admit exact totals2,2,5/2. Spatially reordered two-five operator changes forward3/8→9/50, other two same selected max but all operator pins differ and original pin denies. Arithmetic schedule not spatial operator; no CoSR replication or physical claim. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Index permutation schedule scope](QGR_EXP05_INDEX_PERMUTATION_SCHEDULE_SCOPE_2026-12-30.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
