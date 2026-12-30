@@ -157,6 +157,8 @@ on:
       - "benchmarks/experiments/scm_gate002_missing_marginal_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_manifest_identity_scope.py"
       - "benchmarks/experiments/scm_gate002_partial_multiplicity_scope.py"
+      - "benchmarks/experiments/qgr_exp05_frame_manifest_version_epoch_scope.py"
+      - "benchmarks/experiments/scm_gate002_partial_lower_support_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
     paths:
@@ -314,6 +316,8 @@ on:
       - "benchmarks/experiments/scm_gate002_missing_marginal_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_manifest_identity_scope.py"
       - "benchmarks/experiments/scm_gate002_partial_multiplicity_scope.py"
+      - "benchmarks/experiments/qgr_exp05_frame_manifest_version_epoch_scope.py"
+      - "benchmarks/experiments/scm_gate002_partial_lower_support_scope.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
 permissions:
@@ -640,6 +644,10 @@ jobs:
         run: python benchmarks/experiments/qgr_exp05_frame_manifest_identity_scope.py
       - name: Test SCM partial multiplicity scope
         run: python benchmarks/experiments/scm_gate002_partial_multiplicity_scope.py
+      - name: Test frame manifest version epoch scope
+        run: python benchmarks/experiments/qgr_exp05_frame_manifest_version_epoch_scope.py
+      - name: Test SCM partial lower support scope
+        run: python benchmarks/experiments/scm_gate002_partial_lower_support_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
