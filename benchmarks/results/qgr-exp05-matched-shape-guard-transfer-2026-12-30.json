@@ -1,0 +1,59 @@
+{
+  "evidence_class": "ACTUAL_HOST_MATCHED_SHAPE_GUARD_TRANSFER",
+  "rows": [
+    {
+      "case": "zero",
+      "rhs_nonzero": 0,
+      "output_nonzero": 0,
+      "reference_bytes": 520,
+      "vector_bytes": 1032,
+      "baseline_divisions": 17596,
+      "shortcut_divisions": 2108,
+      "shortcut_hits": 2432,
+      "cap5000_admitted": true,
+      "strict_gates_pass_wide": true
+    },
+    {
+      "case": "impulse",
+      "rhs_nonzero": 3,
+      "output_nonzero": 1,
+      "reference_bytes": 520,
+      "vector_bytes": 1032,
+      "baseline_divisions": 17618,
+      "shortcut_divisions": 2164,
+      "shortcut_hits": 2424,
+      "cap5000_admitted": true,
+      "strict_gates_pass_wide": true
+    },
+    {
+      "case": "plateau",
+      "rhs_nonzero": 2,
+      "output_nonzero": 128,
+      "reference_bytes": 520,
+      "vector_bytes": 1032,
+      "baseline_divisions": 18372,
+      "shortcut_divisions": 7488,
+      "shortcut_hits": 1664,
+      "cap5000_admitted": false,
+      "strict_gates_pass_wide": true
+    },
+    {
+      "case": "alternating",
+      "rhs_nonzero": 128,
+      "output_nonzero": 128,
+      "reference_bytes": 520,
+      "vector_bytes": 1032,
+      "baseline_divisions": 19138,
+      "shortcut_divisions": 9764,
+      "shortcut_hits": 1412,
+      "cap5000_admitted": false,
+      "strict_gates_pass_wide": true
+    }
+  ],
+  "predeclared_division_cap": 5000,
+  "exact_zero_residual_forward_all_shapes": true,
+  "physical_memory_peak": null,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false,
+  "canonical_heldout_touched": false
+}
