@@ -513,3 +513,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Checkpoint cumulative requested-byte scope](QGR_EXP05_CHECKPOINT_CUMULATIVE_BYTE_SCOPE_2026-12-31.md) and [SCM coupled repair-cost scope](SCM_GATE002_COUPLED_REPAIR_COST_SCOPE_2026-12-31.md). Actual immutable CPU CI52806773362 passed: QBC1 80B checkpoint first59 requested, cap117 denies final EOF; independent pin rejects reset, self-rehashed reset false accepts despite actual118 requested. Protected counter null, simulated only; strict inverse unchanged. Actual immutable CPU CI52806773362 passed: identical marginals independent16 scenarios four possible minimizers [1/4,3/4]; coupled G=A/D=B two scenarios GA,DB [3/8,3/4], opposite GB,DA [1/4,5/8]. Costs stipulated, full null/no adopted repair, E0/E1 only, no actual source/entity/sensing/communication. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Dual checkpoint counter scope](QGR_EXP05_DUAL_CHECKPOINT_COUNTER_SCOPE_2026-12-31.md) and [SCM uncertain coupling union](SCM_GATE002_UNCERTAIN_COUPLING_UNION_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.
