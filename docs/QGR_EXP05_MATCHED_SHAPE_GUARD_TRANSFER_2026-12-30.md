@@ -1,0 +1,6 @@
+# Matched shape exact guard transfer — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R71 canonical zero shortcut](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/e16257b8ff7f20d21b5038774a17284c99f95a28) reduced explicit work on prior fixtures. Here four new same-dimension N128 exact manufactured outputs (zero, single impulse, nonzero constant plateau and alternating dyadic) generate RHS via A*x. Exact Green solve recovers x, binary64 exact and no numerical error. Equal wire lengths and exact quality allow comparing actual guarded division counts for baseline and shortcut with predeclared shared cap5000. Sparse RHS does not necessarily imply sparse output; budget can distinguish even exact successful solutions. No physical memory/timing claims, no held-out changes.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_matched_shape_guard_transfer.py`. Raw after actual execution. Strict canonical residual and separate forward unchanged; all lanes retained. Abhidhamma conditional lens: isolate shape/support and actual resource dependency, do not equate equal byte count with work. Doctrine not proof. Next: predeclared cost envelope with support pattern and independent transfer.
