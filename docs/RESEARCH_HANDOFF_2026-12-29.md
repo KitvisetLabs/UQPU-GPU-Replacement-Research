@@ -522,3 +522,6 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Event transcript counter provenance](QGR_EXP05_EVENT_TRANSCRIPT_COUNTER_PROVENANCE_2026-12-31.md) and [SCM restriction reliability scope](SCM_GATE002_RESTRICTION_RELIABILITY_SCOPE_2026-12-31.md). Actual immutable CPU CI52812239477 passed: 16-event36B ledger derives59 requested/2 pauses; omitted events derive51/0, independent digest rejects omission, self-rehash revives. Protected event source null, simulated only, strict inverse unchanged. Actual immutable CPU CI52812239477 passed: G1A1 exact1 scenario [1/2,3/4], ≤1 error3 scenarios [1/4,3/4], ≤2 all4; contradictory G1D1 exact null, allowing1 error all4 [1/4,3/4]. Error tolerance stipulated not empirical reliability; no adopted repair/full null, E0/E1. Raw linked. Canonical lanes unchanged, SCM every cycle.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Event sequence provenance scope](QGR_EXP05_EVENT_SEQUENCE_PROVENANCE_SCOPE_2026-12-31.md) and [SCM weighted declaration reliability](SCM_GATE002_WEIGHTED_DECLARATION_RELIABILITY_2026-12-31.md). Source staged for actual host CI; no result yet. Canonical lanes unchanged, SCM every cycle.
