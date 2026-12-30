@@ -1,0 +1,6 @@
+# Euclidean comparison and gcd admission — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R65 guarded predecode/residual](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/95995d72dc5fd6be70580bcad5d7479a8d6a7161) explicitly excluded comparisons and gcd operations. Here compare normalized rational numbers without cross multiplication using successive Euclidean quotients; reverse comparison direction at each reciprocal. Sign and exact remainder termination cases are checked. Gcd uses same guarded divmod. Cap128 integer operand width and 32 divisions; wide reference equals independent Python Fraction comparison / math.gcd. Positive, negative, equal, close Fibonacci and oversized controls; near-equal inputs can demand many divisions despite modest width. Python divmod internal workspace, physical memory, time and integration into full stream not established.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_euclidean_admission.py`. Raw result after actual execution. Strict gates and canonical held-out unchanged, no hardware claim. Abhidhamma conditional lens: width and iteration are independent conditions, retain denial not doctrinal proof. Next: integrate guarded Euclidean arithmetic into stream only after matching both conditions; independently measure actual allocations. All lanes retained.
