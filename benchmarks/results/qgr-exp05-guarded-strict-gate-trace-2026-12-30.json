@@ -1,0 +1,50 @@
+{
+  "evidence_class": "ACTUAL_HOST_GUARDED_STRICT_GATE_TRACE",
+  "rows": [
+    {
+      "case": "prior",
+      "guarded_divisions": 800960,
+      "operation_bound_bits": 83,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": true,
+      "one_less_denied_in_final_gate": true,
+      "untraced_elapsed_ns": 1037830879,
+      "tracemalloc_peak_bytes": 14852
+    },
+    {
+      "case": "residual-boundary",
+      "guarded_divisions": 159,
+      "operation_bound_bits": 12,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": false,
+      "one_less_denied_in_final_gate": true,
+      "untraced_elapsed_ns": 308923,
+      "tracemalloc_peak_bytes": 13592
+    },
+    {
+      "case": "forward-below",
+      "guarded_divisions": 161,
+      "operation_bound_bits": 42,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": true,
+      "one_less_denied_in_final_gate": true,
+      "untraced_elapsed_ns": 318387,
+      "tracemalloc_peak_bytes": 13632
+    },
+    {
+      "case": "forward-above",
+      "guarded_divisions": 161,
+      "operation_bound_bits": 41,
+      "canonical_residual_pass": true,
+      "strict_forward_pass": false,
+      "one_less_denied_in_final_gate": true,
+      "untraced_elapsed_ns": 396817,
+      "tracemalloc_peak_bytes": 13608
+    }
+  ],
+  "final_gate_guarded": true,
+  "reference_validation_and_fixture_generation_outside_trace": true,
+  "tracemalloc_not_process_rss_or_physical_cap": true,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
