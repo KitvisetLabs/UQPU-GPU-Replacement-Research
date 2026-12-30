@@ -1,0 +1,3 @@
+# R90 publisher intake
+
+Research-owner: Kanutsanan Pongpanna. 2026-12-30 ICT. All five recently updated official listings visible; API refreshes inaccessible. [Qwen AgentWorld exact tree](https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/tree/60d2b0434a53d2e62a7c00a489586815d94ebffb), [LICENSE](https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/LICENSE), observed historical 2026-06-25. Text generation label and multimodal tag, reference only. One exact historical reference admitted, eleven candidate trees held. 292 models, no native devices or weights. [Audit](r90-publisher-intake-audit.json); next monitor new official releases and licenses, distinct from historical catalog.
