@@ -1,0 +1,162 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_WEIGHTED_DECLARATION_RELIABILITY",
+  "full_bounds": null,
+  "rows": [
+    {
+      "case": "G1_A1",
+      "weights": {
+        "G": 1,
+        "A": 1
+      },
+      "error_cost_budget": 1,
+      "scenarios": 3,
+      "minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "conditional_bounds": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1_A1",
+      "weights": {
+        "G": 3,
+        "A": 1
+      },
+      "error_cost_budget": 1,
+      "scenarios": 2,
+      "minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ]
+      ],
+      "conditional_bounds": [
+        "3/8",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1_A1",
+      "weights": {
+        "G": 1,
+        "A": 3
+      },
+      "error_cost_budget": 1,
+      "scenarios": 2,
+      "minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ],
+      "conditional_bounds": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1_D1",
+      "weights": {
+        "G": 1,
+        "D": 1
+      },
+      "error_cost_budget": 1,
+      "scenarios": 4,
+      "minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "D",
+          "B"
+        ]
+      ],
+      "conditional_bounds": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1_D1",
+      "weights": {
+        "G": 3,
+        "D": 1
+      },
+      "error_cost_budget": 1,
+      "scenarios": 2,
+      "minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ]
+      ],
+      "conditional_bounds": [
+        "3/8",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1_D1",
+      "weights": {
+        "G": 1,
+        "D": 3
+      },
+      "error_cost_budget": 1,
+      "scenarios": 2,
+      "minimizers": [
+        [
+          "D",
+          "A"
+        ],
+        [
+          "D",
+          "B"
+        ]
+      ],
+      "conditional_bounds": [
+        "1/4",
+        "5/8"
+      ]
+    }
+  ],
+  "weights_stipulated_not_empirical_reliability": true,
+  "no_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}

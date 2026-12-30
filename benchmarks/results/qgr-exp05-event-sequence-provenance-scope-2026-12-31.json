@@ -1,0 +1,37 @@
+{
+  "evidence_class": "ACTUAL_HOST_EVENT_SEQUENCE_PROVENANCE_SCOPE",
+  "events": 16,
+  "transcript_bytes": 68,
+  "rows": {
+    "exact": {
+      "independent_count_and_sequence": true,
+      "caller_count_and_sequence": true,
+      "independent_digest": true
+    },
+    "omitted": {
+      "independent_count_and_sequence": false,
+      "caller_count_and_sequence": false,
+      "independent_digest": false
+    },
+    "omitted_renumbered": {
+      "independent_count_and_sequence": false,
+      "caller_count_and_sequence": true,
+      "independent_digest": false
+    },
+    "reordered": {
+      "independent_count_and_sequence": false,
+      "caller_count_and_sequence": false,
+      "independent_digest": false
+    },
+    "reordered_renumbered": {
+      "independent_count_and_sequence": true,
+      "caller_count_and_sequence": true,
+      "independent_digest": false
+    }
+  },
+  "ordered_event_pin_fixture_only": true,
+  "protected_event_source": null,
+  "simulated_stream_only": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}
