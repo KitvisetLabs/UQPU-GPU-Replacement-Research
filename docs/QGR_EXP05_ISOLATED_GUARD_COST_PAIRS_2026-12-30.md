@@ -1,0 +1,6 @@
+# Isolated paired exact guard costs — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R69 guarded strict trace](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/0a0d8406369e009e5d15d49acd257b67e28ff60c) measured one host run. Compare same complete N2048 pinned reference/vector with R62 plain exact signed Green certificate and R69 integrated guarded strict route. Three alternating order pairs in independent Python child processes, no fixture generation in timed section, predeclared guard128/1M, identical exact residual and forward + decisions required. Observe per-child Linux ru_maxrss before/after and elapsed time, no route-only allocation difference claim: interpreter, imports, OS and launch high-water remain included; no physical cap enforced. No hardware comparison, held-out untouched.
+
+Proposed until immutable CI. Run `python benchmarks/experiments/qgr_exp05_isolated_guard_cost_pairs.py`. Raw after actual execution. Both canonical quality gates unchanged and all lanes retained. Abhidhamma conditional lens: compare matched exact accepted outcomes, separate resource overhead and uncertainty rather than generalize; doctrine not evidence. Next: more independent sizes under predeclared workload and budget, report distribution not universal superiority.
