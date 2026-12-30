@@ -1,0 +1,102 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30 ICT",
+  "publisher_lists": [
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Alibaba-NLP/models",
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/Wan-AI/models"
+  ],
+  "previous_count": 260,
+  "admitted_count": 6,
+  "current_count": 266,
+  "new": [
+    {
+      "model_id": "Qwen/Qwen3.5-2B-Base",
+      "revision": "b1485b2fa6dfa1287294f269f5fb618e03d52d7c",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-2B-Base/tree/b1485b2fa6dfa1287294f269f5fb618e03d52d7c",
+      "license_label": "apache-2.0",
+      "exact_license_page": "https://huggingface.co/Qwen/Qwen3.5-2B-Base/blob/b1485b2fa6dfa1287294f269f5fb618e03d52d7c/LICENSE"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B-Base",
+      "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-4B-Base/tree/1001bb4d826a52d1f399e183466143f4da7b741b",
+      "license_label": "apache-2.0",
+      "exact_license_page": "https://huggingface.co/Qwen/Qwen3.5-4B-Base/blob/1001bb4d826a52d1f399e183466143f4da7b741b/LICENSE"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17",
+      "license_label": "apache-2.0",
+      "exact_license_page": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/2fc06364715b967f1860aea9cf38778875588b17/LICENSE"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "license_label": "apache-2.0",
+      "exact_license_page": "https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/LICENSE"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "license_label": "apache-2.0",
+      "exact_license_page": null
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-Coder-V2-Instruct-0724",
+      "revision": "80378f79777fd4d713ecc3e387de5512d84f1b87",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Instruct-0724/tree/80378f79777fd4d713ecc3e387de5512d84f1b87",
+      "license_label": "deepseek-license",
+      "exact_license_page": null
+    }
+  ],
+  "held": [
+    {
+      "id": "Qwen/Qwen3.5-35B-A3B-Base",
+      "sha": "0f0813072d2358973511097385626f21fcb6d422",
+      "lastModified": "2026-04-23T11:21:45.000Z",
+      "pipeline_tag": "image-text-to-text",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B-Base/tree/0f0813072d2358973511097385626f21fcb6d422",
+      "reason": "Exact tree inaccessible on recheck; not admitted"
+    },
+    {
+      "id": "deepseek-ai/Janus-1.3B",
+      "sha": "56c70f4d34ca802c96254aea598b7d8e58e73840",
+      "lastModified": "2025-01-27T13:31:24.000Z",
+      "pipeline_tag": "any-to-any",
+      "source": "https://huggingface.co/deepseek-ai/Janus-1.3B/tree/56c70f4d34ca802c96254aea598b7d8e58e73840",
+      "reason": "Exact tree inaccessible on recheck; not admitted"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V1.5-Base",
+      "sha": "0b260a2db7a4f491c9e412e4f0ccf5c34947a067",
+      "lastModified": "2024-08-29T12:15:00.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-Prover-V1.5-Base/tree/0b260a2db7a4f491c9e412e4f0ccf5c34947a067",
+      "reason": "Exact tree inaccessible on recheck; not admitted"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V1.5-SFT",
+      "sha": "e9a6e6fbb67620d4e9c4944bc51ff7c435af12da",
+      "lastModified": "2024-08-29T12:14:35.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-Prover-V1.5-SFT/tree/e9a6e6fbb67620d4e9c4944bc51ff7c435af12da",
+      "reason": "Exact tree inaccessible on recheck; not admitted"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V1.5-RL",
+      "sha": "40a760138c68038d9869a436077c16b654b1cc72",
+      "lastModified": "2024-08-29T12:13:55.000Z",
+      "pipeline_tag": null,
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-Prover-V1.5-RL/tree/40a760138c68038d9869a436077c16b654b1cc72",
+      "reason": "Exact tree inaccessible on recheck; not admitted"
+    }
+  ],
+  "weight_bytes_verified": null,
+  "execution": null
+}
