@@ -1,0 +1,84 @@
+{
+  "evidence_class": "ACTUAL_HOST_ISOLATED_GUARD_COST_PAIRS",
+  "samples": [
+    {
+      "kind": "plain",
+      "residual": "1663/2245044414244192256",
+      "forward": "86451/383341333732195827712",
+      "residual_pass": true,
+      "forward_pass": true,
+      "explicit_guarded_divisions": null,
+      "elapsed_ns": 38902725,
+      "process_highwater_before_kib": 22708,
+      "process_highwater_after_kib": 22708
+    },
+    {
+      "kind": "guard",
+      "residual": "1663/2245044414244192256",
+      "forward": "86451/383341333732195827712",
+      "residual_pass": true,
+      "forward_pass": true,
+      "explicit_guarded_divisions": 800960,
+      "elapsed_ns": 1050768349,
+      "process_highwater_before_kib": 22708,
+      "process_highwater_after_kib": 22708
+    },
+    {
+      "kind": "guard",
+      "residual": "1663/2245044414244192256",
+      "forward": "86451/383341333732195827712",
+      "residual_pass": true,
+      "forward_pass": true,
+      "explicit_guarded_divisions": 800960,
+      "elapsed_ns": 1027007251,
+      "process_highwater_before_kib": 22708,
+      "process_highwater_after_kib": 22708
+    },
+    {
+      "kind": "plain",
+      "residual": "1663/2245044414244192256",
+      "forward": "86451/383341333732195827712",
+      "residual_pass": true,
+      "forward_pass": true,
+      "explicit_guarded_divisions": null,
+      "elapsed_ns": 38726199,
+      "process_highwater_before_kib": 22708,
+      "process_highwater_after_kib": 22708
+    },
+    {
+      "kind": "plain",
+      "residual": "1663/2245044414244192256",
+      "forward": "86451/383341333732195827712",
+      "residual_pass": true,
+      "forward_pass": true,
+      "explicit_guarded_divisions": null,
+      "elapsed_ns": 38804956,
+      "process_highwater_before_kib": 22708,
+      "process_highwater_after_kib": 22708
+    },
+    {
+      "kind": "guard",
+      "residual": "1663/2245044414244192256",
+      "forward": "86451/383341333732195827712",
+      "residual_pass": true,
+      "forward_pass": true,
+      "explicit_guarded_divisions": 800960,
+      "elapsed_ns": 1033241371,
+      "process_highwater_before_kib": 22708,
+      "process_highwater_after_kib": 22708
+    }
+  ],
+  "median_elapsed_ns": {
+    "plain": 38804956,
+    "guard": 1033241371
+  },
+  "reference_sha256": "a5b556109cdb44f3efad2dc90d370e1cec07b1ca704226f21a255dbd6137271d",
+  "vector_sha256": "b6d54613b37258fc1a2538f09a3ee306c6627bede09beed3c7e59ee2428a02f6",
+  "reference_bytes": 8200,
+  "vector_bytes": 16392,
+  "linux_ru_maxrss_kib_process_highwater_only": true,
+  "route_allocation_delta_not_identified": true,
+  "physical_cap_enforced": false,
+  "qpu_runs": 0,
+  "strict_inverse_gate_relaxed": false
+}
