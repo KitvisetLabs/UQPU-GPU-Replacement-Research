@@ -1,0 +1,219 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_SHARED_WEIGHT_COUPLING_ADMISSION",
+  "full_bounds": null,
+  "rows": [
+    {
+      "case": "independent",
+      "budget": 1,
+      "scenarios": 9,
+      "individual": [
+        3,
+        3
+      ],
+      "either": 5,
+      "joint": 1,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "independent",
+      "budget": 2,
+      "scenarios": 9,
+      "individual": [
+        6,
+        6
+      ],
+      "either": 8,
+      "joint": 4,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "independent",
+      "budget": 3,
+      "scenarios": 9,
+      "individual": [
+        9,
+        9
+      ],
+      "either": 9,
+      "joint": 9,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "equal",
+      "budget": 1,
+      "scenarios": 3,
+      "individual": [
+        1,
+        1
+      ],
+      "either": 1,
+      "joint": 1,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "equal",
+      "budget": 2,
+      "scenarios": 3,
+      "individual": [
+        2,
+        2
+      ],
+      "either": 2,
+      "joint": 2,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "equal",
+      "budget": 3,
+      "scenarios": 3,
+      "individual": [
+        3,
+        3
+      ],
+      "either": 3,
+      "joint": 3,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "complementary",
+      "budget": 1,
+      "scenarios": 3,
+      "individual": [
+        1,
+        1
+      ],
+      "either": 2,
+      "joint": 0,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "complementary",
+      "budget": 2,
+      "scenarios": 3,
+      "individual": [
+        2,
+        2
+      ],
+      "either": 3,
+      "joint": 1,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "complementary",
+      "budget": 3,
+      "scenarios": 3,
+      "individual": [
+        3,
+        3
+      ],
+      "either": 3,
+      "joint": 3,
+      "marginals": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  ],
+  "normalized_counts_not_probabilities": true,
+  "no_repair_or_coupling_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
