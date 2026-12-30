@@ -1,0 +1,50 @@
+{
+  "evidence_class": "ACTUAL_HOST_CHECKPOINT_SEMANTIC_COUNTER_SCOPE",
+  "rows": {
+    "correct": {
+      "self_rehash": [
+        null,
+        "pause"
+      ],
+      "independent_pin": [
+        null,
+        "pause"
+      ]
+    },
+    "zero": {
+      "self_rehash": [
+        null,
+        "semantic"
+      ],
+      "independent_pin": [
+        null,
+        "pin"
+      ]
+    },
+    "offset_only": {
+      "self_rehash": [
+        null,
+        "semantic"
+      ],
+      "independent_pin": [
+        null,
+        "pin"
+      ]
+    },
+    "plausible_lower": {
+      "self_rehash": [
+        "2",
+        "complete"
+      ],
+      "independent_pin": [
+        null,
+        "pin"
+      ]
+    }
+  },
+  "lower_bound_not_provenance": true,
+  "protected_counters": null,
+  "simulated_stream_only": true,
+  "strict_inverse_gate_relaxed": false,
+  "qpu_runs": 0
+}

@@ -1,0 +1,107 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_COUPLING_STIPULATED_RESTRICTION",
+  "full_bounds": null,
+  "rows": [
+    {
+      "case": "unrestricted",
+      "stipulated_restriction": {},
+      "scenarios": 4,
+      "possible_minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "D",
+          "B"
+        ]
+      ],
+      "conditional_bounds": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1",
+      "stipulated_restriction": {
+        "G": 1
+      },
+      "scenarios": 2,
+      "possible_minimizers": [
+        [
+          "G",
+          "A"
+        ],
+        [
+          "G",
+          "B"
+        ]
+      ],
+      "conditional_bounds": [
+        "3/8",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1_A1",
+      "stipulated_restriction": {
+        "G": 1,
+        "A": 1
+      },
+      "scenarios": 1,
+      "possible_minimizers": [
+        [
+          "G",
+          "A"
+        ]
+      ],
+      "conditional_bounds": [
+        "1/2",
+        "3/4"
+      ]
+    },
+    {
+      "case": "G1_B1",
+      "stipulated_restriction": {
+        "G": 1,
+        "B": 1
+      },
+      "scenarios": 1,
+      "possible_minimizers": [
+        [
+          "G",
+          "B"
+        ]
+      ],
+      "conditional_bounds": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "case": "G1_D1",
+      "stipulated_restriction": {
+        "G": 1,
+        "D": 1
+      },
+      "scenarios": 0,
+      "possible_minimizers": [],
+      "conditional_bounds": null
+    }
+  ],
+  "restriction_is_stipulated_not_evidence": true,
+  "contradiction_not_zero": true,
+  "no_coupling_or_repair_selected": true,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "scm_evidence_state": "E0/E1_CONTROL_ONLY"
+}
