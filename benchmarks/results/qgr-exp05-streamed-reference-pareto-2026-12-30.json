@@ -1,0 +1,156 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_REFERENCE_PARETO",
+  "rows": [
+    {
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "pressure_fixture_bytes": 0,
+      "reference_bytes": 4104,
+      "wire_bytes": 1296,
+      "certified": 1,
+      "same_output": true,
+      "median_ns": {
+        "retained": 34431947,
+        "streamed": 38432706
+      },
+      "max_traced_peak": {
+        "retained": 200229,
+        "streamed": 20373
+      },
+      "physical_memory_peak": null
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 32,
+      "pressure_fixture_bytes": 262144,
+      "reference_bytes": 4104,
+      "wire_bytes": 1296,
+      "certified": 1,
+      "same_output": true,
+      "median_ns": {
+        "retained": 34110588,
+        "streamed": 38809635
+      },
+      "max_traced_peak": {
+        "retained": 462286,
+        "streamed": 281510
+      },
+      "physical_memory_peak": null
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "pressure_fixture_bytes": 0,
+      "reference_bytes": 4104,
+      "wire_bytes": 2064,
+      "certified": 16,
+      "same_output": true,
+      "median_ns": {
+        "retained": 34972311,
+        "streamed": 39681903
+      },
+      "max_traced_peak": {
+        "retained": 201993,
+        "streamed": 19485
+      },
+      "physical_memory_peak": null
+    },
+    {
+      "shape": "mixed-quarter",
+      "bits": 56,
+      "pressure_fixture_bytes": 262144,
+      "reference_bytes": 4104,
+      "wire_bytes": 2064,
+      "certified": 16,
+      "same_output": true,
+      "median_ns": {
+        "retained": 34954069,
+        "streamed": 39273987
+      },
+      "max_traced_peak": {
+        "retained": 464138,
+        "streamed": 281630
+      },
+      "physical_memory_peak": null
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 32,
+      "pressure_fixture_bytes": 0,
+      "reference_bytes": 4104,
+      "wire_bytes": 4368,
+      "certified": 4,
+      "same_output": true,
+      "median_ns": {
+        "retained": 72571458,
+        "streamed": 73732051
+      },
+      "max_traced_peak": {
+        "retained": 393461,
+        "streamed": 20873
+      },
+      "physical_memory_peak": null
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 32,
+      "pressure_fixture_bytes": 262144,
+      "reference_bytes": 4104,
+      "wire_bytes": 4368,
+      "certified": 4,
+      "same_output": true,
+      "median_ns": {
+        "retained": 72475274,
+        "streamed": 73850287
+      },
+      "max_traced_peak": {
+        "retained": 655606,
+        "streamed": 283018
+      },
+      "physical_memory_peak": null
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 56,
+      "pressure_fixture_bytes": 0,
+      "reference_bytes": 4104,
+      "wire_bytes": 7440,
+      "certified": 16,
+      "same_output": true,
+      "median_ns": {
+        "retained": 75170828,
+        "streamed": 76643805
+      },
+      "max_traced_peak": {
+        "retained": 400269,
+        "streamed": 21085
+      },
+      "physical_memory_peak": null
+    },
+    {
+      "shape": "dense-alternating",
+      "bits": 56,
+      "pressure_fixture_bytes": 262144,
+      "reference_bytes": 4104,
+      "wire_bytes": 7440,
+      "certified": 16,
+      "same_output": true,
+      "median_ns": {
+        "retained": 75160391,
+        "streamed": 76609972
+      },
+      "max_traced_peak": {
+        "retained": 662414,
+        "streamed": 283230
+      },
+      "physical_memory_peak": null
+    }
+  ],
+  "paired_repeats": 3,
+  "trace_overhead_in_latency": true,
+  "stage_prebuilt": true,
+  "fixture_buffers_outside_trace": true,
+  "cache_uncontrolled": true,
+  "full_inverse_certified": false,
+  "qpu_runs": 0
+}
