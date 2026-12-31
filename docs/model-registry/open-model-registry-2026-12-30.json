@@ -386,7 +386,7 @@
       "history": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/commits/main",
       "last_modified_observed": "2026-12-14T15:00:11.000Z",
       "license_label": "mit",
-      "license_note": "The official 2026-12-14 changelog updates the Web/App/API alias to DeepSeek-V4.1-Flash-1214 (deepseek-flash). Separately, the pinned Hugging Face model card and technical report expose the checkpoint; the HF card labels the repository MIT and lists 48 safetensors shards totaling about 510 GB. No weight bytes downloaded or hashed. HF card reports 763B parameters while the 2026-09-17 technical report (arXiv:2609.19969) describes a 552B backbone; parameter accounting remains unreconciled. Local runtime references: Transformers, vLLM, SGLang and Docker Model Runner; 1M context and >=256K output. Research-reference only; no inference or paid API use.",
+      "license_note": "The official 2026-12-14 changelog updates the Web/App/API alias to DeepSeek-V4.1-Flash-1214 (deepseek-flash). Separately, the pinned Hugging Face model card and technical report expose the checkpoint; the HF card labels the repository MIT and lists 48 safetensors shards totaling about 510 GB. No weight bytes downloaded or hashed. HF card reports 763B parameters while the 2026-09-17 technical report (arXiv:2609.19969) describes a 552B backbone; parameter accounting remains unreconciled. Local runtime references: Transformers, vLLM, SGLang and Docker Model Runner; 1M context and >=256K output. Research-reference only; no inference or paid API use. Prior same-revision observation retained: Verify exact revision license and upstream dependencies before use; not a deployment approval.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only",
@@ -403,7 +403,7 @@
       "history": "https://huggingface.co/Wan-AI/Wan2.2-Animate-2-14B/commits/main",
       "last_modified_observed": "2026-08-09",
       "license_label": "apache-2.0",
-      "license_note": "Official Wan-Animate-2 release 2026-08-07; model weights and inference code are Apache-2.0. Official repository documents multi-A800 requirements (8x A800 80GB for 720p; 2x A800 80GB for 480p). No newer official open Wan checkpoint found in this cycle; Wan2.7/Wan3.0 are hosted API products, not public weights. No download or inference.",
+      "license_note": "Official Wan-Animate-2 release 2026-08-07; model weights and inference code are Apache-2.0. Official repository documents multi-A800 requirements (8x A800 80GB for 720p; 2x A800 80GB for 480p). No newer official open Wan checkpoint found in this cycle; Wan2.7/Wan3.0 are hosted API products, not public weights. No download or inference. Prior same-revision observation retained: Verify exact revision license and upstream dependencies before use; not a deployment approval. R48 official tree head matched prior abbreviation; full commit or exact tree read 2026-12-30, no weight-byte evidence.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only",
@@ -505,7 +505,7 @@
       "history": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16/commits/main",
       "last_modified_observed": "2026-12-17T14:42:40.000Z",
       "license_label": "openmdw-1.1",
-      "license_note": "Official release 2026-12-15; 8.49B parameters, 128K context, BF16 checkpoint listed at about 17 GB. Weights use OpenMDW 1.1 (custom terms, not OSI-approved open source). Official runtime references include Transformers 5.23+, vLLM and SGLang; BF16 support targets Ampere-and-newer NVIDIA GPUs. No local inference or benchmark.",
+      "license_note": "Official release 2026-12-15; 8.49B parameters, 128K context, BF16 checkpoint listed at about 17 GB. Weights use OpenMDW 1.1 (custom terms, not OSI-approved open source). Official runtime references include Transformers 5.23+, vLLM and SGLang; BF16 support targets Ampere-and-newer NVIDIA GPUs. No local inference or benchmark. Prior same-revision observation retained: Verify exact revision license and upstream dependencies before use; not a deployment approval.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only",
@@ -522,7 +522,7 @@
       "history": "https://huggingface.co/Qwen/Qwen4-35B-A3B/commits/main",
       "last_modified_observed": null,
       "license_label": "apache-2.0",
-      "license_note": "Official Qwen4 release 2026-12-04; model card notes an MTP-module update on 2026-12-07 while main model weights remained unchanged. Apache-2.0 model license. QwenLM/Qwen4 repository head a2d8b7b6ebc9500b13725877f2cefacae5e72e25 contains tech_report.pdf but no repository-level LICENSE file; do not infer separate code rights. Exact model revision remains pinned; no weight bytes downloaded or runtime benchmark.",
+      "license_note": "Official Qwen4 release 2026-12-04; model card notes an MTP-module update on 2026-12-07 while main model weights remained unchanged. Apache-2.0 model license. QwenLM/Qwen4 repository head a2d8b7b6ebc9500b13725877f2cefacae5e72e25 contains tech_report.pdf but no repository-level LICENSE file; do not infer separate code rights. Exact model revision remains pinned; no weight bytes downloaded or runtime benchmark. Prior same-revision observation retained: Official exact commit page labels Apache-2.0 and title Update MTP weights (1207); visible diff is README only. No model bytes verified. Exact commit source https://huggingface.co/Qwen/Qwen4-35B-A3B/commit/c93e56b88723044caa5fb44d752795e41f7a0cc8 . Verify exact LICENSE and dependencies before use.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only",
@@ -817,7 +817,7 @@
       "history": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4/commits/main",
       "last_modified_observed": "2026-12-22",
       "license_label": "openmdw-1.1",
-      "license_note": "Official release 2026-12-15; 8.49B parameters, 128K context, NVFP4 checkpoint listed at about 7.09 GB. Weights use OpenMDW 1.1 (custom terms, not OSI-approved open source). Official runtime references include Transformers 5.23+, vLLM and SGLang; NVFP4 path is Blackwell-oriented. No local inference or benchmark.",
+      "license_note": "Official release 2026-12-15; 8.49B parameters, 128K context, NVFP4 checkpoint listed at about 7.09 GB. Weights use OpenMDW 1.1 (custom terms, not OSI-approved open source). Official runtime references include Transformers 5.23+, vLLM and SGLang; NVFP4 path is Blackwell-oriented. No local inference or benchmark. Prior same-revision observation retained: Publisher history Dec22 correction to precision description, not verified weight change. Evaluate only synthetic classification, no permission or financial authority; https://openmdw.ai/license/1-1/. R48 official tree head matched prior abbreviation; full commit or exact tree read 2026-12-30, no weight-byte evidence.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only",
@@ -1442,17 +1442,18 @@
       "publisher": "nvidia",
       "model_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
       "modality": "text-generation",
-      "revision": "9707c00c3ead134b9aa301a8ee568b03607e25a3",
+      "revision": "704ff3d62f5ccf9af5014dfc79ca1fdd3aa4dd74",
       "revision_status": "full observed revision",
-      "source_card": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/tree/9707c00c3ead134b9aa301a8ee568b03607e25a3",
+      "source_card": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/tree/704ff3d62f5ccf9af5014dfc79ca1fdd3aa4dd74",
       "metadata_api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
       "history": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/commits/main",
-      "last_modified_observed": null,
+      "last_modified_observed": "2026-12-31T05:50:36.000Z",
       "license_label": "openmdw-1.1",
-      "license_note": "Publisher card reports flexible recurrent loop count and last-loop KV cache scope. Listed 8.25GB; source single-run benchmarks not local. Exact LICENSE path unavailable; linked published terms https://raw.githubusercontent.com/OpenMDW/OpenMDW/refs/heads/main/1.1/LICENSE.OpenMDW-1.1, separate compatibility review.",
+      "license_note": "Publisher card reports flexible recurrent loop count and last-loop KV cache scope. Listed 8.25GB; source single-run benchmarks not local. Exact LICENSE path unavailable; linked published terms https://raw.githubusercontent.com/OpenMDW/OpenMDW/refs/heads/main/1.1/LICENSE.OpenMDW-1.1, separate compatibility review. Prior exact pin 9707c00c3ead134b9aa301a8ee568b03607e25a3. Official API observed exact 704ff3d62f5ccf9af5014dfc79ca1fdd3aa4dd74 on 2026-12-31, history labels it technical report link; however history listed newer abbreviated ce8aed8 (06:02, serialization fix title), exact new head not accessible and full commit page for API pin failed. API tags other/cardData license_name openmdw-1.1, model page openmdw-1.1; no verified file diff or weight-byte change; old pin retained in audit. No template execution/deployment authorization.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
-      "admission": "research-reference-only"
+      "admission": "research-reference-only",
+      "license_link_observed": "https://openmdw.ai/license/1-1/"
     },
     {
       "publisher": "nvidia",
@@ -2553,7 +2554,7 @@
       "history": "https://huggingface.co/nvidia/C-RADIOv5-B/commits/main",
       "last_modified_observed": "2026-12-28T15:52:52.000Z",
       "license_label": "nvidia-open-model-license",
-      "license_note": "Official model card release 2026-12-28; 86M ViT-B/16 backbone. Weights use NVIDIA Open Model License Agreement (custom). Separate NVlabs/RADIO source repo is pinned in code_repositories and uses NVIDIA Source Code License with non-commercial research/evaluation restriction; do not infer commercial rights for torch.hub/source code. NV-CC-Img-Text-Dataset is described as a 2B-image training corpus but no standalone public dataset license/download was located. No weights, remote code, inference or device benchmark.",
+      "license_note": "Official model card release 2026-12-28; 86M ViT-B/16 backbone. Weights use NVIDIA Open Model License Agreement (custom). Separate NVlabs/RADIO source repo is pinned in code_repositories and uses NVIDIA Source Code License with non-commercial research/evaluation restriction; do not infer commercial rights for torch.hub/source code. NV-CC-Img-Text-Dataset is described as a 2B-image training corpus but no standalone public dataset license/download was located. No weights, remote code, inference or device benchmark. Prior same-revision observation retained: Exact official revision metadata API observed; README.md, THIRD_PARTY_NOTICES.md, config.json listed (not content read). NVIDIA custom terms; general visual reference only, no detection/targeting/robotics or remote code execution. No weights, inference or actual benchmark. Prior license link: https://developer.download.nvidia.com/licenses/nvidia-open-model-license-agreement-june-2024.pdf",
       "revision_metadata_api": "https://huggingface.co/api/models/nvidia/C-RADIOv5-B/revision/f149b7fd8b6d75bc8fa261c305f64b675039ff7c",
       "license_link_observed": "https://huggingface.co/nvidia/C-RADIOv5-B/blob/f149b7fd8b6d75bc8fa261c305f64b675039ff7c/README.md",
       "actual_weight_bytes_verified": null,
@@ -2571,7 +2572,7 @@
       "history": "https://huggingface.co/nvidia/C-RADIOv5-H/commits/main",
       "last_modified_observed": "2026-12-28T15:52:51.000Z",
       "license_label": "nvidia-open-model-license",
-      "license_note": "Official model card release 2026-12-28; 652M ViT-H/16 backbone. Weights use NVIDIA Open Model License Agreement (custom). Separate NVlabs/RADIO source repo is pinned in code_repositories and uses NVIDIA Source Code License with non-commercial research/evaluation restriction; do not infer commercial rights for torch.hub/source code. NV-CC-Img-Text-Dataset is described as a 2B-image training corpus but no standalone public dataset license/download was located. No weights, remote code, inference or device benchmark.",
+      "license_note": "Official model card release 2026-12-28; 652M ViT-H/16 backbone. Weights use NVIDIA Open Model License Agreement (custom). Separate NVlabs/RADIO source repo is pinned in code_repositories and uses NVIDIA Source Code License with non-commercial research/evaluation restriction; do not infer commercial rights for torch.hub/source code. NV-CC-Img-Text-Dataset is described as a 2B-image training corpus but no standalone public dataset license/download was located. No weights, remote code, inference or device benchmark. Prior same-revision observation retained: Exact official revision metadata API observed; README.md, THIRD_PARTY_NOTICES.md, config.json listed (not content read). NVIDIA custom terms; general visual reference only, no detection/targeting/robotics or remote code execution. No weights, inference or actual benchmark. Prior license link: https://developer.download.nvidia.com/licenses/nvidia-open-model-license-agreement-june-2024.pdf",
       "revision_metadata_api": "https://huggingface.co/api/models/nvidia/C-RADIOv5-H/revision/0f319589a7fffbcb60d8f4c3d91c12989c087028",
       "license_link_observed": "https://huggingface.co/nvidia/C-RADIOv5-H/blob/0f319589a7fffbcb60d8f4c3d91c12989c087028/README.md",
       "actual_weight_bytes_verified": null,
@@ -2589,7 +2590,7 @@
       "history": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local/commits/main",
       "last_modified_observed": null,
       "license_label": "apache-2.0",
-      "license_note": "NVIDIA checkpoint card dates this FP4 local variant 2026-12-21 and reports 34.3 GB. Card reports Apache-2.0; optimized for Blackwell local systems (DGX Spark / RTX PRO 6000 class) and not a phone-class checkpoint. Base Qwen4-35B-A3B is 35B total with about 3.8B active; quantized file is still large. Metadata only; no download or benchmark.",
+      "license_note": "NVIDIA checkpoint card dates this FP4 local variant 2026-12-21 and reports 34.3 GB. Card reports Apache-2.0; optimized for Blackwell local systems (DGX Spark / RTX PRO 6000 class) and not a phone-class checkpoint. Base Qwen4-35B-A3B is 35B total with about 3.8B active; quantized file is still large. Metadata only; no download or benchmark. Prior same-revision observation retained: Exact verified upstream commit displayed relative time about 1 hour ago (checked 2026-12-31 ICT), parent fffdb87, README-only +3 lines. No exact absolute timestamp retrieved, no weight change inferred; no weights/runtime.",
       "revision_metadata_api": "https://huggingface.co/api/models/nvidia/Qwen4-35B-A3B-FP4-Local/revision/fffdb878884da620f04712f9f7c787ef8c5cd546",
       "license_link_observed": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local",
       "actual_weight_bytes_verified": null,
@@ -2994,7 +2995,7 @@
       "history": "https://huggingface.co/nvidia/Qwen3.8-Flash-Next-FP4-Local/commits/main",
       "last_modified_observed": null,
       "license_label": "nvidia-open-model-agreement",
-      "license_note": "Official model card release 2026-10-05; exact pinned revision fa08c786a1d0239a9fd81aa1c6c6f2c2973d0418. About 96 GiB on disk; 125B total, 6B active, plus 51B n-gram embedding and 4B MTP; 262K native context extensible to 1M. vLLM validation is on RTX PRO 6000 Blackwell and DGX Spark; the new NVFP4 scale-factor format requires NVIDIA-provided containers because upstream vLLM support has not landed. Governing download terms are NVIDIA Open Model Agreement, with the base Qwen3.8-Flash-Next additionally governed by Qwen Community License 1.0. Not a phone-class checkpoint; no weights downloaded or benchmark run. Training/calibration uses subsets of Nemotron-Post-Training-Dataset-v3, Nemotron-Post-Training-Dataset-v2 and Nemotron-Pretraining-Dataset; the card reports 500M text tokens repeated for 3 epochs. No separate new dataset artifact was found.",
+      "license_note": "Official model card release 2026-10-05; exact pinned revision fa08c786a1d0239a9fd81aa1c6c6f2c2973d0418. About 96 GiB on disk; 125B total, 6B active, plus 51B n-gram embedding and 4B MTP; 262K native context extensible to 1M. vLLM validation is on RTX PRO 6000 Blackwell and DGX Spark; the new NVFP4 scale-factor format requires NVIDIA-provided containers because upstream vLLM support has not landed. Governing download terms are NVIDIA Open Model Agreement, with the base Qwen3.8-Flash-Next additionally governed by Qwen Community License 1.0. Not a phone-class checkpoint; no weights downloaded or benchmark run. Training/calibration uses subsets of Nemotron-Post-Training-Dataset-v3, Nemotron-Post-Training-Dataset-v2 and Nemotron-Pretraining-Dataset; the card reports 500M text tokens repeated for 3 epochs. No separate new dataset artifact was found. Prior same-revision observation retained: Verified latest commit page relative time about 1 hour ago checked 2026-12-31 ICT; parent 8e41157, README-only +1/-1. Custom NVIDIA terms not Apache, no weight copying, use or deployment approval; old pinned revision retained in audit.",
       "revision_metadata_api": "https://huggingface.co/api/models/nvidia/Qwen3.8-Flash-Next-FP4-Local/revision/3c1a551a78413644741ed0057952b51e4d9df940",
       "license_link_observed": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-agreement/",
       "actual_weight_bytes_verified": null,
@@ -6175,7 +6176,7 @@
       "last_modified_observed": "2026-11-26",
       "license_label": "nvidia-open-model-license",
       "license_link_observed": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
-      "license_note": "Checkpoint-upload commit pinned (2026-11-26); NVIDIA announced the two 5B CodonFM models on 2026-12-02. Model card reports about 4.85B parameters and a 19.4 GB FP32 checkpoint; 40 GB GPU recommended, A100 tested, Ampere/Hopper class. Model weights use NVIDIA Open Model License Agreement (custom); NVIDIA-BioNeMo/CodonFM source code is Apache-2.0. Training data is described as 130M protein-coding sequences across 22,000 species; no standalone dataset release/license was located. No weight download, inference or benchmark.",
+      "license_note": "Checkpoint-upload commit pinned (2026-11-26); NVIDIA announced the two 5B CodonFM models on 2026-12-02. Model card reports about 4.85B parameters and a 19.4 GB FP32 checkpoint; 40 GB GPU recommended, A100 tested, Ampere/Hopper class. Model weights use NVIDIA Open Model License Agreement (custom); NVIDIA-BioNeMo/CodonFM source code is Apache-2.0. Training data is described as 130M protein-coding sequences across 22,000 species; no standalone dataset release/license was located. No weight download, inference or benchmark. Imported from exact UQ source snapshot 470e86fc58778a3fc724a83872ba54a7067b1585; independent exact tree access failed at recheck 2026-12-31 ICT; retained as literature-reference only, no execution, deployment, or application to biological or vehicle control. Exact license and dependency authorization held.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only"
@@ -6192,7 +6193,7 @@
       "last_modified_observed": "2026-11-26",
       "license_label": "nvidia-open-model-license",
       "license_link_observed": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1",
-      "license_note": "Checkpoint-upload commit pinned (2026-11-26); NVIDIA announced the two 5B CodonFM models on 2026-12-02. Codon-weighted masking variant; model card reports a 19.4 GB FP32 checkpoint and 40 GB GPU recommendation. Model weights use NVIDIA Open Model License Agreement (custom); NVIDIA-BioNeMo/CodonFM source code is Apache-2.0. Training data is described as 130M protein-coding sequences across 22,000 species; no standalone dataset release/license was located. Full weight-upload commit is pinned rather than relying on the abbreviated current main display. No weight download, inference or benchmark.",
+      "license_note": "Checkpoint-upload commit pinned (2026-11-26); NVIDIA announced the two 5B CodonFM models on 2026-12-02. Codon-weighted masking variant; model card reports a 19.4 GB FP32 checkpoint and 40 GB GPU recommendation. Model weights use NVIDIA Open Model License Agreement (custom); NVIDIA-BioNeMo/CodonFM source code is Apache-2.0. Training data is described as 130M protein-coding sequences across 22,000 species; no standalone dataset release/license was located. Full weight-upload commit is pinned rather than relying on the abbreviated current main display. No weight download, inference or benchmark. Imported from exact UQ source snapshot 470e86fc58778a3fc724a83872ba54a7067b1585; independent exact tree access failed at recheck 2026-12-31 ICT; retained as literature-reference only, no execution, deployment, or application to biological or vehicle control. Exact license and dependency authorization held.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only"
@@ -6209,7 +6210,7 @@
       "last_modified_observed": "2026-11-10",
       "license_label": "openmdw-1.1",
       "license_link_observed": "https://huggingface.co/nvidia/Alpamayo2-Edge",
-      "license_note": "Exact model revision is pinned by the official NVlabs/alpamayo2-edge README. Hugging Face model card dates the checkpoint 2026-11-10; NVIDIA DRIVE Downloads lists package v1.0 on 2026-12-03. About 2.45B backbone + 0.2B action expert and 5.3 GB checkpoint; code README states 16 GB GPU minimum, while NVIDIA DRIVE validation cites H100 80 GB. Model weights use OpenMDW 1.1 (custom); source code Apache-2.0. PhysicalAI-Autonomous-Vehicles data access/terms are separate. Specialized driving VLA; research-reference only, no robotics/autonomous-driving integration, no weight download or inference.",
+      "license_note": "Exact model revision is pinned by the official NVlabs/alpamayo2-edge README. Hugging Face model card dates the checkpoint 2026-11-10; NVIDIA DRIVE Downloads lists package v1.0 on 2026-12-03. About 2.45B backbone + 0.2B action expert and 5.3 GB checkpoint; code README states 16 GB GPU minimum, while NVIDIA DRIVE validation cites H100 80 GB. Model weights use OpenMDW 1.1 (custom); source code Apache-2.0. PhysicalAI-Autonomous-Vehicles data access/terms are separate. Specialized driving VLA; research-reference only, no robotics/autonomous-driving integration, no weight download or inference. Imported from exact UQ source snapshot 470e86fc58778a3fc724a83872ba54a7067b1585; independent exact tree access failed at recheck 2026-12-31 ICT; retained as literature-reference only, no execution, deployment, or application to biological or vehicle control. Exact license and dependency authorization held.",
       "actual_weight_bytes_verified": null,
       "device_benchmark": null,
       "admission": "research-reference-only"
@@ -6316,7 +6317,7 @@
       "license": "NVIDIA Source Code License (non-commercial research/evaluation)",
       "branch": "main",
       "source": "https://github.com/NVlabs/RADIO/tree/22e6bdf89b6e62400d048cefe9f738b9174b6f79",
-      "license_note": "Separate from C-RADIOv5 model-weight terms. Source code license restricts use to non-commercial research/evaluation; do not infer commercial rights for torch.hub/source code."
+      "license_note": "Separate from C-RADIOv5 model-weight terms. Source code license restricts use to non-commercial research/evaluation; do not infer commercial rights for torch.hub/source code. Imported source-pinned metadata from UQ registry; independent exact code/license review held. No code copied or run."
     },
     {
       "id": "NVIDIA-BioNeMo/CodonFM",
@@ -6324,7 +6325,7 @@
       "license": "Apache-2.0",
       "branch": "main",
       "source": "https://github.com/NVIDIA-BioNeMo/CodonFM/tree/db0689a057334efb8138c5c599ee5521743c1b13",
-      "license_note": "Source code Apache-2.0; CodonFM model weights are separately governed by NVIDIA Open Model License Agreement."
+      "license_note": "Source code Apache-2.0; CodonFM model weights are separately governed by NVIDIA Open Model License Agreement. Imported source-pinned metadata from UQ registry; independent exact code/license review held. No code copied or run."
     },
     {
       "id": "NVlabs/alpamayo2-edge",
@@ -6332,7 +6333,7 @@
       "license": "Apache-2.0",
       "branch": "main",
       "source": "https://github.com/NVlabs/alpamayo2-edge/tree/02f55a7aeabc1a2b9f7a80445c08e40bddc89f5e",
-      "license_note": "Source code Apache-2.0; Alpamayo2-Edge model weights are separately governed by OpenMDW 1.1."
+      "license_note": "Source code Apache-2.0; Alpamayo2-Edge model weights are separately governed by OpenMDW 1.1. Imported source-pinned metadata from UQ registry; independent exact code/license review held. No code copied or run."
     },
     {
       "id": "deepseek-ai/deepseek-recipe",
@@ -6340,7 +6341,7 @@
       "license": "MIT",
       "branch": "main",
       "source": "https://github.com/deepseek-ai/deepseek-recipe/tree/935817c66f5d6e64838f419692545f06787e485f",
-      "license_note": "MIT-licensed Rust/Python protocol-encoding and response-parsing library for DeepSeek V4/V4.1; caller still supplies inference backend, tool execution and HTTP transport."
+      "license_note": "MIT-licensed Rust/Python protocol-encoding and response-parsing library for DeepSeek V4/V4.1; caller still supplies inference backend, tool execution and HTTP transport. Imported source-pinned metadata from UQ registry; independent exact code/license review held. No code copied or run."
     }
   ],
   "source_watch": [

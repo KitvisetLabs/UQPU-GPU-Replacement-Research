@@ -1,0 +1,95 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31 ICT",
+  "scope": "source-pinned metadata reconciliation, not new weights or deployment",
+  "prior_kit_blob": "edb38810e8582b253d97675fa4f1b1602d4127cb",
+  "prior_uq_blob": "470e86fc58778a3fc724a83872ba54a7067b1585",
+  "prior_uq_head": "7e091507a5002482f1bf6383b9b1a7a46b7a5fd5",
+  "prior_kit_head": "6327b3869885669bde13a808c1618eeb1d5ae1e8",
+  "source_watch": [
+    {
+      "url": "https://huggingface.co/Qwen/models",
+      "opened": true
+    },
+    {
+      "url": "https://huggingface.co/deepseek-ai/models",
+      "opened": true
+    },
+    {
+      "url": "https://huggingface.co/nvidia/models",
+      "opened": true
+    },
+    {
+      "url": "https://huggingface.co/Wan-AI/models",
+      "opened": true
+    },
+    {
+      "url": "https://huggingface.co/Alibaba-NLP/models",
+      "opened": true
+    }
+  ],
+  "preserved_prior_note_ids": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "Wan-AI/Wan2.2-Animate-2-14B",
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "Qwen/Qwen4-35B-A3B",
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+    "nvidia/C-RADIOv5-B",
+    "nvidia/C-RADIOv5-H",
+    "nvidia/Qwen4-35B-A3B-FP4-Local",
+    "nvidia/Qwen3.8-Flash-Next-FP4-Local"
+  ],
+  "imported_metadata": [
+    {
+      "id": "nvidia/CodonFM-Encodon-5B-v1",
+      "revision": "9b0f243a7b342cd87aa553d5771a747e8fcf0d85",
+      "pinned_url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1/tree/9b0f243a7b342cd87aa553d5771a747e8fcf0d85",
+      "exact_tree_independent": false,
+      "current_card_observed": true,
+      "license_label": "nvidia-open-model-license",
+      "authorization": false
+    },
+    {
+      "id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
+      "revision": "52edb5681a3ff45f218467b298328072d1960e03",
+      "pinned_url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1/tree/52edb5681a3ff45f218467b298328072d1960e03",
+      "exact_tree_independent": false,
+      "current_card_observed": true,
+      "license_label": "nvidia-open-model-license",
+      "authorization": false
+    },
+    {
+      "id": "nvidia/Alpamayo2-Edge",
+      "revision": "f8951d095de3589b3face1dec3f4394c8ecedb38",
+      "pinned_url": "https://huggingface.co/nvidia/Alpamayo2-Edge/tree/f8951d095de3589b3face1dec3f4394c8ecedb38",
+      "exact_tree_independent": false,
+      "current_card_observed": false,
+      "license_label": "openmdw-1.1",
+      "authorization": false
+    }
+  ],
+  "dory": {
+    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "old_exact": "9707c00c3ead134b9aa301a8ee568b03607e25a3",
+    "observed_api_exact": "704ff3d62f5ccf9af5014dfc79ca1fdd3aa4dd74",
+    "metadata_api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "history": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/commits/main",
+    "api_last_modified": "2026-12-31T05:50:36.000Z",
+    "head_in_history_abbreviated": "ce8aed8",
+    "head_full_revision": null,
+    "exact_diff_read": false,
+    "api_license_tag": "other",
+    "card_license_name": "openmdw-1.1",
+    "no_latest_claim": true
+  },
+  "counts": {
+    "models": 364,
+    "full": 364,
+    "code": 16,
+    "code_license_unknown": 2
+  },
+  "weights_verified": 0,
+  "inference_runs": 0,
+  "actual_device_runs": 0,
+  "held_latest_exact_head": 1
+}
