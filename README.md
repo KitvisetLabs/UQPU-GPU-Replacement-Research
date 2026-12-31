@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R154 separate special [SCM grid omission hold](docs/SCM_GATE002_GRID_OMISSION_HOLD_2026-12-31.md); original [EXP05 W04 manifest acceptance](docs/QGR_EXP05_W04_MANIFEST_ACCEPTANCE_2026-12-31.md) independently scoped.
+
 R153 separate special [SCM nested source grid](docs/SCM_GATE002_NESTED_SOURCE_GRID_2026-12-31.md); original [EXP05 W03 batch digest boundary](docs/QGR_EXP05_W03_BATCH_DIGEST_BOUNDARY_2026-12-31.md) independently scoped.
 
 R152 separate special [SCM source grid union](docs/SCM_GATE002_SOURCE_GRID_UNION_SCOPE_2026-12-31.md); original [EXP05 W02 harness acceptance](docs/QGR_EXP05_W02_HARNESS_ACCEPTANCE_2026-12-31.md) independently scoped.
