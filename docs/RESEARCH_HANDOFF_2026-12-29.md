@@ -760,3 +760,6 @@ Original [W27](QGR_EXP05_W27_TYPED_FRAME_COUNT_2026-12-31.md) and distinct speci
 
 ### R184 — independent lanes
 - A W34 [ancestry scope](docs/QGR_EXP05_W34_COUNT_ANCESTRY_SCOPE_2026-12-31.md); B SCM [group ancestry scope](docs/SCM_GATE002_GROUP_COUNT_ANCESTRY_SCOPE_2026-12-31.md); [publisher watch](docs/model-registry/r184-publisher-watch.json). Prior cumulative R170 and failure provenance remain immutable. R183 broad CPU53009407172 successful; invariant remained pending at initial check. Actual source d16c1d8f6de81b0d218bb577c02fb8ed99ed5c5f, scoped run [53010474890](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53010474890), both jobs succeeded. B SCM 864 focused rows / 64 accepted / 800 held; A W34 525 accepts / 840 stipulated units / 45 adverse controls.
+
+### R185 — independent lanes
+- A W35 [ancestry chain](docs/QGR_EXP05_W35_COUNT_ANCESTRY_CHAIN_2026-12-31.md); B SCM [group ancestry chain](docs/SCM_GATE002_GROUP_COUNT_ANCESTRY_CHAIN_2026-12-31.md); [publisher watch](docs/model-registry/r185-publisher-watch.json). Prior cumulative R170 and failure provenance remain immutable. R183 all source checks success; R184 broad CPU53010475023 success, invariant pending at initial check. Actual host source CI pending.
