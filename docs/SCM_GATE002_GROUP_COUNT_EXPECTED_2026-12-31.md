@@ -1,3 +1,3 @@
 # R180 B SCM expected count lineage
 
-Independent ordinary synthetic expected count pin binds typed group count lineage, source R151 and revision. Prior R170 cumulative preserved. 32 groups, 33 cases/group. No sensing, communications or entity claims. Actual host source CI pending.
+Independent ordinary synthetic expected count pin binds typed group count lineage, source R151 and revision. Prior R170 cumulative preserved. 32 groups, 33 cases/group. No sensing, communications or entity claims. Actual source 5581bd35de664c7b504733269b62203531aa96b5, scoped run [53004902018](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53004902018), both jobs succeeded. B SCM 1056 rows / 64 accepted / 992 held; A W30 525 accepts / 840 stipulated units / 37 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-expected-2026-12-31.json

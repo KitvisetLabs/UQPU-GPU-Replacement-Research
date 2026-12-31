@@ -608,3 +608,5 @@ Two short references remain held (Qwen3.6-27B and NVIDIA Nemotron 3 Super FP8); 
 R178 [publisher watch](r178-publisher-watch.json): four exact, Alibaba held; shared registry unchanged 364/16/2.
 
 R179 [publisher watch](r179-publisher-watch.json): four exact, Alibaba held; shared registry unchanged 364/16/2.
+
+R180 [publisher watch](r180-publisher-watch.json): four exact, Alibaba held; shared registry unchanged 364/16/2.
