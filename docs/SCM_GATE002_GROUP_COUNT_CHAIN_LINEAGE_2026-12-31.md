@@ -1,3 +1,3 @@
 # R187 B SCM chain lineage
 
-Independent ordinary synthetic chain lineage binds prior scope, adjacent revisions and group. Focused 32 groups, 33 cases/group; R180 1056 and R170 1088 retained. No sensing, communication or entity claims. Actual host source CI pending.
+Independent ordinary synthetic chain lineage binds prior scope, adjacent revisions and group. Focused 32 groups, 33 cases/group; R180 1056 and R170 1088 retained. No sensing, communication or entity claims. Actual source dcced68c9149d37e168849e5001509ddaa1e8b3b, scoped run [53014743245](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53014743245), both jobs succeeded. B SCM 1056 focused rows / 64 accepted / 992 held; A W37 525 accepts / 840 stipulated units / 51 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-chain-lineage-2026-12-31.json
