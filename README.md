@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R145: [reverse stationary certificate](docs/SCM_GATE002_REVERSE_STATIONARY_CERTIFICATE_2026-12-31.md) and [outside drift joint rate uncertainty](docs/QGR_EXP05_FRAME_DRIFT_JOINT_RATE_UNCERTAINTY_2026-12-31.md).
+
 R144: [reverse inclusion continuous](docs/SCM_GATE002_REVERSE_INCLUSION_CONTINUOUS_2026-12-31.md) and [outside drift uncertain error ceiling](docs/QGR_EXP05_FRAME_DRIFT_UNCERTAIN_ERROR_CEILING_2026-12-31.md).
 
 R143: [continuous selected bounds](docs/SCM_GATE002_CONTINUOUS_SELECTED_BOUNDS_2026-12-31.md) and [outside drift pooled error ceiling](docs/QGR_EXP05_FRAME_DRIFT_POOLED_ERROR_CEILING_2026-12-31.md).
