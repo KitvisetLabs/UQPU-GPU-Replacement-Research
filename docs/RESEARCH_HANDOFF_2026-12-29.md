@@ -625,4 +625,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM marginal tolerance scope](SCM_GATE002_MARGINAL_TOLERANCE_SCOPE_2026-12-31.md) and [EXP05 drift conditional support](QGR_EXP05_FRAME_DRIFT_CONDITIONAL_SUPPORT_2026-12-31.md), actual CPU CI52945859589 passed, raw linked; [publisher watch](model-registry/r141-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R142 — 2026-12-31 ICT
-[SCM selected score marginal grid](SCM_GATE002_SELECTED_SCORE_MARGINAL_GRID_2026-12-31.md) and [EXP05 drift scheme error budget](QGR_EXP05_FRAME_DRIFT_SCHEME_ERROR_BUDGET_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r142-publisher-watch.json). Strict canonical gates unchanged.
+[SCM selected score marginal grid](SCM_GATE002_SELECTED_SCORE_MARGINAL_GRID_2026-12-31.md) and [EXP05 drift scheme error budget](QGR_EXP05_FRAME_DRIFT_SCHEME_ERROR_BUDGET_2026-12-31.md), actual CPU CI52947176029 passed, raw linked; [publisher watch](model-registry/r142-publisher-watch.json). Strict canonical gates unchanged.
