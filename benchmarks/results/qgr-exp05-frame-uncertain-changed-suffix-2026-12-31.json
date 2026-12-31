@@ -1,0 +1,106 @@
+{
+  "evidence_class": "ACTUAL_HOST_TOY_UNCERTAIN_CHANGED_SUFFIX",
+  "rows": [
+    {
+      "first_changed_index": 1,
+      "subset_cardinality": 1,
+      "candidates": 4,
+      "denied": 3,
+      "guaranteed": false
+    },
+    {
+      "first_changed_index": 1,
+      "subset_cardinality": 2,
+      "candidates": 6,
+      "denied": 6,
+      "guaranteed": true
+    },
+    {
+      "first_changed_index": 1,
+      "subset_cardinality": 3,
+      "candidates": 4,
+      "denied": 4,
+      "guaranteed": true
+    },
+    {
+      "first_changed_index": 1,
+      "subset_cardinality": 4,
+      "candidates": 1,
+      "denied": 1,
+      "guaranteed": true
+    },
+    {
+      "first_changed_index": 2,
+      "subset_cardinality": 1,
+      "candidates": 4,
+      "denied": 2,
+      "guaranteed": false
+    },
+    {
+      "first_changed_index": 2,
+      "subset_cardinality": 2,
+      "candidates": 6,
+      "denied": 5,
+      "guaranteed": false
+    },
+    {
+      "first_changed_index": 2,
+      "subset_cardinality": 3,
+      "candidates": 4,
+      "denied": 4,
+      "guaranteed": true
+    },
+    {
+      "first_changed_index": 2,
+      "subset_cardinality": 4,
+      "candidates": 1,
+      "denied": 1,
+      "guaranteed": true
+    },
+    {
+      "first_changed_index": 3,
+      "subset_cardinality": 1,
+      "candidates": 4,
+      "denied": 1,
+      "guaranteed": false
+    },
+    {
+      "first_changed_index": 3,
+      "subset_cardinality": 2,
+      "candidates": 6,
+      "denied": 3,
+      "guaranteed": false
+    },
+    {
+      "first_changed_index": 3,
+      "subset_cardinality": 3,
+      "candidates": 4,
+      "denied": 3,
+      "guaranteed": false
+    },
+    {
+      "first_changed_index": 3,
+      "subset_cardinality": 4,
+      "candidates": 1,
+      "denied": 1,
+      "guaranteed": true
+    }
+  ],
+  "unknown_drift_indices": [
+    1,
+    2,
+    3
+  ],
+  "worst_case_guarantee_by_cardinality": [
+    false,
+    false,
+    false,
+    true
+  ],
+  "checkpoint_probabilities": null,
+  "protected_history_source": null,
+  "actual_authority": false,
+  "qpu_runs": 0,
+  "native_devices": 0,
+  "model_inference": 0
+}

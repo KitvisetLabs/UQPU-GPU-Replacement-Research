@@ -1,6 +1,6 @@
 ## SCM — mandatory substantive research each cycle
 
-[R134 ขอบเขตการแจกแจงร่วม](docs/SCM_GATE002_JOINT_INCLUSION_SUPPORT_2026-12-31.md) · [EXP05 uncertain changed suffix](docs/QGR_EXP05_FRAME_UNCERTAIN_CHANGED_SUFFIX_2026-12-31.md). Synthetic only, CI pending.
+[R134 ขอบเขตการแจกแจงร่วม](docs/SCM_GATE002_JOINT_INCLUSION_SUPPORT_2026-12-31.md) · [EXP05 uncertain changed suffix](docs/QGR_EXP05_FRAME_UNCERTAIN_CHANGED_SUFFIX_2026-12-31.md). Synthetic only; actual CPU CI52936249884 passed.
 
 [R133 ตัวหารขั้นต่ำ](docs/SCM_GATE002_MINIMUM_SUPPORT_SCOPE_2026-12-31.md) · [EXP05 subset cardinality](docs/QGR_EXP05_FRAME_CHECKPOINT_SUBSET_CARDINALITY_2026-12-31.md). Synthetic only; actual CPU CI52934720807 passed.
 
