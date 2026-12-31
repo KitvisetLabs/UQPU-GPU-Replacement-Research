@@ -1,0 +1,300 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_W22_CONTEXT_CHAIN",
+  "frame": {
+    "protocol": "W22",
+    "revision": 22,
+    "prior": "c5b75327835d773aec8ac1483296e2397724000ef8198bcac1e7417857940aa9",
+    "source": "toy-fixture-v22",
+    "count": 5,
+    "task_pin": "763d48fe15030eec8154bda08f1502c33632e679182ad36cf08cb70046faa621",
+    "cost_pin": "1dde47f084b1a9eb29d1dc17447f2a342a330bba1a718d63669c19e0961ff19e",
+    "domain_cap_pin": "c3432048b7c12bbb5a05c3e366c61659551a9d5fb14d9c1a994c6d3f4b53fd0c",
+    "residual_pin": "823e80c2f4ebec06599ceddb89e68f56ad8bceda81fe632f303def7e6135195d",
+    "identity_pin": "af3a47788c1cbf3a62256dcf244bdd4dfa061ff336d50937204657dd790626f1",
+    "route_pin": "c0af01d9caeeca6fed01973fc0a6675d68cdf1c6578546a3fe005a1a4642cbeb",
+    "source_route_pin": "a726879df85cdfe655a1a44d9c7be9e931b05fd0678ecd74cf13d80d6981c09d",
+    "source_task_pin": "e38df7f211a013951a9aa3891e670a92b837f9f3cd4fa7ef37b1cbbde35ed90e",
+    "domain_task_pin": "54b2670d42acdc9875d98a0e5047627cd96a1689afda964fe927a24aad0f7d08",
+    "residual_route_pin": "abf5ad1abd415e22a687afc81f8a6165c187033b08cfffbc672114b2b0e62f63",
+    "revision_residual_pin": "dee9619ba9297239134ef65d23bd550025cc92f88b0f19ee569594a82f70ce8a",
+    "context_route_pin": "63d7a12dfb5bf45ad3c346b3069a90743007c975851474af2729d5daa2525541",
+    "context": "toy-local",
+    "context_declaration_pin": "49360c0a86168019f936454e73a98f8a0a4be11504069389ec4c0f3854b421b6",
+    "context_chain_pin": "d194a70b7809854bce1be0edb887262e24940e800ae741020b5967354e3dab5d",
+    "unit_budget": 9
+  },
+  "domain_caps": {
+    "math": 4,
+    "text": 1,
+    "json": 2,
+    "unit": 2
+  },
+  "domain_residual": {
+    "math": 1,
+    "text": 0,
+    "json": 0,
+    "unit": 0
+  },
+  "expected_frame_pin": "740ccdd4b824d9d71a6baf4fd630abfd6045b48b08d5f72a806de77132c2e166",
+  "frame_bytes": 1367,
+  "manifest_bytes": 167,
+  "expected_outputs": [
+    "11/18",
+    "-37/43",
+    "chain",
+    "7",
+    "1"
+  ],
+  "negative_controls": [
+    [
+      "stale",
+      "version-hold"
+    ],
+    [
+      "wrong_prior",
+      "lineage-hold"
+    ],
+    [
+      "wrong_source",
+      "source-hold"
+    ],
+    [
+      "self_residual",
+      "frame-hold"
+    ],
+    [
+      "self_source_route",
+      "frame-hold"
+    ],
+    [
+      "short",
+      "count-hold"
+    ],
+    [
+      "duplicate",
+      "duplicate-hold"
+    ],
+    [
+      "wrong_domain",
+      "cost-domain-hold"
+    ],
+    [
+      "domain_over",
+      "domain-budget-hold"
+    ],
+    [
+      "residual_shift",
+      "residual-hold"
+    ],
+    [
+      "changed_value",
+      "source-task-hold"
+    ],
+    [
+      "self_source_task",
+      "frame-hold"
+    ],
+    [
+      "self_domain_task",
+      "frame-hold"
+    ],
+    [
+      "self_residual_route",
+      "frame-hold"
+    ],
+    [
+      "self_revision_residual",
+      "frame-hold"
+    ],
+    [
+      "wrong_context",
+      "context-hold"
+    ],
+    [
+      "self_context_route",
+      "frame-hold"
+    ],
+    [
+      "wrong_context_lineage",
+      "context-lineage-hold"
+    ],
+    [
+      "wrong_context_chain",
+      "context-chain-hold"
+    ],
+    [
+      "reordered",
+      "identity-hold"
+    ],
+    [
+      "route_swap",
+      "route-hold"
+    ],
+    [
+      "wrong_identity",
+      "identity-hold"
+    ]
+  ],
+  "runs": [
+    {
+      "batch_size": 1,
+      "rep": 1,
+      "admission_wall_ns": 94908,
+      "execution_wall_ns": 103874,
+      "verification_wall_ns": 11912,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "4a8f9c2226ca11d6062a003fc47a47619dec1f4756bca3fb1926abddc2384328"
+    },
+    {
+      "batch_size": 1,
+      "rep": 2,
+      "admission_wall_ns": 107231,
+      "execution_wall_ns": 34745,
+      "verification_wall_ns": 7784,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "4a8f9c2226ca11d6062a003fc47a47619dec1f4756bca3fb1926abddc2384328"
+    },
+    {
+      "batch_size": 1,
+      "rep": 3,
+      "admission_wall_ns": 95970,
+      "execution_wall_ns": 24827,
+      "verification_wall_ns": 6251,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "4a8f9c2226ca11d6062a003fc47a47619dec1f4756bca3fb1926abddc2384328"
+    },
+    {
+      "batch_size": 1,
+      "rep": 4,
+      "admission_wall_ns": 91722,
+      "execution_wall_ns": 21410,
+      "verification_wall_ns": 5591,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "4a8f9c2226ca11d6062a003fc47a47619dec1f4756bca3fb1926abddc2384328"
+    },
+    {
+      "batch_size": 1,
+      "rep": 5,
+      "admission_wall_ns": 89518,
+      "execution_wall_ns": 21991,
+      "verification_wall_ns": 5880,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "4a8f9c2226ca11d6062a003fc47a47619dec1f4756bca3fb1926abddc2384328"
+    },
+    {
+      "batch_size": 4,
+      "rep": 1,
+      "admission_wall_ns": 337973,
+      "execution_wall_ns": 89768,
+      "verification_wall_ns": 11241,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "54ea25de2e2200005d033edb09fdac91c2f1fc1818e63369edc35e4091a889d9"
+    },
+    {
+      "batch_size": 4,
+      "rep": 2,
+      "admission_wall_ns": 352980,
+      "execution_wall_ns": 67356,
+      "verification_wall_ns": 8256,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "54ea25de2e2200005d033edb09fdac91c2f1fc1818e63369edc35e4091a889d9"
+    },
+    {
+      "batch_size": 4,
+      "rep": 3,
+      "admission_wall_ns": 334726,
+      "execution_wall_ns": 63469,
+      "verification_wall_ns": 7895,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "54ea25de2e2200005d033edb09fdac91c2f1fc1818e63369edc35e4091a889d9"
+    },
+    {
+      "batch_size": 4,
+      "rep": 4,
+      "admission_wall_ns": 356336,
+      "execution_wall_ns": 65873,
+      "verification_wall_ns": 7955,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "54ea25de2e2200005d033edb09fdac91c2f1fc1818e63369edc35e4091a889d9"
+    },
+    {
+      "batch_size": 4,
+      "rep": 5,
+      "admission_wall_ns": 335467,
+      "execution_wall_ns": 63689,
+      "verification_wall_ns": 7614,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "54ea25de2e2200005d033edb09fdac91c2f1fc1818e63369edc35e4091a889d9"
+    },
+    {
+      "batch_size": 16,
+      "rep": 1,
+      "admission_wall_ns": 1340327,
+      "execution_wall_ns": 218018,
+      "verification_wall_ns": 15890,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "cf3bd3d34261dfd0c7bb631306031f3bb2ec6213be1db7d2458ca9aacbe95f8e"
+    },
+    {
+      "batch_size": 16,
+      "rep": 2,
+      "admission_wall_ns": 1324317,
+      "execution_wall_ns": 215443,
+      "verification_wall_ns": 15720,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "cf3bd3d34261dfd0c7bb631306031f3bb2ec6213be1db7d2458ca9aacbe95f8e"
+    },
+    {
+      "batch_size": 16,
+      "rep": 3,
+      "admission_wall_ns": 1320419,
+      "execution_wall_ns": 215042,
+      "verification_wall_ns": 15129,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "cf3bd3d34261dfd0c7bb631306031f3bb2ec6213be1db7d2458ca9aacbe95f8e"
+    },
+    {
+      "batch_size": 16,
+      "rep": 4,
+      "admission_wall_ns": 1306775,
+      "execution_wall_ns": 214241,
+      "verification_wall_ns": 15148,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "cf3bd3d34261dfd0c7bb631306031f3bb2ec6213be1db7d2458ca9aacbe95f8e"
+    },
+    {
+      "batch_size": 16,
+      "rep": 5,
+      "admission_wall_ns": 1326571,
+      "execution_wall_ns": 212207,
+      "verification_wall_ns": 14747,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "cf3bd3d34261dfd0c7bb631306031f3bb2ec6213be1db7d2458ca9aacbe95f8e"
+    }
+  ],
+  "total_accepted": 525,
+  "stipulated_total_units": 840,
+  "scope": "warm Python CPU only; synthetic units residual and independent previous context declaration+frame chain, not energy/currency",
+  "actual_gpu_runs": 0,
+  "actual_qpu_runs": 0,
+  "actual_model_runs": 0,
+  "comparison_validated": false,
+  "energy_j": null,
+  "memory_bytes": null,
+  "cost": null
+}
