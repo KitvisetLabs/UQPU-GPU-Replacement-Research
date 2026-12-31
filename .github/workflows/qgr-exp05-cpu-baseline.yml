@@ -164,6 +164,8 @@ on:
       - "benchmarks/experiments/qgr_exp05_frame_predecessor_content_scope.py"
       - "benchmarks/experiments/scm_gate002_selection_holdout_null.py"
       - "benchmarks/experiments/scm_gate002_selected_holdout_overlap_count.py"
+      - "benchmarks/experiments/scm_gate002_overlap_position_selection.py"
+      - "benchmarks/experiments/qgr_exp05_frame_task_context_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_expectation_provenance_pair.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   pull_request:
@@ -329,6 +331,8 @@ on:
       - "benchmarks/experiments/qgr_exp05_frame_predecessor_content_scope.py"
       - "benchmarks/experiments/scm_gate002_selection_holdout_null.py"
       - "benchmarks/experiments/scm_gate002_selected_holdout_overlap_count.py"
+      - "benchmarks/experiments/scm_gate002_overlap_position_selection.py"
+      - "benchmarks/experiments/qgr_exp05_frame_task_context_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_expectation_provenance_pair.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
   workflow_dispatch:
@@ -672,6 +676,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_selected_holdout_overlap_count.py
       - name: Test expectation provenance pair
         run: python benchmarks/experiments/qgr_exp05_frame_expectation_provenance_pair.py
+      - name: Test SCM overlap position selection
+        run: python benchmarks/experiments/scm_gate002_overlap_position_selection.py
+      - name: Test task context scope
+        run: python benchmarks/experiments/qgr_exp05_frame_task_context_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
