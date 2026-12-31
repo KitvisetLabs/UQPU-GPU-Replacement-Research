@@ -1,3 +1,3 @@
 # R186 B SCM chain scope
 
-Independent ordinary synthetic scope binds ancestry chain, typed count, domain and revision. Focused 32 groups, 31 cases/group; R180 1056 and R170 1088 retained. No sensing, communication or entity claims. Actual host source CI pending.
+Independent ordinary synthetic scope binds ancestry chain, typed count, domain and revision. Focused 32 groups, 31 cases/group; R180 1056 and R170 1088 retained. No sensing, communication or entity claims. Actual source 6ce328bd3702c8e38f30269e023651c5a33ece72, scoped run [53013568004](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53013568004), both jobs succeeded. B SCM 992 focused rows / 64 accepted / 928 held; A W36 525 accepts / 840 stipulated units / 49 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-chain-scope-2026-12-31.json
