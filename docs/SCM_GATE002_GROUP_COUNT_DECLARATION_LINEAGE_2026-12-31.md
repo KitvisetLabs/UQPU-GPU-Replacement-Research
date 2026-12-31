@@ -1,3 +1,3 @@
 # R192 B SCM declaration lineage
 
-Independent ordinary synthetic declaration lineage binds prior scope, adjacent revisions and group. Focused 32 groups, 27 cases/group. R191 failure and corrected actual, R190/R189 focused and R187/R180/R170 preserved. No sensing, communication or entity claims. Actual host source CI pending.
+Independent ordinary synthetic declaration lineage binds prior scope, adjacent revisions and group. Focused 32 groups, 27 cases/group. R191 failure and corrected actual, R190/R189 focused and R187/R180/R170 preserved. No sensing, communication or entity claims. Actual source 20fe06dad4789e861a0b6e09e3a167325fe71bab, scoped run [53022006283](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53022006283), both jobs succeeded. B SCM 864 focused rows / 64 accepted / 800 held; A W42 525 accepts / 840 stipulated units / 61 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-declaration-lineage-2026-12-31.json
