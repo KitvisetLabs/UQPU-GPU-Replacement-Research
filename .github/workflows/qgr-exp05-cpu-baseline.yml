@@ -216,6 +216,8 @@ on:
       - "benchmarks/experiments/scm_gate002_group_context_lineage.py"
       - "benchmarks/experiments/scm_gate002_group_context_chain.py"
       - "benchmarks/experiments/scm_gate002_group_context_frame.py"
+      - "benchmarks/experiments/scm_gate002_group_frame_manifest.py"
+      - "benchmarks/experiments/qgr_exp05_w25_frame_declaration.py"
       - "benchmarks/experiments/qgr_exp05_w24_lineage_frame.py"
       - "benchmarks/experiments/qgr_exp05_w23_context_frame.py"
       - "benchmarks/experiments/qgr_exp05_w22_context_chain.py"
@@ -485,6 +487,8 @@ on:
       - "benchmarks/experiments/scm_gate002_group_context_lineage.py"
       - "benchmarks/experiments/scm_gate002_group_context_chain.py"
       - "benchmarks/experiments/scm_gate002_group_context_frame.py"
+      - "benchmarks/experiments/scm_gate002_group_frame_manifest.py"
+      - "benchmarks/experiments/qgr_exp05_w25_frame_declaration.py"
       - "benchmarks/experiments/qgr_exp05_w24_lineage_frame.py"
       - "benchmarks/experiments/qgr_exp05_w23_context_frame.py"
       - "benchmarks/experiments/qgr_exp05_w22_context_chain.py"
@@ -1088,6 +1092,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_context_frame.py
       - name: Test original EXP05 W24 lineage frame
         run: python benchmarks/experiments/qgr_exp05_w24_lineage_frame.py
+      - name: Test SCM group frame manifest
+        run: python benchmarks/experiments/scm_gate002_group_frame_manifest.py
+      - name: Test original EXP05 W25 frame declaration
+        run: python benchmarks/experiments/qgr_exp05_w25_frame_declaration.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
