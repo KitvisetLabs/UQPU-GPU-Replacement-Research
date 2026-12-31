@@ -1,0 +1,22 @@
+name: R164 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r164-host-evidence.yml"
+permissions:
+  contents: read
+jobs:
+  scm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a5ab4c439a00492ae244ee4c0ca8b3cf69282b60
+      - run: python benchmarks/experiments/scm_gate002_margin_type_scope.py
+  w14:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a5ab4c439a00492ae244ee4c0ca8b3cf69282b60
+      - run: python benchmarks/experiments/qgr_exp05_w14_source_manifest.py
