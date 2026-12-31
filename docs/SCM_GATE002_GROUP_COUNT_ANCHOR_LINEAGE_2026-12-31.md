@@ -1,3 +1,3 @@
 # R195 B SCM anchor lineage
 
-Independent ordinary synthetic anchor lineage binds prior scope, adjacent revisions and group. Focused 32 groups, 33 cases/group; prior focused, full and failed controls preserved. No sensing, communication or entity claims. Actual host source CI pending.
+Independent ordinary synthetic anchor lineage binds prior scope, adjacent revisions and group. Focused 32 groups, 33 cases/group; prior focused, full and failed controls preserved. No sensing, communication or entity claims. Actual source 4775d0e66cef0adc69c59576bfd6d2cdcb2a687b, scoped run [53026194484](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53026194484), both jobs succeeded. B SCM 1056 focused rows / 64 accepted / 992 held; A W45 525 accepts / 840 stipulated units / 67 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-anchor-lineage-2026-12-31.json
