@@ -813,3 +813,5 @@ A [W50](docs/QGR_EXP05_W50_COUNT_ANCESTRY_LINEAGE_SCOPE_2026-12-31.md); B [SCM](
 A [W51](docs/QGR_EXP05_W51_COUNT_ANCESTRY_CHAIN_2026-12-31.md); B [SCM](docs/SCM_GATE002_GROUP_COUNT_NEXT_ANCESTRY_CHAIN_2026-12-31.md); [watch](docs/model-registry/r201-publisher-watch.json). Prior scopes and R191 failure preserved. Corrected source 7c920fe2de7bee2e1d3f239ea3f5e0b7aa4c638d, scoped run53035298769 both jobs success; B SCM928/64/864, A W51 525/840/79 (synthetic host only). Historical R185 paths restored; corrected source only credited.
 
 R202: W52 separate original CPU tasks and B SCM separate ordinary synthetic group ancestry-scope controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. Next: read exact source-host receipts separately; preserve previous failure provenance.
+
+R202 actual narrow evidence archived: benchmarks/results/scm-gate002-r202-next-ancestry-scope.json; benchmarks/results/qgr-exp05-w52-r202-next-ancestry-scope.json; provenance benchmarks/results/r202-host-evidence-provenance.json. W52 pin ccaf4e5cf4249362e387bb622bfdba769dfcca0d18a31f069581136a30d523af.
