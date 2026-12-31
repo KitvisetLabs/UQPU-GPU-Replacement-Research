@@ -691,3 +691,6 @@ Original [W10](QGR_EXP05_W10_COST_SCOPE_2026-12-31.md) and distinct special [SCM
 
 ## R161
 Original [W11](QGR_EXP05_W11_COST_DOMAIN_2026-12-31.md) and distinct special [SCM boundary missingness](SCM_GATE002_BOUNDARY_MISSINGNESS_2026-12-31.md). Actual host [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52975252232); both independent packets archived. Next independent exact magnitude intervals and boundary missingness. Registry unchanged.
+
+## R162
+Original [W12](QGR_EXP05_W12_DOMAIN_RESIDUAL_2026-12-31.md) and distinct special [SCM margin scope](SCM_GATE002_BOUNDARY_MARGIN_SCOPE_2026-12-31.md). Actual host source CI pending. Next canonical rational interval tolerance scopes. Registry unchanged.
