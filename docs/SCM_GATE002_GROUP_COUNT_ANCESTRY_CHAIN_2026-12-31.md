@@ -1,3 +1,3 @@
-# R185 B SCM ancestry chain
+# R201 SCM next ancestry chain
 
-Independent ordinary synthetic ancestry chain binds prior scope, adjacent revisions, source and group. Focused 32 groups, 29 cases/group; R180 1056 and R170 1088 retained. No sensing, communication or entity claims. Actual source ae47f3f8ecad795f43a3d874489068abb795e5a4, scoped run [53011894508](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53011894508), both jobs succeeded. B SCM 928 focused rows / 64 accepted / 864 held; A W35 525 accepts / 840 stipulated units / 47 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-ancestry-chain-2026-12-31.json
+Independent ordinary synthetic adjacent revision/group binding, prior scope retained; no sensing or efficacy. Actual host source CI pending.
