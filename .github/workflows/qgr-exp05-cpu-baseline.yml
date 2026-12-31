@@ -1205,7 +1205,7 @@ jobs:
       - name: EXP05 W50 ancestry scope
         run: python benchmarks/experiments/qgr_exp05_w50_count_ancestry_lineage_scope.py
       - name: SCM R201 ancestry chain
-        run: python benchmarks/experiments/scm_gate002_group_count_ancestry_chain.py
+        run: python benchmarks/experiments/scm_gate002_group_count_next_ancestry_chain.py
       - name: EXP05 W51 ancestry chain
         run: python benchmarks/experiments/qgr_exp05_w51_count_ancestry_chain.py
       - name: Check clean checkout

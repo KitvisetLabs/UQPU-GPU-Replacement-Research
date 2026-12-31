@@ -3,7 +3,7 @@ on:
   push:
     paths:
       - ".github/workflows/r201-host-evidence.yml"
-      - "benchmarks/experiments/scm_gate002_group_count_ancestry_chain.py"
+      - "benchmarks/experiments/scm_gate002_group_count_next_ancestry_chain.py"
       - "benchmarks/experiments/qgr_exp05_w51_count_ancestry_chain.py"
 permissions:
   contents: read
@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ github.sha }}
-      - run: python benchmarks/experiments/scm_gate002_group_count_ancestry_chain.py
+      - run: python benchmarks/experiments/scm_gate002_group_count_next_ancestry_chain.py
   w51:
     runs-on: ubuntu-latest
     steps:
