@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R140: [marginal zero source band](docs/SCM_GATE002_MARGINAL_ZERO_SOURCE_BAND_2026-12-31.md) and [outside drift group support](docs/QGR_EXP05_FRAME_DRIFT_GROUP_SUPPORT_2026-12-31.md).
+
 R139: [marginal covariance scope](docs/SCM_GATE002_MARGINAL_COVARIANCE_SCOPE_2026-12-31.md) and [outside drift mixture support](docs/QGR_EXP05_FRAME_DRIFT_MIXTURE_SUPPORT_2026-12-31.md).
 
 R138: [aggregate covariance constraint](docs/SCM_GATE002_AGGREGATE_COVARIANCE_CONSTRAINT_2026-12-31.md) and [outside drift scheme mixture](docs/QGR_EXP05_FRAME_OUTSIDE_DRIFT_SCHEME_MIXTURE_2026-12-31.md).
