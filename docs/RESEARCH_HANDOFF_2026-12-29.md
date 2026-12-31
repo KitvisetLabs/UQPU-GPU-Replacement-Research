@@ -646,4 +646,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM coupled covariance budget grid](SCM_GATE002_COUPLED_COVARIANCE_BUDGET_GRID_2026-12-31.md) and [EXP05 drift latent interpolation](QGR_EXP05_FRAME_DRIFT_LATENT_INTERPOLATION_2026-12-31.md), actual CPU CI52955618517 passed, raw linked; [publisher watch](model-registry/r148-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R149 — 2026-12-31 ICT
-[SCM joint polygon continuous weight](SCM_GATE002_JOINT_POLYGON_CONTINUOUS_WEIGHT_2026-12-31.md) and [EXP05 drift latent moment bounds](QGR_EXP05_FRAME_DRIFT_LATENT_MOMENT_BOUNDS_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r149-publisher-watch.json). Strict canonical gates unchanged.
+[SCM joint polygon continuous weight](SCM_GATE002_JOINT_POLYGON_CONTINUOUS_WEIGHT_2026-12-31.md) and [EXP05 drift latent moment bounds](QGR_EXP05_FRAME_DRIFT_LATENT_MOMENT_BOUNDS_2026-12-31.md), actual CPU CI52957218877 passed, raw linked; [publisher watch](model-registry/r149-publisher-watch.json). Strict canonical gates unchanged.
