@@ -685,3 +685,6 @@ Original [W08](QGR_EXP05_W08_TASK_PROVENANCE_2026-12-31.md), distinct special [S
 
 ## R159
 Original [W09](QGR_EXP05_W09_SOURCE_DOMAIN_2026-12-31.md) and distinct special [SCM null reasons](SCM_GATE002_NULL_REASON_SCOPE_2026-12-31.md). Actual host [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52970767218); both independent packets archived. Next independent multiple-reason overlap and boundary equality. Registry unchanged.
+
+## R160
+Original [W10](QGR_EXP05_W10_COST_SCOPE_2026-12-31.md) and distinct special [SCM simultaneous flags](SCM_GATE002_NULL_REASON_OVERLAP_2026-12-31.md). Actual host source CI pending. Next exact boundary equality versus simultaneous reasons. Registry unchanged.
