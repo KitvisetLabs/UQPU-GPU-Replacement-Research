@@ -616,4 +616,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM aggregate covariance constraint](SCM_GATE002_AGGREGATE_COVARIANCE_CONSTRAINT_2026-12-31.md) and [EXP05 outside drift scheme mixture](QGR_EXP05_FRAME_OUTSIDE_DRIFT_SCHEME_MIXTURE_2026-12-31.md), actual CPU CI52941585665 passed, raw linked; [publisher watch](model-registry/r138-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R139 — 2026-12-31 ICT
-[SCM marginal covariance scope](SCM_GATE002_MARGINAL_COVARIANCE_SCOPE_2026-12-31.md) and [EXP05 drift mixture support](QGR_EXP05_FRAME_DRIFT_MIXTURE_SUPPORT_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r139-publisher-watch.json). Strict canonical gates unchanged.
+[SCM marginal covariance scope](SCM_GATE002_MARGINAL_COVARIANCE_SCOPE_2026-12-31.md) and [EXP05 drift mixture support](QGR_EXP05_FRAME_DRIFT_MIXTURE_SUPPORT_2026-12-31.md), actual CPU CI52943035331 passed, raw linked; [publisher watch](model-registry/r139-publisher-watch.json). Strict canonical gates unchanged.
