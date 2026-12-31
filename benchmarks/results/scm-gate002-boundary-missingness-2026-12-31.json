@@ -1,0 +1,10261 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_BOUNDARY_MISSINGNESS",
+  "rows": [
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "90df1bf8eff8bece0559382bc9aa418d51965c98763ee6adfadf10dedc9b33d2",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "e247754d1a14d2ce016cb751dc9a4f6f9a218f989ce7cde4951f474b838e9720",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "de48f66adbdc6176d238d9d33dc8c03ef10f1167f76c325feabcd9bf1f307b00",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "e02e2c3686f266245bb4aeeb2f40a6ea43e00b9613a374adb7c5c8e1f5a36941",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "5f8f509a2edc7a4e1b605ab3e7c4a959734cac9d0e51d3d66052eb6ef5b04d0e",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "58073c58eb2a7a81276a4a23368f3d061d08823650c935d98621223c08a27a6a",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "50fde251f4b7409bb6ed5dd5da3517e021793e8711ad9edfadf70704963c9a15",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "6de6e0d34e89d6c33ba97b5274109a662d417a08c860ac2dfedd977c42251dbe",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "640869836a572205989e5c73c2e434f6a9561d6f6dac6ce88232624a7a0c5fa9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "f297edf7389f8cbc8f1c86b53c355f7dd4cfd6a662d72dfee2edcb68b24cef5b",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "f20689d27d806f9d21ec3100156c2ea169eeed7f3dc92ec898cc9f33870406f4",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "184ad381538b8bf70b3025962c1a2dba6cbbd76149b39d82b616803660edf1ae",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "628f9ae5ad3658e7f5d20cf0600e3123f6247809e7b0bac2ce00b9b36914c7c1",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "359305971e3dd8e8a0e239215b03a2909715ccf59c9e0220e5e803a591c86c7f",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "b88cecbbe1fe290dea7ddc27c613a98f2921092c0c788aa39a8da4b893c928c0",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "b9aa2403e1cb04bb216ed62120ff1796e51dd41511651e7e1a91c60abad26579",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "656f72fc4ef5fd688c581aa606ce7cdc52247aa97ba5a01a15f38b2348b56cba",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "f780f5750b91c91e3897777e81ee463a4485ca0edbb6abbf70c58b8faa431e56",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "116f635ba66a72931c9882538b89e3d92e1d34cb8744211b70c3c2b9ac1e9459",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "22588e663010f6b6e56e22fc20e9f3d3eda7f6a813393788f40b92cb6a5fdbd0",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "b0191133f07d90e0c91eeb9c00c8522af94fd014574c92865e641f5ef58c9e9c",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "c8865d75ff321bae75f39092a24eef2d1fcf819b867f7cc60531c2afd02a87a7",
+      "boundary": [
+        [
+          "positive",
+          "positive"
+        ],
+        [
+          "zero",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "71f2d84d3eace375c34e7513758af12d98f52e3b7e540edfd50382f0a29b8d24",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "74874cf7a7508f6cea4ba6c461f208565dc6c165f0c98c3936946cca5be6b54c",
+      "boundary": [
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "negative"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "f7872d9043e8a548df28d6e00bb5b3d326f8a6f75a3c34f00344697dc331401e",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "f5c75d1fc7ead2adbe45086c7462c0adfa28b7a64bef9ff46a72e722f2aabc09",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "d8de7471dabe270fcecf07e4ec1cc1920a4770253d23e35f9245c39c1ef9fdb8",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "a5cd9a83f1794ae1bff7951c3b7fc953f392af7f01c4ae05e1a58faff789b5d9",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "cf6efb314310a8167050102c354ad930efc92b17dc859250484d7068883fbdce",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "b7d6ac6cb64d7c4b155c1549380dd8924d6487f37890d105f64a66b5e4845231",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "zero",
+          "positive"
+        ],
+        [
+          "positive",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "998ed98250c0cdbd790ff83252156d244dd9cf6bac139f6cbfc3d4bb7ae25791",
+      "boundary": [
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_source",
+      "result": "source-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_label",
+      "result": "missing-label-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "null_label",
+      "result": "boundary-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing_key",
+      "result": "missing-key-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 4
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "unknown_key",
+      "result": "key-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "altered",
+      "result": "payload-hold",
+      "declaration_pin": "3fb841ba90e569486c8b1b584a3908405e1727d03a220cae1073627b50963a8e",
+      "boundary": [
+        [
+          "negative",
+          "negative"
+        ],
+        [
+          "negative",
+          "positive"
+        ],
+        [
+          "negative",
+          "positive"
+        ]
+      ],
+      "candidate_count": 3
+    }
+  ],
+  "source_boundary_counts": {
+    "zero/positive": 27,
+    "negative/positive": 35,
+    "positive/positive": 12,
+    "negative/negative": 17,
+    "zero/negative": 5
+  },
+  "boundary_order": [
+    "support_slack",
+    "covariance_intersection_width"
+  ],
+  "scope": "ordinary synthetic exact sign/equality and explicit missingness controls",
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "measured_false_positive_rate": null
+}
