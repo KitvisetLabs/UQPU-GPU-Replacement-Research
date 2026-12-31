@@ -7,7 +7,7 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 - Added three exact research-reference-only model rows: NVIDIA CodonFM EnCodon-5B, EnCodon-5B-CDWT and Alpamayo2-Edge. Checkpoint-upload commits are pinned; no weight bytes were downloaded or hashed.
 - Corrected the existing DeepSeek-V4.1-Flash-1214 note: official 2026-12-14 release is open weights under MIT as well as a hosted API; HF lists 48 safetensors shards / about 510 GB. The previous “no weight evidence” note is superseded by the official file tree; local bytes remain unverified.
 - Added exact source heads for NVlabs/RADIO, NVIDIA-BioNeMo/CodonFM, NVlabs/alpamayo2-edge and deepseek-ai/deepseek-recipe. RADIO source code has a non-commercial NVIDIA Source Code License separate from C-RADIOv5 model-weight terms.
-- C-RADIOv5-B/H, Qwen4, Qwen4-FP4-Local, Nemotron 3.5 Decision and Wan2.2-Animate-2 were already represented; their license/runtime notes were refreshed without duplicate model rows. Wan2.7/Wan3.0 and GR00T 2/Nemotron 4 Super are recorded as hosted-only or announcement-only in the literature watch, not as open checkpoints.
+- C-RADIOv5-B/H, Qwen4, Qwen4-FP4-Local, Qwen3.8-FP4-Local, Nemotron 3.5 Decision and Wan2.2-Animate-2 were already represented; their license/runtime notes were refreshed without duplicate model rows. Wan2.7/Wan3.0 and GR00T 2/Nemotron 4 Super are recorded as hosted-only or announcement-only in the literature watch, not as open checkpoints.
 - [Full literature delta and reproducible next-task handoff](../literature_watch/2026-12-31-ai-model-publisher-watch.md). No model execution, weights download, paid API/QPU/cloud or project benchmark.
 
 ## R88 current intake — 291/291 full revision refs unchanged
