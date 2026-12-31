@@ -1,0 +1,11 @@
+{
+  "source_commit": "0f25bedc7d0df7313572f93dd7fb259b26bdfdf9",
+  "run": 53020372483,
+  "jobs": [
+    164171827493,
+    164171827826
+  ],
+  "conclusion": "failure",
+  "reason": "checkout SHA was accidentally changed by round substitution; no experiment executed",
+  "correction": "restore previously pinned exact checkout SHA 11bd71901bbe5b1630ceea73d27597364c9af683; experiment sources unchanged"
+}
