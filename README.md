@@ -1464,3 +1464,5 @@ A [W51](docs/QGR_EXP05_W51_COUNT_ANCESTRY_CHAIN_2026-12-31.md); B [SCM](docs/SCM
 R202 actual CI: [B SCM](benchmarks/results/scm-gate002-r202-next-ancestry-scope.json) 992/64/96; [A W52](benchmarks/results/qgr-exp05-w52-r202-next-ancestry-scope.json) 525/840/81. Scoped host only.
 
 - R203: W53 separate original CPU tasks and B SCM separate ordinary synthetic group ancestry-scope-lineage controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. [A W53](docs/QGR_EXP05_W53_R203_NEXT_ANCESTRY_SCOPE_LINEAGE.md) | [B SCM](docs/SCM_GATE002_R203_NEXT_ANCESTRY_SCOPE_LINEAGE.md).
+
+R203 actual CI: [B SCM](benchmarks/results/scm-gate002-r203-next-ancestry-scope-lineage.json) 1056/64/96; [A W53](benchmarks/results/qgr-exp05-w53-r203-next-ancestry-scope-lineage.json) 525/840/83. Scoped host only.
