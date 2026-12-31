@@ -1401,3 +1401,6 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 
 ### R182 — independent lanes
 - A W32 [expected count scope](docs/QGR_EXP05_W32_COUNT_EXPECTED_SCOPE_2026-12-31.md); B SCM [typed expected group count scope](docs/SCM_GATE002_GROUP_COUNT_EXPECTED_SCOPE_2026-12-31.md); [publisher watch](docs/model-registry/r182-publisher-watch.json). Prior cumulative R170 and failure provenance remain immutable. Actual source 7beebe871d7e7f4b8639c1034b54f87b9c5cbf44, scoped run [53007598704](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53007598704), both jobs succeeded. B SCM 736 focused rows / 64 accepted / 672 held; A W32 525 accepts / 840 stipulated units / 41 adverse controls.
+
+### R183 — independent lanes
+- A W33 [expected count ancestry](docs/QGR_EXP05_W33_COUNT_EXPECTED_ANCESTRY_2026-12-31.md); B SCM [typed expected group count ancestry](docs/SCM_GATE002_GROUP_COUNT_EXPECTED_ANCESTRY_2026-12-31.md); [publisher watch](docs/model-registry/r183-publisher-watch.json). Prior cumulative R170 and failure provenance remain immutable. R182 source all six UQ and both Kit workflows successful. Actual host source CI pending.
