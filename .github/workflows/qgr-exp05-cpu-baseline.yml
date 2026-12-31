@@ -184,6 +184,8 @@ on:
       - "benchmarks/experiments/scm_gate002_marginal_zero_source_band.py"
       - "benchmarks/experiments/scm_gate002_marginal_tolerance_scope.py"
       - "benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py"
+      - "benchmarks/experiments/scm_gate002_continuous_selected_bounds.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_conditional_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_group_support.py"
@@ -389,6 +391,8 @@ on:
       - "benchmarks/experiments/scm_gate002_marginal_zero_source_band.py"
       - "benchmarks/experiments/scm_gate002_marginal_tolerance_scope.py"
       - "benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py"
+      - "benchmarks/experiments/scm_gate002_continuous_selected_bounds.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_conditional_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_group_support.py"
@@ -832,6 +836,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py
       - name: Test outside drift scheme error budget
         run: python benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py
+      - name: Test SCM continuous selected bounds
+        run: python benchmarks/experiments/scm_gate002_continuous_selected_bounds.py
+      - name: Test outside drift pooled error ceiling
+        run: python benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
