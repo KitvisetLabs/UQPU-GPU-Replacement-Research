@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+[Selected candidate reuse versus independent held-out null (R121)](docs/SCM_GATE002_SELECTION_HOLDOUT_NULL_2026-12-31.md), and [EXP05 predecessor/content control](docs/QGR_EXP05_FRAME_PREDECESSOR_CONTENT_SCOPE_2026-12-31.md). Synthetic host-only pending CI; no entity, communication, physical hardware or performance claim.
+
 [Priority and source-scope handoff](docs/SCM_EVERY_CYCLE_PRIORITY_2026-12-31.md) · [five mandatory lanes](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md). Preserve SCM-1/2/3, no empirical claim without independent evidence.
 
 ## Start here — canonical research scope and priority

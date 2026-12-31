@@ -1,0 +1,4 @@
+# EXP05 frame predecessor/content scope (2026-12-31 ICT)
+Research owner: Kanutsanan Pongpanna. Lane A, C interface.
+
+[R120 continuity](QGR_EXP05_FRAME_MANIFEST_CONTINUITY_SCOPE_2026-12-31.md) source a94cf375204c36afd3f714f02fd12883ac469878. Add a declared predecessor digest and independent expected successor digest to toy manifests. Predicted control: self-rehashed wrong predecessor denied by relation; self-rehashed drift with a correct predecessor passes if caller supplies its own expected successor; independent successor expectation denies. Relational consistency and authorized content are different. No protected source, actual authority, model, hardware, performance, or relaxed strict inverse gate. Run `python benchmarks/experiments/qgr_exp05_frame_predecessor_content_scope.py`. Proposed until immutable CPU CI. Abhidhamma conditional/reverse method is not physical proof. Next compare genuinely independent expectation provenance.

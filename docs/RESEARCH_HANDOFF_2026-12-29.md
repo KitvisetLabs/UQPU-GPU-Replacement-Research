@@ -557,4 +557,7 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 [EXP05 frame manifest version/epoch](QGR_EXP05_FRAME_MANIFEST_VERSION_EPOCH_SCOPE_2026-12-31.md) and [SCM partial lower support](SCM_GATE002_PARTIAL_LOWER_SUPPORT_SCOPE_2026-12-31.md); all canonical lanes and strict gates unchanged. Actual CPU CI52831024621 success; linked raw version/epoch and SCM controls. Independent scope denies cross version/epoch; extra stipulated lower support restores budget2 minimum1 in18 scenarios. No actual sensing, hardware or authority.
 
 ### 2026-12-31 ICT — R120 (Kanutsanan Pongpanna)
-[EXP05 frame continuity](QGR_EXP05_FRAME_MANIFEST_CONTINUITY_SCOPE_2026-12-31.md) and [SCM lower support count uncertainty](SCM_GATE002_LOWER_SUPPORT_COUNT_UNCERTAINTY_2026-12-31.md); canonical lanes and strict gates unchanged. Source staged for actual host CI; no result yet.
+[EXP05 frame continuity](QGR_EXP05_FRAME_MANIFEST_CONTINUITY_SCOPE_2026-12-31.md) and [SCM lower support count uncertainty](SCM_GATE002_LOWER_SUPPORT_COUNT_UNCERTAINTY_2026-12-31.md); canonical lanes and strict gates unchanged. Actual immutable CPU CI52832592702 passed; archived both raw result files. No actual sensing, hardware or authority.
+
+### 2026-12-31 ICT — R121 (Kanutsanan Pongpanna)
+[EXP05 predecessor/content scope](QGR_EXP05_FRAME_PREDECESSOR_CONTENT_SCOPE_2026-12-31.md) and [SCM selected reuse/independent held-out null](SCM_GATE002_SELECTION_HOLDOUT_NULL_2026-12-31.md), all canonical lanes and strict gates unchanged; source staged for CI. SCM retains E0/E1 only. R120 verified independently from logs; R121 arithmetic precheck, host CI pending.
