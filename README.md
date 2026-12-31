@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R149: [joint polygon continuous weight](docs/SCM_GATE002_JOINT_POLYGON_CONTINUOUS_WEIGHT_2026-12-31.md) and [outside drift latent moment bounds](docs/QGR_EXP05_FRAME_DRIFT_LATENT_MOMENT_BOUNDS_2026-12-31.md).
+
 R148: [coupled covariance budget grid](docs/SCM_GATE002_COUPLED_COVARIANCE_BUDGET_GRID_2026-12-31.md) and [outside drift latent interpolation](docs/QGR_EXP05_FRAME_DRIFT_LATENT_INTERPOLATION_2026-12-31.md).
 
 R147: [covariance radius gap sensitivity](docs/SCM_GATE002_COVARIANCE_RADIUS_GAP_SENSITIVITY_2026-12-31.md) and [outside drift coupled rate scenarios](docs/QGR_EXP05_FRAME_DRIFT_COUPLED_RATE_SCENARIOS_2026-12-31.md).

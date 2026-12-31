@@ -190,6 +190,8 @@ on:
       - "benchmarks/experiments/scm_gate002_stationary_selected_union.py"
       - "benchmarks/experiments/scm_gate002_covariance_radius_gap_sensitivity.py"
       - "benchmarks/experiments/scm_gate002_coupled_covariance_budget_grid.py"
+      - "benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_interpolation.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_coupled_rate_scenarios.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_continuous_rate_polytope.py"
@@ -407,6 +409,8 @@ on:
       - "benchmarks/experiments/scm_gate002_stationary_selected_union.py"
       - "benchmarks/experiments/scm_gate002_covariance_radius_gap_sensitivity.py"
       - "benchmarks/experiments/scm_gate002_coupled_covariance_budget_grid.py"
+      - "benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_interpolation.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_coupled_rate_scenarios.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_continuous_rate_polytope.py"
@@ -880,6 +884,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_coupled_covariance_budget_grid.py
       - name: Test outside drift latent interpolation
         run: python benchmarks/experiments/qgr_exp05_frame_drift_latent_interpolation.py
+      - name: Test SCM joint polygon continuous weight
+        run: python benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py
+      - name: Test outside drift latent moment bounds
+        run: python benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
