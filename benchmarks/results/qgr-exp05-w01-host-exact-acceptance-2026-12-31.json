@@ -1,0 +1,115 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_W01_EXACT_ACCEPTANCE",
+  "fixture": [
+    [
+      "convert_m_to_mm",
+      "3/8",
+      "375"
+    ],
+    [
+      "convert_h_to_s",
+      "7/4",
+      "6300"
+    ],
+    [
+      "sum",
+      "13/9,5/6",
+      "41/18"
+    ],
+    [
+      "multiply",
+      "9/14,21/5",
+      "27/10"
+    ],
+    [
+      "parse_count",
+      "{\"x\":[1,2,3],\"y\":0}",
+      "3"
+    ],
+    [
+      "parse_value",
+      "{\"value\":\"37/12\"}",
+      "37/12"
+    ]
+  ],
+  "baseline": {
+    "accepted": 6,
+    "outputs": [
+      "375",
+      "6300",
+      "41/18",
+      "27/10",
+      "3",
+      "37/12"
+    ],
+    "sha256": "0a0041162871cdd44e263924f669d80c2d97121cbd8d1f3035653becae673d1c"
+  },
+  "cold_runs": [
+    {
+      "wall_ns": 27916757,
+      "accepted": 6,
+      "boundary": "Python process startup + task execution + stdout capture"
+    },
+    {
+      "wall_ns": 26375612,
+      "accepted": 6,
+      "boundary": "Python process startup + task execution + stdout capture"
+    },
+    {
+      "wall_ns": 26008900,
+      "accepted": 6,
+      "boundary": "Python process startup + task execution + stdout capture"
+    },
+    {
+      "wall_ns": 27366423,
+      "accepted": 6,
+      "boundary": "Python process startup + task execution + stdout capture"
+    },
+    {
+      "wall_ns": 27177709,
+      "accepted": 6,
+      "boundary": "Python process startup + task execution + stdout capture"
+    }
+  ],
+  "warm_runs": [
+    {
+      "wall_ns": 2102080,
+      "accepted": 600,
+      "boundary": "in-process 100 fixture repetitions + exact acceptance check"
+    },
+    {
+      "wall_ns": 1964189,
+      "accepted": 600,
+      "boundary": "in-process 100 fixture repetitions + exact acceptance check"
+    },
+    {
+      "wall_ns": 1987144,
+      "accepted": 600,
+      "boundary": "in-process 100 fixture repetitions + exact acceptance check"
+    },
+    {
+      "wall_ns": 1968398,
+      "accepted": 600,
+      "boundary": "in-process 100 fixture repetitions + exact acceptance check"
+    },
+    {
+      "wall_ns": 1992061,
+      "accepted": 600,
+      "boundary": "in-process 100 fixture repetitions + exact acceptance check"
+    }
+  ],
+  "negative_controls": [
+    "unknown",
+    "parse_value",
+    "sum",
+    "wrong_expected_output"
+  ],
+  "total_accepted": 3030,
+  "actual_gpu_runs": 0,
+  "actual_qpu_runs": 0,
+  "actual_model_runs": 0,
+  "energy_j": null,
+  "memory_bytes": null,
+  "cost": null,
+  "comparison_validated": false
+}
