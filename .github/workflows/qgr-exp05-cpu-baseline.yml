@@ -206,6 +206,8 @@ on:
       - "benchmarks/experiments/scm_gate002_boundary_margin_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_component_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_type_scope.py"
+      - "benchmarks/experiments/scm_gate002_margin_canonical_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w15_route_source.py"
       - "benchmarks/experiments/qgr_exp05_w14_source_manifest.py"
       - "benchmarks/experiments/qgr_exp05_w13_manifest_residual.py"
       - "benchmarks/experiments/qgr_exp05_w12_domain_residual.py"
@@ -455,6 +457,8 @@ on:
       - "benchmarks/experiments/scm_gate002_boundary_margin_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_component_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_type_scope.py"
+      - "benchmarks/experiments/scm_gate002_margin_canonical_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w15_route_source.py"
       - "benchmarks/experiments/qgr_exp05_w14_source_manifest.py"
       - "benchmarks/experiments/qgr_exp05_w13_manifest_residual.py"
       - "benchmarks/experiments/qgr_exp05_w12_domain_residual.py"
@@ -1008,6 +1012,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_margin_type_scope.py
       - name: Test original EXP05 W14 source manifest
         run: python benchmarks/experiments/qgr_exp05_w14_source_manifest.py
+      - name: Test SCM margin canonical scope
+        run: python benchmarks/experiments/scm_gate002_margin_canonical_scope.py
+      - name: Test original EXP05 W15 route source
+        run: python benchmarks/experiments/qgr_exp05_w15_route_source.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

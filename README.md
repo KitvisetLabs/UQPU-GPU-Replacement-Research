@@ -43,6 +43,11 @@
 - Special B: [SCM typed margin scope](docs/SCM_GATE002_MARGIN_TYPE_SCOPE_2026-12-31.md).
 - Shared model dependency: [publisher watch](docs/model-registry/r164-publisher-watch.json); no duplicate credit.
 
+## R165 separate original and special research
+- Original A: [EXP05 W15](docs/QGR_EXP05_W15_ROUTE_SOURCE_2026-12-31.md).
+- Special B: [SCM canonical margins](docs/SCM_GATE002_MARGIN_CANONICAL_SCOPE_2026-12-31.md).
+- Shared model dependency: [publisher watch](docs/model-registry/r165-publisher-watch.json); no duplicate credit.
+
 ## SCM — mandatory substantive research each cycle
 
 R155 separate special [SCM grid identity manifest](docs/SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md); original [EXP05 W05 frame version acceptance](docs/QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md) independently scoped.
