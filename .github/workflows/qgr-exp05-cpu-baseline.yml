@@ -198,6 +198,8 @@ on:
       - "benchmarks/experiments/scm_gate002_grid_omission_hold.py"
       - "benchmarks/experiments/scm_gate002_grid_identity_manifest.py"
       - "benchmarks/experiments/scm_gate002_grid_origin_config.py"
+      - "benchmarks/experiments/scm_gate002_declaration_payload_identity.py"
+      - "benchmarks/experiments/qgr_exp05_w07_provenance_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w06_lineage_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w05_frame_version_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w04_manifest_acceptance.py"
@@ -431,6 +433,8 @@ on:
       - "benchmarks/experiments/scm_gate002_grid_omission_hold.py"
       - "benchmarks/experiments/scm_gate002_grid_identity_manifest.py"
       - "benchmarks/experiments/scm_gate002_grid_origin_config.py"
+      - "benchmarks/experiments/scm_gate002_declaration_payload_identity.py"
+      - "benchmarks/experiments/qgr_exp05_w07_provenance_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w06_lineage_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w05_frame_version_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w04_manifest_acceptance.py"
@@ -944,6 +948,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_grid_origin_config.py
       - name: Test original EXP05 W06 lineage acceptance
         run: python benchmarks/experiments/qgr_exp05_w06_lineage_acceptance.py
+      - name: Test SCM declaration payload identity
+        run: python benchmarks/experiments/scm_gate002_declaration_payload_identity.py
+      - name: Test original EXP05 W07 provenance acceptance
+        run: python benchmarks/experiments/qgr_exp05_w07_provenance_acceptance.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
