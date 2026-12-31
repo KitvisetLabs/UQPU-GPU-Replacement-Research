@@ -1,0 +1,6 @@
+# SCM synthetic joint inclusion-score support, R134
+Research owner: Kanutsanan Pongpanna. [R133](SCM_GATE002_MINIMUM_SUPPORT_SCOPE_2026-12-31.md) exact c522b3d31776e00ebf39fb35ecf9d64856f9ff48.
+
+**สรุปไทย:** แม้รู้สัดส่วนการคัดกรองและตัวหารขั้นต่ำ ก็ยังไม่ทราบความสัมพันธ์ระหว่างผลผ่านเกณฑ์และการคัดกรอง หากไม่สมมติความเป็นอิสระ ต้องใช้ขอบเขตการแจกแจงร่วม ซึ่งกว้างกว่าแบบจำลองอิสระเดิม ไม่ใช่ผลตรวจวัดจริง
+
+R129 profile score marginals rA=1507/6320,rB=4083/6320; extra inclusion marginals sa,sb stipulated, not independent of score. Fréchet joint mass bounds max(0,r+s-1)..min(r,s). Source B weight w∈[1/4,3/4], require d=(1-w)sa+w sb≥τ. Optimize ratio of affine endpoints over feasible w (denominator positive). Equal sa=sb=1/2, τ1/2 joint923/12640..10987/12640 vs independent2151/6320..3439/6320; τ9/16 impossible. Unequal sa1/4,sb3/4, τ1/2 restrict w1/2..3/4, joint2503/6320..559/632; τ5/8 w3/4 joint7509/15800..3439/3950, τ3/4 impossible. These are sharp stipulated binary marginal bounds, not estimated or measured. E0/E1 only; no actual sensing/entity/people/communication. Cropper et al. [DOI10.1167/jov.20.10.11](https://doi.org/10.1167/jov.20.10.11) CC BY4.0 contextual only. Run `python benchmarks/experiments/scm_gate002_joint_inclusion_support.py`, host CI pending. Next partial knowledge of joint dependence, keep source/measurement null.

@@ -599,3 +599,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R133 — 2026-12-31 ICT
 [SCM minimum support](SCM_GATE002_MINIMUM_SUPPORT_SCOPE_2026-12-31.md) and [EXP05 subset cardinality](QGR_EXP05_FRAME_CHECKPOINT_SUBSET_CARDINALITY_2026-12-31.md), actual CPU CI52934720807 passed, raw linked; [publisher watch](model-registry/r133-publisher-watch.json). Strict canonical gates unchanged.
+
+### R134 — 2026-12-31 ICT
+[SCM joint inclusion support](SCM_GATE002_JOINT_INCLUSION_SUPPORT_2026-12-31.md) and [EXP05 uncertain suffix](QGR_EXP05_FRAME_UNCERTAIN_CHANGED_SUFFIX_2026-12-31.md), CI pending; [publisher watch](model-registry/r134-publisher-watch.json). Strict canonical gates unchanged.
