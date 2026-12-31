@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R147: [covariance radius gap sensitivity](docs/SCM_GATE002_COVARIANCE_RADIUS_GAP_SENSITIVITY_2026-12-31.md) and [outside drift coupled rate scenarios](docs/QGR_EXP05_FRAME_DRIFT_COUPLED_RATE_SCENARIOS_2026-12-31.md).
+
 R146: [stationary selected union](docs/SCM_GATE002_STATIONARY_SELECTED_UNION_2026-12-31.md) and [outside drift continuous rate polytope](docs/QGR_EXP05_FRAME_DRIFT_CONTINUOUS_RATE_POLYTOPE_2026-12-31.md).
 
 R145: [reverse stationary certificate](docs/SCM_GATE002_REVERSE_STATIONARY_CERTIFICATE_2026-12-31.md) and [outside drift joint rate uncertainty](docs/QGR_EXP05_FRAME_DRIFT_JOINT_RATE_UNCERTAINTY_2026-12-31.md).

@@ -638,3 +638,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R146 — 2026-12-31 ICT
 [SCM stationary selected union](SCM_GATE002_STATIONARY_SELECTED_UNION_2026-12-31.md) and [EXP05 drift continuous rate polytope](QGR_EXP05_FRAME_DRIFT_CONTINUOUS_RATE_POLYTOPE_2026-12-31.md), actual CPU CI52953014136 passed, raw linked; [publisher watch](model-registry/r146-publisher-watch.json). Strict canonical gates unchanged.
+
+### R147 — 2026-12-31 ICT
+[SCM covariance radius gap sensitivity](SCM_GATE002_COVARIANCE_RADIUS_GAP_SENSITIVITY_2026-12-31.md) and [EXP05 drift coupled rate scenarios](QGR_EXP05_FRAME_DRIFT_COUPLED_RATE_SCENARIOS_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r147-publisher-watch.json). Strict canonical gates unchanged.

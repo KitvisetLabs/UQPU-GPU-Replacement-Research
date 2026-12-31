@@ -1,0 +1,5 @@
+# Outside drift coupled finite rate scenarios — R147
+
+Research owner: Kanutsanan Pongpanna. เปรียบเทียบกรณีที่อัตราสองตัวแปรผูกกันในตัวอย่างจำลองกับกล่องความไม่แน่นอนอิสระ
+
+R146 independent rectangular uncertainty gave possible and robust continuous source fractions. R147 restricts endpoints to two explicitly coupled scenarios per label: aligned favorable/adverse, cross favorable/adverse, same-direction eligibility/error. Each scenario has affine support/error constraints; possible is union of the two feasible λ intervals, robust intersection. These finite coupled scenario sets are subsets of the R146 independent box, so possible cannot expand and robust cannot shrink relative to that box, but they do not assert that any coupling is physically correct. No continuous latent interpolation or estimated correlation. Zero eligibility structural, no real protected history, authority, hardware/device or model inference. Actual host source CI pending. Next: shared latent interpolation with interior stationary-point checks.
