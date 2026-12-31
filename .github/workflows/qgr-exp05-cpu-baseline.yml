@@ -1160,6 +1160,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_lineage_ancestry.py
       - name: EXP05 W39 lineage ancestry
         run: python benchmarks/experiments/qgr_exp05_w39_count_lineage_ancestry.py
+      - name: SCM R190 ancestry declaration
+        run: python benchmarks/experiments/scm_gate002_group_count_ancestry_declaration.py
+      - name: EXP05 W40 ancestry declaration
+        run: python benchmarks/experiments/qgr_exp05_w40_count_ancestry_declaration.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

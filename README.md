@@ -1422,3 +1422,6 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 
 ### R189 — independent lanes
 - A W39 [lineage ancestry](docs/QGR_EXP05_W39_COUNT_LINEAGE_ANCESTRY_2026-12-31.md); B SCM [group lineage ancestry](docs/SCM_GATE002_GROUP_COUNT_LINEAGE_ANCESTRY_2026-12-31.md); [publisher watch](docs/model-registry/r189-publisher-watch.json). R187 focused1056 distinct from R180 full1056/R1701088. R188 all source checks success. Actual source 10866a118719c8ce00c95936cff2d38bd48109de, scoped run [53017937187](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53017937187), both jobs succeeded. B SCM 672 focused rows / 64 accepted / 608 held; A W39 525 accepts / 840 stipulated units / 55 adverse controls.
+
+### R190 — independent lanes
+- A W40 [ancestry declaration](docs/QGR_EXP05_W40_COUNT_ANCESTRY_DECLARATION_2026-12-31.md); B SCM [group ancestry declaration](docs/SCM_GATE002_GROUP_COUNT_ANCESTRY_DECLARATION_2026-12-31.md); [publisher watch](docs/model-registry/r190-publisher-watch.json). R189 focused672/R187 focused1056 distinct from R180 full1056/R1701088. R189 broad CPU53017937180 success, invariant pending initially. Actual host source CI pending.
