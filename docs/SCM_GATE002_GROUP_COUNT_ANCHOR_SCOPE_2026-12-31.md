@@ -1,3 +1,3 @@
 # R194 B SCM anchor scope
 
-Independent ordinary synthetic anchor scope binds declaration anchor, group, typed count and revision. Focused 32 groups, 31 cases/group; older focused, full and failed controls preserved. No sensing, communication or entity claims. Actual host source CI pending.
+Independent ordinary synthetic anchor scope binds declaration anchor, group, typed count and revision. Focused 32 groups, 31 cases/group; older focused, full and failed controls preserved. No sensing, communication or entity claims. Actual source 7ddbe16f04cc4b8fe96b5e1b03c851d1fb9b85a8, scoped run [53024480221](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53024480221), both jobs succeeded. B SCM 992 focused rows / 64 accepted / 928 held; A W44 525 accepts / 840 stipulated units / 65 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-anchor-scope-2026-12-31.json
