@@ -1,3 +1,3 @@
 # R189 B SCM lineage scope ancestry
 
-Independent ordinary synthetic lineage ancestry binds prior scope, revisions and group. Focused 32 groups, 21 cases/group; R187 focused1056 distinct from R180 full1056 and R170 full1088; all retained. No sensing, communication or entity claims. Actual host source CI pending.
+Independent ordinary synthetic lineage ancestry binds prior scope, revisions and group. Focused 32 groups, 21 cases/group; R187 focused1056 distinct from R180 full1056 and R170 full1088; all retained. No sensing, communication or entity claims. Actual source 10866a118719c8ce00c95936cff2d38bd48109de, scoped run [53017937187](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53017937187), both jobs succeeded. B SCM 672 focused rows / 64 accepted / 608 held; A W39 525 accepts / 840 stipulated units / 55 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-lineage-ancestry-2026-12-31.json
