@@ -787,3 +787,6 @@ Original [W27](QGR_EXP05_W27_TYPED_FRAME_COUNT_2026-12-31.md) and distinct speci
 
 ### R193 — independent lanes
 - A W43 [declaration anchor](docs/QGR_EXP05_W43_COUNT_DECLARATION_ANCHOR_2026-12-31.md); B SCM [group declaration anchor](docs/SCM_GATE002_GROUP_COUNT_DECLARATION_ANCHOR_2026-12-31.md); [publisher watch](docs/model-registry/r193-publisher-watch.json). R191 initial checkout failure and corrected actual preserved; R192 broad CPU53022006309 success, invariant initially queued. Actual source 477a3699cebb28b70bf7bd97ffb9c312f1b57ffb, scoped run [53023191769](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53023191769), both jobs succeeded. B SCM 928 focused rows / 64 accepted / 864 held; A W43 525 accepts / 840 stipulated units / 63 adverse controls.
+
+### R194 — independent lanes
+- A W44 [anchor scope](docs/QGR_EXP05_W44_COUNT_ANCHOR_SCOPE_2026-12-31.md); B SCM [group anchor scope](docs/SCM_GATE002_GROUP_COUNT_ANCHOR_SCOPE_2026-12-31.md); [publisher watch](docs/model-registry/r194-publisher-watch.json). R191 original failure and corrected actual preserved; R193 broad CPU53023191690 success, invariant initially pending. Actual host source CI pending.
