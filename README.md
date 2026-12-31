@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+[R127 stipulated block bias](docs/SCM_GATE002_BLOCK_BIAS_SENSITIVITY_2026-12-31.md) · [EXP05 source rollback](docs/QGR_EXP05_FRAME_SOURCE_ROLLBACK_SCOPE_2026-12-31.md). Synthetic only, CI pending.
+
 [R126 uncertain block partition](docs/SCM_GATE002_PARTIAL_PARTITION_BOUNDS_2026-12-31.md) · [EXP05 source continuity](docs/QGR_EXP05_FRAME_SOURCE_REVISION_CONTINUITY_2026-12-31.md). Synthetic only; actual CPU CI52925428033 passed.
 
 [R125 independent nuisance blocks](docs/SCM_GATE002_INDEPENDENT_BLOCK_PARTITION_2026-12-31.md) · [EXP05 source revision](docs/QGR_EXP05_FRAME_DECLARATION_SOURCE_REVISION_2026-12-31.md). Synthetic only; actual CPU CI52924316041 passed.

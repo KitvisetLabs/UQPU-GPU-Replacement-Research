@@ -578,3 +578,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R126 — 2026-12-31 ICT
 [SCM partial partition](SCM_GATE002_PARTIAL_PARTITION_BOUNDS_2026-12-31.md) and [EXP05 source continuity](QGR_EXP05_FRAME_SOURCE_REVISION_CONTINUITY_2026-12-31.md), actual CPU CI52925428033 passed, raw linked; [publisher watch](model-registry/r126-publisher-watch.json). Strict canonical gates unchanged.
+
+### R127 — 2026-12-31 ICT
+[SCM block bias](SCM_GATE002_BLOCK_BIAS_SENSITIVITY_2026-12-31.md) and [EXP05 source rollback](QGR_EXP05_FRAME_SOURCE_ROLLBACK_SCOPE_2026-12-31.md), CI pending; [publisher watch](model-registry/r127-publisher-watch.json). Strict canonical gates unchanged.
