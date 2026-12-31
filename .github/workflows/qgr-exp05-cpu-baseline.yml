@@ -165,6 +165,8 @@ on:
       - "benchmarks/experiments/scm_gate002_selection_holdout_null.py"
       - "benchmarks/experiments/scm_gate002_selected_holdout_overlap_count.py"
       - "benchmarks/experiments/scm_gate002_overlap_position_selection.py"
+      - "benchmarks/experiments/scm_gate002_shared_nuisance_holdout.py"
+      - "benchmarks/experiments/qgr_exp05_frame_task_declaration_pin.py"
       - "benchmarks/experiments/qgr_exp05_frame_task_context_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_expectation_provenance_pair.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
@@ -332,6 +334,8 @@ on:
       - "benchmarks/experiments/scm_gate002_selection_holdout_null.py"
       - "benchmarks/experiments/scm_gate002_selected_holdout_overlap_count.py"
       - "benchmarks/experiments/scm_gate002_overlap_position_selection.py"
+      - "benchmarks/experiments/scm_gate002_shared_nuisance_holdout.py"
+      - "benchmarks/experiments/qgr_exp05_frame_task_declaration_pin.py"
       - "benchmarks/experiments/qgr_exp05_frame_task_context_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_expectation_provenance_pair.py"
       - ".github/workflows/qgr-exp05-cpu-baseline.yml"
@@ -680,6 +684,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_overlap_position_selection.py
       - name: Test task context scope
         run: python benchmarks/experiments/qgr_exp05_frame_task_context_scope.py
+      - name: Test SCM shared nuisance holdout
+        run: python benchmarks/experiments/scm_gate002_shared_nuisance_holdout.py
+      - name: Test task declaration pin
+        run: python benchmarks/experiments/qgr_exp05_frame_task_declaration_pin.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

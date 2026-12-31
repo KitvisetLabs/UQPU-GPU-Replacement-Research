@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+[R124 shared ordinary nuisance](docs/SCM_GATE002_SHARED_NUISANCE_HOLDOUT_2026-12-31.md) · [EXP05 declaration pin](docs/QGR_EXP05_FRAME_TASK_DECLARATION_PIN_2026-12-31.md). Synthetic only, CI pending.
+
 [R123 overlap position selection](docs/SCM_GATE002_OVERLAP_POSITION_SELECTION_2026-12-31.md) · [EXP05 task scope](docs/QGR_EXP05_FRAME_TASK_CONTEXT_SCOPE_2026-12-31.md). Synthetic only; actual CPU CI52921456314 passed.
 
 [R122 selected holdout overlap](docs/SCM_GATE002_SELECTED_HOLDOUT_OVERLAP_COUNT_2026-12-31.md) · [EXP05 pair scope](docs/QGR_EXP05_FRAME_EXPECTATION_PROVENANCE_PAIR_2026-12-31.md). Synthetic only, actual CPU CI52920436945 passed.

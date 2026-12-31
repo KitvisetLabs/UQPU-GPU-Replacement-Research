@@ -569,3 +569,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R123 — 2026-12-31 ICT
 [SCM overlap position](SCM_GATE002_OVERLAP_POSITION_SELECTION_2026-12-31.md) and [EXP05 task context](QGR_EXP05_FRAME_TASK_CONTEXT_SCOPE_2026-12-31.md), actual CPU CI52921456314 passed, raw linked; [publisher watch](model-registry/r123-publisher-watch.json). Strict canonical gates unchanged.
+
+### R124 — 2026-12-31 ICT
+[SCM shared nuisance](SCM_GATE002_SHARED_NUISANCE_HOLDOUT_2026-12-31.md) and [EXP05 declaration pin](QGR_EXP05_FRAME_TASK_DECLARATION_PIN_2026-12-31.md), CI pending; [publisher watch](model-registry/r124-publisher-watch.json). Strict canonical gates unchanged.
