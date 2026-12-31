@@ -574,4 +574,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM shared nuisance](SCM_GATE002_SHARED_NUISANCE_HOLDOUT_2026-12-31.md) and [EXP05 declaration pin](QGR_EXP05_FRAME_TASK_DECLARATION_PIN_2026-12-31.md), actual CPU CI52922784178 passed, raw linked; [publisher watch](model-registry/r124-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R125 — 2026-12-31 ICT
-[SCM independent nuisance block](SCM_GATE002_INDEPENDENT_BLOCK_PARTITION_2026-12-31.md) and [EXP05 source revision](QGR_EXP05_FRAME_DECLARATION_SOURCE_REVISION_2026-12-31.md), CI pending; [publisher watch](model-registry/r125-publisher-watch.json). Strict canonical gates unchanged.
+[SCM independent nuisance block](SCM_GATE002_INDEPENDENT_BLOCK_PARTITION_2026-12-31.md) and [EXP05 source revision](QGR_EXP05_FRAME_DECLARATION_SOURCE_REVISION_2026-12-31.md), actual CPU CI52924316041 passed, raw linked; [publisher watch](model-registry/r125-publisher-watch.json). Strict canonical gates unchanged.
