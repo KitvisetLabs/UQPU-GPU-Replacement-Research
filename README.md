@@ -1416,3 +1416,6 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 
 ### R187 — independent lanes
 - A W37 [chain lineage](docs/QGR_EXP05_W37_COUNT_CHAIN_LINEAGE_2026-12-31.md); B SCM [group chain lineage](docs/SCM_GATE002_GROUP_COUNT_CHAIN_LINEAGE_2026-12-31.md); [publisher watch](docs/model-registry/r187-publisher-watch.json). Prior cumulative R170 and failure provenance remain immutable. R186 broad CPU53013568078 success; invariant pending at initial check. Actual source dcced68c9149d37e168849e5001509ddaa1e8b3b, scoped run [53014743245](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53014743245), both jobs succeeded. B SCM 1056 focused rows / 64 accepted / 992 held; A W37 525 accepts / 840 stipulated units / 51 adverse controls.
+
+### R188 — independent lanes
+- A W38 [lineage scope](docs/QGR_EXP05_W38_COUNT_LINEAGE_SCOPE_2026-12-31.md); B SCM [group lineage scope](docs/SCM_GATE002_GROUP_COUNT_LINEAGE_SCOPE_2026-12-31.md); [publisher watch](docs/model-registry/r188-publisher-watch.json). Prior R187 focused1056 distinct from R180 full1056 and R170 full1088; failure provenance immutable. R187 broad CPU53014743254 success, invariant pending at initial check. Actual host source CI pending.
