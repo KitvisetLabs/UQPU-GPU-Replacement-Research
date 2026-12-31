@@ -1,0 +1,435 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_SIGNED_COVARIANCE_BOUNDS",
+  "rows": [
+    {
+      "minimum_support": "1/2",
+      "case": "independent",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "3439/6320",
+        "19127/31600"
+      ]
+    },
+    {
+      "minimum_support": "1/2",
+      "case": "A positive B negative",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "-1/16",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "761/1580",
+        "19917/31600"
+      ]
+    },
+    {
+      "minimum_support": "1/2",
+      "case": "A negative B positive",
+      "profile_covariance_intervals": [
+        [
+          "-1/16",
+          "0"
+        ],
+        [
+          "0",
+          "1/16"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "12249/25280",
+        "21497/31600"
+      ]
+    },
+    {
+      "minimum_support": "1/2",
+      "case": "both positive",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "0",
+          "1/16"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "3439/6320",
+        "22287/31600"
+      ]
+    },
+    {
+      "minimum_support": "1/2",
+      "case": "both negative",
+      "profile_covariance_intervals": [
+        [
+          "-1/16",
+          "0"
+        ],
+        [
+          "-1/16",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "10669/25280",
+        "19127/31600"
+      ]
+    },
+    {
+      "minimum_support": "1/2",
+      "case": "strict positive A",
+      "profile_covariance_intervals": [
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "20707/31600",
+        "18277/25280"
+      ]
+    },
+    {
+      "minimum_support": "1/2",
+      "case": "infeasible negative A",
+      "profile_covariance_intervals": [
+        [
+          "-1/4",
+          "-1/8"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": false,
+      "support_feasible": true,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "5/8",
+      "case": "independent",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "19127/31600",
+        "19127/31600"
+      ]
+    },
+    {
+      "minimum_support": "5/8",
+      "case": "A positive B negative",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "-1/16",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "16757/31600",
+        "19917/31600"
+      ]
+    },
+    {
+      "minimum_support": "5/8",
+      "case": "A negative B positive",
+      "profile_covariance_intervals": [
+        [
+          "-1/16",
+          "0"
+        ],
+        [
+          "0",
+          "1/16"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "36747/63200",
+        "21497/31600"
+      ]
+    },
+    {
+      "minimum_support": "5/8",
+      "case": "both positive",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "0",
+          "1/16"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "19127/31600",
+        "22287/31600"
+      ]
+    },
+    {
+      "minimum_support": "5/8",
+      "case": "both negative",
+      "profile_covariance_intervals": [
+        [
+          "-1/16",
+          "0"
+        ],
+        [
+          "-1/16",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "32007/63200",
+        "19127/31600"
+      ]
+    },
+    {
+      "minimum_support": "5/8",
+      "case": "strict positive A",
+      "profile_covariance_intervals": [
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": true,
+      "score_bounds": [
+        "20707/31600",
+        "1711/2528"
+      ]
+    },
+    {
+      "minimum_support": "5/8",
+      "case": "infeasible negative A",
+      "profile_covariance_intervals": [
+        [
+          "-1/4",
+          "-1/8"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": false,
+      "support_feasible": true,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "3/4",
+      "case": "independent",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": false,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "3/4",
+      "case": "A positive B negative",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "-1/16",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": false,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "3/4",
+      "case": "A negative B positive",
+      "profile_covariance_intervals": [
+        [
+          "-1/16",
+          "0"
+        ],
+        [
+          "0",
+          "1/16"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": false,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "3/4",
+      "case": "both positive",
+      "profile_covariance_intervals": [
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "0",
+          "1/16"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": false,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "3/4",
+      "case": "both negative",
+      "profile_covariance_intervals": [
+        [
+          "-1/16",
+          "0"
+        ],
+        [
+          "-1/16",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": false,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "3/4",
+      "case": "strict positive A",
+      "profile_covariance_intervals": [
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": true,
+      "support_feasible": false,
+      "score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "minimum_support": "3/4",
+      "case": "infeasible negative A",
+      "profile_covariance_intervals": [
+        [
+          "-1/4",
+          "-1/8"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "joint_feasible": false,
+      "support_feasible": false,
+      "score_bounds": [
+        null,
+        null
+      ]
+    }
+  ],
+  "stipulated_selection": [
+    "1/4",
+    "3/4"
+  ],
+  "actual_covariance": null,
+  "actual_selection_rates": null,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "measured_false_positive_rate": null
+}
