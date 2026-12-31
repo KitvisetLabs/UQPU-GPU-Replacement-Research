@@ -1,3 +1,3 @@
 # R179 B SCM group count lineage
 
-Independent ordinary synthetic controls bind typed group count lineage to prior count scope, group identity and revision. Prior R170 cumulative preserved. 32 groups, 31 cases/group. No sensing, communications or entity claims. Actual host source CI pending.
+Independent ordinary synthetic controls bind typed group count lineage to prior count scope, group identity and revision. Prior R170 cumulative preserved. 32 groups, 31 cases/group. No sensing, communications or entity claims. Actual source d3164c3106ebc2c67734a6953de3895f5cca5038, scoped run [53003167846](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53003167846), both jobs succeeded. B SCM 992 rows / 64 accepted / 928 held; A W29 525 accepts / 840 stipulated units / 35 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-lineage-2026-12-31.json
