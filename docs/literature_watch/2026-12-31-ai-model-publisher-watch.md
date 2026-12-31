@@ -71,7 +71,7 @@
 
 - The latest verified open Wan checkpoint in this cycle remains [Wan2.2-Animate-2-14B](https://huggingface.co/Wan-AI/Wan2.2-Animate-2-14B/tree/6e8f1973bf0abc2aafd517992e8b6d88c3c46e69), released **2026-08-07**, with Apache-2.0 weights and inference code. The official repo documents multi-A800 inference requirements; it is not a phone checkpoint.
 - Official Alibaba Cloud Model Studio's new-models page dates the Wan2.7 snapshot release **2026-07-01** for service IDs `wan2.7-t2v-2026-06-12` and `wan2.7-r2v-2026-06-12` (snapshots as of 2026-06-12). The current model catalogue was updated **2026-12-25** and lists additional mutable aliases. These are hosted/API model versions, not immutable weight commits; no public Wan2.7 weight revision or model license was found.
-- The official Wan3.0 API reference was updated **2026-12-01**; the current video-generation model catalogue was updated **2026-12-25** and lists `wan3.0-video` and `wan3.0-video-prime`. No public Wan3.0 checkpoint, Git revision or model-weight license was found. The docs do not state a distinct model release date. Treat as hosted/API-only.
+- Alibaba Cloud Model Studio's official new-models page dates `wan3.0-video` to **2026-08-06** and `wan3.0-video-prime` to **2026-08-20**. The API reference was updated **2026-12-01** and the model catalogue **2026-12-25**. These are hosted/API products; no public Wan3.0 checkpoint, Git revision or model-weight license was found.
 - The official Wan-Animate-2 README has a valid [arXiv:2608.06009 badge/link](https://arxiv.org/abs/2608.06009), but its BibTeX block still contains the stale placeholder `TODO.06009`. Use the badge-linked paper, not the stale BibTeX identifier.
 
 ## 5. A–H impact and evidence boundary
