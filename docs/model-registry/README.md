@@ -3,6 +3,9 @@
 Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-registry-2026-12-30.json) contains 364 selected publisher model entries, 364 full observed revisions, 0 abbreviated revisions, plus 16 exact official code repository head observations. Source freshness checked through publisher Hugging Face model cards, commit histories and API metadata, official publisher technical reports, and GitHub Git ref reads on 2026-12-31 ICT. This is deliberately not a comprehensive inventory or a claim every public model is open source. Revisions are observed source metadata, not downloaded weight hashes. Publisher licenses and code licenses are distinct; custom terms, upstream base models, guardrails, commercial/redistribution rights and research-only limitations must be reviewed before any use. No weights copied, no cloud endpoint, no device or model benchmark, no paid resources, no real trading.
 
 
+## R129 publisher watch
+Five official catalogs reopened; [Qwen3Guard-Stream-8B API](https://huggingface.co/api/models/Qwen/Qwen3Guard-Stream-8B) exact `d3438047616e8d782834268cdadecc34064fe4d9` matches prior, Apache-2.0 card label. Four candidate metadata APIs unavailable. [Audit](r129-publisher-watch.json), registry unchanged exact `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`. [Kit host structural CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52929123528) 364/364,16 code,2 unknown,9 negatives; zero weights/native/rights.
+
 ## R128 publisher watch
 Five official catalogs reopened, four candidate exact metadata API attempts unavailable. [Audit](r128-publisher-watch.json) retains previous pins. Registry byte-identical `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`, no newly verified release/diff/weights/rights. [Kit host structural CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52928120168) 364/364,16 code,2 unknown,9 negatives; zero weights/native.
 

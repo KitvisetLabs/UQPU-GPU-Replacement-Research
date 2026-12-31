@@ -586,4 +586,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM block-specific bias](SCM_GATE002_BLOCK_SPECIFIC_BIAS_2026-12-31.md) and [EXP05 history scope](QGR_EXP05_FRAME_SOURCE_HISTORY_EXPECTATION_2026-12-31.md), actual CPU CI52928110039 passed, raw linked; [publisher watch](model-registry/r128-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R129 — 2026-12-31 ICT
-[SCM bounded mixture](SCM_GATE002_BOUNDED_PROFILE_MIXTURE_2026-12-31.md) and [EXP05 partial checkpoint](QGR_EXP05_FRAME_PARTIAL_HISTORY_CHECKPOINT_2026-12-31.md), CI pending; [publisher watch](model-registry/r129-publisher-watch.json). Strict canonical gates unchanged.
+[SCM bounded mixture](SCM_GATE002_BOUNDED_PROFILE_MIXTURE_2026-12-31.md) and [EXP05 partial checkpoint](QGR_EXP05_FRAME_PARTIAL_HISTORY_CHECKPOINT_2026-12-31.md), actual CPU CI52929133113 passed, raw linked; [publisher watch](model-registry/r129-publisher-watch.json). Strict canonical gates unchanged.
