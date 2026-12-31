@@ -1,0 +1,24 @@
+name: R180 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r180-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_expected.py"
+      - "benchmarks/experiments/qgr_exp05_w30_count_expected.py"
+permissions:
+  contents: read
+jobs:
+  scm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_gate002_group_count_expected.py
+  w30:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w30_count_expected.py
