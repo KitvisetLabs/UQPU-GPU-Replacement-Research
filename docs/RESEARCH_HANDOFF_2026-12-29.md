@@ -821,3 +821,5 @@ R203: W53 separate original CPU tasks and B SCM separate ordinary synthetic grou
 R203 actual narrow evidence archived: benchmarks/results/scm-gate002-r203-next-ancestry-scope-lineage.json; benchmarks/results/qgr-exp05-w53-r203-next-ancestry-scope-lineage.json; provenance benchmarks/results/r203-host-evidence-provenance.json. W53 pin c8f17c795d7ce7249d2bf46575ee5773b69cd1c5ff1e9f0afd17a8b4f952659d.
 
 R204: W54 separate original CPU tasks and B SCM separate ordinary synthetic group next lineage declaration controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. Next: read exact source-host receipts separately; preserve previous failure provenance.
+
+R204 actual narrow evidence archived: benchmarks/results/scm-gate002-r204-next-lineage-declaration.json; benchmarks/results/qgr-exp05-w54-r204-next-lineage-declaration.json; provenance benchmarks/results/r204-host-evidence-provenance.json. W54 pin 2a5a79fc3dceef156e2a1ad554e403b2af92df0459e11a816ccf295716510a5d.

@@ -1468,3 +1468,5 @@ R202 actual CI: [B SCM](benchmarks/results/scm-gate002-r202-next-ancestry-scope.
 R203 actual CI: [B SCM](benchmarks/results/scm-gate002-r203-next-ancestry-scope-lineage.json) 1056/64/96; [A W53](benchmarks/results/qgr-exp05-w53-r203-next-ancestry-scope-lineage.json) 525/840/83. Scoped host only.
 
 - R204: W54 separate original CPU tasks and B SCM separate ordinary synthetic group next lineage declaration controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. [A W54](docs/QGR_EXP05_W54_R204_NEXT_LINEAGE_DECLARATION.md) | [B SCM](docs/SCM_GATE002_R204_NEXT_LINEAGE_DECLARATION.md).
+
+R204 actual CI: [B SCM](benchmarks/results/scm-gate002-r204-next-lineage-declaration.json) 1120/64/96; [A W54](benchmarks/results/qgr-exp05-w54-r204-next-lineage-declaration.json) 525/840/85. Scoped host only.
