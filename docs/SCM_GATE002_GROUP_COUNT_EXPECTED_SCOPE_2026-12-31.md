@@ -1,3 +1,3 @@
 # R182 B SCM typed expected count scope
 
-Independent ordinary synthetic expected-count scope binds prior expectation lineage, type, domain, source and revision. Focused 32 groups, 23 count cases/group; R180 1056 and R170 1088 retained in broad suite. No sensing, communications or entity claims. Actual host source CI pending.
+Independent ordinary synthetic expected-count scope binds prior expectation lineage, type, domain, source and revision. Focused 32 groups, 23 count cases/group; R180 1056 and R170 1088 retained in broad suite. No sensing, communications or entity claims. Actual source 7beebe871d7e7f4b8639c1034b54f87b9c5cbf44, scoped run [53007598704](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53007598704), both jobs succeeded. B SCM 736 focused rows / 64 accepted / 672 held; A W32 525 accepts / 840 stipulated units / 41 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-expected-scope-2026-12-31.json
