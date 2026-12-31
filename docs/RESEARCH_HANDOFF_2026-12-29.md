@@ -637,4 +637,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM reverse stationary certificate](SCM_GATE002_REVERSE_STATIONARY_CERTIFICATE_2026-12-31.md) and [EXP05 drift joint rate uncertainty](QGR_EXP05_FRAME_DRIFT_JOINT_RATE_UNCERTAINTY_2026-12-31.md), actual CPU CI52951394560 passed, raw linked; [publisher watch](model-registry/r145-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R146 — 2026-12-31 ICT
-[SCM stationary selected union](SCM_GATE002_STATIONARY_SELECTED_UNION_2026-12-31.md) and [EXP05 drift continuous rate polytope](QGR_EXP05_FRAME_DRIFT_CONTINUOUS_RATE_POLYTOPE_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r146-publisher-watch.json). Strict canonical gates unchanged.
+[SCM stationary selected union](SCM_GATE002_STATIONARY_SELECTED_UNION_2026-12-31.md) and [EXP05 drift continuous rate polytope](QGR_EXP05_FRAME_DRIFT_CONTINUOUS_RATE_POLYTOPE_2026-12-31.md), actual CPU CI52953014136 passed, raw linked; [publisher watch](model-registry/r146-publisher-watch.json). Strict canonical gates unchanged.
