@@ -1172,6 +1172,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_declaration_lineage.py
       - name: EXP05 W42 declaration lineage
         run: python benchmarks/experiments/qgr_exp05_w42_count_declaration_lineage.py
+      - name: SCM R193 declaration anchor
+        run: python benchmarks/experiments/scm_gate002_group_count_declaration_anchor.py
+      - name: EXP05 W43 declaration anchor
+        run: python benchmarks/experiments/qgr_exp05_w43_count_declaration_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
