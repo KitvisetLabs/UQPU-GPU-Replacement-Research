@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R136: [profile-specific covariance](docs/SCM_GATE002_PROFILE_COVARIANCE_BAND_2026-12-31.md) and [outside drift scope](docs/QGR_EXP05_FRAME_OUTSIDE_DRIFT_SCOPE_2026-12-31.md).
+
 R135: [partial dependency band](docs/SCM_GATE002_JOINT_COVARIANCE_BAND_2026-12-31.md) and [declared drift set](docs/QGR_EXP05_FRAME_DECLARED_DRIFT_SET_2026-12-31.md).
 
 [R134 ขอบเขตการแจกแจงร่วม](docs/SCM_GATE002_JOINT_INCLUSION_SUPPORT_2026-12-31.md) · [EXP05 uncertain changed suffix](docs/QGR_EXP05_FRAME_UNCERTAIN_CHANGED_SUFFIX_2026-12-31.md). Synthetic only; actual CPU CI52936249884 passed.

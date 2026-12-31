@@ -177,6 +177,8 @@ on:
       - "benchmarks/experiments/scm_gate002_minimum_support_scope.py"
       - "benchmarks/experiments/scm_gate002_joint_inclusion_support.py"
       - "benchmarks/experiments/scm_gate002_joint_covariance_band.py"
+      - "benchmarks/experiments/scm_gate002_profile_covariance_band.py"
+      - "benchmarks/experiments/qgr_exp05_frame_outside_drift_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py"
       - "benchmarks/experiments/qgr_exp05_frame_uncertain_changed_suffix.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_cardinality.py"
@@ -368,6 +370,8 @@ on:
       - "benchmarks/experiments/scm_gate002_minimum_support_scope.py"
       - "benchmarks/experiments/scm_gate002_joint_inclusion_support.py"
       - "benchmarks/experiments/scm_gate002_joint_covariance_band.py"
+      - "benchmarks/experiments/scm_gate002_profile_covariance_band.py"
+      - "benchmarks/experiments/qgr_exp05_frame_outside_drift_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py"
       - "benchmarks/experiments/qgr_exp05_frame_uncertain_changed_suffix.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_cardinality.py"
@@ -776,6 +780,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_joint_covariance_band.py
       - name: Test declared drift set
         run: python benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py
+      - name: Test SCM profile covariance band
+        run: python benchmarks/experiments/scm_gate002_profile_covariance_band.py
+      - name: Test outside declared drift scope
+        run: python benchmarks/experiments/qgr_exp05_frame_outside_drift_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
