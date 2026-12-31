@@ -1,3 +1,3 @@
 # R191 A EXP05 W41 declaration scope
 
-Five exact scalar tasks bind prior ancestry declaration to fixed count, source, context and revision. Host CPU only, synthetic units, no hardware or energy equivalence. Actual host source CI pending.
+Five exact scalar tasks bind prior ancestry declaration to fixed count, source, context and revision. Host CPU only, synthetic units, no hardware or energy equivalence. Actual corrected source 2cd4338c3a339988901e20ec6fea7671de125171, scoped run [53020476800](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53020476800), both jobs succeeded. B SCM 800 focused rows / 64 accepted / 736 held; A W41 525 accepts / 840 stipulated units / 59 adverse controls. Initial scoped source 0f25bedc7d0df7313572f93dd7fb259b26bdfdf9 run53020372483 failed before checkout; no experimental output; checkout SHA restored only. Raw: benchmarks/results/qgr-exp05-w41-count-declaration-scope-2026-12-31.json
