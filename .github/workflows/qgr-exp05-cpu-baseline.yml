@@ -196,6 +196,8 @@ on:
       - "benchmarks/experiments/scm_gate002_source_grid_union_scope.py"
       - "benchmarks/experiments/scm_gate002_nested_source_grid.py"
       - "benchmarks/experiments/scm_gate002_grid_omission_hold.py"
+      - "benchmarks/experiments/scm_gate002_grid_identity_manifest.py"
+      - "benchmarks/experiments/qgr_exp05_w05_frame_version_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w04_manifest_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w03_batch_digest_boundary.py"
       - "benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py"
@@ -425,6 +427,8 @@ on:
       - "benchmarks/experiments/scm_gate002_source_grid_union_scope.py"
       - "benchmarks/experiments/scm_gate002_nested_source_grid.py"
       - "benchmarks/experiments/scm_gate002_grid_omission_hold.py"
+      - "benchmarks/experiments/scm_gate002_grid_identity_manifest.py"
+      - "benchmarks/experiments/qgr_exp05_w05_frame_version_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w04_manifest_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w03_batch_digest_boundary.py"
       - "benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py"
@@ -928,6 +932,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_grid_omission_hold.py
       - name: Test original EXP05 W04 manifest acceptance
         run: python benchmarks/experiments/qgr_exp05_w04_manifest_acceptance.py
+      - name: Test SCM grid identity manifest
+        run: python benchmarks/experiments/scm_gate002_grid_identity_manifest.py
+      - name: Test original EXP05 W05 frame version acceptance
+        run: python benchmarks/experiments/qgr_exp05_w05_frame_version_acceptance.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

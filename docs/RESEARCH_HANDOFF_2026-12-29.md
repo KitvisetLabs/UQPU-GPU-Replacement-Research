@@ -670,3 +670,6 @@ Separate special [SCM nested source grid](SCM_GATE002_NESTED_SOURCE_GRID_2026-12
 
 ### R154 — 2026-12-31 ICT
 Separate special [SCM grid omission hold](SCM_GATE002_GRID_OMISSION_HOLD_2026-12-31.md) and original [EXP05 W04 manifest acceptance](QGR_EXP05_W04_MANIFEST_ACCEPTANCE_2026-12-31.md), actual CPU CI52963869166 passed, raw linked; [publisher watch](model-registry/r154-publisher-watch.json). No duplicate credit; strict canonical gates unchanged.
+
+### R155 — 2026-12-31 ICT
+Separate special [SCM grid identity manifest](SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md) and original [EXP05 W05 frame version acceptance](QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r155-publisher-watch.json). No duplicate credit; strict canonical gates unchanged.
