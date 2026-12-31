@@ -1,6 +1,6 @@
 ## SCM — mandatory substantive research each cycle
 
-[R122 selected holdout overlap](docs/SCM_GATE002_SELECTED_HOLDOUT_OVERLAP_COUNT_2026-12-31.md) · [EXP05 pair scope](docs/QGR_EXP05_FRAME_EXPECTATION_PROVENANCE_PAIR_2026-12-31.md). Synthetic only, CI pending.
+[R122 selected holdout overlap](docs/SCM_GATE002_SELECTED_HOLDOUT_OVERLAP_COUNT_2026-12-31.md) · [EXP05 pair scope](docs/QGR_EXP05_FRAME_EXPECTATION_PROVENANCE_PAIR_2026-12-31.md). Synthetic only, actual CPU CI52920436945 passed.
 
 [Selected candidate reuse versus independent held-out null (R121)](docs/SCM_GATE002_SELECTION_HOLDOUT_NULL_2026-12-31.md), and [EXP05 predecessor/content control](docs/QGR_EXP05_FRAME_PREDECESSOR_CONTENT_SCOPE_2026-12-31.md). Synthetic host-only [actual CPU CI passed](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52919011935); no entity, communication, physical hardware or performance claim.
 

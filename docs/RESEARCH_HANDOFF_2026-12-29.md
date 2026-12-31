@@ -565,4 +565,4 @@ Observed actual52548296273 72 grouped finite-scale controls. At tested widths, N
 Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs (2 unknown), [audit](model-registry/r121-reconciliation-audit.json). Latest Dory head full SHA held. No weights or model/device runs.
 
 ### R122 — 2026-12-31 ICT
-[SCM overlap](SCM_GATE002_SELECTED_HOLDOUT_OVERLAP_COUNT_2026-12-31.md) and [EXP05 pair scope](QGR_EXP05_FRAME_EXPECTATION_PROVENANCE_PAIR_2026-12-31.md), CI pending; [publisher survey](model-registry/r122-publisher-watch.json). Canonical strict gates unchanged.
+[SCM overlap](SCM_GATE002_SELECTED_HOLDOUT_OVERLAP_COUNT_2026-12-31.md) and [EXP05 pair scope](QGR_EXP05_FRAME_EXPECTATION_PROVENANCE_PAIR_2026-12-31.md), actual CPU CI52920436945 passed, raw packets linked; [publisher survey](model-registry/r122-publisher-watch.json). Canonical strict gates unchanged.
