@@ -1,0 +1,41 @@
+{
+  "evidence_class": "ACTUAL_HOST_TOY_CHECKPOINT_SUBSET_CARDINALITY",
+  "rows": [
+    {
+      "subset_cardinality": 0,
+      "candidates": 1,
+      "denied": 0,
+      "guaranteed": null
+    },
+    {
+      "subset_cardinality": 1,
+      "candidates": 4,
+      "denied": 2,
+      "guaranteed": false
+    },
+    {
+      "subset_cardinality": 2,
+      "candidates": 6,
+      "denied": 5,
+      "guaranteed": false
+    },
+    {
+      "subset_cardinality": 3,
+      "candidates": 4,
+      "denied": 4,
+      "guaranteed": true
+    },
+    {
+      "subset_cardinality": 4,
+      "candidates": 1,
+      "denied": 1,
+      "guaranteed": true
+    }
+  ],
+  "checkpoint_probabilities": null,
+  "protected_history_source": null,
+  "actual_authority": false,
+  "qpu_runs": 0,
+  "native_devices": 0,
+  "model_inference": 0
+}
