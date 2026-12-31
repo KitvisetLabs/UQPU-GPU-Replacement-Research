@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R144: [reverse inclusion continuous](docs/SCM_GATE002_REVERSE_INCLUSION_CONTINUOUS_2026-12-31.md) and [outside drift uncertain error ceiling](docs/QGR_EXP05_FRAME_DRIFT_UNCERTAIN_ERROR_CEILING_2026-12-31.md).
+
 R143: [continuous selected bounds](docs/SCM_GATE002_CONTINUOUS_SELECTED_BOUNDS_2026-12-31.md) and [outside drift pooled error ceiling](docs/QGR_EXP05_FRAME_DRIFT_POOLED_ERROR_CEILING_2026-12-31.md).
 
 R142: [selected score marginal grid](docs/SCM_GATE002_SELECTED_SCORE_MARGINAL_GRID_2026-12-31.md) and [outside drift scheme error budget](docs/QGR_EXP05_FRAME_DRIFT_SCHEME_ERROR_BUDGET_2026-12-31.md).

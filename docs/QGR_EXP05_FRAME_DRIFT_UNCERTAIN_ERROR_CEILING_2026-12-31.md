@@ -1,0 +1,5 @@
+# Outside drift uncertain scheme error ceilings — R144
+
+Research owner: Kanutsanan Pongpanna. เพิ่มช่วงความไม่แน่นอนที่กำหนดขึ้นเอง และแยกกรณีทำได้บางค่าออกจากทุกค่าในข้อมูลจำลอง
+
+R143 exact toy conditional rates become stipulated independent intervals ±1/16 clipped to [0,1], not empirical confidence limits. With fixed eligible masses, the pooled ceiling is a linear inequality in source share λ; possible uses both lower error endpoints, robust both upper endpoints. Scope {1,2} outside3 recent/early pooled≤1/3 and τ4/5: possible λ≤39/86, robust null; compulsory min1/10 => possible [1/10,39/86], robust null. Pooled≤1/2 with compulsory min1/10 both pass [1/10,1/2]; independent early ceiling5/8 passes possible but not robust. Zero eligible conditional error remains missing; finite per-scheme ceiling requires exclusion. No real protected history, source authority, device, hardware or model inference. Actual host source CI pending. Next: independently vary eligibility masses and error intervals.

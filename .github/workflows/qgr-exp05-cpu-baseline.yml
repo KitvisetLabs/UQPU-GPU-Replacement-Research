@@ -185,6 +185,8 @@ on:
       - "benchmarks/experiments/scm_gate002_marginal_tolerance_scope.py"
       - "benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py"
       - "benchmarks/experiments/scm_gate002_continuous_selected_bounds.py"
+      - "benchmarks/experiments/scm_gate002_reverse_inclusion_continuous.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_uncertain_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_conditional_support.py"
@@ -392,6 +394,8 @@ on:
       - "benchmarks/experiments/scm_gate002_marginal_tolerance_scope.py"
       - "benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py"
       - "benchmarks/experiments/scm_gate002_continuous_selected_bounds.py"
+      - "benchmarks/experiments/scm_gate002_reverse_inclusion_continuous.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_uncertain_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_conditional_support.py"
@@ -840,6 +844,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_continuous_selected_bounds.py
       - name: Test outside drift pooled error ceiling
         run: python benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py
+      - name: Test SCM reverse inclusion continuous
+        run: python benchmarks/experiments/scm_gate002_reverse_inclusion_continuous.py
+      - name: Test outside drift uncertain error ceiling
+        run: python benchmarks/experiments/qgr_exp05_frame_drift_uncertain_error_ceiling.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
