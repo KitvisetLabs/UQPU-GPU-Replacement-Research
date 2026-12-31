@@ -1,5 +1,14 @@
 # Cross-Lane Integration Hub
 
+## Latest targeted literature delta — 2026-12-31 — official AI model publisher watch (not a full A–H cycle)
+
+- [Literature watch and reproducible handoff](../docs/literature_watch/2026-12-31-ai-model-publisher-watch.md)
+- [Model registry and exact revision ledger](../docs/model-registry/README.md)
+- New exact registry references: CodonFM EnCodon-5B / 5B-CDWT and Alpamayo2-Edge. DeepSeek-V4.1-Flash-1214 was corrected to open weights (MIT) plus hosted API, with 48 shards / about 510 GB listed; no bytes were downloaded.
+- C-RADIOv5-B/H remain existing registry entries; the separate non-commercial NVlabs/RADIO code license is now explicit. Wan2.7/Wan3.0 remain hosted/API-only; GR00T 2 and Nemotron 4 Super remain announcement-only.
+- Next: `UACE-001-T04-DSV41-KV-001` paper-only KV-cache accounting, then `UACE-001-T05-C-RADIOv5-01` metadata/license/runtime gate.
+- Literature only: no weights, remote code, inference, benchmark, paid API, cloud or QPU. The all-28 A–H pair scan and all-branch/fork source-to-main reconciliation remain open; no full integration-cycle completion is claimed.
+
 ## Latest integrated delta — 2026-10-30 — Batch 141 EveNet asset pins and FND-001 frontier
 
 - [Batch 141](../docs/BATCH_141_EVENET_ASSET_HASHES_AND_FND001_FRONTIER.md)

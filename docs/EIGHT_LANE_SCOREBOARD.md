@@ -540,3 +540,19 @@ Batch 131 does not establish a new physical law, quantum advantage, readable-mem
 | H | REVIEWED_STRATEGIC_BOUNDARY: Owner phone-class target and six-language plan retained; no financing/cost claim. | Keep FIN-001 scenario distinct; quantify cost impact after measured gate. |
 
 Full 28-pair and selected multi-lane record: [INT-20261229-EXP00-EXACT-PACKET](../integration/INT-20261229-EXP00-EXACT-PACKET.json). FND/EQN reviewed, no new physical claims. [Actual packet](QGR_EXP00_EXACT_REFERENCE_PACKET_2026-12-29.md).
+
+
+## 2026-12-31 — Targeted AI model publisher watch (literature only; not a full integrated batch)
+
+| Lane | Current advance | Evidence | Main next gate |
+|---|---|---|---|
+| A | Exact NVIDIA CodonFM and Alpamayo2-Edge checkpoint refs added; DeepSeek V4.1 Flash cache-compression paper and C-RADIOv5 vision candidate classified. | LITERATURE_ONLY / PUBLISHER_METADATA | UACE-001-T04 paper-derived KV-cache worksheet; then C-RADIOv5 license/runtime gate. |
+| B | DeepSeek and Wan hosted/API surfaces classified; no provider was called. | NO_EXECUTION / NO_SPEND | Keep provider credentials and QPU/API use unauthorized until explicit approval. |
+| C | DeepSeek report's HBM/SSD KV-cache claims captured; large checkpoint sizes recorded. | PAPER_MODEL / PUBLISHER_REPORTED | Reconstruct byte/token and persistent-cache arithmetic; no memory measurement. |
+| D | A100/H100/Blackwell/Jetson support claims recorded. | PUBLISHER_METADATA | Map only to actual device inventory after approval; no PPA or phone result. |
+| E | No new energy, battery, cooling or thermal data. | NO_MEASUREMENT | Require joules/task and thermal telemetry in any future matched run. |
+| F | Weight/source-code license splits and parameter-count discrepancy recorded. | LICENSE_REVIEW_REQUIRED | Resolve exact dependency and commercial-use rights before any code execution or deployment. |
+| G | No manufacturing/process/yield evidence. | NO_EVIDENCE | No fabrication or equipment claim. |
+| H | Specialized biological, driving and robotics models separated from phone-class claims. | STRATEGIC_REFERENCE_ONLY | No deployment, market or ROI claim. |
+
+This is a literature-only delta, not a completed A–H integration cycle. The required all-28 pair scan and selected multi-lane integration tests were not performed; they remain open. No weights, remote code, inference, training, benchmark, paid cloud/API or QPU execution occurred.

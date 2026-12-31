@@ -1192,4 +1192,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - 2026-12-30 01:50 ICT Research owner: Kanutsanan Pongpanna. [Sealed wire snapshot](docs/QGR_EXP05_SEALED_WIRE_SNAPSHOT_2026-12-30.md), [Seal live map](docs/QGR_EXP05_SEAL_LIVE_MAPPING_2026-12-30.md); Observed actual52590174788 two host controls: writable map forces strong seal EBUSY; transient mutation rejects consumed digest; restore, close map, seal mask15 and exact pinned consumption succeed. No protected selector or physical capability. Next actual read-only map vs writable access receipt; strict inverse and all A–H/FND/EQN/BIO/FUS/FIN constraints unchanged.
 
-- [Official model registry (2026-12-30 ICT)](docs/model-registry/README.md): publisher provenance, revision and distinct model/code terms; research-reference only. Research owner: Kanutsanan Pongpanna.
+- [Official model registry (checked 2026-12-31 ICT)](docs/model-registry/README.md): publisher provenance, exact revisions and distinct model/code terms; research-reference only. Research owner: Kanutsanan Pongpanna.
+- [AI model publisher literature watch (2026-12-31)](docs/literature_watch/2026-12-31-ai-model-publisher-watch.md): NVIDIA, Qwen, DeepSeek and Wan release classifications, license/runtime notes and cold-start handoff.
