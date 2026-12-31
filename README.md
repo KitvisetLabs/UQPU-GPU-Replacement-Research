@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R142: [selected score marginal grid](docs/SCM_GATE002_SELECTED_SCORE_MARGINAL_GRID_2026-12-31.md) and [outside drift scheme error budget](docs/QGR_EXP05_FRAME_DRIFT_SCHEME_ERROR_BUDGET_2026-12-31.md).
+
 R141: [marginal tolerance scope](docs/SCM_GATE002_MARGINAL_TOLERANCE_SCOPE_2026-12-31.md) and [outside drift conditional support](docs/QGR_EXP05_FRAME_DRIFT_CONDITIONAL_SUPPORT_2026-12-31.md).
 
 R140: [marginal zero source band](docs/SCM_GATE002_MARGINAL_ZERO_SOURCE_BAND_2026-12-31.md) and [outside drift group support](docs/QGR_EXP05_FRAME_DRIFT_GROUP_SUPPORT_2026-12-31.md).

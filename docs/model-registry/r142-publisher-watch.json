@@ -1,0 +1,76 @@
+{
+  "cycle": "R142",
+  "date_ict": "2026-12-31",
+  "catalogs": [
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Wan-AI/models",
+    "https://huggingface.co/Alibaba-NLP/models"
+  ],
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "model_count": 364,
+  "code_count": 16,
+  "unknown_code_license_count": 2,
+  "checked": [
+    {
+      "requested": "Qwen/Qwen4-35B-A3B",
+      "id": "Qwen/Qwen4-35B-A3B",
+      "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "date": "2026-12-08T06:25:25.000Z",
+      "license": "apache-2.0",
+      "tag": "apache-2.0",
+      "match": true,
+      "prior": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "prior_license": "apache-2.0",
+      "error": false,
+      "api": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "sha": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+      "date": "2026-10-16T09:27:28.000Z",
+      "tag": "mit",
+      "match": true,
+      "prior": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+      "prior_license": "mit",
+      "error": false,
+      "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "sha": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+      "date": "2026-12-23T22:19:24.000Z",
+      "license": "other",
+      "name": "openmdw-1.1",
+      "tag": "other",
+      "match": true,
+      "prior": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+      "prior_license": "openmdw-1.1",
+      "error": false,
+      "api": "https://huggingface.co/api/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "Wan-AI/Wan2.1-T2V-1.3B",
+      "match": false,
+      "error": true,
+      "api": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B",
+      "status": "API unavailable/incomplete identity; hold previous known source/rights"
+    },
+    {
+      "requested": "Alibaba-NLP/gte-multilingual-mlm-base",
+      "match": false,
+      "error": true,
+      "api": "https://huggingface.co/api/models/Alibaba-NLP/gte-multilingual-mlm-base",
+      "status": "API unavailable/incomplete identity; hold previous known source/rights"
+    }
+  ],
+  "admission": "research-reference-only",
+  "actual_weights": null,
+  "actual_inference": 0
+}

@@ -183,6 +183,8 @@ on:
       - "benchmarks/experiments/scm_gate002_marginal_covariance_scope.py"
       - "benchmarks/experiments/scm_gate002_marginal_zero_source_band.py"
       - "benchmarks/experiments/scm_gate002_marginal_tolerance_scope.py"
+      - "benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_conditional_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_group_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_mixture_support.py"
@@ -386,6 +388,8 @@ on:
       - "benchmarks/experiments/scm_gate002_marginal_covariance_scope.py"
       - "benchmarks/experiments/scm_gate002_marginal_zero_source_band.py"
       - "benchmarks/experiments/scm_gate002_marginal_tolerance_scope.py"
+      - "benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_conditional_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_group_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_mixture_support.py"
@@ -824,6 +828,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_marginal_tolerance_scope.py
       - name: Test outside drift conditional support
         run: python benchmarks/experiments/qgr_exp05_frame_drift_conditional_support.py
+      - name: Test SCM selected score marginal grid
+        run: python benchmarks/experiments/scm_gate002_selected_score_marginal_grid.py
+      - name: Test outside drift scheme error budget
+        run: python benchmarks/experiments/qgr_exp05_frame_drift_scheme_error_budget.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
