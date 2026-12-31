@@ -68,6 +68,11 @@
 - Special B: [SCM scope binding](docs/SCM_GATE002_MARGIN_SCOPE_BINDING_2026-12-31.md).
 - Shared model dependency: [publisher watch](docs/model-registry/r169-publisher-watch.json); no duplicate credit.
 
+## R170 separate original and special research
+- Original A: [EXP05 W20](docs/QGR_EXP05_W20_CONTEXT_ROUTE_2026-12-31.md).
+- Special B: [SCM context binding](docs/SCM_GATE002_MARGIN_CONTEXT_BINDING_2026-12-31.md).
+- Shared model dependency: [publisher watch](docs/model-registry/r170-publisher-watch.json); no duplicate credit.
+
 ## SCM — mandatory substantive research each cycle
 
 R155 separate special [SCM grid identity manifest](docs/SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md); original [EXP05 W05 frame version acceptance](docs/QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md) independently scoped.
