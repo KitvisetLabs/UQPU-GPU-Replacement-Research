@@ -194,6 +194,8 @@ on:
       - "benchmarks/experiments/scm_gate002_compulsory_polygon_source_bands.py"
       - "benchmarks/experiments/scm_gate002_inclusion_polygon_grid.py"
       - "benchmarks/experiments/scm_gate002_source_grid_union_scope.py"
+      - "benchmarks/experiments/scm_gate002_nested_source_grid.py"
+      - "benchmarks/experiments/qgr_exp05_w03_batch_digest_boundary.py"
       - "benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w01_host_exact_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_realized_support.py"
@@ -419,6 +421,8 @@ on:
       - "benchmarks/experiments/scm_gate002_compulsory_polygon_source_bands.py"
       - "benchmarks/experiments/scm_gate002_inclusion_polygon_grid.py"
       - "benchmarks/experiments/scm_gate002_source_grid_union_scope.py"
+      - "benchmarks/experiments/scm_gate002_nested_source_grid.py"
+      - "benchmarks/experiments/qgr_exp05_w03_batch_digest_boundary.py"
       - "benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w01_host_exact_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_realized_support.py"
@@ -912,6 +916,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_source_grid_union_scope.py
       - name: Test original EXP05 W02 harness acceptance
         run: python benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py
+      - name: Test SCM nested source grid
+        run: python benchmarks/experiments/scm_gate002_nested_source_grid.py
+      - name: Test original EXP05 W03 batch digest boundary
+        run: python benchmarks/experiments/qgr_exp05_w03_batch_digest_boundary.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
