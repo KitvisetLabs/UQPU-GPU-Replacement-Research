@@ -1,0 +1,24 @@
+name: R200 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r200-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_ancestry_lineage_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w50_count_ancestry_lineage_scope.py"
+permissions:
+  contents: read
+jobs:
+  scm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_gate002_group_count_ancestry_lineage_scope.py
+  w50:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w50_count_ancestry_lineage_scope.py

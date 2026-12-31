@@ -805,3 +805,6 @@ A [W48](docs/QGR_EXP05_W48_COUNT_ANCHOR_ANCESTRY_SCOPE_2026-12-31.md); B [SCM](d
 
 ### R199 independent lanes
 A [W49](docs/QGR_EXP05_W49_COUNT_ANCHOR_ANCESTRY_LINEAGE_2026-12-31.md); B [SCM](docs/SCM_GATE002_GROUP_COUNT_ANCHOR_ANCESTRY_LINEAGE_2026-12-31.md); [watch](docs/model-registry/r199-publisher-watch.json). Prior scopes and R191 failure preserved. Actual source 324da835bca5d816a7b5c410fdead2fd2a12f856, scoped run53032439417 both jobs success; B SCM800/64/736, A W49 525/840/75 (synthetic host only).
+
+### R200 independent lanes
+A [W50](docs/QGR_EXP05_W50_COUNT_ANCESTRY_LINEAGE_SCOPE_2026-12-31.md); B [SCM](docs/SCM_GATE002_GROUP_COUNT_ANCESTRY_LINEAGE_SCOPE_2026-12-31.md); [watch](docs/model-registry/r200-publisher-watch.json). Prior scopes and R191 failure preserved. Actual host source CI pending.
