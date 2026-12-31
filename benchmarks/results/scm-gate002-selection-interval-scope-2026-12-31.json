@@ -1,0 +1,81 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_SELECTION_INTERVAL_SCOPE",
+  "rows": [
+    {
+      "scope": "equal_fixed",
+      "selected_weight_bounds": [
+        "1/4",
+        "3/4"
+      ],
+      "score_bounds": [
+        "2151/6320",
+        "3439/6320"
+      ],
+      "zero_denominator_possible": false,
+      "valid_box": true
+    },
+    {
+      "scope": "overlap_ordered",
+      "selected_weight_bounds": [
+        "1/4",
+        "9/10"
+      ],
+      "score_bounds": [
+        "2151/6320",
+        "19127/31600"
+      ],
+      "zero_denominator_possible": false,
+      "valid_box": true
+    },
+    {
+      "scope": "symmetric",
+      "selected_weight_bounds": [
+        "1/10",
+        "9/10"
+      ],
+      "score_bounds": [
+        "8823/31600",
+        "19127/31600"
+      ],
+      "zero_denominator_possible": false,
+      "valid_box": true
+    },
+    {
+      "scope": "possibly_empty",
+      "selected_weight_bounds": [
+        null,
+        null
+      ],
+      "score_bounds": [
+        null,
+        null
+      ],
+      "zero_denominator_possible": true,
+      "valid_box": true
+    },
+    {
+      "scope": "invalid_order",
+      "selected_weight_bounds": [
+        null,
+        null
+      ],
+      "score_bounds": [
+        null,
+        null
+      ],
+      "zero_denominator_possible": false,
+      "valid_box": false
+    }
+  ],
+  "stipulated_source_weights": [
+    "1/4",
+    "3/4"
+  ],
+  "extra_filter_independent_within_profile": true,
+  "actual_selection_rates": null,
+  "measured_mixture_weights": null,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "measured_false_positive_rate": null
+}

@@ -1,0 +1,53 @@
+{
+  "evidence_class": "ACTUAL_HOST_TOY_CHECKPOINT_COVERAGE_SCOPE",
+  "rows": [
+    {
+      "candidate_indices": [
+        0,
+        1
+      ],
+      "denied": [
+        false,
+        false
+      ],
+      "exists_denial": false,
+      "guaranteed_denial": false
+    },
+    {
+      "candidate_indices": [
+        1,
+        2
+      ],
+      "denied": [
+        false,
+        true
+      ],
+      "exists_denial": true,
+      "guaranteed_denial": false
+    },
+    {
+      "candidate_indices": [
+        2,
+        3
+      ],
+      "denied": [
+        true,
+        true
+      ],
+      "exists_denial": true,
+      "guaranteed_denial": true
+    },
+    {
+      "candidate_indices": [],
+      "denied": [],
+      "exists_denial": null,
+      "guaranteed_denial": null
+    }
+  ],
+  "checkpoint_probabilities": null,
+  "protected_history_source": null,
+  "actual_authority": false,
+  "qpu_runs": 0,
+  "native_devices": 0,
+  "model_inference": 0
+}
