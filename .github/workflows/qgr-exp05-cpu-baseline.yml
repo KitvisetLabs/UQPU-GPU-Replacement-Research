@@ -169,6 +169,8 @@ on:
       - "benchmarks/experiments/scm_gate002_independent_block_partition.py"
       - "benchmarks/experiments/scm_gate002_partial_partition_bounds.py"
       - "benchmarks/experiments/scm_gate002_block_bias_sensitivity.py"
+      - "benchmarks/experiments/scm_gate002_block_specific_bias.py"
+      - "benchmarks/experiments/qgr_exp05_frame_source_history_expectation.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_rollback_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_revision_continuity.py"
       - "benchmarks/experiments/qgr_exp05_frame_declaration_source_revision.py"
@@ -344,6 +346,8 @@ on:
       - "benchmarks/experiments/scm_gate002_independent_block_partition.py"
       - "benchmarks/experiments/scm_gate002_partial_partition_bounds.py"
       - "benchmarks/experiments/scm_gate002_block_bias_sensitivity.py"
+      - "benchmarks/experiments/scm_gate002_block_specific_bias.py"
+      - "benchmarks/experiments/qgr_exp05_frame_source_history_expectation.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_rollback_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_revision_continuity.py"
       - "benchmarks/experiments/qgr_exp05_frame_declaration_source_revision.py"
@@ -712,6 +716,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_block_bias_sensitivity.py
       - name: Test source rollback scope
         run: python benchmarks/experiments/qgr_exp05_frame_source_rollback_scope.py
+      - name: Test SCM block specific bias
+        run: python benchmarks/experiments/scm_gate002_block_specific_bias.py
+      - name: Test source history expectation
+        run: python benchmarks/experiments/qgr_exp05_frame_source_history_expectation.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

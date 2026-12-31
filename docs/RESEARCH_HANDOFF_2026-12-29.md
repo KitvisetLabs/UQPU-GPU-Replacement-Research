@@ -581,3 +581,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R127 — 2026-12-31 ICT
 [SCM block bias](SCM_GATE002_BLOCK_BIAS_SENSITIVITY_2026-12-31.md) and [EXP05 source rollback](QGR_EXP05_FRAME_SOURCE_ROLLBACK_SCOPE_2026-12-31.md), actual CPU CI52926563761 passed, raw linked; [publisher watch](model-registry/r127-publisher-watch.json). Strict canonical gates unchanged.
+
+### R128 — 2026-12-31 ICT
+[SCM block-specific bias](SCM_GATE002_BLOCK_SPECIFIC_BIAS_2026-12-31.md) and [EXP05 history scope](QGR_EXP05_FRAME_SOURCE_HISTORY_EXPECTATION_2026-12-31.md), CI pending; [publisher watch](model-registry/r128-publisher-watch.json). Strict canonical gates unchanged.
