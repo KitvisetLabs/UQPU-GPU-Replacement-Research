@@ -602,3 +602,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R134 — 2026-12-31 ICT
 [SCM joint inclusion support](SCM_GATE002_JOINT_INCLUSION_SUPPORT_2026-12-31.md) and [EXP05 uncertain suffix](QGR_EXP05_FRAME_UNCERTAIN_CHANGED_SUFFIX_2026-12-31.md), actual CPU CI52936249884 passed, raw linked; [publisher watch](model-registry/r134-publisher-watch.json). Strict canonical gates unchanged.
+
+### R135 — 2026-12-31 ICT
+[SCM covariance band](SCM_GATE002_JOINT_COVARIANCE_BAND_2026-12-31.md) and [EXP05 declared drift set](QGR_EXP05_FRAME_DECLARED_DRIFT_SET_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r135-publisher-watch.json). Strict canonical gates unchanged.

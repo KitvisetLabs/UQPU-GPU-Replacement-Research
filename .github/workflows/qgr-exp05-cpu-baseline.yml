@@ -176,6 +176,8 @@ on:
       - "benchmarks/experiments/scm_gate002_nonzero_selection_eligibility.py"
       - "benchmarks/experiments/scm_gate002_minimum_support_scope.py"
       - "benchmarks/experiments/scm_gate002_joint_inclusion_support.py"
+      - "benchmarks/experiments/scm_gate002_joint_covariance_band.py"
+      - "benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py"
       - "benchmarks/experiments/qgr_exp05_frame_uncertain_changed_suffix.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_cardinality.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_expectation.py"
@@ -365,6 +367,8 @@ on:
       - "benchmarks/experiments/scm_gate002_nonzero_selection_eligibility.py"
       - "benchmarks/experiments/scm_gate002_minimum_support_scope.py"
       - "benchmarks/experiments/scm_gate002_joint_inclusion_support.py"
+      - "benchmarks/experiments/scm_gate002_joint_covariance_band.py"
+      - "benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py"
       - "benchmarks/experiments/qgr_exp05_frame_uncertain_changed_suffix.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_cardinality.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_expectation.py"
@@ -768,6 +772,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_joint_inclusion_support.py
       - name: Test uncertain changed suffix
         run: python benchmarks/experiments/qgr_exp05_frame_uncertain_changed_suffix.py
+      - name: Test SCM joint covariance band
+        run: python benchmarks/experiments/scm_gate002_joint_covariance_band.py
+      - name: Test declared drift set
+        run: python benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
