@@ -647,3 +647,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R149 — 2026-12-31 ICT
 [SCM joint polygon continuous weight](SCM_GATE002_JOINT_POLYGON_CONTINUOUS_WEIGHT_2026-12-31.md) and [EXP05 drift latent moment bounds](QGR_EXP05_FRAME_DRIFT_LATENT_MOMENT_BOUNDS_2026-12-31.md), actual CPU CI52957218877 passed, raw linked; [publisher watch](model-registry/r149-publisher-watch.json). Strict canonical gates unchanged.
+
+### R150 — 2026-12-31 ICT
+[SCM compulsory polygon source bands](SCM_GATE002_COMPULSORY_POLYGON_SOURCE_BANDS_2026-12-31.md) and [EXP05 drift latent realized support](QGR_EXP05_FRAME_DRIFT_LATENT_REALIZED_SUPPORT_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r150-publisher-watch.json). Strict canonical gates unchanged.

@@ -191,6 +191,8 @@ on:
       - "benchmarks/experiments/scm_gate002_covariance_radius_gap_sensitivity.py"
       - "benchmarks/experiments/scm_gate002_coupled_covariance_budget_grid.py"
       - "benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py"
+      - "benchmarks/experiments/scm_gate002_compulsory_polygon_source_bands.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_latent_realized_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_interpolation.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_coupled_rate_scenarios.py"
@@ -410,6 +412,8 @@ on:
       - "benchmarks/experiments/scm_gate002_covariance_radius_gap_sensitivity.py"
       - "benchmarks/experiments/scm_gate002_coupled_covariance_budget_grid.py"
       - "benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py"
+      - "benchmarks/experiments/scm_gate002_compulsory_polygon_source_bands.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_latent_realized_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_interpolation.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_coupled_rate_scenarios.py"
@@ -888,6 +892,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py
       - name: Test outside drift latent moment bounds
         run: python benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py
+      - name: Test SCM compulsory polygon source bands
+        run: python benchmarks/experiments/scm_gate002_compulsory_polygon_source_bands.py
+      - name: Test outside drift latent realized support
+        run: python benchmarks/experiments/qgr_exp05_frame_drift_latent_realized_support.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
