@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+[R126 uncertain block partition](docs/SCM_GATE002_PARTIAL_PARTITION_BOUNDS_2026-12-31.md) · [EXP05 source continuity](docs/QGR_EXP05_FRAME_SOURCE_REVISION_CONTINUITY_2026-12-31.md). Synthetic only, CI pending.
+
 [R125 independent nuisance blocks](docs/SCM_GATE002_INDEPENDENT_BLOCK_PARTITION_2026-12-31.md) · [EXP05 source revision](docs/QGR_EXP05_FRAME_DECLARATION_SOURCE_REVISION_2026-12-31.md). Synthetic only; actual CPU CI52924316041 passed.
 
 [R124 shared ordinary nuisance](docs/SCM_GATE002_SHARED_NUISANCE_HOLDOUT_2026-12-31.md) · [EXP05 declaration pin](docs/QGR_EXP05_FRAME_TASK_DECLARATION_PIN_2026-12-31.md). Synthetic only; actual CPU CI52922784178 passed.
