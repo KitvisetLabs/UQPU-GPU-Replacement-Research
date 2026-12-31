@@ -1,0 +1,7 @@
+# R168 special SCM revision/domain rational digest
+
+Ordinary synthetic canonical source/key revision and domain binding; wrong revision, wrong domain, missing digest separately held. ไม่ใช่การตรวจจับหรือสื่อสารกับสิ่งมีชีวิต; ไม่มีผลการวัดจริง.
+
+Actual host source CI pending. No empirical, native hardware, model, or real-world outcome claim.
+
+Research-owner: Kanutsanan Pongpanna

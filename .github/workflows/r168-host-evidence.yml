@@ -1,0 +1,24 @@
+name: R168 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r168-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_margin_revision_domain.py"
+      - "benchmarks/experiments/qgr_exp05_w18_residual_route.py"
+permissions:
+  contents: read
+jobs:
+  scm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_gate002_margin_revision_domain.py
+  w18:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w18_residual_route.py
