@@ -815,3 +815,5 @@ A [W51](docs/QGR_EXP05_W51_COUNT_ANCESTRY_CHAIN_2026-12-31.md); B [SCM](docs/SCM
 R202: W52 separate original CPU tasks and B SCM separate ordinary synthetic group ancestry-scope controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. Next: read exact source-host receipts separately; preserve previous failure provenance.
 
 R202 actual narrow evidence archived: benchmarks/results/scm-gate002-r202-next-ancestry-scope.json; benchmarks/results/qgr-exp05-w52-r202-next-ancestry-scope.json; provenance benchmarks/results/r202-host-evidence-provenance.json. W52 pin ccaf4e5cf4249362e387bb622bfdba769dfcca0d18a31f069581136a30d523af.
+
+R203: W53 separate original CPU tasks and B SCM separate ordinary synthetic group ancestry-scope-lineage controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. Next: read exact source-host receipts separately; preserve previous failure provenance.
