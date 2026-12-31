@@ -1148,6 +1148,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_chain_scope.py
       - name: EXP05 W36 chain scope
         run: python benchmarks/experiments/qgr_exp05_w36_count_chain_scope.py
+      - name: SCM R187 chain lineage
+        run: python benchmarks/experiments/scm_gate002_group_count_chain_lineage.py
+      - name: EXP05 W37 chain lineage
+        run: python benchmarks/experiments/qgr_exp05_w37_count_chain_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
