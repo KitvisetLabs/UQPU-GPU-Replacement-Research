@@ -179,6 +179,8 @@ on:
       - "benchmarks/experiments/scm_gate002_joint_covariance_band.py"
       - "benchmarks/experiments/scm_gate002_profile_covariance_band.py"
       - "benchmarks/experiments/scm_gate002_signed_covariance_bounds.py"
+      - "benchmarks/experiments/scm_gate002_aggregate_covariance_constraint.py"
+      - "benchmarks/experiments/qgr_exp05_frame_outside_drift_scheme_mixture.py"
       - "benchmarks/experiments/qgr_exp05_frame_outside_drift_weighting.py"
       - "benchmarks/experiments/qgr_exp05_frame_outside_drift_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py"
@@ -374,6 +376,8 @@ on:
       - "benchmarks/experiments/scm_gate002_joint_covariance_band.py"
       - "benchmarks/experiments/scm_gate002_profile_covariance_band.py"
       - "benchmarks/experiments/scm_gate002_signed_covariance_bounds.py"
+      - "benchmarks/experiments/scm_gate002_aggregate_covariance_constraint.py"
+      - "benchmarks/experiments/qgr_exp05_frame_outside_drift_scheme_mixture.py"
       - "benchmarks/experiments/qgr_exp05_frame_outside_drift_weighting.py"
       - "benchmarks/experiments/qgr_exp05_frame_outside_drift_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_declared_drift_set.py"
@@ -792,6 +796,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_signed_covariance_bounds.py
       - name: Test outside drift weighting
         run: python benchmarks/experiments/qgr_exp05_frame_outside_drift_weighting.py
+      - name: Test SCM aggregate covariance constraint
+        run: python benchmarks/experiments/scm_gate002_aggregate_covariance_constraint.py
+      - name: Test outside drift scheme mixture
+        run: python benchmarks/experiments/qgr_exp05_frame_outside_drift_scheme_mixture.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

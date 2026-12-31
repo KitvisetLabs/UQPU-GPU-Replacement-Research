@@ -611,3 +611,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R137 — 2026-12-31 ICT
 [SCM signed covariance bounds](SCM_GATE002_SIGNED_COVARIANCE_BOUNDS_2026-12-31.md) and [EXP05 outside drift weighting](QGR_EXP05_FRAME_OUTSIDE_DRIFT_WEIGHTING_2026-12-31.md), actual CPU CI52940482572 passed, raw linked; [publisher watch](model-registry/r137-publisher-watch.json). Strict canonical gates unchanged.
+
+### R138 — 2026-12-31 ICT
+[SCM aggregate covariance constraint](SCM_GATE002_AGGREGATE_COVARIANCE_CONSTRAINT_2026-12-31.md) and [EXP05 outside drift scheme mixture](QGR_EXP05_FRAME_OUTSIDE_DRIFT_SCHEME_MIXTURE_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r138-publisher-watch.json). Strict canonical gates unchanged.

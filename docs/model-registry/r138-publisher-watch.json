@@ -1,0 +1,84 @@
+{
+  "cycle": "R138",
+  "date_ict": "2026-12-31",
+  "catalogs": [
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Wan-AI/models",
+    "https://huggingface.co/Alibaba-NLP/models"
+  ],
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "model_count": 364,
+  "code_count": 16,
+  "unknown_code_license_count": 2,
+  "checked": [
+    {
+      "requested": "Qwen/Qwen4-35B-A3B-FP8",
+      "match": false,
+      "error": false,
+      "api": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B-FP8",
+      "status": "API unavailable/incomplete identity; hold previous known source/rights"
+    },
+    {
+      "requested": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "sha": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+      "date": "2026-12-23T22:19:24.000Z",
+      "license": "other",
+      "name": "openmdw-1.1",
+      "tag": "other",
+      "match": true,
+      "prior": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+      "prior_license": "openmdw-1.1",
+      "error": false,
+      "api": "https://huggingface.co/api/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "sha": "72e1d3230f6c080a530b0a1d46f8eb4602340597",
+      "date": "2026-08-13T16:28:28.000Z",
+      "license": "mit",
+      "tag": "mit",
+      "match": true,
+      "prior": "72e1d3230f6c080a530b0a1d46f8eb4602340597",
+      "prior_license": "mit",
+      "error": false,
+      "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "Alibaba-NLP/core-emb-2b",
+      "match": false,
+      "error": true,
+      "api": "https://huggingface.co/api/models/Alibaba-NLP/core-emb-2b",
+      "status": "API unavailable/incomplete identity; hold previous known source/rights"
+    },
+    {
+      "requested": "Wan-AI/Wan-Dancer-14B",
+      "match": false,
+      "error": true,
+      "api": "https://huggingface.co/api/models/Wan-AI/Wan-Dancer-14B",
+      "status": "API unavailable/incomplete identity; hold previous known source/rights"
+    },
+    {
+      "requested": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "sha": "cb83b363e8cbef0b2345a5f656eee0c5fc820146",
+      "date": "2026-12-17T14:42:40.000Z",
+      "license": "openmdw-1.1",
+      "tag": "openmdw-1.1",
+      "match": true,
+      "prior": "cb83b363e8cbef0b2345a5f656eee0c5fc820146",
+      "prior_license": "openmdw-1.1",
+      "error": false,
+      "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    }
+  ],
+  "admission": "research-reference-only",
+  "actual_weights": null,
+  "actual_inference": 0
+}

@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R138: [aggregate covariance constraint](docs/SCM_GATE002_AGGREGATE_COVARIANCE_CONSTRAINT_2026-12-31.md) and [outside drift scheme mixture](docs/QGR_EXP05_FRAME_OUTSIDE_DRIFT_SCHEME_MIXTURE_2026-12-31.md).
+
 R137: [signed covariance bounds](docs/SCM_GATE002_SIGNED_COVARIANCE_BOUNDS_2026-12-31.md) and [outside drift weighting](docs/QGR_EXP05_FRAME_OUTSIDE_DRIFT_WEIGHTING_2026-12-31.md).
 
 R136: [profile-specific covariance](docs/SCM_GATE002_PROFILE_COVARIANCE_BAND_2026-12-31.md) and [outside drift scope](docs/QGR_EXP05_FRAME_OUTSIDE_DRIFT_SCOPE_2026-12-31.md).
