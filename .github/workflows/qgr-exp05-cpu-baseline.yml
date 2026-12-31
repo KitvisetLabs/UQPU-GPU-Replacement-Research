@@ -199,6 +199,8 @@ on:
       - "benchmarks/experiments/scm_gate002_grid_identity_manifest.py"
       - "benchmarks/experiments/scm_gate002_grid_origin_config.py"
       - "benchmarks/experiments/scm_gate002_declaration_payload_identity.py"
+      - "benchmarks/experiments/scm_gate002_null_label_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w08_task_provenance.py"
       - "benchmarks/experiments/qgr_exp05_w07_provenance_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w06_lineage_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w05_frame_version_acceptance.py"
@@ -434,6 +436,8 @@ on:
       - "benchmarks/experiments/scm_gate002_grid_identity_manifest.py"
       - "benchmarks/experiments/scm_gate002_grid_origin_config.py"
       - "benchmarks/experiments/scm_gate002_declaration_payload_identity.py"
+      - "benchmarks/experiments/scm_gate002_null_label_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w08_task_provenance.py"
       - "benchmarks/experiments/qgr_exp05_w07_provenance_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w06_lineage_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w05_frame_version_acceptance.py"
@@ -952,6 +956,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_declaration_payload_identity.py
       - name: Test original EXP05 W07 provenance acceptance
         run: python benchmarks/experiments/qgr_exp05_w07_provenance_acceptance.py
+      - name: Test SCM null label scope
+        run: python benchmarks/experiments/scm_gate002_null_label_scope.py
+      - name: Test original EXP05 W08 task provenance
+        run: python benchmarks/experiments/qgr_exp05_w08_task_provenance.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

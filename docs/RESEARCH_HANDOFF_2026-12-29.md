@@ -679,3 +679,6 @@ Original EXP05 [W06](QGR_EXP05_W06_LINEAGE_ACCEPTANCE_2026-12-31.md) and distinc
 
 ## R157
 Original EXP05 [W07](QGR_EXP05_W07_PROVENANCE_ACCEPTANCE_2026-12-31.md) and distinct special [SCM declaration/payload](SCM_GATE002_DECLARATION_PAYLOAD_IDENTITY_2026-12-31.md). Actual host [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52968002689); both independent packets archived. Next independent provenance identifier collision and null-scope labels. Registry unchanged.
+
+## R158
+Original [W08](QGR_EXP05_W08_TASK_PROVENANCE_2026-12-31.md), distinct special [SCM null labels](SCM_GATE002_NULL_LABEL_SCOPE_2026-12-31.md). Actual host source CI pending. Next independent null reason declared from support/covariance rather than a label copied from candidate. Registry unchanged.
