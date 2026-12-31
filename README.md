@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+[R131 extra-selection intervals](docs/SCM_GATE002_SELECTION_INTERVAL_SCOPE_2026-12-31.md) · [EXP05 checkpoint coverage](docs/QGR_EXP05_FRAME_CHECKPOINT_COVERAGE_SCOPE_2026-12-31.md). Synthetic only, CI pending.
+
 [R130 source versus selected mixture](docs/SCM_GATE002_SOURCE_SELECTION_MIXTURE_2026-12-31.md) · [EXP05 interior checkpoint](docs/QGR_EXP05_FRAME_INTERIOR_CHECKPOINT_SCOPE_2026-12-31.md). Synthetic only; actual CPU CI52930753705 passed.
 
 [R129 bounded profile mixture](docs/SCM_GATE002_BOUNDED_PROFILE_MIXTURE_2026-12-31.md) · [EXP05 partial history checkpoint](docs/QGR_EXP05_FRAME_PARTIAL_HISTORY_CHECKPOINT_2026-12-31.md). Synthetic only; actual CPU CI52929133113 passed.

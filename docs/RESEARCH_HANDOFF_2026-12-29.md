@@ -590,3 +590,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R130 — 2026-12-31 ICT
 [SCM source/selected mix](SCM_GATE002_SOURCE_SELECTION_MIXTURE_2026-12-31.md) and [EXP05 interior checkpoint](QGR_EXP05_FRAME_INTERIOR_CHECKPOINT_SCOPE_2026-12-31.md), actual CPU CI52930753705 passed, raw linked; [publisher watch](model-registry/r130-publisher-watch.json). Strict canonical gates unchanged.
+
+### R131 — 2026-12-31 ICT
+[SCM selection intervals](SCM_GATE002_SELECTION_INTERVAL_SCOPE_2026-12-31.md) and [EXP05 checkpoint coverage](QGR_EXP05_FRAME_CHECKPOINT_COVERAGE_SCOPE_2026-12-31.md), CI pending; [publisher watch](model-registry/r131-publisher-watch.json). Strict canonical gates unchanged.
