@@ -78,6 +78,11 @@
 - Special B: [SCM group context declaration](docs/SCM_GATE002_GROUP_CONTEXT_DECLARATION_2026-12-31.md).
 - Shared model dependency: [publisher watch](docs/model-registry/r171-publisher-watch.json); no duplicate credit.
 
+## R172 separate original and special research
+- Original A: [EXP05 W22](docs/QGR_EXP05_W22_CONTEXT_CHAIN_2026-12-31.md).
+- Special B: [SCM group context lineage](docs/SCM_GATE002_GROUP_CONTEXT_LINEAGE_2026-12-31.md).
+- Shared model dependency: [publisher watch](docs/model-registry/r172-publisher-watch.json); no duplicate credit.
+
 ## SCM — mandatory substantive research each cycle
 
 R155 separate special [SCM grid identity manifest](docs/SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md); original [EXP05 W05 frame version acceptance](docs/QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md) independently scoped.

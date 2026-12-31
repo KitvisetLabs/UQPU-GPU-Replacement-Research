@@ -213,6 +213,8 @@ on:
       - "benchmarks/experiments/scm_gate002_margin_scope_binding.py"
       - "benchmarks/experiments/scm_gate002_margin_context_binding.py"
       - "benchmarks/experiments/scm_gate002_group_context_declaration.py"
+      - "benchmarks/experiments/scm_gate002_group_context_lineage.py"
+      - "benchmarks/experiments/qgr_exp05_w22_context_chain.py"
       - "benchmarks/experiments/qgr_exp05_w21_context_lineage.py"
       - "benchmarks/experiments/qgr_exp05_w20_context_route.py"
       - "benchmarks/experiments/qgr_exp05_w19_revision_residual.py"
@@ -476,6 +478,8 @@ on:
       - "benchmarks/experiments/scm_gate002_margin_scope_binding.py"
       - "benchmarks/experiments/scm_gate002_margin_context_binding.py"
       - "benchmarks/experiments/scm_gate002_group_context_declaration.py"
+      - "benchmarks/experiments/scm_gate002_group_context_lineage.py"
+      - "benchmarks/experiments/qgr_exp05_w22_context_chain.py"
       - "benchmarks/experiments/qgr_exp05_w21_context_lineage.py"
       - "benchmarks/experiments/qgr_exp05_w20_context_route.py"
       - "benchmarks/experiments/qgr_exp05_w19_revision_residual.py"
@@ -1064,6 +1068,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_context_declaration.py
       - name: Test original EXP05 W21 context lineage
         run: python benchmarks/experiments/qgr_exp05_w21_context_lineage.py
+      - name: Test SCM group context lineage
+        run: python benchmarks/experiments/scm_gate002_group_context_lineage.py
+      - name: Test original EXP05 W22 context chain
+        run: python benchmarks/experiments/qgr_exp05_w22_context_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
