@@ -1136,6 +1136,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_expected_ancestry.py
       - name: EXP05 W33 expected count ancestry
         run: python benchmarks/experiments/qgr_exp05_w33_count_expected_ancestry.py
+      - name: SCM R184 ancestry scope
+        run: python benchmarks/experiments/scm_gate002_group_count_ancestry_scope.py
+      - name: EXP05 W34 ancestry scope
+        run: python benchmarks/experiments/qgr_exp05_w34_count_ancestry_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
