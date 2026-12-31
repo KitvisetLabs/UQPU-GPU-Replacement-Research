@@ -1,0 +1,75 @@
+{
+  "round": "R156",
+  "catalogs": [
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Wan-AI/models",
+    "https://huggingface.co/Alibaba-NLP/models"
+  ],
+  "observations": [
+    {
+      "requested": "Qwen/Qwen3.8-27B",
+      "id": "Qwen/Qwen3.8-27B",
+      "sha": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "date": "2026-11-07T04:42:17.000Z",
+      "license": "apache-2.0",
+      "tag": "apache-2.0",
+      "match": true,
+      "prior": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "prior_license": "apache-2.0",
+      "error": false,
+      "source": "https://huggingface.co/api/models/Qwen/Qwen3.8-27B"
+    },
+    {
+      "requested": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "sha": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+      "date": "2026-10-16T09:27:28.000Z",
+      "tag": "mit",
+      "match": true,
+      "prior": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+      "prior_license": "mit",
+      "error": false,
+      "source": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash"
+    },
+    {
+      "requested": "nvidia/Nemotron-3.5-Parse",
+      "id": "nvidia/Nemotron-3.5-Parse",
+      "sha": "ea4498684b9dcd862e3b5a38275ba9532b73ca8f",
+      "date": "2026-12-31T02:07:43.000Z",
+      "license": "openmdw-1.1",
+      "tag": "openmdw-1.1",
+      "match": true,
+      "prior": "ea4498684b9dcd862e3b5a38275ba9532b73ca8f",
+      "prior_license": "openmdw-1.1",
+      "error": false,
+      "source": "https://huggingface.co/api/models/nvidia/Nemotron-3.5-Parse"
+    },
+    {
+      "requested": "Wan-AI/Wan2.2-TI2V-5B",
+      "id": "Wan-AI/Wan2.2-TI2V-5B",
+      "sha": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+      "date": "2025-08-07T10:22:24.000Z",
+      "license": "apache-2.0",
+      "tag": "apache-2.0",
+      "match": true,
+      "prior": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+      "prior_license": "apache-2.0",
+      "error": false,
+      "source": "https://huggingface.co/api/models/Wan-AI/Wan2.2-TI2V-5B"
+    },
+    {
+      "requested": "Alibaba-NLP/gte-base-en-v1.5",
+      "match": false,
+      "error": true,
+      "source": "https://huggingface.co/api/models/Alibaba-NLP/gte-base-en-v1.5"
+    }
+  ],
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "model_refs": 364,
+  "code_refs": 16,
+  "unknown_code_licenses": 2,
+  "scope": "Exact reference only; Alibaba hold; no weights, no inference, no native readiness",
+  "new_refs": 0
+}
