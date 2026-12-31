@@ -103,6 +103,11 @@
 - Special B: [SCM group payload count](docs/SCM_GATE002_GROUP_PAYLOAD_COUNT_2026-12-31.md).
 - Shared model dependency: [publisher watch](docs/model-registry/r176-publisher-watch.json); no duplicate credit.
 
+## R177 separate original and special research
+- Original A: [EXP05 W27](docs/QGR_EXP05_W27_TYPED_FRAME_COUNT_2026-12-31.md).
+- Special B: [SCM group count type](docs/SCM_GATE002_GROUP_COUNT_TYPE_2026-12-31.md).
+- Shared model dependency: [publisher watch](docs/model-registry/r177-publisher-watch.json); no duplicate credit.
+
 ## SCM — mandatory substantive research each cycle
 
 R155 separate special [SCM grid identity manifest](docs/SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md); original [EXP05 W05 frame version acceptance](docs/QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md) independently scoped.

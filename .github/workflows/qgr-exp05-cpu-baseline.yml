@@ -218,6 +218,8 @@ on:
       - "benchmarks/experiments/scm_gate002_group_context_frame.py"
       - "benchmarks/experiments/scm_gate002_group_frame_manifest.py"
       - "benchmarks/experiments/scm_gate002_group_payload_count.py"
+      - "benchmarks/experiments/scm_gate002_group_count_type.py"
+      - "benchmarks/experiments/qgr_exp05_w27_typed_frame_count.py"
       - "benchmarks/experiments/qgr_exp05_w26_frame_manifest.py"
       - "benchmarks/experiments/qgr_exp05_w25_frame_declaration.py"
       - "benchmarks/experiments/qgr_exp05_w24_lineage_frame.py"
@@ -491,6 +493,8 @@ on:
       - "benchmarks/experiments/scm_gate002_group_context_frame.py"
       - "benchmarks/experiments/scm_gate002_group_frame_manifest.py"
       - "benchmarks/experiments/scm_gate002_group_payload_count.py"
+      - "benchmarks/experiments/scm_gate002_group_count_type.py"
+      - "benchmarks/experiments/qgr_exp05_w27_typed_frame_count.py"
       - "benchmarks/experiments/qgr_exp05_w26_frame_manifest.py"
       - "benchmarks/experiments/qgr_exp05_w25_frame_declaration.py"
       - "benchmarks/experiments/qgr_exp05_w24_lineage_frame.py"
@@ -1104,6 +1108,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_payload_count.py
       - name: Test original EXP05 W26 frame manifest
         run: python benchmarks/experiments/qgr_exp05_w26_frame_manifest.py
+      - name: Test SCM group count type
+        run: python benchmarks/experiments/scm_gate002_group_count_type.py
+      - name: Test original EXP05 W27 typed frame count
+        run: python benchmarks/experiments/qgr_exp05_w27_typed_frame_count.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

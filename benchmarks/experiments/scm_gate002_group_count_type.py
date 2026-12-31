@@ -1,0 +1,45 @@
+import json,itertools,copy
+from scm_gate002_grid_identity_manifest import pin,group_key,key,prior
+from scm_gate002_margin_context_binding import margins
+def gate(decl,rows,expected_decl,expected_context,expected):
+    if decl.get("source")!="R151":return "source-hold"
+    if decl.get("context")!=expected_context:return "context-declaration-hold"
+    if decl.get("context_lineage")!=pin({"prior":expected_context,"revision":172}):return "context-lineage-hold"
+    if decl.get("context_chain")!=pin({"prior_lineage":decl["context_lineage"],"source":"R151","revision":173}):return "context-chain-hold"
+    if decl.get("context_frame")!=pin({"chain":decl["context_chain"],"scope":"ordinary-synthetic","revision":174}):return "context-frame-hold"
+    if decl.get("frame_manifest")!=pin({"frame":decl["context_frame"],"payloads":sorted(v[1] for v in expected.values()),"revision":175}):return "frame-manifest-hold"
+    if "payload_count" not in decl:return "payload-count-missing"
+    if type(decl.get("payload_count")) is not int:return "payload-count-type-hold"
+    if decl["payload_count"]!=len(expected):return "payload-count-hold"
+    if decl.get("payload_count_pin")!=pin({"manifest":decl["frame_manifest"],"count":len(expected)}):return "payload-count-pin-hold"
+    if pin(decl)!=expected_decl:return "declaration-hold"
+    seen=set()
+    for row in rows:
+        k=key(row["payload"])
+        if k in seen:return "duplicate-hold"
+        if k not in expected:return "key-hold"
+        if row.get("context_pin")!=pin(expected_context):return "row-context-hold"
+        if row.get("margin")!=expected[k][0]:return "margin-hold"
+        if pin(row["payload"])!=expected[k][1]:return "payload-hold"
+        seen.add(k)
+    if seen!=expected.keys():return "missing-key-hold"
+    return "accepted"
+def packet():
+    out=[];source=[]
+    for g,it in itertools.groupby(sorted(prior()["rows"],key=group_key),key=group_key):
+        source_rows=list(it);ctx={"group":list(g),"domain":"ordinary-synthetic","source":"R151","revision":151}
+        base=[{"payload":x,"margin":margins(x),"context_pin":pin(ctx)} for x in source_rows]
+        expected={key(x["payload"]):(x["margin"],pin(x["payload"])) for x in base}
+        d={"source":"R151","context":ctx,"context_lineage":pin({"prior":ctx,"revision":172}),"context_chain":pin({"prior_lineage":pin({"prior":ctx,"revision":172}),"source":"R151","revision":173}),"payloads":sorted([v[1] for v in expected.values()])};d["context_frame"]=pin({"chain":d["context_chain"],"scope":"ordinary-synthetic","revision":174});d["frame_manifest"]=pin({"frame":d["context_frame"],"payloads":d["payloads"],"revision":175});d["payload_count"]=len(expected);d["payload_count_pin"]=pin({"manifest":d["frame_manifest"],"count":len(expected)});p=pin(d)
+        wrong=copy.deepcopy(base);wrong[0]["context_pin"]="wrong"
+        missing=copy.deepcopy(base);del missing[0]["context_pin"]
+        altered=copy.deepcopy(base);altered[0]["margin"]["support"]="invalid"
+        changed=copy.deepcopy(base);changed[0]["payload"]["selected_score_exact"]=["invalid","invalid"]
+        cases=[("valid",d,base,"accepted"),("reordered",d,base[::-1],"accepted"),("wrong_source",dict(d,source="unknown"),base,"source-hold"),("wrong_context",dict(d,context=dict(ctx,domain="other")),base,"context-declaration-hold"),("wrong_lineage",dict(d,context_lineage="wrong"),base,"context-lineage-hold"),("missing_lineage",{k:v for k,v in d.items() if k!="context_lineage"},base,"context-lineage-hold"),("wrong_chain",dict(d,context_chain="wrong"),base,"context-chain-hold"),("missing_chain",{k:v for k,v in d.items() if k!="context_chain"},base,"context-chain-hold"),("wrong_frame",dict(d,context_frame="wrong"),base,"context-frame-hold"),("missing_frame",{k:v for k,v in d.items() if k!="context_frame"},base,"context-frame-hold"),("wrong_frame_manifest",dict(d,frame_manifest="wrong"),base,"frame-manifest-hold"),("missing_frame_manifest",{k:v for k,v in d.items() if k!="frame_manifest"},base,"frame-manifest-hold"),("wrong_count",dict(d,payload_count=2),base,"payload-count-hold"),("bool_count",dict(d,payload_count=True),base,"payload-count-type-hold"),("float_count",dict(d,payload_count=3.0),base,"payload-count-type-hold"),("string_count",dict(d,payload_count="3"),base,"payload-count-type-hold"),("missing_count",{k:v for k,v in d.items() if k!="payload_count"},base,"payload-count-missing"),("wrong_count_pin",dict(d,payload_count_pin="wrong"),base,"payload-count-pin-hold"),("missing_count_pin",{k:v for k,v in d.items() if k!="payload_count_pin"},base,"payload-count-pin-hold"),("self_redeclared",dict(d,payloads=[]),base,"declaration-hold"),("wrong_row_context",d,wrong,"row-context-hold"),("missing_row_context",d,missing,"row-context-hold"),("missing_key",d,base[:-1],"missing-key-hold"),("duplicate",d,base+[base[0]],"duplicate-hold"),("altered_margin",d,altered,"margin-hold"),("altered_payload",d,changed,"payload-hold")]
+        for x in base:source.append(dict(key=list(key(x["payload"])),margin=x["margin"],context_pin=x["context_pin"]))
+        for n,decl,rs,w in cases:
+            r=gate(decl,rs,p,ctx,expected);assert r==w
+            out.append(dict(group=list(g),case=n,result=r,declaration_pin=p,context_pin=pin(ctx),candidate_count=len(rs)))
+    assert len(out)==832
+    return dict(evidence_class="ACTUAL_HOST_SCM_GROUP_COUNT_TYPE",rows=out,source_margins=source,scope="ordinary synthetic typed group payload count, missing/type/value and independent count-pin distinct",actual_sensing=False,actual_communication=False,entity_identified=False,measured_false_positive_rate=None)
+if __name__=="__main__":print(json.dumps(packet(),indent=2))
