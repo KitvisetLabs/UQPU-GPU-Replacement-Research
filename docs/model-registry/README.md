@@ -640,3 +640,5 @@ R193 [publisher watch](r193-publisher-watch.json): four exact, Alibaba held; sha
 R194 [publisher watch](r194-publisher-watch.json): four exact, Alibaba held; shared registry unchanged 364/16/2.
 
 R195 [publisher watch](r195-publisher-watch.json): four exact, Alibaba held; shared registry unchanged 364/16/2.
+
+R196 [publisher watch](r196-publisher-watch.json): four exact, Alibaba held; shared registry unchanged 364/16/2.
