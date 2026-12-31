@@ -663,4 +663,4 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 Separate special [SCM inclusion polygon grid](SCM_GATE002_INCLUSION_POLYGON_GRID_2026-12-31.md) and original [EXP05 W01 exact acceptance](QGR_EXP05_W01_HOST_EXACT_ACCEPTANCE_2026-12-31.md), actual CPU CI52959684139 passed, raw linked; [publisher watch](model-registry/r151-publisher-watch.json). No duplicate credit; strict canonical gates unchanged.
 
 ### R152 — 2026-12-31 ICT
-Separate special [SCM source grid union](SCM_GATE002_SOURCE_GRID_UNION_SCOPE_2026-12-31.md) and original [EXP05 W02 harness acceptance](QGR_EXP05_W02_HARNESS_ACCEPTANCE_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r152-publisher-watch.json). No duplicate credit; strict canonical gates unchanged.
+Separate special [SCM source grid union](SCM_GATE002_SOURCE_GRID_UNION_SCOPE_2026-12-31.md) and original [EXP05 W02 harness acceptance](QGR_EXP05_W02_HARNESS_ACCEPTANCE_2026-12-31.md), actual CPU CI52961328196 passed, raw linked; [publisher watch](model-registry/r152-publisher-watch.json). No duplicate credit; strict canonical gates unchanged.

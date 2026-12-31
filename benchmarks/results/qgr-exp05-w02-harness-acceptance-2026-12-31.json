@@ -1,0 +1,136 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_W02_HARNESS_ACCEPTANCE",
+  "fixture": [
+    [
+      "sort_integers",
+      "[3,-2,3,0]",
+      "[-2,0,3,3]"
+    ],
+    [
+      "mean",
+      "2/3,5/6,1/2",
+      "2/3"
+    ],
+    [
+      "parse_int",
+      "{\"n\":7}",
+      "7"
+    ],
+    [
+      "unit_kg_to_g",
+      "-9/8",
+      "-1125"
+    ],
+    [
+      "subtract",
+      "7/5,3/8",
+      "41/40"
+    ],
+    [
+      "count_keys",
+      "{\"a\":1,\"b\":2}",
+      "2"
+    ],
+    [
+      "normalize_space",
+      "  a  b ",
+      "a b"
+    ]
+  ],
+  "baseline": {
+    "accepted": 7,
+    "outputs": [
+      "[-2,0,3,3]",
+      "2/3",
+      "7",
+      "-1125",
+      "41/40",
+      "2",
+      "a b"
+    ],
+    "sha256": "170ed23952f9dc056baa020b82f104cf954fb75f01f2b1efb07167a0d603c5c6"
+  },
+  "paired_runs": [
+    {
+      "pair": 1,
+      "cold_task_wall_ns": 29263708,
+      "cold_noop_wall_ns": 29494888,
+      "warm_100_task_wall_ns": 2244165,
+      "warm_100_noop_wall_ns": 12840,
+      "cold_accepted": 7,
+      "warm_accepted": 700,
+      "noop_accepted": 0
+    },
+    {
+      "pair": 2,
+      "cold_task_wall_ns": 29613327,
+      "cold_noop_wall_ns": 29572425,
+      "warm_100_task_wall_ns": 2167599,
+      "warm_100_noop_wall_ns": 11197,
+      "cold_accepted": 7,
+      "warm_accepted": 700,
+      "noop_accepted": 0
+    },
+    {
+      "pair": 3,
+      "cold_task_wall_ns": 29784668,
+      "cold_noop_wall_ns": 28506253,
+      "warm_100_task_wall_ns": 2197814,
+      "warm_100_noop_wall_ns": 11438,
+      "cold_accepted": 7,
+      "warm_accepted": 700,
+      "noop_accepted": 0
+    },
+    {
+      "pair": 4,
+      "cold_task_wall_ns": 28148012,
+      "cold_noop_wall_ns": 28084175,
+      "warm_100_task_wall_ns": 2137022,
+      "warm_100_noop_wall_ns": 11327,
+      "cold_accepted": 7,
+      "warm_accepted": 700,
+      "noop_accepted": 0
+    },
+    {
+      "pair": 5,
+      "cold_task_wall_ns": 27885525,
+      "cold_noop_wall_ns": 27231246,
+      "warm_100_task_wall_ns": 2127899,
+      "warm_100_noop_wall_ns": 10796,
+      "cold_accepted": 7,
+      "warm_accepted": 700,
+      "noop_accepted": 0
+    }
+  ],
+  "total_task_accepted": 3535,
+  "negative_controls": [
+    [
+      "parse_int",
+      "{\"n\":true}"
+    ],
+    [
+      "parse_int",
+      "{\"n\":\"7\"}"
+    ],
+    [
+      "sort_integers",
+      "[1,true]"
+    ],
+    [
+      "unknown",
+      "0"
+    ],
+    [
+      "wrong_expected_output",
+      "2"
+    ]
+  ],
+  "timing_boundary": "cold process + stdout; warm in-process repeated validation; no-op controls distinct and not subtracted",
+  "actual_gpu_runs": 0,
+  "actual_qpu_runs": 0,
+  "actual_model_runs": 0,
+  "energy_j": null,
+  "memory_bytes": null,
+  "cost": null,
+  "comparison_validated": false
+}
