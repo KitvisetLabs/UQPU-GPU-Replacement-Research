@@ -208,6 +208,8 @@ on:
       - "benchmarks/experiments/scm_gate002_margin_type_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_canonical_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_byte_scope.py"
+      - "benchmarks/experiments/scm_gate002_margin_key_digest.py"
+      - "benchmarks/experiments/qgr_exp05_w17_domain_task_scope.py"
       - "benchmarks/experiments/qgr_exp05_w16_task_source.py"
       - "benchmarks/experiments/qgr_exp05_w15_route_source.py"
       - "benchmarks/experiments/qgr_exp05_w14_source_manifest.py"
@@ -461,6 +463,8 @@ on:
       - "benchmarks/experiments/scm_gate002_margin_type_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_canonical_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_byte_scope.py"
+      - "benchmarks/experiments/scm_gate002_margin_key_digest.py"
+      - "benchmarks/experiments/qgr_exp05_w17_domain_task_scope.py"
       - "benchmarks/experiments/qgr_exp05_w16_task_source.py"
       - "benchmarks/experiments/qgr_exp05_w15_route_source.py"
       - "benchmarks/experiments/qgr_exp05_w14_source_manifest.py"
@@ -1024,6 +1028,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_margin_byte_scope.py
       - name: Test original EXP05 W16 task source
         run: python benchmarks/experiments/qgr_exp05_w16_task_source.py
+      - name: Test SCM margin key digest
+        run: python benchmarks/experiments/scm_gate002_margin_key_digest.py
+      - name: Test original EXP05 W17 domain task scope
+        run: python benchmarks/experiments/qgr_exp05_w17_domain_task_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
