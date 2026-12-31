@@ -595,4 +595,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM selection intervals](SCM_GATE002_SELECTION_INTERVAL_SCOPE_2026-12-31.md) and [EXP05 checkpoint coverage](QGR_EXP05_FRAME_CHECKPOINT_COVERAGE_SCOPE_2026-12-31.md), actual CPU CI52932265726 passed, raw linked; [publisher watch](model-registry/r131-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R132 — 2026-12-31 ICT
-[SCM nonzero eligibility](SCM_GATE002_NONZERO_SELECTION_ELIGIBILITY_2026-12-31.md) and [EXP05 independent checkpoint subset](QGR_EXP05_FRAME_CHECKPOINT_SUBSET_EXPECTATION_2026-12-31.md), CI pending; [publisher watch](model-registry/r132-publisher-watch.json). Strict canonical gates unchanged.
+[SCM nonzero eligibility](SCM_GATE002_NONZERO_SELECTION_ELIGIBILITY_2026-12-31.md) and [EXP05 independent checkpoint subset](QGR_EXP05_FRAME_CHECKPOINT_SUBSET_EXPECTATION_2026-12-31.md), actual CPU CI52933260379 passed, raw linked; [publisher watch](model-registry/r132-publisher-watch.json). Strict canonical gates unchanged.

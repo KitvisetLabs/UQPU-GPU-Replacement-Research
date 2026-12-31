@@ -1,0 +1,101 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_NONZERO_SELECTION_ELIGIBILITY",
+  "rows": [
+    {
+      "scope": "both_optional",
+      "denominator_bounds": [
+        "0",
+        "1/2"
+      ],
+      "possible_nonzero": true,
+      "guaranteed_nonzero": false,
+      "positive_subset_score_bounds": [
+        "1507/6320",
+        "4083/6320"
+      ],
+      "unconditional_box_score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "scope": "only_b_optional",
+      "denominator_bounds": [
+        "0",
+        "3/8"
+      ],
+      "possible_nonzero": true,
+      "guaranteed_nonzero": false,
+      "positive_subset_score_bounds": [
+        "4083/6320",
+        "4083/6320"
+      ],
+      "unconditional_box_score_bounds": [
+        null,
+        null
+      ]
+    },
+    {
+      "scope": "only_b_guaranteed",
+      "denominator_bounds": [
+        "1/16",
+        "9/16"
+      ],
+      "possible_nonzero": true,
+      "guaranteed_nonzero": true,
+      "positive_subset_score_bounds": [
+        "4083/6320",
+        "4083/6320"
+      ],
+      "unconditional_box_score_bounds": [
+        "4083/6320",
+        "4083/6320"
+      ]
+    },
+    {
+      "scope": "only_a_guaranteed",
+      "denominator_bounds": [
+        "1/16",
+        "3/8"
+      ],
+      "possible_nonzero": true,
+      "guaranteed_nonzero": true,
+      "positive_subset_score_bounds": [
+        "1507/6320",
+        "1507/6320"
+      ],
+      "unconditional_box_score_bounds": [
+        "1507/6320",
+        "1507/6320"
+      ]
+    },
+    {
+      "scope": "neither_possible",
+      "denominator_bounds": [
+        "0",
+        "0"
+      ],
+      "possible_nonzero": false,
+      "guaranteed_nonzero": false,
+      "positive_subset_score_bounds": [
+        null,
+        null
+      ],
+      "unconditional_box_score_bounds": [
+        null,
+        null
+      ]
+    }
+  ],
+  "stipulated_source_weights": [
+    "1/4",
+    "3/4"
+  ],
+  "extra_filter_independent_within_profile": true,
+  "actual_selection_rates": null,
+  "measured_mixture_weights": null,
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "measured_false_positive_rate": null
+}

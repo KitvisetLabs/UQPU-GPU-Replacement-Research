@@ -1,6 +1,6 @@
 ## SCM — mandatory substantive research each cycle
 
-[R132 การคัดกรองตัวหารไม่เป็นศูนย์](docs/SCM_GATE002_NONZERO_SELECTION_ELIGIBILITY_2026-12-31.md) · [EXP05 independent checkpoint subset](docs/QGR_EXP05_FRAME_CHECKPOINT_SUBSET_EXPECTATION_2026-12-31.md). Synthetic only, CI pending.
+[R132 การคัดกรองตัวหารไม่เป็นศูนย์](docs/SCM_GATE002_NONZERO_SELECTION_ELIGIBILITY_2026-12-31.md) · [EXP05 independent checkpoint subset](docs/QGR_EXP05_FRAME_CHECKPOINT_SUBSET_EXPECTATION_2026-12-31.md). Synthetic only; actual CPU CI52933260379 passed.
 
 [R131 extra-selection intervals](docs/SCM_GATE002_SELECTION_INTERVAL_SCOPE_2026-12-31.md) · [EXP05 checkpoint coverage](docs/QGR_EXP05_FRAME_CHECKPOINT_COVERAGE_SCOPE_2026-12-31.md). Synthetic only; actual CPU CI52932265726 passed.
 
