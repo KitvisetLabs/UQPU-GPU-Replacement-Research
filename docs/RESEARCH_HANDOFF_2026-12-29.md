@@ -739,3 +739,6 @@ Original [W26](QGR_EXP05_W26_FRAME_MANIFEST_2026-12-31.md) and distinct special 
 
 ## R177
 Original [W27](QGR_EXP05_W27_TYPED_FRAME_COUNT_2026-12-31.md) and distinct special [SCM count type](SCM_GATE002_GROUP_COUNT_TYPE_2026-12-31.md). Actual same-source scoped [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53000728001); both packets archived, full CPU [run](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53000727976) remains intact. Prior R170 and R173 failure provenance unchanged; broad preserved. Registry unchanged.
+
+### R178 — independent lanes
+- A W28 [count manifest](docs/QGR_EXP05_W28_COUNT_MANIFEST_2026-12-31.md); B SCM [group count scope](docs/SCM_GATE002_GROUP_COUNT_SCOPE_2026-12-31.md); [publisher watch](docs/model-registry/r178-publisher-watch.json). Prior cumulative R170 and failure provenance remain immutable. Actual host source CI pending.

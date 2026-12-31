@@ -1112,6 +1112,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_type.py
       - name: Test original EXP05 W27 typed frame count
         run: python benchmarks/experiments/qgr_exp05_w27_typed_frame_count.py
+      - name: SCM R178 group count scope
+        run: python benchmarks/experiments/scm_gate002_group_count_scope.py
+      - name: EXP05 W28 count manifest
+        run: python benchmarks/experiments/qgr_exp05_w28_count_manifest.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
