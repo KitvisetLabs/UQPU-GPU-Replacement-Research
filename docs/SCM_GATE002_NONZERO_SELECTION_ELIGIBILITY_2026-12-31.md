@@ -1,0 +1,6 @@
+# SCM nonzero-selection eligibility, R132
+Research owner: Kanutsanan Pongpanna. [R131](SCM_GATE002_SELECTION_INTERVAL_SCOPE_2026-12-31.md) exact f8ce3c0dc462bf57faee609a829d4eb2b4f09f57.
+
+**สรุปภาษาไทย:** แยกกรณีที่ตัวหารมีโอกาสเป็นบวกออกจากกรณีที่รับประกันว่าบวกทั้งช่วง กรณีตัวหารอาจเป็นศูนย์ห้ามนำขอบเขตแบบมีเงื่อนไขมาอ้างเป็นผลของทุกกรณี ทั้งหมดเป็นแบบจำลองสมมติ ไม่ใช่การตรวจจับจริง
+
+Source w∈[1/4,3/4], profile rates R129, stipulated independent extra inclusion. Both optional [0,1/2] gives denominator[0,1/2], possible but not guaranteed; restricting to nonempty subset yields scores1507/6320..4083/6320, unconditional box null. Only B optional [0,1/2] gives denom[0,3/8], conditional score4083/6320 only, unconditional null. Only B guaranteed[1/4,3/4] gives denom1/16..9/16 all score4083/6320; only A guaranteed[1/4,1/2] denominator1/16..3/8 all score1507/6320; both zero impossible, null. Corners attain positive-subset endpoints for these stipulated nonnegative rectangular boxes; no empirical weights, sensing, entity or communication. E0/E1 only. Cropper et al. [DOI10.1167/jov.20.10.11](https://doi.org/10.1167/jov.20.10.11) CC BY4.0 contextual prior only. Run `python benchmarks/experiments/scm_gate002_nonzero_selection_eligibility.py`, host CI pending. Next conditional bounds under score dependence.

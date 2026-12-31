@@ -173,6 +173,8 @@ on:
       - "benchmarks/experiments/scm_gate002_bounded_profile_mixture.py"
       - "benchmarks/experiments/scm_gate002_source_selection_mixture.py"
       - "benchmarks/experiments/scm_gate002_selection_interval_scope.py"
+      - "benchmarks/experiments/scm_gate002_nonzero_selection_eligibility.py"
+      - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_expectation.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_coverage_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_interior_checkpoint_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_partial_history_checkpoint.py"
@@ -356,6 +358,8 @@ on:
       - "benchmarks/experiments/scm_gate002_bounded_profile_mixture.py"
       - "benchmarks/experiments/scm_gate002_source_selection_mixture.py"
       - "benchmarks/experiments/scm_gate002_selection_interval_scope.py"
+      - "benchmarks/experiments/scm_gate002_nonzero_selection_eligibility.py"
+      - "benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_expectation.py"
       - "benchmarks/experiments/qgr_exp05_frame_checkpoint_coverage_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_interior_checkpoint_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_partial_history_checkpoint.py"
@@ -744,6 +748,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_selection_interval_scope.py
       - name: Test checkpoint coverage scope
         run: python benchmarks/experiments/qgr_exp05_frame_checkpoint_coverage_scope.py
+      - name: Test SCM nonzero selection eligibility
+        run: python benchmarks/experiments/scm_gate002_nonzero_selection_eligibility.py
+      - name: Test checkpoint subset expectation
+        run: python benchmarks/experiments/qgr_exp05_frame_checkpoint_subset_expectation.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
