@@ -193,6 +193,8 @@ on:
       - "benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py"
       - "benchmarks/experiments/scm_gate002_compulsory_polygon_source_bands.py"
       - "benchmarks/experiments/scm_gate002_inclusion_polygon_grid.py"
+      - "benchmarks/experiments/scm_gate002_source_grid_union_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w01_host_exact_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_realized_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py"
@@ -416,6 +418,8 @@ on:
       - "benchmarks/experiments/scm_gate002_joint_polygon_continuous_weight.py"
       - "benchmarks/experiments/scm_gate002_compulsory_polygon_source_bands.py"
       - "benchmarks/experiments/scm_gate002_inclusion_polygon_grid.py"
+      - "benchmarks/experiments/scm_gate002_source_grid_union_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_w01_host_exact_acceptance.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_realized_support.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_latent_moment_bounds.py"
@@ -904,6 +908,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_inclusion_polygon_grid.py
       - name: Test original EXP05 W01 host exact acceptance
         run: python benchmarks/experiments/qgr_exp05_w01_host_exact_acceptance.py
+      - name: Test SCM source grid union scope
+        run: python benchmarks/experiments/scm_gate002_source_grid_union_scope.py
+      - name: Test original EXP05 W02 harness acceptance
+        run: python benchmarks/experiments/qgr_exp05_w02_harness_acceptance.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
