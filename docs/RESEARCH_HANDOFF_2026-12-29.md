@@ -675,4 +675,4 @@ Separate special [SCM grid omission hold](SCM_GATE002_GRID_OMISSION_HOLD_2026-12
 Separate special [SCM grid identity manifest](SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md) and original [EXP05 W05 frame version acceptance](QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md), actual CPU CI52965642359 passed, raw linked; [publisher watch](model-registry/r155-publisher-watch.json). No duplicate credit; strict canonical gates unchanged.
 
 ## R156
-Original EXP05 [W06](QGR_EXP05_W06_LINEAGE_ACCEPTANCE_2026-12-31.md) and distinct special [SCM origin/config](SCM_GATE002_GRID_ORIGIN_CONFIG_2026-12-31.md). Actual host source CI pending. Next independently declared null-result meaning versus missing data. Registry dependency unchanged.
+Original EXP05 [W06](QGR_EXP05_W06_LINEAGE_ACCEPTANCE_2026-12-31.md) and distinct special [SCM origin/config](SCM_GATE002_GRID_ORIGIN_CONFIG_2026-12-31.md). Actual host [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52966513281); both independent packets archived. Next independently declared null-result meaning versus missing data. Registry dependency unchanged.

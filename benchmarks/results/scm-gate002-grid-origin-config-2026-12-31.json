@@ -1,0 +1,4627 @@
+{
+  "evidence_class": "ACTUAL_HOST_SCM_GRID_ORIGIN_CONFIG",
+  "rows": [
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "e5c2892ff9d83609db06896f6d825e00e72e50d0f31e6dba24c8bfbca604ab8c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "477dc61497dfdab6f33656d50e6a1fa2d9a00cf1fad66ab774b7d2bb953b0521",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "c408c104ce542fd0de3d5dd4a74ed8210b5f3fb18d8a4a1aef98c4e6f56ee520",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "d31fabec98957a2098cd190858e5905599b0438eed43d7cacc54cb80964d56f7",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "692c8b9d0be2b2d8c12ee4f28a3a2d18a368a994040b5d1ee268b4a0ee472b2e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "2a95086c19d08a5f786a0c0d19e499796513a6f1f81e81536d1acac9c46fc981",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "fcc0478f337445094e76f434d5951ead419b54da9baacde63a72a8a2c1a4f6b0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "9eb5ab87579123d37cd4ef8ff23927bca8a93e0e357eba07831f525ae7f49449",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "1f7e6cca7cc73066ebd2c36a44f51a09df650ac22ac0f4899d571c52f5a14005",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "1ddde018805cb1100906ee348c20ba34606888eff20122b43c46e949e4f77845",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "fcf9cf0b6dc2b9e2e5b744aae4914116db19d33274fdd56f7a0168e5d904f648",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "3d081565a4d326ef33f035e6ea6148991cad9f3de2c1db0f2e1846d468752399",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "caaebc2f9baded5b195617b967193c41b97f25490d1bc3e2f4b1bfeb714b5c7f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "0e10eea7cf4805352543cb37ee74bc23f53433be76af1b84ddfd1917f260bdf3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "ce3c9ab5dbb86ab4782da564643c85771ff1ca0fc91ecf86cce0a5450058d6ca",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "b99186d4c02ad469f02425c752c56bc6b3d644ed371ed92233136b64729d15ae",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "34d542a609b9feae911a436f0387ece626180ae584164c7d2e424010e7da094b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "809788472e81620f574f46027826eb0b4a1694ef5a6707457b92edc65c1d7023",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "4e9ec1b6a05af1bca001e47773245c166b78bd83ee09ff0f58b8d7bdaeea1bf0",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "22b7d107bc82399775eaa320fdbd9eb50ad98af1dd355d3f7c63aa79eec0e009",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "0f5a7d541183c2291701e9b4b2a4e8714f1bc5309685aa15233829d3d3909975",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "87dbcae7c4b35796e8acd15b1aca97c8347a034b2f11963c2fb37c61c86178f6",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "c50fd3ba5f7c75bea868f027fa77aa915a25d064f05d675e6f31855907115a5e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "685ef55b5d86a991ade2b647e13f3a3ae85da426edfcb119b9ecf1bdc5b0dc23",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "381923ba3c1ea26b0c0b97dc2b601fd359a1308ed2fc481bf1115ad03624365b",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "c1b72cd33d3db535cfab1068596bf717539b3bd5cd03dba90c6c8079f89ee14a",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "df0400afc59cc82496cef164d23a58779925ed185e54c16626d311ba8cdf7124",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "4a12505d1dda33b4db80759f39a8921b9f20be09d0b56f5bb11e327d27569537",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "2c1dd9cda8cbb55af420c60de2e87a917c19005e36a123f975055913134ec58e",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "1/2",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "5364a8488b293d1d0e3febf772294253d5fc8304a75a3f9c4e61c33520a4ec1f",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/32"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "c0b7c7dae24104a807bd6be297031fcab414d2e6628ce102251d80d8467e208c",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "valid",
+      "result": "accepted",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "reordered",
+      "result": "accepted",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_origin",
+      "result": "origin-hold",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_config",
+      "result": "config-hold",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "wrong_group",
+      "result": "frame-hold",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "redeclared_payload",
+      "result": "frame-hold",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 3
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "missing",
+      "result": "missing-key",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 2
+    },
+    {
+      "group": [
+        [
+          "3/8",
+          "5/8"
+        ],
+        [
+          "1/64",
+          "1/128"
+        ],
+        "5/8",
+        "1/64"
+      ],
+      "case": "changed_payload",
+      "result": "payload-pin",
+      "declared_frame_pin": "b4eb45d39f3391dc7ca828d25e0d4a32be2e3bed6fafcf2e4a8fd5b818523dd3",
+      "candidate_count": 3
+    }
+  ],
+  "configuration": {
+    "schema": 1,
+    "grid": [
+      "1/4",
+      "1/2",
+      "3/4"
+    ],
+    "kind": "ordinary-synthetic"
+  },
+  "scope": "synthetic reference frame independently frozen before candidate edits; no actual sensing or entities",
+  "actual_sensing": false,
+  "actual_communication": false,
+  "entity_identified": false,
+  "measured_false_positive_rate": null
+}

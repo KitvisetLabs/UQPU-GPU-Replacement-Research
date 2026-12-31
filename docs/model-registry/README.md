@@ -538,3 +538,6 @@ Two short references remain held (Qwen3.6-27B and NVIDIA Nemotron 3 Super FP8); 
 - nvidia/parakeet-tdt-0.6b-v2: [exact API](https://huggingface.co/api/models/nvidia/parakeet-tdt-0.6b-v2/revision/c00e38779b028d48624b08ab3d9909952db43901), [pinned tree](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/tree/c00e38779b028d48624b08ab3d9909952db43901), cc-by-4.0. Exact public official revision API; README.md listed, bytes/terms not read. Source license label not artifact or dependency authorization; exact terms held. No weights, inference, generated media or actual benchmark.
 
 179 selected exact refs. Three DSpark adapter rights held, Amazon custom terms and NVIDIA custom media terms, Parakeet v2 exact metadata now accessible. No weights, voice content, generated media, native runtime, control or authority.
+
+## R156 publisher watch
+[Official catalog audit](r156-publisher-watch.json): 364/16/2 unchanged and Alibaba API held. No model execution or native claim.
