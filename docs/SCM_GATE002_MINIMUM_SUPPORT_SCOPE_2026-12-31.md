@@ -1,0 +1,6 @@
+# SCM synthetic minimum support, R133
+Research owner: Kanutsanan Pongpanna. [R132](SCM_GATE002_NONZERO_SELECTION_ELIGIBILITY_2026-12-31.md) exact 697b7c1911999b877589071f0cf12a00fb5b6394.
+
+**สรุปภาษาไทย:** กำหนดตัวหารขั้นต่ำในแบบจำลองสมมติ หากข้อมูลคัดกรองมีมวลรวมตั้งแต่ 7/16 จะไม่สามารถมาจากโปรไฟล์เดียวทั้งหมดได้ ช่วงความน่าจะเป็นตามสมมติฐานจึงแคบลง แต่ไม่ใช่ความสามารถของเครื่องตรวจวัดจริง
+
+Source w∈[1/4,3/4], extra independent inclusion sA,sB∈[0,1/2]. Denominator d=(1-w)sA+w*sB≤1/2; impose d≥τ>0. Each component mass≤3/8, hence selected B share q∈[max(0,1-3/(8τ)),min(1,3/(8τ))]; for stipulated thresholds τ=1/4,3/8,7/16,1/2,9/16 verify endpoint attainability via exact 1/16 grid. Bounds respectively [0,1],[0,1],[1/7,6/7],[1/4,3/4],null. R129 profile scores at τ7/16 give375/1264..743/1264. Grid counts not probabilities; bounds conditional on declared support, not observed. E0/E1 only; no actual sensing/entity/communication/person. Cropper et al. [DOI10.1167/jov.20.10.11](https://doi.org/10.1167/jov.20.10.11) CC BY4.0 contextual only. Run `python benchmarks/experiments/scm_gate002_minimum_support_scope.py`, host CI pending. Next uncertain minimum support declaration; no unsupported independence inference.

@@ -596,3 +596,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R132 — 2026-12-31 ICT
 [SCM nonzero eligibility](SCM_GATE002_NONZERO_SELECTION_ELIGIBILITY_2026-12-31.md) and [EXP05 independent checkpoint subset](QGR_EXP05_FRAME_CHECKPOINT_SUBSET_EXPECTATION_2026-12-31.md), actual CPU CI52933260379 passed, raw linked; [publisher watch](model-registry/r132-publisher-watch.json). Strict canonical gates unchanged.
+
+### R133 — 2026-12-31 ICT
+[SCM minimum support](SCM_GATE002_MINIMUM_SUPPORT_SCOPE_2026-12-31.md) and [EXP05 subset cardinality](QGR_EXP05_FRAME_CHECKPOINT_SUBSET_CARDINALITY_2026-12-31.md), CI pending; [publisher watch](model-registry/r133-publisher-watch.json). Strict canonical gates unchanged.
