@@ -1,0 +1,557 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_W51_COUNT_ANCESTRY_CHAIN",
+  "frame": {
+    "protocol": "W51",
+    "revision": 51,
+    "prior": "de4618d13eeff4dee525706d771ce5e37019d3ba5ab54df6b77b36b580ebcc75",
+    "source": "toy-fixture-v51",
+    "count": 5,
+    "task_pin": "ddf64bc02a2877ceb93ef32247d59e3866954d039a42f69f32439ed53363b694",
+    "cost_pin": "1dde47f084b1a9eb29d1dc17447f2a342a330bba1a718d63669c19e0961ff19e",
+    "domain_cap_pin": "c3432048b7c12bbb5a05c3e366c61659551a9d5fb14d9c1a994c6d3f4b53fd0c",
+    "residual_pin": "823e80c2f4ebec06599ceddb89e68f56ad8bceda81fe632f303def7e6135195d",
+    "identity_pin": "af3a47788c1cbf3a62256dcf244bdd4dfa061ff336d50937204657dd790626f1",
+    "route_pin": "c0af01d9caeeca6fed01973fc0a6675d68cdf1c6578546a3fe005a1a4642cbeb",
+    "source_route_pin": "a0b9f100db33ac9470737e30038932320325d79f633c4299c7da1c2135500ab2",
+    "source_task_pin": "f6b66e2d140b0de6c51033ac7fc7f178074991ad67a1f66cd686dc03e37d21c6",
+    "domain_task_pin": "54b2670d42acdc9875d98a0e5047627cd96a1689afda964fe927a24aad0f7d08",
+    "residual_route_pin": "47fe8739a2a579956894966b7f3a5b1f10e7994188425fae529130b7aacc2739",
+    "revision_residual_pin": "81393f4d6c5dc708c6fe8b4f558cc9e581714d000249095f8cdeb79bfcce6612",
+    "context_route_pin": "dc36b4d18d8ab356a7fc223e33382d92f5c986a4a5f78e4a6a71278a3c9c4b3d",
+    "context": "toy-local",
+    "context_declaration_pin": "d62aa050881523517f869c9e7cdcfff258f4a7a4befe14593e81c1adc3a01551",
+    "context_chain_pin": "5782b1e2d03038d855a7ec21eefcf8159e01f86d99b08d8aa41a405f7be4724a",
+    "source_context_frame_pin": "11003ed0f1dd75a718787568a903fd6e76e9237a2806b2387b8a359eed309c28",
+    "lineage_frame_pin": "870252f4968b8b3fcff57dbe90f0e7287591ab4cc1323ac4b1ac5b6f22e706d2",
+    "frame_declaration_pin": "f86ee74d2733585a3cd9451d01640ef23a0aa51fe07f352e866b5be8d2fdaf0a",
+    "frame_manifest_pin": "03334c8c176e3ff8b000d389f93ba6ade4b19f1f76c40c1f0056598bc9c6b0e0",
+    "typed_count_pin": "a6670d71f32a6adf04a9725ec83016089535f7e7eb97474f12d40561da189995",
+    "count_manifest_pin": "28551b0311cb436d3858f92c5288376d0d361ce5f5db6ea9c9f5383b35f3210f",
+    "count_lineage_pin": "7c9336913727c30f2a198f53083cba8ed8f30a429268fcfa9e3c3a8ce6fc23e4",
+    "count_expected_pin": "28b6f79d92042a4635358b959c5d9059586285e9c5f47a6a21409e0e6744866e",
+    "expected_lineage_pin": "a409e18668caf925a42a28f808ee55b8fb8bf0b5b55115ce378972318cc10b0d",
+    "expected_scope_pin": "28bc914ed4ec0898b16bc5ce543127b7457e79c6cb032bb2ec22a65db43b7841",
+    "expected_ancestry_pin": "d6dbe14648702004cab58121d14273e28a4bde6db53b4b8689101cfadc8a73ba",
+    "ancestry_scope_pin": "55fef56367e861f84d79da4257fd68a2493370c5905e0d66238b086a2d2fe916",
+    "ancestry_chain_pin": "a5e31d075d48881e972c5d4bfb939b92411b9d7226de867a350257ceb72e039a",
+    "chain_scope_pin": "658c8c614364ae3ff0c8d263441026a384a6b534e4e54d5a77f3eee597887f7d",
+    "chain_lineage_pin": "df244e8e8e50d24aaf6bb4005d0a50215441fd0cb7a51c14110ea5ff4a1755e1",
+    "lineage_scope_pin": "46c50d5b08968731cfc973bf4f6965597cb51814b07d6bb656c18cb8dccfa82a",
+    "lineage_ancestry_pin": "133d0ed374f593ecfc6b93ade5d81bb879994b63bb5c16dc4ce5125adfcae7a9",
+    "ancestry_declaration_pin": "e7d2401fe61e481524adcada2ed50a76eb45772d3639cdba300aeffc67e5501e",
+    "declaration_scope_pin": "1882cc7e3032840223bf0a4d6633c6b627ecd46c9736b1d032a7c2d345a122d0",
+    "declaration_lineage_pin": "92b27d4ed3838e9928b664c4faa5075e364b5d29754d4eb12d92123a93acb0fb",
+    "declaration_anchor_pin": "cced07b6a45914710e4fce0d555217d456d56c2f443fbab939ee7ee8209ff222",
+    "anchor_scope_pin": "88795f7796020d00e1879d9b37142ab70b52672f335fdcac8682ec4209bea2ee",
+    "anchor_lineage_pin": "f2c159adf6954d809c339ef3702e34146a84572d89a6dc86e744631e10f71a48",
+    "anchor_lineage_scope_pin": "ec8a19646b939b2f6d155c795b233add82853651b33c36a1fd043efa57feba8e",
+    "anchor_ancestry_pin": "f6256136ea3e90af3ebf10806a44b26b4befae778fda0044275609fd6d37052b",
+    "anchor_ancestry_scope_pin": "d28b381efa660710d07a12b92a8406b2f846d0d329b44521f81edb96275734f8",
+    "anchor_ancestry_lineage_pin": "3d8eabaa6751a2608027e74e6607488c0e7310fb9b59ddc8435431d4b604881d",
+    "ancestry_lineage_scope_pin": "d69800b1b6585c37080e8ded460fa26b27df79fdcf0852d00f2ef8c825ea7e30",
+    "next_ancestry_chain_pin": "ddf1796eb754abbeb6e24e4fa24542931179c0fc69ab44d30be547d5773b7e98",
+    "unit_budget": 9
+  },
+  "domain_caps": {
+    "math": 4,
+    "text": 1,
+    "json": 2,
+    "unit": 2
+  },
+  "domain_residual": {
+    "math": 1,
+    "text": 0,
+    "json": 0,
+    "unit": 0
+  },
+  "expected_frame_pin": "f51c600761d448435f9b9fd265d5ca2d6ebb86a11f23749d00bd8e720b7920e6",
+  "frame_bytes": 3977,
+  "manifest_bytes": 242,
+  "expected_outputs": [
+    "49/80",
+    "-179/191",
+    "chain51",
+    "30",
+    "6"
+  ],
+  "negative_controls": [
+    [
+      "stale",
+      "version-hold"
+    ],
+    [
+      "wrong_prior",
+      "lineage-hold"
+    ],
+    [
+      "wrong_source",
+      "source-hold"
+    ],
+    [
+      "self_residual",
+      "frame-hold"
+    ],
+    [
+      "self_source_route",
+      "frame-hold"
+    ],
+    [
+      "short",
+      "count-hold"
+    ],
+    [
+      "duplicate",
+      "duplicate-hold"
+    ],
+    [
+      "wrong_domain",
+      "cost-domain-hold"
+    ],
+    [
+      "domain_over",
+      "domain-budget-hold"
+    ],
+    [
+      "residual_shift",
+      "residual-hold"
+    ],
+    [
+      "changed_value",
+      "source-task-hold"
+    ],
+    [
+      "self_source_task",
+      "frame-hold"
+    ],
+    [
+      "self_domain_task",
+      "frame-hold"
+    ],
+    [
+      "self_residual_route",
+      "frame-hold"
+    ],
+    [
+      "self_revision_residual",
+      "frame-hold"
+    ],
+    [
+      "wrong_context",
+      "context-hold"
+    ],
+    [
+      "self_context_route",
+      "frame-hold"
+    ],
+    [
+      "wrong_context_lineage",
+      "context-lineage-hold"
+    ],
+    [
+      "wrong_context_chain",
+      "context-chain-hold"
+    ],
+    [
+      "wrong_source_context_frame",
+      "source-context-frame-hold"
+    ],
+    [
+      "wrong_lineage_frame",
+      "lineage-frame-hold"
+    ],
+    [
+      "wrong_frame_declaration",
+      "frame-declaration-hold"
+    ],
+    [
+      "wrong_frame_manifest",
+      "frame-manifest-hold"
+    ],
+    [
+      "bool_count",
+      "count-type-hold"
+    ],
+    [
+      "float_count",
+      "count-type-hold"
+    ],
+    [
+      "missing_count",
+      "count-type-hold"
+    ],
+    [
+      "wrong_count_pin",
+      "count-pin-hold"
+    ],
+    [
+      "wrong_count",
+      "count-value-hold"
+    ],
+    [
+      "wrong_count_manifest",
+      "count-manifest-hold"
+    ],
+    [
+      "missing_count_manifest",
+      "count-manifest-hold"
+    ],
+    [
+      "wrong_count_lineage",
+      "count-lineage-hold"
+    ],
+    [
+      "missing_count_lineage",
+      "count-lineage-hold"
+    ],
+    [
+      "wrong_count_expected",
+      "count-expected-hold"
+    ],
+    [
+      "missing_count_expected",
+      "count-expected-hold"
+    ],
+    [
+      "wrong_expected_lineage",
+      "expected-lineage-hold"
+    ],
+    [
+      "missing_expected_lineage",
+      "expected-lineage-hold"
+    ],
+    [
+      "wrong_expected_scope",
+      "expected-scope-hold"
+    ],
+    [
+      "missing_expected_scope",
+      "expected-scope-hold"
+    ],
+    [
+      "wrong_expected_ancestry",
+      "expected-ancestry-hold"
+    ],
+    [
+      "missing_expected_ancestry",
+      "expected-ancestry-hold"
+    ],
+    [
+      "wrong_ancestry_scope",
+      "ancestry-scope-hold"
+    ],
+    [
+      "missing_ancestry_scope",
+      "ancestry-scope-hold"
+    ],
+    [
+      "wrong_ancestry_chain",
+      "ancestry-chain-hold"
+    ],
+    [
+      "missing_ancestry_chain",
+      "ancestry-chain-hold"
+    ],
+    [
+      "wrong_chain_scope",
+      "chain-scope-hold"
+    ],
+    [
+      "missing_chain_scope",
+      "chain-scope-hold"
+    ],
+    [
+      "wrong_chain_lineage",
+      "chain-lineage-hold"
+    ],
+    [
+      "missing_chain_lineage",
+      "chain-lineage-hold"
+    ],
+    [
+      "wrong_lineage_scope",
+      "lineage-scope-hold"
+    ],
+    [
+      "missing_lineage_scope",
+      "lineage-scope-hold"
+    ],
+    [
+      "wrong_lineage_ancestry",
+      "lineage-ancestry-hold"
+    ],
+    [
+      "missing_lineage_ancestry",
+      "lineage-ancestry-hold"
+    ],
+    [
+      "wrong_ancestry_declaration",
+      "ancestry-declaration-hold"
+    ],
+    [
+      "missing_ancestry_declaration",
+      "ancestry-declaration-hold"
+    ],
+    [
+      "wrong_declaration_scope",
+      "declaration-scope-hold"
+    ],
+    [
+      "missing_declaration_scope",
+      "declaration-scope-hold"
+    ],
+    [
+      "wrong_declaration_lineage",
+      "declaration-lineage-hold"
+    ],
+    [
+      "missing_declaration_lineage",
+      "declaration-lineage-hold"
+    ],
+    [
+      "wrong_declaration_anchor",
+      "declaration-anchor-hold"
+    ],
+    [
+      "missing_declaration_anchor",
+      "declaration-anchor-hold"
+    ],
+    [
+      "wrong_anchor_scope",
+      "anchor-scope-hold"
+    ],
+    [
+      "missing_anchor_scope",
+      "anchor-scope-hold"
+    ],
+    [
+      "wrong_anchor_lineage",
+      "anchor-lineage-hold"
+    ],
+    [
+      "missing_anchor_lineage",
+      "anchor-lineage-hold"
+    ],
+    [
+      "wrong_anchor_lineage_scope",
+      "anchor-lineage-scope-hold"
+    ],
+    [
+      "missing_anchor_lineage_scope",
+      "anchor-lineage-scope-hold"
+    ],
+    [
+      "wrong_anchor_ancestry",
+      "anchor-ancestry-hold"
+    ],
+    [
+      "missing_anchor_ancestry",
+      "anchor-ancestry-hold"
+    ],
+    [
+      "wrong_anchor_ancestry_scope",
+      "anchor-ancestry-scope-hold"
+    ],
+    [
+      "missing_anchor_ancestry_scope",
+      "anchor-ancestry-scope-hold"
+    ],
+    [
+      "wrong_anchor_ancestry_lineage",
+      "anchor-ancestry-lineage-hold"
+    ],
+    [
+      "missing_anchor_ancestry_lineage",
+      "anchor-ancestry-lineage-hold"
+    ],
+    [
+      "wrong_ancestry_lineage_scope",
+      "ancestry-lineage-scope-hold"
+    ],
+    [
+      "missing_ancestry_lineage_scope",
+      "ancestry-lineage-scope-hold"
+    ],
+    [
+      "wrong_next_ancestry_chain",
+      "next-ancestry-chain-hold"
+    ],
+    [
+      "missing_next_ancestry_chain",
+      "next-ancestry-chain-hold"
+    ],
+    [
+      "reordered",
+      "identity-hold"
+    ],
+    [
+      "route_swap",
+      "route-hold"
+    ],
+    [
+      "wrong_identity",
+      "identity-hold"
+    ]
+  ],
+  "runs": [
+    {
+      "batch_size": 1,
+      "rep": 1,
+      "admission_wall_ns": 252102,
+      "execution_wall_ns": 91231,
+      "verification_wall_ns": 7107,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "b2f47392ceb584e8e381ff8d8e58203fa48337e7912ccc39dbf829299f5ea2bd"
+    },
+    {
+      "batch_size": 1,
+      "rep": 2,
+      "admission_wall_ns": 242617,
+      "execution_wall_ns": 30090,
+      "verification_wall_ns": 5646,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "b2f47392ceb584e8e381ff8d8e58203fa48337e7912ccc39dbf829299f5ea2bd"
+    },
+    {
+      "batch_size": 1,
+      "rep": 3,
+      "admission_wall_ns": 258869,
+      "execution_wall_ns": 24060,
+      "verification_wall_ns": 5049,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "b2f47392ceb584e8e381ff8d8e58203fa48337e7912ccc39dbf829299f5ea2bd"
+    },
+    {
+      "batch_size": 1,
+      "rep": 4,
+      "admission_wall_ns": 238425,
+      "execution_wall_ns": 19960,
+      "verification_wall_ns": 4235,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "b2f47392ceb584e8e381ff8d8e58203fa48337e7912ccc39dbf829299f5ea2bd"
+    },
+    {
+      "batch_size": 1,
+      "rep": 5,
+      "admission_wall_ns": 246186,
+      "execution_wall_ns": 20860,
+      "verification_wall_ns": 4298,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "b2f47392ceb584e8e381ff8d8e58203fa48337e7912ccc39dbf829299f5ea2bd"
+    },
+    {
+      "batch_size": 4,
+      "rep": 1,
+      "admission_wall_ns": 955745,
+      "execution_wall_ns": 60851,
+      "verification_wall_ns": 7508,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "70dda1da213ba3ff013d5f67d28c42775d3cb01de4a6dd058ecbf459c4adf278"
+    },
+    {
+      "batch_size": 4,
+      "rep": 2,
+      "admission_wall_ns": 931829,
+      "execution_wall_ns": 112766,
+      "verification_wall_ns": 11246,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "70dda1da213ba3ff013d5f67d28c42775d3cb01de4a6dd058ecbf459c4adf278"
+    },
+    {
+      "batch_size": 4,
+      "rep": 3,
+      "admission_wall_ns": 691749,
+      "execution_wall_ns": 43617,
+      "verification_wall_ns": 5560,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "70dda1da213ba3ff013d5f67d28c42775d3cb01de4a6dd058ecbf459c4adf278"
+    },
+    {
+      "batch_size": 4,
+      "rep": 4,
+      "admission_wall_ns": 717544,
+      "execution_wall_ns": 44986,
+      "verification_wall_ns": 5524,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "70dda1da213ba3ff013d5f67d28c42775d3cb01de4a6dd058ecbf459c4adf278"
+    },
+    {
+      "batch_size": 4,
+      "rep": 5,
+      "admission_wall_ns": 611193,
+      "execution_wall_ns": 39896,
+      "verification_wall_ns": 5060,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "70dda1da213ba3ff013d5f67d28c42775d3cb01de4a6dd058ecbf459c4adf278"
+    },
+    {
+      "batch_size": 16,
+      "rep": 1,
+      "admission_wall_ns": 2466451,
+      "execution_wall_ns": 138953,
+      "verification_wall_ns": 11481,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "4f23a10632b7e3cc69035a968b100737d8731eb0b3686b072da63d83d4fe712b"
+    },
+    {
+      "batch_size": 16,
+      "rep": 2,
+      "admission_wall_ns": 2776142,
+      "execution_wall_ns": 139989,
+      "verification_wall_ns": 11409,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "4f23a10632b7e3cc69035a968b100737d8731eb0b3686b072da63d83d4fe712b"
+    },
+    {
+      "batch_size": 16,
+      "rep": 3,
+      "admission_wall_ns": 2519931,
+      "execution_wall_ns": 175588,
+      "verification_wall_ns": 12196,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "4f23a10632b7e3cc69035a968b100737d8731eb0b3686b072da63d83d4fe712b"
+    },
+    {
+      "batch_size": 16,
+      "rep": 4,
+      "admission_wall_ns": 2422090,
+      "execution_wall_ns": 133760,
+      "verification_wall_ns": 10948,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "4f23a10632b7e3cc69035a968b100737d8731eb0b3686b072da63d83d4fe712b"
+    },
+    {
+      "batch_size": 16,
+      "rep": 5,
+      "admission_wall_ns": 2444666,
+      "execution_wall_ns": 135449,
+      "verification_wall_ns": 11136,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "4f23a10632b7e3cc69035a968b100737d8731eb0b3686b072da63d83d4fe712b"
+    }
+  ],
+  "total_accepted": 525,
+  "stipulated_total_units": 840,
+  "scope": "warm Python CPU only; synthetic units residual and independent typed frame count binding, not energy/currency",
+  "actual_gpu_runs": 0,
+  "actual_qpu_runs": 0,
+  "actual_model_runs": 0,
+  "comparison_validated": false,
+  "energy_j": null,
+  "memory_bytes": null,
+  "cost": null
+}
