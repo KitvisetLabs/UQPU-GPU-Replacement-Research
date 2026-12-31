@@ -86,7 +86,7 @@
 | G — Manufacturing/equipment | No new evidence. | No process, yield, equipment or manufacturing-cost data. |
 | H — Strategy/finance/future industries | Domain-specific candidates and API-only products are separated from phone-class claims. | No commercial deployment, market-size or ROI claim. |
 
-This is a **targeted literature-watch delta**, not a completed integrated A–H cycle. The required all-28 A–H pair scan, selected multi-lane experiments and source-to-main reconciliation across all active branches/forks were not performed in this cycle and remain open. No model was run.
+This is a **targeted literature-watch delta**, not a completed integrated A–H experiment cycle. The automated cold-start audit enumerated all 28 A–H pair opportunities and all eight lanes; this watch did not run pairwise integration experiments or validate a new cross-lane architecture. Inaccessible branch/fork source-to-main coverage remains unclaimed. No model was run.
 
 ## 6. Reproducible cold-start handoff
 
