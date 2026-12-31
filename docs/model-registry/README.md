@@ -3,6 +3,10 @@
 Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-registry-2026-12-30.json) contains 364 selected publisher model entries, 364 full observed revisions, 0 abbreviated revisions, plus 16 exact official code repository head observations. Source freshness checked through publisher Hugging Face model cards, commit histories and API metadata, official publisher technical reports, and GitHub Git ref reads on 2026-12-31 ICT. This is deliberately not a comprehensive inventory or a claim every public model is open source. Revisions are observed source metadata, not downloaded weight hashes. Publisher licenses and code licenses are distinct; custom terms, upstream base models, guardrails, commercial/redistribution rights and research-only limitations must be reviewed before any use. No weights copied, no cloud endpoint, no device or model benchmark, no paid resources, no real trading.
 
 
+## R150 publisher watch
+
+[Read-only audit](r150-publisher-watch.json) checked five catalogs; four exact revision matches and one unavailable API held. Registry 364 full/16 code/2 unknown unchanged. No weights/native claims.
+
 ## R149 publisher watch
 
 [Read-only audit](r149-publisher-watch.json) checked five catalogs; four exact revision matches and one unavailable API held. Registry 364 full/16 code/2 unknown unchanged. No weights/native claims.

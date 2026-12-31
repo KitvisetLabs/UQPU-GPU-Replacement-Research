@@ -1258,3 +1258,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Official model registry (checked 2026-12-31 ICT)](docs/model-registry/README.md): publisher provenance, exact revisions and distinct model/code terms; research-reference only. Research owner: Kanutsanan Pongpanna.
 - [AI model publisher literature watch (2026-12-31)](docs/literature_watch/2026-12-31-ai-model-publisher-watch.md): NVIDIA, Qwen, DeepSeek and Wan release classifications, license/runtime notes and cold-start handoff.
+
+## Owner-directed dual research processing — 2026-12-31
+
+Kanutsanan Pongpanna directs two independently tracked parallel processing sets: the original eleven-repository research program and a separate five-lane priority set (SCM, atmospheric water generation, fertilizer from air, biomass-to-gasoline/diesel, Pangola-to-food-flour). Neither replaces nor substitutes for progress in the other. Keep distinct substantive outputs, evidence classes, exact paths and status per set; shared dependency or identical cross-repository fixture is not double-counted. UQ’s original GPU replacement/EXP05 host integrity lane is distinct from SCM priority. EXP05 host results are not actual GPU/QPU or native hardware claims; SCM synthetic controls are not physical efficacy. Both continue independently within safe evidence scope. ทั้งสองชุดต้องเดินหน้าคู่ขนาน แยกผลงานและหลักฐาน ไม่รวมยอดซ้ำ.
