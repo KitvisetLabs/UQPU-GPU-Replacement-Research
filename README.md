@@ -23,6 +23,11 @@
 - Special B: [SCM simultaneous null flags](docs/SCM_GATE002_NULL_REASON_OVERLAP_2026-12-31.md).
 - Shared model dependency: [publisher watch](docs/model-registry/r160-publisher-watch.json); no duplicate credit.
 
+## R161 separate original and special research
+- Original A: [EXP05 W11](docs/QGR_EXP05_W11_COST_DOMAIN_2026-12-31.md).
+- Special B: [SCM boundary missingness](docs/SCM_GATE002_BOUNDARY_MISSINGNESS_2026-12-31.md).
+- Shared model dependency: [publisher watch](docs/model-registry/r161-publisher-watch.json); no duplicate credit.
+
 ## SCM — mandatory substantive research each cycle
 
 R155 separate special [SCM grid identity manifest](docs/SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md); original [EXP05 W05 frame version acceptance](docs/QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md) independently scoped.

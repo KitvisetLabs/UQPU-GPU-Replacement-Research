@@ -202,6 +202,8 @@ on:
       - "benchmarks/experiments/scm_gate002_null_label_scope.py"
       - "benchmarks/experiments/scm_gate002_null_reason_scope.py"
       - "benchmarks/experiments/scm_gate002_null_reason_overlap.py"
+      - "benchmarks/experiments/scm_gate002_boundary_missingness.py"
+      - "benchmarks/experiments/qgr_exp05_w11_cost_domain.py"
       - "benchmarks/experiments/qgr_exp05_w10_cost_scope.py"
       - "benchmarks/experiments/qgr_exp05_w09_source_domain.py"
       - "benchmarks/experiments/qgr_exp05_w08_task_provenance.py"
@@ -443,6 +445,8 @@ on:
       - "benchmarks/experiments/scm_gate002_null_label_scope.py"
       - "benchmarks/experiments/scm_gate002_null_reason_scope.py"
       - "benchmarks/experiments/scm_gate002_null_reason_overlap.py"
+      - "benchmarks/experiments/scm_gate002_boundary_missingness.py"
+      - "benchmarks/experiments/qgr_exp05_w11_cost_domain.py"
       - "benchmarks/experiments/qgr_exp05_w10_cost_scope.py"
       - "benchmarks/experiments/qgr_exp05_w09_source_domain.py"
       - "benchmarks/experiments/qgr_exp05_w08_task_provenance.py"
@@ -976,6 +980,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_null_reason_overlap.py
       - name: Test original EXP05 W10 cost scope
         run: python benchmarks/experiments/qgr_exp05_w10_cost_scope.py
+      - name: Test SCM boundary missingness
+        run: python benchmarks/experiments/scm_gate002_boundary_missingness.py
+      - name: Test original EXP05 W11 cost domain
+        run: python benchmarks/experiments/qgr_exp05_w11_cost_domain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
