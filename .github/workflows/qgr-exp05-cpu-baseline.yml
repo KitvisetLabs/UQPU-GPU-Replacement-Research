@@ -210,6 +210,8 @@ on:
       - "benchmarks/experiments/scm_gate002_margin_byte_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_key_digest.py"
       - "benchmarks/experiments/scm_gate002_margin_revision_domain.py"
+      - "benchmarks/experiments/scm_gate002_margin_scope_binding.py"
+      - "benchmarks/experiments/qgr_exp05_w19_revision_residual.py"
       - "benchmarks/experiments/qgr_exp05_w18_residual_route.py"
       - "benchmarks/experiments/qgr_exp05_w17_domain_task_scope.py"
       - "benchmarks/experiments/qgr_exp05_w16_task_source.py"
@@ -467,6 +469,8 @@ on:
       - "benchmarks/experiments/scm_gate002_margin_byte_scope.py"
       - "benchmarks/experiments/scm_gate002_margin_key_digest.py"
       - "benchmarks/experiments/scm_gate002_margin_revision_domain.py"
+      - "benchmarks/experiments/scm_gate002_margin_scope_binding.py"
+      - "benchmarks/experiments/qgr_exp05_w19_revision_residual.py"
       - "benchmarks/experiments/qgr_exp05_w18_residual_route.py"
       - "benchmarks/experiments/qgr_exp05_w17_domain_task_scope.py"
       - "benchmarks/experiments/qgr_exp05_w16_task_source.py"
@@ -1040,6 +1044,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_margin_revision_domain.py
       - name: Test original EXP05 W18 residual route
         run: python benchmarks/experiments/qgr_exp05_w18_residual_route.py
+      - name: Test SCM margin scope binding
+        run: python benchmarks/experiments/scm_gate002_margin_scope_binding.py
+      - name: Test original EXP05 W19 revision residual
+        run: python benchmarks/experiments/qgr_exp05_w19_revision_residual.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

@@ -712,3 +712,6 @@ Original [W17](QGR_EXP05_W17_DOMAIN_TASK_SCOPE_2026-12-31.md) and distinct speci
 
 ## R168
 Original [W18](QGR_EXP05_W18_RESIDUAL_ROUTE_2026-12-31.md) and distinct special [SCM revision/domain digest](SCM_GATE002_MARGIN_REVISION_DOMAIN_2026-12-31.md). Actual same-source scoped [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52987231507); both packets archived, full CPU [run](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52987231552) remains intact. Broad CPU preserved, narrow jobs same source. Registry unchanged.
+
+## R169
+Original [W19](QGR_EXP05_W19_REVISION_RESIDUAL_2026-12-31.md) and distinct special [SCM scope binding](SCM_GATE002_MARGIN_SCOPE_BINDING_2026-12-31.md). Actual host source CI pending. Broad CPU preserved, narrow jobs same source. Registry unchanged.
