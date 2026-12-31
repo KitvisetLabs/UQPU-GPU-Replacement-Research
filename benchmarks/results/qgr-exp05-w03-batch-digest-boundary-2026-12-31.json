@@ -1,0 +1,174 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_W03_BATCH_DIGEST_BOUNDARY",
+  "fixture": [
+    [
+      "median",
+      "[7,1,4,2]",
+      "3"
+    ],
+    [
+      "gcd",
+      "18,24",
+      "6"
+    ],
+    [
+      "keys",
+      "{\"z\":0,\"a\":3}",
+      "a,z"
+    ],
+    [
+      "c_to_f",
+      "25/2",
+      "109/2"
+    ],
+    [
+      "divide",
+      "-7/8,21/4",
+      "-1/6"
+    ],
+    [
+      "parse_bool",
+      "{\"ok\":false}",
+      "false"
+    ]
+  ],
+  "expected_digest": "97a6524b20dd557343752c066165874500fd6823a01bf036049066783bdcbfac",
+  "runs": [
+    {
+      "batch_size": 1,
+      "rep": 1,
+      "execution_wall_ns": 87774,
+      "verification_and_digest_wall_ns": 13235,
+      "accepted": 6,
+      "batch_digest": "2a983ff31e4d7f63605d118020f5aa49c047628a63fc911b1a99af4412348290"
+    },
+    {
+      "batch_size": 1,
+      "rep": 2,
+      "execution_wall_ns": 50044,
+      "verification_and_digest_wall_ns": 9147,
+      "accepted": 6,
+      "batch_digest": "2a983ff31e4d7f63605d118020f5aa49c047628a63fc911b1a99af4412348290"
+    },
+    {
+      "batch_size": 1,
+      "rep": 3,
+      "execution_wall_ns": 36789,
+      "verification_and_digest_wall_ns": 7695,
+      "accepted": 6,
+      "batch_digest": "2a983ff31e4d7f63605d118020f5aa49c047628a63fc911b1a99af4412348290"
+    },
+    {
+      "batch_size": 1,
+      "rep": 4,
+      "execution_wall_ns": 32711,
+      "verification_and_digest_wall_ns": 7514,
+      "accepted": 6,
+      "batch_digest": "2a983ff31e4d7f63605d118020f5aa49c047628a63fc911b1a99af4412348290"
+    },
+    {
+      "batch_size": 1,
+      "rep": 5,
+      "execution_wall_ns": 37620,
+      "verification_and_digest_wall_ns": 6803,
+      "accepted": 6,
+      "batch_digest": "2a983ff31e4d7f63605d118020f5aa49c047628a63fc911b1a99af4412348290"
+    },
+    {
+      "batch_size": 16,
+      "rep": 1,
+      "execution_wall_ns": 443569,
+      "verification_and_digest_wall_ns": 20178,
+      "accepted": 96,
+      "batch_digest": "0345a615450246f248a72926945425705bd780854d5a28720233760ed0059e82"
+    },
+    {
+      "batch_size": 16,
+      "rep": 2,
+      "execution_wall_ns": 425406,
+      "verification_and_digest_wall_ns": 17603,
+      "accepted": 96,
+      "batch_digest": "0345a615450246f248a72926945425705bd780854d5a28720233760ed0059e82"
+    },
+    {
+      "batch_size": 16,
+      "rep": 3,
+      "execution_wall_ns": 420536,
+      "verification_and_digest_wall_ns": 17763,
+      "accepted": 96,
+      "batch_digest": "0345a615450246f248a72926945425705bd780854d5a28720233760ed0059e82"
+    },
+    {
+      "batch_size": 16,
+      "rep": 4,
+      "execution_wall_ns": 404105,
+      "verification_and_digest_wall_ns": 16400,
+      "accepted": 96,
+      "batch_digest": "0345a615450246f248a72926945425705bd780854d5a28720233760ed0059e82"
+    },
+    {
+      "batch_size": 16,
+      "rep": 5,
+      "execution_wall_ns": 427709,
+      "verification_and_digest_wall_ns": 18264,
+      "accepted": 96,
+      "batch_digest": "0345a615450246f248a72926945425705bd780854d5a28720233760ed0059e82"
+    },
+    {
+      "batch_size": 64,
+      "rep": 1,
+      "execution_wall_ns": 1599490,
+      "verification_and_digest_wall_ns": 48070,
+      "accepted": 384,
+      "batch_digest": "207a90cfad5cfead403a661bf8833ca07f494cdb38f5411c629da90eb2c31df7"
+    },
+    {
+      "batch_size": 64,
+      "rep": 2,
+      "execution_wall_ns": 1673148,
+      "verification_and_digest_wall_ns": 43281,
+      "accepted": 384,
+      "batch_digest": "207a90cfad5cfead403a661bf8833ca07f494cdb38f5411c629da90eb2c31df7"
+    },
+    {
+      "batch_size": 64,
+      "rep": 3,
+      "execution_wall_ns": 1606373,
+      "verification_and_digest_wall_ns": 43291,
+      "accepted": 384,
+      "batch_digest": "207a90cfad5cfead403a661bf8833ca07f494cdb38f5411c629da90eb2c31df7"
+    },
+    {
+      "batch_size": 64,
+      "rep": 4,
+      "execution_wall_ns": 1543706,
+      "verification_and_digest_wall_ns": 41398,
+      "accepted": 384,
+      "batch_digest": "207a90cfad5cfead403a661bf8833ca07f494cdb38f5411c629da90eb2c31df7"
+    },
+    {
+      "batch_size": 64,
+      "rep": 5,
+      "execution_wall_ns": 1548815,
+      "verification_and_digest_wall_ns": 41578,
+      "accepted": 384,
+      "batch_digest": "207a90cfad5cfead403a661bf8833ca07f494cdb38f5411c629da90eb2c31df7"
+    }
+  ],
+  "total_accepted": 2430,
+  "negative_controls": [
+    "median",
+    "parse_bool",
+    "divide",
+    "keys",
+    "unknown"
+  ],
+  "scope": "warm Python host compute and separately measured verification/digest; no model comparison",
+  "actual_gpu_runs": 0,
+  "actual_qpu_runs": 0,
+  "actual_model_runs": 0,
+  "energy_j": null,
+  "memory_bytes": null,
+  "cost": null,
+  "comparison_validated": false
+}
