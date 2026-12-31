@@ -1184,6 +1184,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_anchor_lineage.py
       - name: EXP05 W45 anchor lineage
         run: python benchmarks/experiments/qgr_exp05_w45_count_anchor_lineage.py
+      - name: SCM R196 anchor lineage scope
+        run: python benchmarks/experiments/scm_gate002_group_count_anchor_lineage_scope.py
+      - name: EXP05 W46 anchor lineage scope
+        run: python benchmarks/experiments/qgr_exp05_w46_count_anchor_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

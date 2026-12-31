@@ -1440,3 +1440,6 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 
 ### R195 — independent lanes
 - A W45 [anchor lineage](docs/QGR_EXP05_W45_COUNT_ANCHOR_LINEAGE_2026-12-31.md); B SCM [group anchor lineage](docs/SCM_GATE002_GROUP_COUNT_ANCHOR_LINEAGE_2026-12-31.md); [publisher watch](docs/model-registry/r195-publisher-watch.json). R191 initial failure and correction preserved; R194 all six source checks success. Actual source 4775d0e66cef0adc69c59576bfd6d2cdcb2a687b, scoped run [53026194484](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53026194484), both jobs succeeded. B SCM 1056 focused rows / 64 accepted / 992 held; A W45 525 accepts / 840 stipulated units / 67 adverse controls.
+
+### R196 — independent lanes
+- A W46 [anchor lineage scope](docs/QGR_EXP05_W46_COUNT_ANCHOR_LINEAGE_SCOPE_2026-12-31.md); B SCM [group anchor lineage scope](docs/SCM_GATE002_GROUP_COUNT_ANCHOR_LINEAGE_SCOPE_2026-12-31.md); [publisher watch](docs/model-registry/r196-publisher-watch.json). R195 focused1056 distinct from R187 focused1056/R180 full1056; R191 failure preserved. R195 broad CPU53026194372 success invariant pending initially. Actual host source CI pending.
