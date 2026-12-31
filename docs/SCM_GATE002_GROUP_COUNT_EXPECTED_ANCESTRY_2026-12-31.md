@@ -1,3 +1,3 @@
 # R183 B SCM typed expected count ancestry
 
-Independent ordinary synthetic expected scope ancestry binds prior scope, two revisions and group. Focused 32 groups, 25 count cases/group; R180 1056 and R170 1088 retained. No sensing, communications or entity claims. Actual host source CI pending.
+Independent ordinary synthetic expected scope ancestry binds prior scope, two revisions and group. Focused 32 groups, 25 count cases/group; R180 1056 and R170 1088 retained. No sensing, communications or entity claims. Actual source 51c1b7cb66b89c1ff5cf8c88d25c1074c2d94001, scoped run [53009407206](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/53009407206), both jobs succeeded. B SCM 800 focused rows / 64 accepted / 736 held; A W33 525 accepts / 840 stipulated units / 43 adverse controls. Raw: benchmarks/results/scm-gate002-group-count-expected-ancestry-2026-12-31.json
