@@ -3,6 +3,9 @@
 Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-registry-2026-12-30.json) contains 364 selected publisher model entries, 364 full observed revisions, 0 abbreviated revisions, plus 16 exact official code repository head observations. Source freshness checked through publisher Hugging Face model cards, commit histories and API metadata, official publisher technical reports, and GitHub Git ref reads on 2026-12-31 ICT. This is deliberately not a comprehensive inventory or a claim every public model is open source. Revisions are observed source metadata, not downloaded weight hashes. Publisher licenses and code licenses are distinct; custom terms, upstream base models, guardrails, commercial/redistribution rights and research-only limitations must be reviewed before any use. No weights copied, no cloud endpoint, no device or model benchmark, no paid resources, no real trading.
 
 
+## R126 publisher watch
+Five official catalogs reopened; five Alibaba embedding/MLM metadata API attempts unavailable, prior pins and byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b` retained. [Audit](r126-publisher-watch.json), no newly verified release claim. [Kit host structural CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52925421718) 364/364,16 code,2 unknown,9 negatives; zero weights/native/rights.
+
 ## R125 publisher watch
 Five publisher catalogs reopened; four candidate exact API attempts unavailable, prior pins unchanged, no newly verified release claim. [Audit](r125-publisher-watch.json) lists prior refs and held sources. Shared registry remains byte-identical `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`. [Kit host structure](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52924292927) 364/364,16 code,2 unknown,9 negatives denied; structure alone, no weights or rights.
 
