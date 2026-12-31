@@ -682,3 +682,6 @@ Original EXP05 [W07](QGR_EXP05_W07_PROVENANCE_ACCEPTANCE_2026-12-31.md) and dist
 
 ## R158
 Original [W08](QGR_EXP05_W08_TASK_PROVENANCE_2026-12-31.md), distinct special [SCM null labels](SCM_GATE002_NULL_LABEL_SCOPE_2026-12-31.md). Actual host [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52969840173); both independent packets archived. Next independent null reason declared from support/covariance rather than a label copied from candidate. Registry unchanged.
+
+## R159
+Original [W09](QGR_EXP05_W09_SOURCE_DOMAIN_2026-12-31.md) and distinct special [SCM null reasons](SCM_GATE002_NULL_REASON_SCOPE_2026-12-31.md). Actual host source CI pending. Next independent multiple-reason overlap and boundary equality. Registry unchanged.

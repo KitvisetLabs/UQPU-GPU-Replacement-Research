@@ -13,6 +13,11 @@
 - Special B: [SCM null labels](docs/SCM_GATE002_NULL_LABEL_SCOPE_2026-12-31.md).
 - Shared model dependency: [publisher watch](docs/model-registry/r158-publisher-watch.json); no duplicate credit.
 
+## R159 separate original and special research
+- Original A: [EXP05 W09](docs/QGR_EXP05_W09_SOURCE_DOMAIN_2026-12-31.md).
+- Special B: [SCM null reasons](docs/SCM_GATE002_NULL_REASON_SCOPE_2026-12-31.md).
+- Shared model dependency: [publisher watch](docs/model-registry/r159-publisher-watch.json); no duplicate credit.
+
 ## SCM — mandatory substantive research each cycle
 
 R155 separate special [SCM grid identity manifest](docs/SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md); original [EXP05 W05 frame version acceptance](docs/QGR_EXP05_W05_FRAME_VERSION_ACCEPTANCE_2026-12-31.md) independently scoped.
