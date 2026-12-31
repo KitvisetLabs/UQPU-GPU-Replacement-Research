@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R151 separate special [SCM inclusion polygon grid](docs/SCM_GATE002_INCLUSION_POLYGON_GRID_2026-12-31.md); original [EXP05 W01 host exact acceptance](docs/QGR_EXP05_W01_HOST_EXACT_ACCEPTANCE_2026-12-31.md) independently scoped.
+
 R150: [compulsory polygon source bands](docs/SCM_GATE002_COMPULSORY_POLYGON_SOURCE_BANDS_2026-12-31.md) and [outside drift latent realized support](docs/QGR_EXP05_FRAME_DRIFT_LATENT_REALIZED_SUPPORT_2026-12-31.md).
 
 R149: [joint polygon continuous weight](docs/SCM_GATE002_JOINT_POLYGON_CONTINUOUS_WEIGHT_2026-12-31.md) and [outside drift latent moment bounds](docs/QGR_EXP05_FRAME_DRIFT_LATENT_MOMENT_BOUNDS_2026-12-31.md).
