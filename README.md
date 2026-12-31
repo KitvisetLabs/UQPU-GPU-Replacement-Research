@@ -1449,3 +1449,6 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 
 ### R198 independent lanes
 A [W48](docs/QGR_EXP05_W48_COUNT_ANCHOR_ANCESTRY_SCOPE_2026-12-31.md); B [SCM](docs/SCM_GATE002_GROUP_COUNT_ANCHOR_ANCESTRY_SCOPE_2026-12-31.md); [watch](docs/model-registry/r198-publisher-watch.json). Prior scopes and R191 failure preserved. Actual source 05fe3b3f40142dbba8069fa37cb77fc2fdfd7203, scoped run53031163322 both jobs success; B SCM736/64/672, A W48 525/840/73 (synthetic host only).
+
+### R199 independent lanes
+A [W49](docs/QGR_EXP05_W49_COUNT_ANCHOR_ANCESTRY_LINEAGE_2026-12-31.md); B [SCM](docs/SCM_GATE002_GROUP_COUNT_ANCHOR_ANCESTRY_LINEAGE_2026-12-31.md); [watch](docs/model-registry/r199-publisher-watch.json). Prior scopes and R191 failure preserved. Actual host source CI pending.
