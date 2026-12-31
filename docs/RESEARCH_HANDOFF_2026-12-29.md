@@ -718,3 +718,6 @@ Original [W19](QGR_EXP05_W19_REVISION_RESIDUAL_2026-12-31.md) and distinct speci
 
 ## R170
 Original [W20](QGR_EXP05_W20_CONTEXT_ROUTE_2026-12-31.md) and distinct special [SCM context binding](SCM_GATE002_MARGIN_CONTEXT_BINDING_2026-12-31.md). Actual corrected same-source scoped [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52990045387); both packets archived, initial W20 declaration failure retained in provenance; full CPU [run](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52990045400) remains intact. Broad CPU preserved, narrow jobs same source. Registry unchanged.
+
+## R171
+Original [W21](QGR_EXP05_W21_CONTEXT_LINEAGE_2026-12-31.md) and distinct special [SCM group declaration](SCM_GATE002_GROUP_CONTEXT_DECLARATION_2026-12-31.md). Actual host source CI pending. Broad CPU preserved including R170 correction and archived failed provenance; narrow jobs same source. Registry unchanged.
