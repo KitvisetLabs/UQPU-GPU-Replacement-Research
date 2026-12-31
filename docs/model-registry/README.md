@@ -565,3 +565,6 @@ Two short references remain held (Qwen3.6-27B and NVIDIA Nemotron 3 Super FP8); 
 
 ## R164 publisher watch
 [Official audit](r164-publisher-watch.json): 364/16/2 unchanged, Alibaba API held; no model/native runs.
+
+## R165 publisher watch
+[Official audit](r165-publisher-watch.json): 364/16/2 unchanged, Alibaba API held; no model/native runs.
