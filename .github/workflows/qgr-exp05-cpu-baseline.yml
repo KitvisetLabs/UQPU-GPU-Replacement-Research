@@ -204,6 +204,8 @@ on:
       - "benchmarks/experiments/scm_gate002_null_reason_overlap.py"
       - "benchmarks/experiments/scm_gate002_boundary_missingness.py"
       - "benchmarks/experiments/scm_gate002_boundary_margin_scope.py"
+      - "benchmarks/experiments/scm_gate002_margin_component_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w13_manifest_residual.py"
       - "benchmarks/experiments/qgr_exp05_w12_domain_residual.py"
       - "benchmarks/experiments/qgr_exp05_w11_cost_domain.py"
       - "benchmarks/experiments/qgr_exp05_w10_cost_scope.py"
@@ -449,6 +451,8 @@ on:
       - "benchmarks/experiments/scm_gate002_null_reason_overlap.py"
       - "benchmarks/experiments/scm_gate002_boundary_missingness.py"
       - "benchmarks/experiments/scm_gate002_boundary_margin_scope.py"
+      - "benchmarks/experiments/scm_gate002_margin_component_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w13_manifest_residual.py"
       - "benchmarks/experiments/qgr_exp05_w12_domain_residual.py"
       - "benchmarks/experiments/qgr_exp05_w11_cost_domain.py"
       - "benchmarks/experiments/qgr_exp05_w10_cost_scope.py"
@@ -992,6 +996,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_boundary_margin_scope.py
       - name: Test original EXP05 W12 domain residual
         run: python benchmarks/experiments/qgr_exp05_w12_domain_residual.py
+      - name: Test SCM margin component scope
+        run: python benchmarks/experiments/scm_gate002_margin_component_scope.py
+      - name: Test original EXP05 W13 manifest residual
+        run: python benchmarks/experiments/qgr_exp05_w13_manifest_residual.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

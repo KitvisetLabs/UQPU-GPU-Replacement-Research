@@ -694,3 +694,6 @@ Original [W11](QGR_EXP05_W11_COST_DOMAIN_2026-12-31.md) and distinct special [SC
 
 ## R162
 Original [W12](QGR_EXP05_W12_DOMAIN_RESIDUAL_2026-12-31.md) and distinct special [SCM margin scope](SCM_GATE002_BOUNDARY_MARGIN_SCOPE_2026-12-31.md). Actual host [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52976646852); both independent packets archived. Next canonical rational interval tolerance scopes. Registry unchanged.
+
+## R163
+Original [W13](QGR_EXP05_W13_MANIFEST_RESIDUAL_2026-12-31.md) and distinct special [SCM margin components](SCM_GATE002_MARGIN_COMPONENT_SCOPE_2026-12-31.md). Actual host source CI pending. Next named rational source tolerance and typed labels. Registry unchanged.
