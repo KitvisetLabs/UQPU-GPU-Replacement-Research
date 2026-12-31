@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+[R130 source versus selected mixture](docs/SCM_GATE002_SOURCE_SELECTION_MIXTURE_2026-12-31.md) · [EXP05 interior checkpoint](docs/QGR_EXP05_FRAME_INTERIOR_CHECKPOINT_SCOPE_2026-12-31.md). Synthetic only, CI pending.
+
 [R129 bounded profile mixture](docs/SCM_GATE002_BOUNDED_PROFILE_MIXTURE_2026-12-31.md) · [EXP05 partial history checkpoint](docs/QGR_EXP05_FRAME_PARTIAL_HISTORY_CHECKPOINT_2026-12-31.md). Synthetic only; actual CPU CI52929133113 passed.
 
 [R128 block-specific bias](docs/SCM_GATE002_BLOCK_SPECIFIC_BIAS_2026-12-31.md) · [EXP05 history expectation](docs/QGR_EXP05_FRAME_SOURCE_HISTORY_EXPECTATION_2026-12-31.md). Synthetic only; actual CPU CI52928110039 passed.

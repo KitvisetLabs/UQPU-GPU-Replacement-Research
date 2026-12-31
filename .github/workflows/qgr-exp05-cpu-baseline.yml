@@ -171,6 +171,8 @@ on:
       - "benchmarks/experiments/scm_gate002_block_bias_sensitivity.py"
       - "benchmarks/experiments/scm_gate002_block_specific_bias.py"
       - "benchmarks/experiments/scm_gate002_bounded_profile_mixture.py"
+      - "benchmarks/experiments/scm_gate002_source_selection_mixture.py"
+      - "benchmarks/experiments/qgr_exp05_frame_interior_checkpoint_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_partial_history_checkpoint.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_history_expectation.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_rollback_scope.py"
@@ -350,6 +352,8 @@ on:
       - "benchmarks/experiments/scm_gate002_block_bias_sensitivity.py"
       - "benchmarks/experiments/scm_gate002_block_specific_bias.py"
       - "benchmarks/experiments/scm_gate002_bounded_profile_mixture.py"
+      - "benchmarks/experiments/scm_gate002_source_selection_mixture.py"
+      - "benchmarks/experiments/qgr_exp05_frame_interior_checkpoint_scope.py"
       - "benchmarks/experiments/qgr_exp05_frame_partial_history_checkpoint.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_history_expectation.py"
       - "benchmarks/experiments/qgr_exp05_frame_source_rollback_scope.py"
@@ -728,6 +732,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_bounded_profile_mixture.py
       - name: Test source partial history checkpoint
         run: python benchmarks/experiments/qgr_exp05_frame_partial_history_checkpoint.py
+      - name: Test SCM source selection mixture
+        run: python benchmarks/experiments/scm_gate002_source_selection_mixture.py
+      - name: Test source interior checkpoint scope
+        run: python benchmarks/experiments/qgr_exp05_frame_interior_checkpoint_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
