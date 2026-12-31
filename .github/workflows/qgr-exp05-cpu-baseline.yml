@@ -1192,6 +1192,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_anchor_ancestry.py
       - name: EXP05 W47 anchor ancestry
         run: python benchmarks/experiments/qgr_exp05_w47_count_anchor_ancestry.py
+      - name: SCM R198 ancestry scope
+        run: python benchmarks/experiments/scm_gate002_group_count_anchor_ancestry_scope.py
+      - name: EXP05 W48 ancestry scope
+        run: python benchmarks/experiments/qgr_exp05_w48_count_anchor_ancestry_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
