@@ -1,3 +1,7 @@
+## SCM — mandatory substantive research each cycle
+
+[Priority and source-scope handoff](docs/SCM_EVERY_CYCLE_PRIORITY_2026-12-31.md) · [five mandatory lanes](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md). Preserve SCM-1/2/3, no empirical claim without independent evidence.
+
 ## Start here — canonical research scope and priority
 
 The [scope re-audit (2026-12-29)](docs/RESEARCH_SCOPE_AUDIT_2026-12-29.md) separates the ultimate physical Data-Center-to-One-Phone mission, Priority #1 software-first existing quantum-cloud execution, eight permanent A–H lanes and enabling research tracks. Re-study canonical directives before each cycle. A completed supporting software fixture is not proof of quantum replacement or completion of the whole integrated cycle.
