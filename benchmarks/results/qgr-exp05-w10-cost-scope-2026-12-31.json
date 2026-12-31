@@ -1,0 +1,231 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_W10_COST_SCOPE",
+  "frame": {
+    "protocol": "W10",
+    "revision": 10,
+    "prior": "e5600fdb59f62b77e74ae8d9aa5c13235310da67dd3eda50779d3fe5479bad70",
+    "source": "toy-fixture-v10",
+    "count": 5,
+    "task_pin": "373bda725f48e74fa7c154901a207ff7ed7442efc7c059df96d8b1f8104f3ef8",
+    "cost_pin": "415de58bf009e3b7e688c0cc510d6fefba7a6034d6ae7390ff20dc85bc762ffc",
+    "unit_budget": 9
+  },
+  "expected_frame_pin": "bf32b16a0190328a522b99e9524f5eb12e8905b9679541e2a8830b74617e4fdb",
+  "frame_bytes": 316,
+  "manifest_bytes": 116,
+  "expected_outputs": [
+    "13/18",
+    "3/7",
+    "4",
+    "9",
+    "150"
+  ],
+  "negative_controls": [
+    [
+      "stale",
+      "version-hold"
+    ],
+    [
+      "wrong_prior",
+      "lineage-hold"
+    ],
+    [
+      "wrong_source",
+      "source-hold"
+    ],
+    [
+      "self_budget",
+      "frame-hold"
+    ],
+    [
+      "short",
+      "count-hold"
+    ],
+    [
+      "duplicate",
+      "duplicate-hold"
+    ],
+    [
+      "wrong_cost",
+      "cost-scope-hold"
+    ],
+    [
+      "bool_cost",
+      "cost-scope-hold"
+    ],
+    [
+      "over_budget",
+      "budget-hold"
+    ],
+    [
+      "changed_value",
+      "manifest-hold"
+    ],
+    [
+      "reordered",
+      "manifest-hold"
+    ]
+  ],
+  "runs": [
+    {
+      "batch_size": 1,
+      "rep": 1,
+      "admission_wall_ns": 10696,
+      "execution_wall_ns": 54642,
+      "verification_wall_ns": 5448,
+      "accepted": 5,
+      "stipulated_units": 9,
+      "output_digest": "f72ee46e909cbc4775308a1e22d983897b1f1083a2f2532b37dbb50998e2c90a"
+    },
+    {
+      "batch_size": 1,
+      "rep": 2,
+      "admission_wall_ns": 11347,
+      "execution_wall_ns": 21312,
+      "verification_wall_ns": 4347,
+      "accepted": 5,
+      "stipulated_units": 9,
+      "output_digest": "f72ee46e909cbc4775308a1e22d983897b1f1083a2f2532b37dbb50998e2c90a"
+    },
+    {
+      "batch_size": 1,
+      "rep": 3,
+      "admission_wall_ns": 9975,
+      "execution_wall_ns": 15052,
+      "verification_wall_ns": 3255,
+      "accepted": 5,
+      "stipulated_units": 9,
+      "output_digest": "f72ee46e909cbc4775308a1e22d983897b1f1083a2f2532b37dbb50998e2c90a"
+    },
+    {
+      "batch_size": 1,
+      "rep": 4,
+      "admission_wall_ns": 9284,
+      "execution_wall_ns": 11517,
+      "verification_wall_ns": 2774,
+      "accepted": 5,
+      "stipulated_units": 9,
+      "output_digest": "f72ee46e909cbc4775308a1e22d983897b1f1083a2f2532b37dbb50998e2c90a"
+    },
+    {
+      "batch_size": 1,
+      "rep": 5,
+      "admission_wall_ns": 9314,
+      "execution_wall_ns": 11718,
+      "verification_wall_ns": 2874,
+      "accepted": 5,
+      "stipulated_units": 9,
+      "output_digest": "f72ee46e909cbc4775308a1e22d983897b1f1083a2f2532b37dbb50998e2c90a"
+    },
+    {
+      "batch_size": 4,
+      "rep": 1,
+      "admission_wall_ns": 33701,
+      "execution_wall_ns": 38679,
+      "verification_wall_ns": 4326,
+      "accepted": 20,
+      "stipulated_units": 36,
+      "output_digest": "c4aa1b7c948798d5708036d6d38df000edda80771d65858f3ed6ee551a57b4d3"
+    },
+    {
+      "batch_size": 4,
+      "rep": 2,
+      "admission_wall_ns": 33310,
+      "execution_wall_ns": 38118,
+      "verification_wall_ns": 3986,
+      "accepted": 20,
+      "stipulated_units": 36,
+      "output_digest": "c4aa1b7c948798d5708036d6d38df000edda80771d65858f3ed6ee551a57b4d3"
+    },
+    {
+      "batch_size": 4,
+      "rep": 3,
+      "admission_wall_ns": 34022,
+      "execution_wall_ns": 38037,
+      "verification_wall_ns": 3766,
+      "accepted": 20,
+      "stipulated_units": 36,
+      "output_digest": "c4aa1b7c948798d5708036d6d38df000edda80771d65858f3ed6ee551a57b4d3"
+    },
+    {
+      "batch_size": 4,
+      "rep": 4,
+      "admission_wall_ns": 34773,
+      "execution_wall_ns": 37797,
+      "verification_wall_ns": 3726,
+      "accepted": 20,
+      "stipulated_units": 36,
+      "output_digest": "c4aa1b7c948798d5708036d6d38df000edda80771d65858f3ed6ee551a57b4d3"
+    },
+    {
+      "batch_size": 4,
+      "rep": 5,
+      "admission_wall_ns": 34311,
+      "execution_wall_ns": 50166,
+      "verification_wall_ns": 3836,
+      "accepted": 20,
+      "stipulated_units": 36,
+      "output_digest": "c4aa1b7c948798d5708036d6d38df000edda80771d65858f3ed6ee551a57b4d3"
+    },
+    {
+      "batch_size": 16,
+      "rep": 1,
+      "admission_wall_ns": 130837,
+      "execution_wall_ns": 146381,
+      "verification_wall_ns": 7952,
+      "accepted": 80,
+      "stipulated_units": 144,
+      "output_digest": "5357317ddff699726cc068d29907ca6dca53bbb063a09350b2dcc0291390c09a"
+    },
+    {
+      "batch_size": 16,
+      "rep": 2,
+      "admission_wall_ns": 131458,
+      "execution_wall_ns": 144287,
+      "verification_wall_ns": 7472,
+      "accepted": 80,
+      "stipulated_units": 144,
+      "output_digest": "5357317ddff699726cc068d29907ca6dca53bbb063a09350b2dcc0291390c09a"
+    },
+    {
+      "batch_size": 16,
+      "rep": 3,
+      "admission_wall_ns": 131058,
+      "execution_wall_ns": 142224,
+      "verification_wall_ns": 7331,
+      "accepted": 80,
+      "stipulated_units": 144,
+      "output_digest": "5357317ddff699726cc068d29907ca6dca53bbb063a09350b2dcc0291390c09a"
+    },
+    {
+      "batch_size": 16,
+      "rep": 4,
+      "admission_wall_ns": 138629,
+      "execution_wall_ns": 141223,
+      "verification_wall_ns": 6880,
+      "accepted": 80,
+      "stipulated_units": 144,
+      "output_digest": "5357317ddff699726cc068d29907ca6dca53bbb063a09350b2dcc0291390c09a"
+    },
+    {
+      "batch_size": 16,
+      "rep": 5,
+      "admission_wall_ns": 130537,
+      "execution_wall_ns": 141313,
+      "verification_wall_ns": 7030,
+      "accepted": 80,
+      "stipulated_units": 144,
+      "output_digest": "5357317ddff699726cc068d29907ca6dca53bbb063a09350b2dcc0291390c09a"
+    }
+  ],
+  "total_accepted": 525,
+  "stipulated_total_units": 945,
+  "scope": "warm Python CPU only, stipulated integer workload units not physical energy or currency",
+  "actual_gpu_runs": 0,
+  "actual_qpu_runs": 0,
+  "actual_model_runs": 0,
+  "comparison_validated": false,
+  "energy_j": null,
+  "memory_bytes": null,
+  "cost": null
+}
