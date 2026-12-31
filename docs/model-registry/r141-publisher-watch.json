@@ -1,0 +1,84 @@
+{
+  "cycle": "R141",
+  "date_ict": "2026-12-31",
+  "catalogs": [
+    "https://huggingface.co/Qwen/models",
+    "https://huggingface.co/deepseek-ai/models",
+    "https://huggingface.co/nvidia/models",
+    "https://huggingface.co/Wan-AI/models",
+    "https://huggingface.co/Alibaba-NLP/models"
+  ],
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "model_count": 364,
+  "code_count": 16,
+  "unknown_code_license_count": 2,
+  "checked": [
+    {
+      "requested": "Qwen/Qwen3.8-Flash-Next",
+      "id": "Qwen/Qwen3.8-Flash-Next",
+      "sha": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+      "date": "2026-11-07T04:42:40.000Z",
+      "license": "other",
+      "name": "qwen-community-1.0",
+      "tag": "other",
+      "match": true,
+      "prior": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+      "prior_license": "qwen-community-1.0",
+      "error": false,
+      "api": "https://huggingface.co/api/models/Qwen/Qwen3.8-Flash-Next",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "date": "2026-12-14T15:00:11.000Z",
+      "tag": "mit",
+      "match": true,
+      "prior": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "prior_license": "mit",
+      "error": false,
+      "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "sha": "4372c0487ff53c11668c3bffafb5832121974767",
+      "date": "2026-12-31T06:03:37.000Z",
+      "license": "other",
+      "name": "openmdw-1.1",
+      "tag": "other",
+      "match": true,
+      "prior": "4372c0487ff53c11668c3bffafb5832121974767",
+      "prior_license": "openmdw-1.1",
+      "error": false,
+      "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "Wan-AI/Wan2.2-T2V-A14B",
+      "id": "Wan-AI/Wan2.2-T2V-A14B",
+      "sha": "c8c270b13ee05bfa474194ac9fb07a5868a97cea",
+      "date": "2025-08-07T09:43:34.000Z",
+      "license": "apache-2.0",
+      "tag": "apache-2.0",
+      "match": true,
+      "prior": "c8c270b13ee05bfa474194ac9fb07a5868a97cea",
+      "prior_license": "apache-2.0",
+      "error": false,
+      "api": "https://huggingface.co/api/models/Wan-AI/Wan2.2-T2V-A14B",
+      "status": "exact same identity and revision as registry; existing license scope unchanged"
+    },
+    {
+      "requested": "Alibaba-NLP/core-reranker-2b",
+      "match": false,
+      "error": true,
+      "api": "https://huggingface.co/api/models/Alibaba-NLP/core-reranker-2b",
+      "status": "API unavailable/incomplete identity; hold previous known source/rights"
+    }
+  ],
+  "admission": "research-reference-only",
+  "actual_weights": null,
+  "actual_inference": 0
+}
