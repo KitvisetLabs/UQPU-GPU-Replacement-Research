@@ -187,6 +187,8 @@ on:
       - "benchmarks/experiments/scm_gate002_continuous_selected_bounds.py"
       - "benchmarks/experiments/scm_gate002_reverse_inclusion_continuous.py"
       - "benchmarks/experiments/scm_gate002_reverse_stationary_certificate.py"
+      - "benchmarks/experiments/scm_gate002_stationary_selected_union.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_continuous_rate_polytope.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_joint_rate_uncertainty.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_uncertain_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py"
@@ -398,6 +400,8 @@ on:
       - "benchmarks/experiments/scm_gate002_continuous_selected_bounds.py"
       - "benchmarks/experiments/scm_gate002_reverse_inclusion_continuous.py"
       - "benchmarks/experiments/scm_gate002_reverse_stationary_certificate.py"
+      - "benchmarks/experiments/scm_gate002_stationary_selected_union.py"
+      - "benchmarks/experiments/qgr_exp05_frame_drift_continuous_rate_polytope.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_joint_rate_uncertainty.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_uncertain_error_ceiling.py"
       - "benchmarks/experiments/qgr_exp05_frame_drift_pooled_error_ceiling.py"
@@ -856,6 +860,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_reverse_stationary_certificate.py
       - name: Test outside drift joint rate uncertainty
         run: python benchmarks/experiments/qgr_exp05_frame_drift_joint_rate_uncertainty.py
+      - name: Test SCM stationary selected union
+        run: python benchmarks/experiments/scm_gate002_stationary_selected_union.py
+      - name: Test outside drift continuous rate polytope
+        run: python benchmarks/experiments/qgr_exp05_frame_drift_continuous_rate_polytope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
