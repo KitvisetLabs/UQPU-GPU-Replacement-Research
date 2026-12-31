@@ -1,5 +1,7 @@
 ## SCM — mandatory substantive research each cycle
 
+R148: [coupled covariance budget grid](docs/SCM_GATE002_COUPLED_COVARIANCE_BUDGET_GRID_2026-12-31.md) and [outside drift latent interpolation](docs/QGR_EXP05_FRAME_DRIFT_LATENT_INTERPOLATION_2026-12-31.md).
+
 R147: [covariance radius gap sensitivity](docs/SCM_GATE002_COVARIANCE_RADIUS_GAP_SENSITIVITY_2026-12-31.md) and [outside drift coupled rate scenarios](docs/QGR_EXP05_FRAME_DRIFT_COUPLED_RATE_SCENARIOS_2026-12-31.md).
 
 R146: [stationary selected union](docs/SCM_GATE002_STATIONARY_SELECTED_UNION_2026-12-31.md) and [outside drift continuous rate polytope](docs/QGR_EXP05_FRAME_DRIFT_CONTINUOUS_RATE_POLYTOPE_2026-12-31.md).

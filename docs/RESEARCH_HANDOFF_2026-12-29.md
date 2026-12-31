@@ -641,3 +641,6 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 
 ### R147 — 2026-12-31 ICT
 [SCM covariance radius gap sensitivity](SCM_GATE002_COVARIANCE_RADIUS_GAP_SENSITIVITY_2026-12-31.md) and [EXP05 drift coupled rate scenarios](QGR_EXP05_FRAME_DRIFT_COUPLED_RATE_SCENARIOS_2026-12-31.md), actual CPU CI52954252725 passed, raw linked; [publisher watch](model-registry/r147-publisher-watch.json). Strict canonical gates unchanged.
+
+### R148 — 2026-12-31 ICT
+[SCM coupled covariance budget grid](SCM_GATE002_COUPLED_COVARIANCE_BUDGET_GRID_2026-12-31.md) and [EXP05 drift latent interpolation](QGR_EXP05_FRAME_DRIFT_LATENT_INTERPOLATION_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r148-publisher-watch.json). Strict canonical gates unchanged.
