@@ -727,3 +727,6 @@ Original [W22](QGR_EXP05_W22_CONTEXT_CHAIN_2026-12-31.md) and distinct special [
 
 ## R173
 Original [W23](QGR_EXP05_W23_CONTEXT_FRAME_2026-12-31.md) and distinct special [SCM group chain](SCM_GATE002_GROUP_CONTEXT_CHAIN_2026-12-31.md). Actual same-source scoped [CI success](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52994063701); both packets archived, full CPU [run](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52994063760) remains intact. Broad CPU preserved + R170 failure provenance; narrow jobs same source. Registry unchanged.
+
+## R174
+Original [W24](QGR_EXP05_W24_LINEAGE_FRAME_2026-12-31.md) and distinct special [SCM context frame](SCM_GATE002_GROUP_CONTEXT_FRAME_2026-12-31.md). Actual host source CI pending. Broad CPU preserved and prior failure provenance retained; narrow jobs same source. Registry unchanged.
