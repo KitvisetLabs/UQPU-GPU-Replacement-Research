@@ -631,4 +631,4 @@ Registry reconciliation mirrored 364 full-length metadata refs and 16 code refs 
 [SCM continuous selected bounds](SCM_GATE002_CONTINUOUS_SELECTED_BOUNDS_2026-12-31.md) and [EXP05 drift pooled error ceiling](QGR_EXP05_FRAME_DRIFT_POOLED_ERROR_CEILING_2026-12-31.md), actual CPU CI52948757131 passed, raw linked; [publisher watch](model-registry/r143-publisher-watch.json). Strict canonical gates unchanged.
 
 ### R144 — 2026-12-31 ICT
-[SCM reverse inclusion continuous](SCM_GATE002_REVERSE_INCLUSION_CONTINUOUS_2026-12-31.md) and [EXP05 drift uncertain error ceiling](QGR_EXP05_FRAME_DRIFT_UNCERTAIN_ERROR_CEILING_2026-12-31.md), actual CPU source CI pending; [publisher watch](model-registry/r144-publisher-watch.json). Strict canonical gates unchanged.
+[SCM reverse inclusion continuous](SCM_GATE002_REVERSE_INCLUSION_CONTINUOUS_2026-12-31.md) and [EXP05 drift uncertain error ceiling](QGR_EXP05_FRAME_DRIFT_UNCERTAIN_ERROR_CEILING_2026-12-31.md), actual CPU CI52949988959 passed, raw linked; [publisher watch](model-registry/r144-publisher-watch.json). Strict canonical gates unchanged.
