@@ -1436,6 +1436,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r258_next_lineage_scope.py
       - name: R258 W108 original
         run: python benchmarks/experiments/qgr_exp05_w108_count_r258_next_lineage_scope.py
+      - name: R259 SCM capped exact grid coverage
+        run: python benchmarks/experiments/scm_gate002_group_count_r259_next_scope_chain.py
+      - name: R259 W109 original
+        run: python benchmarks/experiments/qgr_exp05_w109_count_r259_next_scope_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
