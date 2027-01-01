@@ -1130,3 +1130,5 @@ R285 A W135525/840/247 and B SCM6304/64/96 separately. 587 inverse exact regions
 R286 A W136525/840/249 and B SCM6368/64/96 separately. 842 supported points, no unsupported. Source e8bd9911fda1e36a961462c2601ce7819c7c4db0 scoped run53200393255 success. Next weight sensitivity. No hardware or sensing.
 
 R287 A W137525/840/251 and B SCM6432/64/96 separately. 47 lambda scenarios,26884 checks. Source 8b105326edd6480bb3ed09286adc353dc766cc00 scoped run53201586797 success. Next aggregate formal envelope continuity. No hardware or sensing.
+
+R288 A W138525/840/253 and B SCM6496/64/96 separately. 24 envelope segments/23 continuity and slope-drop certificates. Source 4734adfa903b3af7f668fa9a8bd4f7602b663dc4 original scoped run53202963082 W/controls success; supplemental envelope run53203258403 success. Next exact aggregate formal envelope inverse budget or normalized band weighting sensitivity. No hardware or sensing.
