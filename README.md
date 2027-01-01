@@ -1536,3 +1536,5 @@ R219 actual CI: [B SCM](benchmarks/results/scm-gate002-r219-next-scope-anchor.js
 R220 actual CI: [B SCM](benchmarks/results/scm-gate002-r220-next-anchor-lineage.json) 2144/64/96 and continuous brackets; [A W70](benchmarks/results/qgr-exp05-w70-r220-next-anchor-lineage.json) 525/840/117. Scoped host only.
 
 - R221: W71 original CPU and separate B SCM ordinary synthetic lineage scope and exact conditional ratio slices. Actual results pending. No native GPU/QPU or physical sensing. [A W71](docs/QGR_EXP05_W71_R221_NEXT_LINEAGE_SCOPE.md) | [B SCM](docs/SCM_GATE002_R221_NEXT_LINEAGE_SCOPE.md).
+
+R221 actual CI: [B SCM](benchmarks/results/scm-gate002-r221-next-lineage-scope.json) 2208/64/96 and conditional slices; [A W71](benchmarks/results/qgr-exp05-w71-r221-next-lineage-scope.json) 525/840/119. Scoped host only.

@@ -889,3 +889,5 @@ R220: W70 original CPU and separate B SCM ordinary synthetic anchor lineage and 
 R220 actual narrow evidence archived: benchmarks/results/scm-gate002-r220-next-anchor-lineage.json; benchmarks/results/qgr-exp05-w70-r220-next-anchor-lineage.json; provenance benchmarks/results/r220-host-evidence-provenance.json. W70 pin f442002fa1e1126b9b8982dcbc1752b93eed05c0211635dd6e1b8d6d5fc3dcf3.
 
 R221: W71 original CPU and separate B SCM ordinary synthetic lineage scope and exact conditional ratio slices. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
+
+R221 actual narrow evidence archived: benchmarks/results/scm-gate002-r221-next-lineage-scope.json; benchmarks/results/qgr-exp05-w71-r221-next-lineage-scope.json; provenance benchmarks/results/r221-host-evidence-provenance.json. W71 pin e3fc7bcc14fd5cfa44094e0b55b71e6fd5dbf1c84a1bc5b7d29961b926ce7245.
