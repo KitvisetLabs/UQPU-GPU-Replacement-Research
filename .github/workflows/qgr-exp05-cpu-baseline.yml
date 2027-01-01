@@ -1340,6 +1340,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r234_next_scope_anchor.py
       - name: R234 W84 original
         run: python benchmarks/experiments/qgr_exp05_w84_count_r234_next_scope_anchor.py
+      - name: R235 SCM minimum cohort coverage
+        run: python benchmarks/experiments/scm_gate002_group_count_r235_next_anchor_lineage.py
+      - name: R235 W85 original
+        run: python benchmarks/experiments/qgr_exp05_w85_count_r235_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
