@@ -1,2 +1,4 @@
 # W83 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w83_count_r233_next_lineage_scope.py; W82 SHA256 prior frame, new scalar tasks and two lineage-scope negatives. Host CPU synthetic only; no hardware/energy comparison. R227 historical failure retained. Actual CI pending.
+
+R233 actual scoped source cc109fbeef70d2c2e24f98549d45cd1bf4fee977, run53132664633, SCM job164532484663:2976/64 accepted/96 frozen margins;96 Pareto profiles,96 singleton joint vectors,56 strict total-width savings,96 symmetric consistency checks. Pair(0,15) increasing dir(1,0)→(-1,0) radii[3/5,0] total3/5 vs symmetric6/5. Separate A W83 job164532484077 525 accepted/840 stipulated units/143 adverse. Broad run53132664662 unasserted. R227 failure retained. Next shared widths or unequal lower/upper cost. No physical claim.
