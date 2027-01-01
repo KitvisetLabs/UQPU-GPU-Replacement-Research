@@ -1,2 +1,4 @@
 # W89 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w89_count_r239_next_lineage_scope.py; W88 SHA256 prior frame, new scalar tasks and two lineage-scope negatives. Host CPU synthetic only; no hardware/energy comparison. R227 failure retained. Actual CI pending.
+
+R239 actual scoped source 18032efa9d820b4279664110fad08f84e66f388a, run53139302943: compact SCM controls job164553175237 and bands job164553175459 success;3360/64 accepted/96 frozen margins,105 equal-total-move comparisons,11 strict possible differences/0 robust differences,70 R237 and105 R238 matches. Equal cost floor3/4 cap4 balanced possible/robust6/5, unbalanced possible4/5 robust6/5; witness[44,52,33,48]. Separate A W89 job164553175435 525 accepted/840 stipulated units/155 adverse. Broad53139302953 unasserted. Prior R237 compact and R227 failure retained. Next bounded denominator intervals. No physical claim.

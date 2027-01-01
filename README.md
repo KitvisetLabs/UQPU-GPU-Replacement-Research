@@ -1632,3 +1632,5 @@ R238 actual scoped source e337463a60e3875e55f96affb2f5d5cc1c1040dd, run531378137
 
 ## R239 separate A/B queues (source first)
 A original EXP05 W89 or distinct Kit quant and local Thai controls; B special SCM balanced vs unbalanced membership on identical label move budget, exact fixed-denominator slice and threshold checks. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: bounded denominator intervals between fixed and unconstrained.
+
+R239 actual scoped source 18032efa9d820b4279664110fad08f84e66f388a, run53139302943: compact SCM controls job164553175237 and bands job164553175459 success;3360/64 accepted/96 frozen margins,105 equal-total-move comparisons,11 strict possible differences/0 robust differences,70 R237 and105 R238 matches. Equal cost floor3/4 cap4 balanced possible/robust6/5, unbalanced possible4/5 robust6/5; witness[44,52,33,48]. Separate A W89 job164553175435 525 accepted/840 stipulated units/155 adverse. Broad53139302953 unasserted. Prior R237 compact and R227 failure retained. Next bounded denominator intervals. No physical claim.
