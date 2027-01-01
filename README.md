@@ -1732,3 +1732,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W113 525 accepted, 840 stipulated units, 203 adverse controls; no GPU/QPU benchmark.
 - B SCM 4896 focus controls, 64 approved synthetic rows, 96 source margins; exact scan N1001..1080 resolves all 51 prior brackets at N1080, retained229 prior exact, all280 exact. Coverage8127, mean2533396350060157/1259541081099994492800, worst7/43200. No actual sensing or communication.
 - Exact provenance `benchmarks/results/r263-host-evidence-provenance.json`. Next: compare resource cost of exact minima across epsilon constraints, group identical minima and sensitivity to threshold perturbations.
+
+### R264 independent A and B evidence
+- A W114 525 accepted, 840 stipulated units, 205 adverse controls; no GPU/QPU benchmark.
+- B SCM 4960 focus controls, 64 approved synthetic rows, 96 source margins; 280 exact slack profiles. Coverage+1 preserves min165, worst/2 197, mean/2 245, all three107. Tightening directly to realized thresholds preserves exact minimum all280, by monotonicity. Failed same-N tests require new minimum search, not global infeasibility. No actual sensing or communication.
+- Exact provenance `benchmarks/results/r264-host-evidence-provenance.json`. Next: resolve tightened cases with bounded search or certificate, separately from prior minima.
