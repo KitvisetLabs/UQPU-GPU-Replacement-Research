@@ -1128,3 +1128,5 @@ R284 A W134525/840/245 and B SCM6240/64/96 separately. 126 robust Pareto points.
 R285 A W135525/840/247 and B SCM6304/64/96 separately. 587 inverse exact regions. Source 885ec103669f649a69dd5388823ee649b759a32a scoped run53199274968 success. Next bounded inverse robustness tradeoff. No hardware or sensing.
 
 R286 A W136525/840/249 and B SCM6368/64/96 separately. 842 supported points, no unsupported. Source e8bd9911fda1e36a961462c2601ce7819c7c4db0 scoped run53200393255 success. Next weight sensitivity. No hardware or sensing.
+
+R287 A W137525/840/251 and B SCM6432/64/96 separately. 47 lambda scenarios,26884 checks. Source 8b105326edd6480bb3ed09286adc353dc766cc00 scoped run53201586797 success. Next aggregate formal envelope continuity. No hardware or sensing.

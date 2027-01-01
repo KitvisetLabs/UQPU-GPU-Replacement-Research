@@ -1847,3 +1847,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W136 525 accepted, 840 stipulated units, 249 adverse controls; no GPU/QPU benchmark.
 - B SCM 6368 focused controls/64 accepted/96 source margins. All587 inverse robustness bands,842 supported points,0 unsupported or singleton ties,15 held. Formal N+lambda*K only. Next: exact weight sensitivity/regions and resource-choice changes over robust threshold.
 - Exact provenance `benchmarks/results/r286-host-evidence-provenance.json`.
+
+### R287 independent A and B evidence
+- A W137 525 accepted, 840 stipulated units, 251 adverse controls; no GPU/QPU benchmark.
+- B SCM 6432 focused controls/64 accepted/96 source margins. 23 common lambda breakpoints,24 open cells,23 atoms,26884 exact argmin checks across572 feasible bands. Unweighted enumeration not a probability. Next: exact integral aggregate formal envelope and continuity/slope certificates.
+- Exact provenance `benchmarks/results/r287-host-evidence-provenance.json`.
