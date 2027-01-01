@@ -1,0 +1,178 @@
+import json,itertools,copy
+from scm_gate002_grid_identity_manifest import pin,group_key,key,prior
+from scm_gate002_margin_context_binding import margins
+def gate(decl,rows,expected_decl,expected_context,expected):
+    if decl.get("source")!="R151":return "source-hold"
+    if decl.get("context")!=expected_context:return "context-declaration-hold"
+    if decl.get("context_lineage")!=pin({"prior":expected_context,"revision":172}):return "context-lineage-hold"
+    if decl.get("context_chain")!=pin({"prior_lineage":decl["context_lineage"],"source":"R151","revision":173}):return "context-chain-hold"
+    if decl.get("context_frame")!=pin({"chain":decl["context_chain"],"scope":"ordinary-synthetic","revision":174}):return "context-frame-hold"
+    if decl.get("frame_manifest")!=pin({"frame":decl["context_frame"],"payloads":sorted(v[1] for v in expected.values()),"revision":175}):return "frame-manifest-hold"
+    if "payload_count" not in decl:return "payload-count-missing"
+    if type(decl.get("payload_count")) is not int:return "payload-count-type-hold"
+    if decl["payload_count"]!=len(expected):return "payload-count-hold"
+    if decl.get("payload_count_pin")!=pin({"manifest":decl["frame_manifest"],"count":len(expected)}):return "payload-count-pin-hold"
+    if decl.get("count_scope_pin")!=pin({"context":expected_context,"count_pin":decl["payload_count_pin"],"source":"R151","revision":178}):return "count-scope-hold"
+    if decl.get("count_lineage_pin")!=pin({"prior_scope":decl["count_scope_pin"],"group":expected_context["group"],"count_type":"int","revision":179}):return "count-lineage-hold"
+    if decl.get("count_expected_pin")!=pin({"lineage":decl["count_lineage_pin"],"count":len(expected),"source":"R151","revision":180}):return "count-expected-hold"
+    if decl.get("expected_lineage_pin")!=pin({"prior_expected":decl["count_expected_pin"],"type":"int","group":expected_context["group"],"revision":181}):return "expected-lineage-hold"
+    if decl.get("expected_scope_pin")!=pin({"lineage":decl["expected_lineage_pin"],"count":len(expected),"type":"int","source":"R151","domain":expected_context["domain"],"revision":182}):return "expected-scope-hold"
+    if decl.get("expected_ancestry_pin")!=pin({"prior_scope":decl["expected_scope_pin"],"previous_revision":182,"revision":183,"group":expected_context["group"]}):return "expected-ancestry-hold"
+    if decl.get("ancestry_scope_pin")!=pin({"ancestry":decl["expected_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":184}):return "ancestry-scope-hold"
+    if decl.get("ancestry_chain_pin")!=pin({"prior_scope":decl["ancestry_scope_pin"],"prior_revision":184,"next_revision":185,"source":"R151","group":expected_context["group"]}):return "ancestry-chain-hold"
+    if decl.get("chain_scope_pin")!=pin({"chain":decl["ancestry_chain_pin"],"count":len(expected),"type":"int","domain":expected_context["domain"],"revision":186}):return "chain-scope-hold"
+    if decl.get("chain_lineage_pin")!=pin({"prior_scope":decl["chain_scope_pin"],"prior_revision":186,"current_revision":187,"group":expected_context["group"]}):return "chain-lineage-hold"
+    if decl.get("lineage_scope_pin")!=pin({"lineage":decl["chain_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":188}):return "lineage-scope-hold"
+    if decl.get("lineage_ancestry_pin")!=pin({"prior_scope":decl["lineage_scope_pin"],"prior_revision":188,"current_revision":189,"group":expected_context["group"]}):return "lineage-ancestry-hold"
+    if decl.get("ancestry_declaration_pin")!=pin({"prior_ancestry":decl["lineage_ancestry_pin"],"domain":expected_context["domain"],"count":len(expected),"revision":190}):return "ancestry-declaration-hold"
+    if decl.get("declaration_scope_pin")!=pin({"prior_declaration":decl["ancestry_declaration_pin"],"source":"R151","domain":expected_context["domain"],"group":expected_context["group"],"revision":191}):return "declaration-scope-hold"
+    if decl.get("declaration_lineage_pin")!=pin({"prior_scope":decl["declaration_scope_pin"],"prior_revision":191,"current_revision":192,"group":expected_context["group"]}):return "declaration-lineage-hold"
+    if decl.get("declaration_anchor_pin")!=pin({"lineage":decl["declaration_lineage_pin"],"count":len(expected),"source":"R151","domain":expected_context["domain"],"revision":193}):return "declaration-anchor-hold"
+    if decl.get("anchor_scope_pin")!=pin({"anchor":decl["declaration_anchor_pin"],"group":expected_context["group"],"count":len(expected),"type":"int","revision":194}):return "anchor-scope-hold"
+    if decl.get("anchor_lineage_pin")!=pin({"prior_scope":decl["anchor_scope_pin"],"prior_revision":194,"current_revision":195,"group":expected_context["group"]}):return "anchor-lineage-hold"
+    if decl.get("anchor_lineage_scope_pin")!=pin({"lineage":decl["anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":196}):return "anchor-lineage-scope-hold"
+    if decl.get("anchor_ancestry_pin")!=pin({"prior_scope":decl["anchor_lineage_scope_pin"],"prior_revision":196,"current_revision":197,"group":expected_context["group"]}):return "anchor-ancestry-hold"
+    if decl.get("anchor_ancestry_scope_pin")!=pin({"prior_ancestry":decl["anchor_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":198}):return "anchor-ancestry-scope-hold"
+    if decl.get("anchor_ancestry_lineage_pin")!=pin({"prior_scope":decl["anchor_ancestry_scope_pin"],"prior_revision":198,"current_revision":199,"group":expected_context["group"]}):return "anchor-ancestry-lineage-hold"
+    if decl.get("ancestry_lineage_scope_pin")!=pin({"lineage":decl["anchor_ancestry_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":200}):return "ancestry-lineage-scope-hold"
+    if decl.get("next_ancestry_chain_pin")!=pin({"prior_scope":decl["ancestry_lineage_scope_pin"],"prior_revision":200,"current_revision":201,"group":expected_context["group"]}):return "ancestry-chain-next-hold"
+    if decl.get("next_ancestry_scope_pin")!=pin({"chain":decl["next_ancestry_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":202}):return "next-ancestry-scope-hold"
+    if decl.get("next_ancestry_scope_lineage_pin")!=pin({"prior_scope":decl["next_ancestry_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":202,"revision":203}):return "next-ancestry-scope-lineage-hold"
+    if decl.get("next_lineage_declaration_pin")!=pin({"prior_lineage":decl["next_ancestry_scope_lineage_pin"],"source":"R151","group":expected_context["group"],"domain":expected_context["domain"],"revision":204}):return "next-lineage-declaration-hold"
+    if decl.get("next_declaration_scope_pin")!=pin({"prior_declaration":decl["next_lineage_declaration_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":205}):return "next-declaration-scope-hold"
+    if decl.get("next_declaration_lineage_pin")!=pin({"prior_scope":decl["next_declaration_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":205,"revision":206}):return "next-declaration-lineage-hold"
+    if decl.get("next_lineage_scope_pin")!=pin({"prior_lineage":decl["next_declaration_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":207}):return "next-lineage-scope-hold"
+    if decl.get("next_scope_ancestry_pin")!=pin({"prior_scope":decl["next_lineage_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":207,"revision":208}):return "next-scope-ancestry-hold"
+    if decl.get("next_ancestry_declaration_pin")!=pin({"prior_ancestry":decl["next_scope_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":209}):return "next-ancestry-declaration-hold"
+    if decl.get("r210_declaration_scope_pin")!=pin({"prior_declaration":decl["next_ancestry_declaration_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":210}):return "r210-declaration-scope-hold"
+    if pin(decl)!=expected_decl:return "declaration-hold"
+    seen=set()
+    for row in rows:
+        k=key(row["payload"])
+        if k in seen:return "duplicate-hold"
+        if k not in expected:return "key-hold"
+        if row.get("context_pin")!=pin(expected_context):return "row-context-hold"
+        if row.get("margin")!=expected[k][0]:return "margin-hold"
+        if pin(row["payload"])!=expected[k][1]:return "payload-hold"
+        seen.add(k)
+    if seen!=expected.keys():return "missing-key-hold"
+    return "accepted"
+def electronic_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    obs="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    independent=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for label,targets in (("global_balance",global_targets),("pair_balance",pair_targets),("independent",independent)):
+        counts=[sum(sum(a==b for a,b in zip(t,obs))==k for t in targets) for k in range(9)]
+        out.append(dict(plan=label,n=len(targets),match_counts=counts,at_least_seven=str(Fraction(sum(counts[7:]),len(targets)))))
+    assert [x["at_least_seven"] for x in out]==["1/70","1/16","9/256"]
+    return dict(synthetic_slower_vector=obs,rows=out,phone_observed=False,causality_established=False,scope="ordinary predeclared assignment null; not empirical device measurement")
+def time_block_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    out=[]
+    for obs in ("ABABABAB","AAAABBBB"):
+        for label,targets in (("global_balance",global_targets),("pair_balance",pair_targets),("time_block_balance",block_targets)):
+            counts=[sum(sum(a==b for a,b in zip(t,obs))==k for t in targets) for k in range(9)]
+            out.append(dict(synthetic_slower_vector=obs,plan=label,n=len(targets),match_counts=counts,at_least_seven=str(Fraction(sum(counts[7:]),len(targets)))))
+    assert [x["at_least_seven"] for x in out]==["1/70","1/16","1/36","1/70","0","0"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="fixed synthetic vector, no device measurement; temporal drift confounding changes null")
+def selection_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1,v2="ABABABAB","AAAABBBB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+        tab=[0,0,0,0]
+        for t in targets:
+            a=sum(x==y for x,y in zip(t,v1))>=7;b=sum(x==y for x,y in zip(t,v2))>=7
+            tab[2*int(a)+int(b)]+=1
+        out.append(dict(plan=plan,n=len(targets),neither=tab[0],second_only=tab[1],first_only=tab[2],both=tab[3],predeclared_first=str(Fraction(tab[2]+tab[3],len(targets))),selected_max=str(Fraction(sum(tab[1:]),len(targets)))))
+    assert [x["selected_max"] for x in out]==["1/35","1/16","1/36","9/128"] and all(x["both"]==0 for x in out)
+    return dict(vectors=[v1,v2],rows=out,phone_observed=False,causality_established=False,scope="fixed ordinary synthetic vectors on common target assignment, post-selection accounted; no physical measurement")
+def shared_outcome_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for v2 in (v1,"ABABABAA","ABABABBA"):
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            a={t for t in targets if sum(x==y for x,y in zip(t,v1))>=7};b={t for t in targets if sum(x==y for x,y in zip(t,v2))>=7};n=len(targets)
+            out.append(dict(vectors=[v1,v2],distance=sum(x!=y for x,y in zip(v1,v2)),plan=plan,n=n,first=len(a),second=len(b),intersection=len(a&b),union=len(a|b),joint_probability=str(Fraction(len(a&b),n)),union_probability=str(Fraction(len(a|b),n)),independence_union_proxy=str(Fraction(len(a)+len(b),n)-Fraction(len(a)*len(b),n*n))))
+    assert [x["union_probability"] for x in out]==["1/70","1/16","1/36","9/256","1/14","1/8","1/12","1/16","1/35","1/8","1/18","1/16"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="shared assignment and correlated ordinary synthetic outcomes; independence proxy is not valid unless justified")
+def conditional_dependence_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for v2 in (v1,"ABABABAA","ABABABBA"):
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            for threshold in (4,6,7):
+                a={t for t in targets if sum(x==y for x,y in zip(t,v1))>=threshold};b={t for t in targets if sum(x==y for x,y in zip(t,v2))>=7};n=len(targets);j=len(a&b)
+                out.append(dict(vectors=[v1,v2],plan=plan,n=n,first_threshold=threshold,second_threshold=7,first=len(a),second=len(b),intersection=j,conditional_second_given_first=str(Fraction(j,len(a))) if a else None,conditional_second_given_not_first=str(Fraction(len(b)-j,n-len(a))) if len(a)<n else None,unconditional_second=str(Fraction(len(b),n))))
+    assert len(out)==36
+    assert [r["conditional_second_given_first"] for r in out if r["plan"]=="iid" and r["first_threshold"]==7]==["1","2/9","2/9"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic conditional probability under shared assignment with predeclared thresholds; no causal inference")
+def missing_tie_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for obs in ("ABABABAT","ABABABT?"):
+        ambiguous=sum(x not in "AB" for x in obs);observed=8-ambiguous
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            n=len(targets);scores=[sum(x==y for x,y in zip(obs,t) if x in "AB") for t in targets]
+            strict=sum(k>=7 for k in scores);optimistic=sum(k+ambiguous>=7 for k in scores);complete=sum(k==observed for k in scores)
+            out.append(dict(vector=obs,plan=plan,n=n,observed=observed,ambiguous=ambiguous,strict_count=strict,optimistic_count=optimistic,complete_count=complete,strict=str(Fraction(strict,n)),optimistic=str(Fraction(optimistic,n)),complete_case_all_match=str(Fraction(complete,n))))
+    assert [r["strict_count"] for r in out]==[1,1,1,2,0,0,0,0]
+    assert [r["optimistic_count"] for r in out]==[5,2,3,16,8,2,4,28]
+    assert [r["complete_count"] for r in out]==[1,1,1,2,2,2,2,4]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary fixed synthetic outcome; T tie and ? missing are not binary evidence; optimistic score only a sensitivity bound, not a valid inference")
+def packet():
+    out=[];source=[]
+    for g,it in itertools.groupby(sorted(prior()["rows"],key=group_key),key=group_key):
+        source_rows=list(it);ctx={"group":list(g),"domain":"ordinary-synthetic","source":"R151","revision":151}
+        base=[{"payload":x,"margin":margins(x),"context_pin":pin(ctx)} for x in source_rows]
+        expected={key(x["payload"]):(x["margin"],pin(x["payload"])) for x in base}
+        d={"source":"R151","context":ctx,"context_lineage":pin({"prior":ctx,"revision":172}),"context_chain":pin({"prior_lineage":pin({"prior":ctx,"revision":172}),"source":"R151","revision":173}),"payloads":sorted([v[1] for v in expected.values()])};d["context_frame"]=pin({"chain":d["context_chain"],"scope":"ordinary-synthetic","revision":174});d["frame_manifest"]=pin({"frame":d["context_frame"],"payloads":d["payloads"],"revision":175});d["payload_count"]=len(expected);d["payload_count_pin"]=pin({"manifest":d["frame_manifest"],"count":len(expected)});d["count_scope_pin"]=pin({"context":ctx,"count_pin":d["payload_count_pin"],"source":"R151","revision":178});d["count_lineage_pin"]=pin({"prior_scope":d["count_scope_pin"],"group":ctx["group"],"count_type":"int","revision":179});d["count_expected_pin"]=pin({"lineage":d["count_lineage_pin"],"count":len(expected),"source":"R151","revision":180});d["expected_lineage_pin"]=pin({"prior_expected":d["count_expected_pin"],"type":"int","group":ctx["group"],"revision":181});d["expected_scope_pin"]=pin({"lineage":d["expected_lineage_pin"],"count":len(expected),"type":"int","source":"R151","domain":ctx["domain"],"revision":182});d["expected_ancestry_pin"]=pin({"prior_scope":d["expected_scope_pin"],"previous_revision":182,"revision":183,"group":ctx["group"]});d["ancestry_scope_pin"]=pin({"ancestry":d["expected_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":184});d["ancestry_chain_pin"]=pin({"prior_scope":d["ancestry_scope_pin"],"prior_revision":184,"next_revision":185,"source":"R151","group":ctx["group"]});d["chain_scope_pin"]=pin({"chain":d["ancestry_chain_pin"],"count":len(expected),"type":"int","domain":ctx["domain"],"revision":186});d["chain_lineage_pin"]=pin({"prior_scope":d["chain_scope_pin"],"prior_revision":186,"current_revision":187,"group":ctx["group"]});d["lineage_scope_pin"]=pin({"lineage":d["chain_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":188});d["lineage_ancestry_pin"]=pin({"prior_scope":d["lineage_scope_pin"],"prior_revision":188,"current_revision":189,"group":ctx["group"]});d["ancestry_declaration_pin"]=pin({"prior_ancestry":d["lineage_ancestry_pin"],"domain":ctx["domain"],"count":len(expected),"revision":190});d["declaration_scope_pin"]=pin({"prior_declaration":d["ancestry_declaration_pin"],"source":"R151","domain":ctx["domain"],"group":ctx["group"],"revision":191});d["declaration_lineage_pin"]=pin({"prior_scope":d["declaration_scope_pin"],"prior_revision":191,"current_revision":192,"group":ctx["group"]});d["declaration_anchor_pin"]=pin({"lineage":d["declaration_lineage_pin"],"count":len(expected),"source":"R151","domain":ctx["domain"],"revision":193});d["anchor_scope_pin"]=pin({"anchor":d["declaration_anchor_pin"],"group":ctx["group"],"count":len(expected),"type":"int","revision":194});d["anchor_lineage_pin"]=pin({"prior_scope":d["anchor_scope_pin"],"prior_revision":194,"current_revision":195,"group":ctx["group"]});d["anchor_lineage_scope_pin"]=pin({"lineage":d["anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":196});d["anchor_ancestry_pin"]=pin({"prior_scope":d["anchor_lineage_scope_pin"],"prior_revision":196,"current_revision":197,"group":ctx["group"]});d["anchor_ancestry_scope_pin"]=pin({"prior_ancestry":d["anchor_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":198});d["anchor_ancestry_lineage_pin"]=pin({"prior_scope":d["anchor_ancestry_scope_pin"],"prior_revision":198,"current_revision":199,"group":ctx["group"]});d["ancestry_lineage_scope_pin"]=pin({"lineage":d["anchor_ancestry_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":200});d["next_ancestry_chain_pin"]=pin({"prior_scope":d["ancestry_lineage_scope_pin"],"prior_revision":200,"current_revision":201,"group":ctx["group"]});d["next_ancestry_scope_pin"]=pin({"chain":d["next_ancestry_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":202});d["next_ancestry_scope_lineage_pin"]=pin({"prior_scope":d["next_ancestry_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":202,"revision":203});d["next_lineage_declaration_pin"]=pin({"prior_lineage":d["next_ancestry_scope_lineage_pin"],"source":"R151","group":ctx["group"],"domain":ctx["domain"],"revision":204});d["next_declaration_scope_pin"]=pin({"prior_declaration":d["next_lineage_declaration_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":205});d["next_declaration_lineage_pin"]=pin({"prior_scope":d["next_declaration_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":205,"revision":206});d["next_lineage_scope_pin"]=pin({"prior_lineage":d["next_declaration_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":207});d["next_scope_ancestry_pin"]=pin({"prior_scope":d["next_lineage_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":207,"revision":208});d["next_ancestry_declaration_pin"]=pin({"prior_ancestry":d["next_scope_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":209});d["r210_declaration_scope_pin"]=pin({"prior_declaration":d["next_ancestry_declaration_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":210});p=pin(d)
+        wrong=copy.deepcopy(base);wrong[0]["context_pin"]="wrong"
+        missing=copy.deepcopy(base);del missing[0]["context_pin"]
+        altered=copy.deepcopy(base);altered[0]["margin"]["support"]="invalid"
+        changed=copy.deepcopy(base);changed[0]["payload"]["selected_score_exact"]=["invalid","invalid"]
+        cases=[("valid",d,base,"accepted"),("reordered",d,base[::-1],"accepted"),("wrong_source",dict(d,source="unknown"),base,"source-hold"),("wrong_context",dict(d,context=dict(ctx,domain="other")),base,"context-declaration-hold"),("wrong_lineage",dict(d,context_lineage="wrong"),base,"context-lineage-hold"),("missing_lineage",{k:v for k,v in d.items() if k!="context_lineage"},base,"context-lineage-hold"),("wrong_chain",dict(d,context_chain="wrong"),base,"context-chain-hold"),("missing_chain",{k:v for k,v in d.items() if k!="context_chain"},base,"context-chain-hold"),("wrong_frame",dict(d,context_frame="wrong"),base,"context-frame-hold"),("missing_frame",{k:v for k,v in d.items() if k!="context_frame"},base,"context-frame-hold"),("wrong_frame_manifest",dict(d,frame_manifest="wrong"),base,"frame-manifest-hold"),("missing_frame_manifest",{k:v for k,v in d.items() if k!="frame_manifest"},base,"frame-manifest-hold"),("wrong_count",dict(d,payload_count=2),base,"payload-count-hold"),("bool_count",dict(d,payload_count=True),base,"payload-count-type-hold"),("float_count",dict(d,payload_count=3.0),base,"payload-count-type-hold"),("string_count",dict(d,payload_count="3"),base,"payload-count-type-hold"),("missing_count",{k:v for k,v in d.items() if k!="payload_count"},base,"payload-count-missing"),("wrong_count_pin",dict(d,payload_count_pin="wrong"),base,"payload-count-pin-hold"),("missing_count_pin",{k:v for k,v in d.items() if k!="payload_count_pin"},base,"payload-count-pin-hold"),("wrong_count_scope",dict(d,count_scope_pin="wrong"),base,"count-scope-hold"),("missing_count_scope",{k:v for k,v in d.items() if k!="count_scope_pin"},base,"count-scope-hold"),("zero_count",dict(d,payload_count=0),base,"payload-count-hold"),("wrong_count_lineage",dict(d,count_lineage_pin="wrong"),base,"count-lineage-hold"),("missing_count_lineage",{k:v for k,v in d.items() if k!="count_lineage_pin"},base,"count-lineage-hold"),("wrong_count_expected",dict(d,count_expected_pin="wrong"),base,"count-expected-hold"),("missing_count_expected",{k:v for k,v in d.items() if k!="count_expected_pin"},base,"count-expected-hold"),("wrong_expected_lineage",dict(d,expected_lineage_pin="wrong"),base,"expected-lineage-hold"),("missing_expected_lineage",{k:v for k,v in d.items() if k!="expected_lineage_pin"},base,"expected-lineage-hold"),("wrong_expected_scope",dict(d,expected_scope_pin="wrong"),base,"expected-scope-hold"),("missing_expected_scope",{k:v for k,v in d.items() if k!="expected_scope_pin"},base,"expected-scope-hold"),("wrong_expected_ancestry",dict(d,expected_ancestry_pin="wrong"),base,"expected-ancestry-hold"),("missing_expected_ancestry",{k:v for k,v in d.items() if k!="expected_ancestry_pin"},base,"expected-ancestry-hold"),("wrong_ancestry_scope",dict(d,ancestry_scope_pin="wrong"),base,"ancestry-scope-hold"),("missing_ancestry_scope",{k:v for k,v in d.items() if k!="ancestry_scope_pin"},base,"ancestry-scope-hold"),("wrong_ancestry_chain",dict(d,ancestry_chain_pin="wrong"),base,"ancestry-chain-hold"),("missing_ancestry_chain",{k:v for k,v in d.items() if k!="ancestry_chain_pin"},base,"ancestry-chain-hold"),("wrong_chain_scope",dict(d,chain_scope_pin="wrong"),base,"chain-scope-hold"),("missing_chain_scope",{k:v for k,v in d.items() if k!="chain_scope_pin"},base,"chain-scope-hold"),("wrong_chain_lineage",dict(d,chain_lineage_pin="wrong"),base,"chain-lineage-hold"),("missing_chain_lineage",{k:v for k,v in d.items() if k!="chain_lineage_pin"},base,"chain-lineage-hold"),("wrong_lineage_scope",dict(d,lineage_scope_pin="wrong"),base,"lineage-scope-hold"),("missing_lineage_scope",{k:v for k,v in d.items() if k!="lineage_scope_pin"},base,"lineage-scope-hold"),("wrong_lineage_ancestry",dict(d,lineage_ancestry_pin="wrong"),base,"lineage-ancestry-hold"),("missing_lineage_ancestry",{k:v for k,v in d.items() if k!="lineage_ancestry_pin"},base,"lineage-ancestry-hold"),("wrong_ancestry_declaration",dict(d,ancestry_declaration_pin="wrong"),base,"ancestry-declaration-hold"),("missing_ancestry_declaration",{k:v for k,v in d.items() if k!="ancestry_declaration_pin"},base,"ancestry-declaration-hold"),("wrong_declaration_scope",dict(d,declaration_scope_pin="wrong"),base,"declaration-scope-hold"),("missing_declaration_scope",{k:v for k,v in d.items() if k!="declaration_scope_pin"},base,"declaration-scope-hold"),("wrong_declaration_lineage",dict(d,declaration_lineage_pin="wrong"),base,"declaration-lineage-hold"),("missing_declaration_lineage",{k:v for k,v in d.items() if k!="declaration_lineage_pin"},base,"declaration-lineage-hold"),("wrong_declaration_anchor",dict(d,declaration_anchor_pin="wrong"),base,"declaration-anchor-hold"),("missing_declaration_anchor",{k:v for k,v in d.items() if k!="declaration_anchor_pin"},base,"declaration-anchor-hold"),("wrong_anchor_scope",dict(d,anchor_scope_pin="wrong"),base,"anchor-scope-hold"),("missing_anchor_scope",{k:v for k,v in d.items() if k!="anchor_scope_pin"},base,"anchor-scope-hold"),("wrong_anchor_lineage",dict(d,anchor_lineage_pin="wrong"),base,"anchor-lineage-hold"),("missing_anchor_lineage",{k:v for k,v in d.items() if k!="anchor_lineage_pin"},base,"anchor-lineage-hold"),("wrong_anchor_lineage_scope",dict(d,anchor_lineage_scope_pin="wrong"),base,"anchor-lineage-scope-hold"),("missing_anchor_lineage_scope",{k:v for k,v in d.items() if k!="anchor_lineage_scope_pin"},base,"anchor-lineage-scope-hold"),("wrong_anchor_ancestry",dict(d,anchor_ancestry_pin="wrong"),base,"anchor-ancestry-hold"),("missing_anchor_ancestry",{k:v for k,v in d.items() if k!="anchor_ancestry_pin"},base,"anchor-ancestry-hold"),("wrong_anchor_ancestry_scope",dict(d,anchor_ancestry_scope_pin="wrong"),base,"anchor-ancestry-scope-hold"),("missing_anchor_ancestry_scope",{k:v for k,v in d.items() if k!="anchor_ancestry_scope_pin"},base,"anchor-ancestry-scope-hold"),("wrong_anchor_ancestry_lineage",dict(d,anchor_ancestry_lineage_pin="wrong"),base,"anchor-ancestry-lineage-hold"),("missing_anchor_ancestry_lineage",{k:v for k,v in d.items() if k!="anchor_ancestry_lineage_pin"},base,"anchor-ancestry-lineage-hold"),("wrong_ancestry_lineage_scope",dict(d,ancestry_lineage_scope_pin="wrong"),base,"ancestry-lineage-scope-hold"),("missing_ancestry_lineage_scope",{k:v for k,v in d.items() if k!="ancestry_lineage_scope_pin"},base,"ancestry-lineage-scope-hold"),("wrong_ancestry_chain_next",dict(d,next_ancestry_chain_pin="wrong"),base,"ancestry-chain-next-hold"),("missing_ancestry_chain_next",{k:v for k,v in d.items() if k!="next_ancestry_chain_pin"},base,"ancestry-chain-next-hold"),("wrong_next_ancestry_scope",dict(d,next_ancestry_scope_pin="wrong"),base,"next-ancestry-scope-hold"),("missing_next_ancestry_scope",{k:v for k,v in d.items() if k!="next_ancestry_scope_pin"},base,"next-ancestry-scope-hold"),("wrong_next_ancestry_scope_lineage",dict(d,next_ancestry_scope_lineage_pin="wrong"),base,"next-ancestry-scope-lineage-hold"),("missing_next_ancestry_scope_lineage",{k:v for k,v in d.items() if k!="next_ancestry_scope_lineage_pin"},base,"next-ancestry-scope-lineage-hold"),("wrong_next_lineage_declaration",dict(d,next_lineage_declaration_pin="wrong"),base,"next-lineage-declaration-hold"),("missing_next_lineage_declaration",{k:v for k,v in d.items() if k!="next_lineage_declaration_pin"},base,"next-lineage-declaration-hold"),("wrong_next_declaration_scope",dict(d,next_declaration_scope_pin="wrong"),base,"next-declaration-scope-hold"),("missing_next_declaration_scope",{k:v for k,v in d.items() if k!="next_declaration_scope_pin"},base,"next-declaration-scope-hold"),("wrong_next_declaration_lineage",dict(d,next_declaration_lineage_pin="wrong"),base,"next-declaration-lineage-hold"),("missing_next_declaration_lineage",{k:v for k,v in d.items() if k!="next_declaration_lineage_pin"},base,"next-declaration-lineage-hold"),("wrong_next_lineage_scope",dict(d,next_lineage_scope_pin="wrong"),base,"next-lineage-scope-hold"),("missing_next_lineage_scope",{k:v for k,v in d.items() if k!="next_lineage_scope_pin"},base,"next-lineage-scope-hold"),("wrong_next_scope_ancestry",dict(d,next_scope_ancestry_pin="wrong"),base,"next-scope-ancestry-hold"),("missing_next_scope_ancestry",{k:v for k,v in d.items() if k!="next_scope_ancestry_pin"},base,"next-scope-ancestry-hold"),("wrong_next_ancestry_declaration",dict(d,next_ancestry_declaration_pin="wrong"),base,"next-ancestry-declaration-hold"),("missing_next_ancestry_declaration",{k:v for k,v in d.items() if k!="next_ancestry_declaration_pin"},base,"next-ancestry-declaration-hold"),("wrong_r210_declaration_scope",dict(d,r210_declaration_scope_pin="wrong"),base,"r210-declaration-scope-hold"),("missing_r210_declaration_scope",{k:v for k,v in d.items() if k!="r210_declaration_scope_pin"},base,"r210-declaration-scope-hold"),("self_redeclared",dict(d,payloads=[]),base,"declaration-hold"),("wrong_row_context",d,wrong,"row-context-hold"),("missing_row_context",d,missing,"row-context-hold"),("missing_key",d,base[:-1],"missing-key-hold"),("duplicate",d,base+[base[0]],"duplicate-hold"),("altered_margin",d,altered,"margin-hold"),("altered_payload",d,changed,"payload-hold")]
+        for x in base:source.append(dict(key=list(key(x["payload"])),margin=x["margin"],context_pin=x["context_pin"]))
+        focus={"valid","reordered","wrong_count","zero_count","bool_count","float_count","string_count","missing_count","wrong_count_pin","missing_count_pin","wrong_anchor_scope","missing_anchor_scope","wrong_anchor_lineage","missing_anchor_lineage","wrong_anchor_lineage_scope","missing_anchor_lineage_scope","wrong_anchor_ancestry","missing_anchor_ancestry","wrong_anchor_ancestry_scope","missing_anchor_ancestry_scope","wrong_anchor_ancestry_lineage","missing_anchor_ancestry_lineage","wrong_ancestry_lineage_scope","missing_ancestry_lineage_scope","wrong_ancestry_chain_next","missing_ancestry_chain_next","wrong_next_ancestry_scope","missing_next_ancestry_scope","wrong_next_ancestry_scope_lineage","missing_next_ancestry_scope_lineage","wrong_next_lineage_declaration","missing_next_lineage_declaration","wrong_next_declaration_scope","missing_next_declaration_scope","wrong_next_declaration_lineage","missing_next_declaration_lineage","wrong_next_lineage_scope","missing_next_lineage_scope","wrong_next_scope_ancestry","missing_next_scope_ancestry","wrong_next_ancestry_declaration","missing_next_ancestry_declaration","wrong_r210_declaration_scope","missing_r210_declaration_scope","self_redeclared","altered_margin","altered_payload"}
+        for n,decl,rs,w in cases:
+            if n not in focus:continue
+            r=gate(decl,rs,p,ctx,expected);assert r==w
+            out.append(dict(group=list(g),case=n,result=r,declaration_pin=p,context_pin=pin(ctx),candidate_count=len(rs)))
+    assert len(out)==1504
+    return dict(evidence_class="ACTUAL_HOST_SCM_GROUP_COUNT_R210_NEXT_DECLARATION_SCOPE",rows=out,source_margins=source,electronic_null=electronic_null(),time_block_null=time_block_null(),selection_null=selection_null(),shared_outcome_null=shared_outcome_null(),conditional_dependence_null=conditional_dependence_null(),missing_tie_null=missing_tie_null(),scope="ordinary synthetic typed group payload count, missing/type/value and independent count-pin and declared group-context scope and typed lineage and expected count and typed expected lineage, scope, ancestry and ancestry-scope and next chain distinct",actual_sensing=False,actual_communication=False,entity_identified=False,measured_false_positive_rate=None)
+if __name__=="__main__":print(json.dumps(packet(),indent=2))
