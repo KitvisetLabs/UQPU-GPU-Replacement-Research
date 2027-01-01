@@ -1432,6 +1432,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r257_next_anchor_lineage.py
       - name: R257 W107 original
         run: python benchmarks/experiments/qgr_exp05_w107_count_r257_next_anchor_lineage.py
+      - name: R258 SCM exact probability threshold
+        run: python benchmarks/experiments/scm_gate002_group_count_r258_next_lineage_scope.py
+      - name: R258 W108 original
+        run: python benchmarks/experiments/qgr_exp05_w108_count_r258_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
