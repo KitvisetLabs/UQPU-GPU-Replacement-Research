@@ -1,2 +1,4 @@
 # W76 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w76_count_r226_next_ancestry_declaration.py; fixed W75 SHA256 prior frame, new scalar tasks and two ancestry-declaration negatives. Host CPU synthetic only, no hardware/energy comparison. Actual CI pending.
+
+R226 actual scoped source ed382be90bdefe6abe72bfe1a36035c0ca57dcf4, run53124947388, SCM job164508380325: 2528/64 accepted/96 frozen margins; 90 exact fixed population reporting mass extrema, 180 prior endpoint consistency checks. Pair(0,16) w1/2 score379/17920 gives mass[1307/4096,795/2048]; midpoint119018757/1022981120 gives[1307/4096,2897/4096]. Separate A W76 job164508379976 525 accepted/840 stipulated units/129 adverse. Broad run53124947451 unasserted. Next: exact joint frontier breakpoints. No physical claim.

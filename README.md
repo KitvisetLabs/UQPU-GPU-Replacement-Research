@@ -1565,3 +1565,5 @@ R225 actual scoped source fccfc623230d9614a60cd297c9ca50b60f333bf1, run531239116
 
 ## R226 separate A/B queues (source first)
 A original EXP05 W76 or distinct Kit quant and local Thai controls; B special SCM fixed population score reporting-mass extrema, exact cap knots and dual prior endpoint containment. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: explicit joint frontier breakpoints and support certificates.
+
+R226 actual scoped source ed382be90bdefe6abe72bfe1a36035c0ca57dcf4, run53124947388, SCM job164508380325: 2528/64 accepted/96 frozen margins; 90 exact fixed population reporting mass extrema, 180 prior endpoint consistency checks. Pair(0,16) w1/2 score379/17920 gives mass[1307/4096,795/2048]; midpoint119018757/1022981120 gives[1307/4096,2897/4096]. Separate A W76 job164508379976 525 accepted/840 stipulated units/129 adverse. Broad run53124947451 unasserted. Next: exact joint frontier breakpoints. No physical claim.
