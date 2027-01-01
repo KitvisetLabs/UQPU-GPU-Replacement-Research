@@ -1582,3 +1582,5 @@ R228 actual scoped source 0979a77f38faded22fbef346e2aae24ab5f349ee, run531270176
 
 ## R229 separate A/B queues (source first)
 A original EXP05 W79 or distinct Kit quant and local Thai controls; B special SCM exact support intervals under independent weight and direction uncertainty, interior direction knots. Synthetic only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: constrained nonrectangular joint weight/direction domains.
+
+R229 actual scoped source f535c09888866c6a2e0349418a32929596e9d829, run53128051914, SCM job164518044575: 2720/64 accepted/96 frozen margins; 48 exact support intervals,192 prior corner checks, zero strict interior minima in these particular declared segments (not a general theorem). Pair(0,16) direction(1,-1)→(-1,-1), w[1/5,4/5] support[-157833/358400,6944667/73070080]. Separate A W79 job164518044819 525 accepted/840 stipulated units/135 adverse. Broad run53128052105 unasserted. R227 failure retained. Next: mixed-slope direction segment or coupled weight/direction domains. No physical claim.

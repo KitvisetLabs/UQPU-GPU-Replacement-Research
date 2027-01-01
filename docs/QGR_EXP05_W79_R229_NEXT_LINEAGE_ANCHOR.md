@@ -1,2 +1,4 @@
 # W79 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w79_count_r229_next_lineage_anchor.py; fixed W78 SHA256 prior frame, new scalar tasks and two lineage-anchor negatives. Host CPU synthetic only; no hardware/energy comparison. R227 historical failure retained. Actual CI pending.
+
+R229 actual scoped source f535c09888866c6a2e0349418a32929596e9d829, run53128051914, SCM job164518044575: 2720/64 accepted/96 frozen margins; 48 exact support intervals,192 prior corner checks, zero strict interior minima in these particular declared segments (not a general theorem). Pair(0,16) direction(1,-1)→(-1,-1), w[1/5,4/5] support[-157833/358400,6944667/73070080]. Separate A W79 job164518044819 525 accepted/840 stipulated units/135 adverse. Broad run53128052105 unasserted. R227 failure retained. Next: mixed-slope direction segment or coupled weight/direction domains. No physical claim.
