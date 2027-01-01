@@ -1,0 +1,46 @@
+name: R254 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r254-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r254_next_chain_lineage.py"
+      - "benchmarks/experiments/qgr_exp05_w104_count_r254_next_chain_lineage.py"
+      - "benchmarks/experiments/scm_r254_compact_evidence.py"
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r254_compact_evidence.py controls
+  bands11:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r254_compact_evidence.py bands11
+  bands12:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r254_compact_evidence.py bands12
+  bands21:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r254_compact_evidence.py bands21
+  w104:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w104_count_r254_next_chain_lineage.py

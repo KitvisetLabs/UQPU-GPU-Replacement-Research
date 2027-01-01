@@ -1416,6 +1416,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r253_next_scope_chain.py
       - name: R253 W103 original
         run: python benchmarks/experiments/qgr_exp05_w103_count_r253_next_scope_chain.py
+      - name: R254 SCM asymmetric endpoint loss
+        run: python benchmarks/experiments/scm_gate002_group_count_r254_next_chain_lineage.py
+      - name: R254 W104 original
+        run: python benchmarks/experiments/qgr_exp05_w104_count_r254_next_chain_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
