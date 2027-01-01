@@ -1,0 +1,28 @@
+{
+  "round": 215,
+  "source_commit": "b15c669635807773bc2a8024ba81173d9ff3ec76",
+  "scope": "exact scoped same-source host output packets, not entire broad suite",
+  "run": 53113829024,
+  "jobs": [
+    {
+      "id": 164473474599,
+      "name": "scm",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 164473474849,
+      "name": "w65",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "broad_run": 53113829097,
+  "broad_status": "not asserted",
+  "artifacts": [
+    "benchmarks/results/scm-gate002-r215-next-lineage-scope.json",
+    "benchmarks/results/qgr-exp05-w65-r215-next-lineage-scope.json"
+  ],
+  "historical_scope": "R213/R214 corrected initial failures preserved; all prior focused/broad distinct scopes retained",
+  "owner": "Kanutsanan Pongpanna"
+}

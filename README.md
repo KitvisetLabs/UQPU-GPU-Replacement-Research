@@ -1512,3 +1512,5 @@ R213 corrected actual CI: [B SCM](benchmarks/results/scm-gate002-r213-next-ancho
 R214 corrected actual CI: [B SCM](benchmarks/results/scm-gate002-r214-next-anchor-lineage.json) 1760/64/96 and mass-ratio bounds; [A W64](benchmarks/results/qgr-exp05-w64-r214-next-anchor-lineage.json) 525/840/105. Scoped host only; initial SCM assertion failure preserved.
 
 - R215: W65 original CPU and separate B SCM ordinary synthetic lineage scope and population mixture weights. Actual results pending. No native GPU/QPU or physical sensing. [A W65](docs/QGR_EXP05_W65_R215_NEXT_LINEAGE_SCOPE.md) | [B SCM](docs/SCM_GATE002_R215_NEXT_LINEAGE_SCOPE.md).
+
+R215 actual CI: [B SCM](benchmarks/results/scm-gate002-r215-next-lineage-scope.json) 1824/64/96 and population mixtures; [A W65](benchmarks/results/qgr-exp05-w65-r215-next-lineage-scope.json) 525/840/107. Scoped host only.
