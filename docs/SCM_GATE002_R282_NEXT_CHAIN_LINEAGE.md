@@ -1,0 +1,1 @@
+R282: separate original W132 and SCM B exact shared-weight perturbation slack of prior witnesses; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
