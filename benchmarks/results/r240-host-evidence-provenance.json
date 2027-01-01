@@ -1,0 +1,26 @@
+{
+  "source_commit": "84785d015bc26e5f24d5732d82f86e2277267757",
+  "source_run": 53139962563,
+  "jobs": [
+    {
+      "id": 164555241219,
+      "path": "benchmarks/results/scm-gate002-r240-next-scope-anchor-controls.json",
+      "source": "benchmarks/experiments/scm_gate002_group_count_r240_next_scope_anchor.py",
+      "wrapper": "benchmarks/experiments/scm_r240_compact_evidence.py"
+    },
+    {
+      "id": 164555241473,
+      "path": "benchmarks/results/scm-gate002-r240-next-scope-anchor-bands.json",
+      "source": "benchmarks/experiments/scm_gate002_group_count_r240_next_scope_anchor.py",
+      "wrapper": "benchmarks/experiments/scm_r240_compact_evidence.py"
+    },
+    {
+      "id": 164555241454,
+      "path": "benchmarks/results/qgr-exp05-w90-r240-next-scope-anchor.json",
+      "source": "benchmarks/experiments/qgr_exp05_w90_count_r240_next_scope_anchor.py"
+    }
+  ],
+  "broad_run": 53139962601,
+  "broader_success_asserted": false,
+  "scope": "actual compact job stdout for current controls and new bands; no reconstructed prior cumulative packet"
+}

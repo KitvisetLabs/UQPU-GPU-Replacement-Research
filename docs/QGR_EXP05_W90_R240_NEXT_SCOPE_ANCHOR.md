@@ -1,2 +1,4 @@
 # W90 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w90_count_r240_next_scope_anchor.py; W89 SHA256 prior frame, new scalar tasks and two scope-anchor negatives. Host CPU synthetic only; no hardware/energy comparison. R227 failure retained. Actual CI pending.
+
+R240 actual scoped source 84785d015bc26e5f24d5732d82f86e2277267757, run53139962563 compact controls164555241219 and bands164555241473 success;3424/64 accepted/96 frozen margins,315 denominator cap rows,210 R239 endpoint matches,11 strict possible drops,0 robust rises. Equal cost floor3/4 total moves4, deviation4 possible4/5 vs robust6/5 witness44,52,33,48. Separate A W90 job164555241454 525 accepted/840 stipulated units/157 adverse. Broad53139962601 unasserted. R237 compact and R227 failure retained. Next asymmetric denominator caps. No physical claim.

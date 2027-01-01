@@ -990,3 +990,5 @@ R239 actual scoped source 18032efa9d820b4279664110fad08f84e66f388a, run531393029
 
 ## R240 separate A/B queues (source first)
 A original EXP05 W90 or distinct Kit quant and local Thai controls; B special SCM bounded denominator deviation at fixed total move cap, exact nested joint support and possible/robust cost bands. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: asymmetric denominator deviation bands and threshold sensitivity.
+
+R240 actual scoped source 84785d015bc26e5f24d5732d82f86e2277267757, run53139962563 compact controls164555241219 and bands164555241473 success;3424/64 accepted/96 frozen margins,315 denominator cap rows,210 R239 endpoint matches,11 strict possible drops,0 robust rises. Equal cost floor3/4 total moves4, deviation4 possible4/5 vs robust6/5 witness44,52,33,48. Separate A W90 job164555241454 525 accepted/840 stipulated units/157 adverse. Broad53139962601 unasserted. R237 compact and R227 failure retained. Next asymmetric denominator caps. No physical claim.
