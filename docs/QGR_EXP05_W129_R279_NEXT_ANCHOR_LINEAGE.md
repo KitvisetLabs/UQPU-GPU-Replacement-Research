@@ -1,0 +1,1 @@
+R279: separate original W129 and SCM B eventual common finite three-weight grid; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
