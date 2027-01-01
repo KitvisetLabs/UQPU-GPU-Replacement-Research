@@ -1792,3 +1792,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W125 525 accepted, 840 stipulated units, 227 adverse controls; no GPU/QPU benchmark.
 - B SCM 5664 focused controls/64 accepted/96 source margins. Exact eventual common grid threshold40, last fail39; width bound40, all exceptions explicit. No actual sensing or measured costs. Next: exact common probability overlap vs interval-specific mixtures and maximum simultaneous coverage.
 - Exact provenance `benchmarks/results/r275-host-evidence-provenance.json`.
+
+### R276 independent A and B evidence
+- A W126 525 accepted, 840 stipulated units, 229 adverse controls; no GPU/QPU benchmark.
+- B SCM 5728 focused controls/64 accepted/96 source margins. One shared weight covers max7/15 only on strict interval(10/17,5/8), all15 impossible. No actual sensing or measured costs. Next: minimum number of distinct shared weights for all15 and exact interval stabbing certificate.
+- Exact provenance `benchmarks/results/r276-host-evidence-provenance.json`.

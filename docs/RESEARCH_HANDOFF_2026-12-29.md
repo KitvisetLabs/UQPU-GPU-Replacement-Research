@@ -1106,3 +1106,5 @@ R273 A W123525/840/223 and B SCM5536/64/96 separately. 15 minimum mixture denomi
 R274 A W124525/840/225 and B SCM5600/64/96 separately. Common grid16 exact, not shared weight. Source 3cdb7e31d5d60e196781fccc44828097761b20d7 scoped run53185886143 success. Next eventual full coverage threshold. No hardware or sensing.
 
 R275 A W125525/840/227 and B SCM5664/64/96 separately. Eventual threshold40 exact. Source 93445198e00b942521feb5b46a1694593064c779 scoped run53187292496 success. Next common weight overlap. No hardware or sensing.
+
+R276 A W126525/840/229 and B SCM5728/64/96 separately. 18 endpoints17 cells, max7/15, all15 shared weight impossible. Source 62c08725c7dff1a785d8b2607d83861716376187 scoped run53188536699 success. Next minimum distinct shared weight coverage. No hardware or sensing.
