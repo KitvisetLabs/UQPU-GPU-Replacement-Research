@@ -1,0 +1,1 @@
+R275: separate original W125 and SCM B exact eventual common strict mixture grid coverage; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.

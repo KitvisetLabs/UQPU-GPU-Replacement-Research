@@ -1,0 +1,2512 @@
+import json,itertools,copy
+from scm_gate002_grid_identity_manifest import pin,group_key,key,prior
+from scm_gate002_margin_context_binding import margins
+def gate(decl,rows,expected_decl,expected_context,expected):
+    if decl.get("source")!="R151":return "source-hold"
+    if decl.get("context")!=expected_context:return "context-declaration-hold"
+    if decl.get("context_lineage")!=pin({"prior":expected_context,"revision":172}):return "context-lineage-hold"
+    if decl.get("context_chain")!=pin({"prior_lineage":decl["context_lineage"],"source":"R151","revision":173}):return "context-chain-hold"
+    if decl.get("context_frame")!=pin({"chain":decl["context_chain"],"scope":"ordinary-synthetic","revision":174}):return "context-frame-hold"
+    if decl.get("frame_manifest")!=pin({"frame":decl["context_frame"],"payloads":sorted(v[1] for v in expected.values()),"revision":175}):return "frame-manifest-hold"
+    if "payload_count" not in decl:return "payload-count-missing"
+    if type(decl.get("payload_count")) is not int:return "payload-count-type-hold"
+    if decl["payload_count"]!=len(expected):return "payload-count-hold"
+    if decl.get("payload_count_pin")!=pin({"manifest":decl["frame_manifest"],"count":len(expected)}):return "payload-count-pin-hold"
+    if decl.get("count_scope_pin")!=pin({"context":expected_context,"count_pin":decl["payload_count_pin"],"source":"R151","revision":178}):return "count-scope-hold"
+    if decl.get("count_lineage_pin")!=pin({"prior_scope":decl["count_scope_pin"],"group":expected_context["group"],"count_type":"int","revision":179}):return "count-lineage-hold"
+    if decl.get("count_expected_pin")!=pin({"lineage":decl["count_lineage_pin"],"count":len(expected),"source":"R151","revision":180}):return "count-expected-hold"
+    if decl.get("expected_lineage_pin")!=pin({"prior_expected":decl["count_expected_pin"],"type":"int","group":expected_context["group"],"revision":181}):return "expected-lineage-hold"
+    if decl.get("expected_scope_pin")!=pin({"lineage":decl["expected_lineage_pin"],"count":len(expected),"type":"int","source":"R151","domain":expected_context["domain"],"revision":182}):return "expected-scope-hold"
+    if decl.get("expected_ancestry_pin")!=pin({"prior_scope":decl["expected_scope_pin"],"previous_revision":182,"revision":183,"group":expected_context["group"]}):return "expected-ancestry-hold"
+    if decl.get("ancestry_scope_pin")!=pin({"ancestry":decl["expected_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":184}):return "ancestry-scope-hold"
+    if decl.get("ancestry_chain_pin")!=pin({"prior_scope":decl["ancestry_scope_pin"],"prior_revision":184,"next_revision":185,"source":"R151","group":expected_context["group"]}):return "ancestry-chain-hold"
+    if decl.get("chain_scope_pin")!=pin({"chain":decl["ancestry_chain_pin"],"count":len(expected),"type":"int","domain":expected_context["domain"],"revision":186}):return "chain-scope-hold"
+    if decl.get("chain_lineage_pin")!=pin({"prior_scope":decl["chain_scope_pin"],"prior_revision":186,"current_revision":187,"group":expected_context["group"]}):return "chain-lineage-hold"
+    if decl.get("lineage_scope_pin")!=pin({"lineage":decl["chain_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":188}):return "lineage-scope-hold"
+    if decl.get("lineage_ancestry_pin")!=pin({"prior_scope":decl["lineage_scope_pin"],"prior_revision":188,"current_revision":189,"group":expected_context["group"]}):return "lineage-ancestry-hold"
+    if decl.get("ancestry_declaration_pin")!=pin({"prior_ancestry":decl["lineage_ancestry_pin"],"domain":expected_context["domain"],"count":len(expected),"revision":190}):return "ancestry-declaration-hold"
+    if decl.get("declaration_scope_pin")!=pin({"prior_declaration":decl["ancestry_declaration_pin"],"source":"R151","domain":expected_context["domain"],"group":expected_context["group"],"revision":191}):return "declaration-scope-hold"
+    if decl.get("declaration_lineage_pin")!=pin({"prior_scope":decl["declaration_scope_pin"],"prior_revision":191,"current_revision":192,"group":expected_context["group"]}):return "declaration-lineage-hold"
+    if decl.get("declaration_anchor_pin")!=pin({"lineage":decl["declaration_lineage_pin"],"count":len(expected),"source":"R151","domain":expected_context["domain"],"revision":193}):return "declaration-anchor-hold"
+    if decl.get("anchor_scope_pin")!=pin({"anchor":decl["declaration_anchor_pin"],"group":expected_context["group"],"count":len(expected),"type":"int","revision":194}):return "anchor-scope-hold"
+    if decl.get("anchor_lineage_pin")!=pin({"prior_scope":decl["anchor_scope_pin"],"prior_revision":194,"current_revision":195,"group":expected_context["group"]}):return "anchor-lineage-hold"
+    if decl.get("anchor_lineage_scope_pin")!=pin({"lineage":decl["anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":196}):return "anchor-lineage-scope-hold"
+    if decl.get("anchor_ancestry_pin")!=pin({"prior_scope":decl["anchor_lineage_scope_pin"],"prior_revision":196,"current_revision":197,"group":expected_context["group"]}):return "anchor-ancestry-hold"
+    if decl.get("anchor_ancestry_scope_pin")!=pin({"prior_ancestry":decl["anchor_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":198}):return "anchor-ancestry-scope-hold"
+    if decl.get("anchor_ancestry_lineage_pin")!=pin({"prior_scope":decl["anchor_ancestry_scope_pin"],"prior_revision":198,"current_revision":199,"group":expected_context["group"]}):return "anchor-ancestry-lineage-hold"
+    if decl.get("ancestry_lineage_scope_pin")!=pin({"lineage":decl["anchor_ancestry_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":200}):return "ancestry-lineage-scope-hold"
+    if decl.get("next_ancestry_chain_pin")!=pin({"prior_scope":decl["ancestry_lineage_scope_pin"],"prior_revision":200,"current_revision":201,"group":expected_context["group"]}):return "ancestry-chain-next-hold"
+    if decl.get("next_ancestry_scope_pin")!=pin({"chain":decl["next_ancestry_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":202}):return "next-ancestry-scope-hold"
+    if decl.get("next_ancestry_scope_lineage_pin")!=pin({"prior_scope":decl["next_ancestry_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":202,"revision":203}):return "next-ancestry-scope-lineage-hold"
+    if decl.get("next_lineage_declaration_pin")!=pin({"prior_lineage":decl["next_ancestry_scope_lineage_pin"],"source":"R151","group":expected_context["group"],"domain":expected_context["domain"],"revision":204}):return "next-lineage-declaration-hold"
+    if decl.get("next_declaration_scope_pin")!=pin({"prior_declaration":decl["next_lineage_declaration_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":205}):return "next-declaration-scope-hold"
+    if decl.get("next_declaration_lineage_pin")!=pin({"prior_scope":decl["next_declaration_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":205,"revision":206}):return "next-declaration-lineage-hold"
+    if decl.get("next_lineage_scope_pin")!=pin({"prior_lineage":decl["next_declaration_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":207}):return "next-lineage-scope-hold"
+    if decl.get("next_scope_ancestry_pin")!=pin({"prior_scope":decl["next_lineage_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":207,"revision":208}):return "next-scope-ancestry-hold"
+    if decl.get("next_ancestry_declaration_pin")!=pin({"prior_ancestry":decl["next_scope_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":209}):return "next-ancestry-declaration-hold"
+    if decl.get("r210_declaration_scope_pin")!=pin({"prior_declaration":decl["next_ancestry_declaration_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":210}):return "r210-declaration-scope-hold"
+    if decl.get("r211_scope_lineage_pin")!=pin({"prior_scope":decl["r210_declaration_scope_pin"],"source":"R151","group":expected_context["group"],"previous_revision":210,"revision":211}):return "r211-scope-lineage-hold"
+    if decl.get("r212_lineage_anchor_pin")!=pin({"prior_lineage":decl["r211_scope_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":212}):return "r212-lineage-anchor-hold"
+    if decl.get("r213_anchor_scope_pin")!=pin({"prior_anchor":decl["r212_lineage_anchor_pin"],"source":"R151","group":expected_context["group"],"prior_revision":212,"revision":213}):return "r213-anchor-scope-hold"
+    if decl.get("r214_anchor_lineage_pin")!=pin({"prior_scope":decl["r213_anchor_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":214}):return "r214-anchor-lineage-hold"
+    if decl.get("r215_lineage_scope_pin")!=pin({"prior_lineage":decl["r214_anchor_lineage_pin"],"source":"R151","group":expected_context["group"],"prior_revision":214,"revision":215}):return "r215-lineage-scope-hold"
+    if decl.get("r216_scope_chain_pin")!=pin({"prior_scope":decl["r215_lineage_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":216}):return "r216-scope-chain-hold"
+    if decl.get("r217_chain_lineage_pin")!=pin({"prior_chain":decl["r216_scope_chain_pin"],"source":"R151","group":expected_context["group"],"prior_revision":216,"revision":217}):return "r217-chain-lineage-hold"
+    if decl.get("r218_lineage_scope_pin")!=pin({"prior_lineage":decl["r217_chain_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":218}):return "r218-lineage-scope-hold"
+    if decl.get("r219_scope_anchor_pin")!=pin({"prior_scope":decl["r218_lineage_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":218,"revision":219}):return "r219-scope-anchor-hold"
+    if decl.get("r220_anchor_lineage_pin")!=pin({"prior_anchor":decl["r219_scope_anchor_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":220}):return "r220-anchor-lineage-hold"
+    if decl.get("r221_lineage_scope_pin")!=pin({"prior_lineage":decl["r220_anchor_lineage_pin"],"source":"R151","group":expected_context["group"],"prior_revision":220,"revision":221}):return "r221-lineage-scope-hold"
+    if decl.get("r222_scope_declaration_pin")!=pin({"prior_scope":decl["r221_lineage_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":222}):return "r222-scope-declaration-hold"
+    if decl.get("r223_declaration_lineage_pin")!=pin({"prior_declaration":decl["r222_scope_declaration_pin"],"source":"R151","group":expected_context["group"],"prior_revision":222,"revision":223}):return "r223-declaration-lineage-hold"
+    if decl.get("r224_lineage_scope_pin")!=pin({"prior_lineage":decl["r223_declaration_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":224}):return "r224-lineage-scope-hold"
+    if decl.get("r225_scope_ancestry_pin")!=pin({"prior_scope":decl["r224_lineage_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":224,"revision":225}):return "r225-scope-ancestry-hold"
+    if decl.get("r226_ancestry_declaration_pin")!=pin({"prior_ancestry":decl["r225_scope_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":226}):return "r226-ancestry-declaration-hold"
+    if decl.get("r227_declaration_scope_pin")!=pin({"prior_declaration":decl["r226_ancestry_declaration_pin"],"source":"R151","group":expected_context["group"],"prior_revision":226,"revision":227}):return "r227-declaration-scope-hold"
+    if decl.get("r228_scope_lineage_pin")!=pin({"prior_scope":decl["r227_declaration_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":228}):return "r228-scope-lineage-hold"
+    if decl.get("r229_lineage_anchor_pin")!=pin({"prior_lineage":decl["r228_scope_lineage_pin"],"source":"R151","group":expected_context["group"],"prior_revision":228,"revision":229}):return "r229-lineage-anchor-hold"
+    if decl.get("r230_anchor_scope_pin")!=pin({"prior_anchor":decl["r229_lineage_anchor_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":230}):return "r230-anchor-scope-hold"
+    if decl.get("r231_scope_chain_pin")!=pin({"prior_scope":decl["r230_anchor_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":230,"revision":231}):return "r231-scope-chain-hold"
+    if decl.get("r232_chain_lineage_pin")!=pin({"prior_chain":decl["r231_scope_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":232}):return "r232-chain-lineage-hold"
+    if decl.get("r233_lineage_scope_pin")!=pin({"prior_lineage":decl["r232_chain_lineage_pin"],"source":"R151","group":expected_context["group"],"prior_revision":232,"revision":233}):return "r233-lineage-scope-hold"
+    if decl.get("r234_scope_anchor_pin")!=pin({"prior_scope":decl["r233_lineage_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":234}):return "r234-scope-anchor-hold"
+    if decl.get("r235_anchor_lineage_pin")!=pin({"prior_anchor":decl["r234_scope_anchor_pin"],"source":"R151","group":expected_context["group"],"prior_revision":234,"revision":235}):return "r235-anchor-lineage-hold"
+    if decl.get("r236_lineage_anchor_pin")!=pin({"prior_lineage":decl["r235_anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":236}):return "r236-lineage-anchor-hold"
+    if decl.get("r237_anchor_scope_pin")!=pin({"prior_anchor":decl["r236_lineage_anchor_pin"],"source":"R151","group":expected_context["group"],"prior_revision":236,"revision":237}):return "r237-anchor-scope-hold"
+    if decl.get("r238_scope_lineage_pin")!=pin({"prior_scope":decl["r237_anchor_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":238}):return "r238-scope-lineage-hold"
+    if decl.get("r239_lineage_scope_pin")!=pin({"prior_lineage":decl["r238_scope_lineage_pin"],"source":"R151","group":expected_context["group"],"prior_revision":238,"revision":239}):return "r239-lineage-scope-hold"
+    if decl.get("r240_scope_anchor_pin")!=pin({"prior_scope":decl["r239_lineage_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":240}):return "r240-scope-anchor-hold"
+    if decl.get("r241_anchor_lineage_pin")!=pin({"prior_anchor":decl["r240_scope_anchor_pin"],"group":expected_context["group"],"source":"R151","prior_revision":240,"revision":241}):return "r241-anchor-lineage-hold"
+    if decl.get("r242_lineage_scope_pin")!=pin({"prior_lineage":decl["r241_anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":242}):return "r242-lineage-scope-hold"
+    if decl.get("r243_scope_chain_pin")!=pin({"prior_scope":decl["r242_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":242,"revision":243}):return "r243-scope-chain-hold"
+    if decl.get("r244_chain_lineage_pin")!=pin({"prior_chain":decl["r243_scope_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":244}):return "r244-chain-lineage-hold"
+    if decl.get("r245_lineage_scope_pin")!=pin({"prior_lineage":decl["r244_chain_lineage_pin"],"group":expected_context["group"],"source":"R151","prior_revision":244,"revision":245}):return "r245-lineage-scope-hold"
+    if decl.get("r246_scope_ancestry_pin")!=pin({"prior_scope":decl["r245_lineage_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":246}):return "r246-scope-ancestry-hold"
+    if decl.get("r247_ancestry_chain_pin")!=pin({"prior_ancestry":decl["r246_scope_ancestry_pin"],"group":expected_context["group"],"source":"R151","prior_revision":246,"revision":247}):return "r247-ancestry-chain-hold"
+    if decl.get("r248_chain_scope_pin")!=pin({"prior_chain":decl["r247_ancestry_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":248}):return "r248-chain-scope-hold"
+    if decl.get("r249_scope_lineage_pin")!=pin({"prior_scope":decl["r248_chain_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":248,"revision":249}):return "r249-scope-lineage-hold"
+    if decl.get("r250_lineage_scope_pin")!=pin({"prior_lineage":decl["r249_scope_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":250}):return "r250-lineage-scope-hold"
+    if decl.get("r251_scope_anchor_pin")!=pin({"prior_scope":decl["r250_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":250,"revision":251}):return "r251-scope-anchor-hold"
+    if decl.get("r252_anchor_scope_pin")!=pin({"prior_anchor":decl["r251_scope_anchor_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":252}):return "r252-anchor-scope-hold"
+    if decl.get("r253_scope_chain_pin")!=pin({"prior_scope":decl["r252_anchor_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":252,"revision":253}):return "r253-scope-chain-hold"
+    if decl.get("r254_chain_lineage_pin")!=pin({"prior_chain":decl["r253_scope_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":254}):return "r254-chain-lineage-hold"
+    if decl.get("r255_lineage_scope_pin")!=pin({"prior_lineage":decl["r254_chain_lineage_pin"],"group":expected_context["group"],"source":"R151","prior_revision":254,"revision":255}):return "r255-lineage-scope-hold"
+    if decl.get("r256_scope_anchor_pin")!=pin({"prior_scope":decl["r255_lineage_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":256}):return "r256-scope-anchor-hold"
+    if decl.get("r257_anchor_lineage_pin")!=pin({"prior_anchor":decl["r256_scope_anchor_pin"],"group":expected_context["group"],"source":"R151","prior_revision":256,"revision":257}):return "r257-anchor-lineage-hold"
+    if decl.get("r258_lineage_scope_pin")!=pin({"prior_lineage":decl["r257_anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":258}):return "r258-lineage-scope-hold"
+    if decl.get("r259_scope_chain_pin")!=pin({"prior_scope":decl["r258_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":258,"revision":259}):return "r259-scope-chain-hold"
+    if decl.get("r260_chain_scope_pin")!=pin({"prior_chain":decl["r259_scope_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":260}):return "r260-chain-scope-hold"
+    if decl.get("r261_scope_lineage_pin")!=pin({"prior_scope":decl["r260_chain_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":260,"revision":261}):return "r261-scope-lineage-hold"
+    if decl.get("r262_lineage_scope_pin")!=pin({"prior_lineage":decl["r261_scope_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":262}):return "r262-lineage-scope-hold"
+    if decl.get("r263_scope_anchor_pin")!=pin({"prior_scope":decl["r262_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":262,"revision":263}):return "r263-scope-anchor-hold"
+    if decl.get("r264_anchor_lineage_pin")!=pin({"prior_anchor":decl["r263_scope_anchor_pin"],"group":expected_context["group"],"source":"R151","prior_revision":263,"revision":264}):return "r264-anchor-lineage-hold"
+    if decl.get("r265_lineage_scope_pin")!=pin({"prior_lineage":decl["r264_anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":265}):return "r265-lineage-scope-hold"
+    if decl.get("r266_scope_chain_pin")!=pin({"prior_scope":decl["r265_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":265,"revision":266}):return "r266-scope-chain-hold"
+    if decl.get("r267_chain_lineage_pin")!=pin({"prior_chain":decl["r266_scope_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":267}):return "r267-chain-lineage-hold"
+    if decl.get("r268_lineage_scope_pin")!=pin({"prior_lineage":decl["r267_chain_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":268}):return "r268-lineage-scope-hold"
+    if decl.get("r269_scope_anchor_pin")!=pin({"prior_scope":decl["r268_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":268,"revision":269}):return "r269-scope-anchor-hold"
+    if decl.get("r270_anchor_lineage_pin")!=pin({"prior_anchor":decl["r269_scope_anchor_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":270}):return "r270-anchor-lineage-hold"
+    if decl.get("r271_lineage_scope_pin")!=pin({"prior_lineage":decl["r270_anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":271}):return "r271-lineage-scope-hold"
+    if decl.get("r272_scope_anchor_pin")!=pin({"prior_scope":decl["r271_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":271,"revision":272}):return "r272-scope-anchor-hold"
+    if decl.get("r273_anchor_lineage_pin")!=pin({"prior_anchor":decl["r272_scope_anchor_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":273}):return "r273-anchor-lineage-hold"
+    if decl.get("r274_lineage_scope_pin")!=pin({"prior_lineage":decl["r273_anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":274}):return "r274-lineage-scope-hold"
+    if decl.get("r275_scope_anchor_pin")!=pin({"prior_scope":decl["r274_lineage_scope_pin"],"group":expected_context["group"],"source":"R151","prior_revision":274,"revision":275}):return "r275-scope-anchor-hold"
+    if pin(decl)!=expected_decl:return "declaration-hold"
+    seen=set()
+    for row in rows:
+        k=key(row["payload"])
+        if k in seen:return "duplicate-hold"
+        if k not in expected:return "key-hold"
+        if row.get("context_pin")!=pin(expected_context):return "row-context-hold"
+        if row.get("margin")!=expected[k][0]:return "margin-hold"
+        if pin(row["payload"])!=expected[k][1]:return "payload-hold"
+        seen.add(k)
+    if seen!=expected.keys():return "missing-key-hold"
+    return "accepted"
+def electronic_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    obs="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    independent=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for label,targets in (("global_balance",global_targets),("pair_balance",pair_targets),("independent",independent)):
+        counts=[sum(sum(a==b for a,b in zip(t,obs))==k for t in targets) for k in range(9)]
+        out.append(dict(plan=label,n=len(targets),match_counts=counts,at_least_seven=str(Fraction(sum(counts[7:]),len(targets)))))
+    assert [x["at_least_seven"] for x in out]==["1/70","1/16","9/256"]
+    return dict(synthetic_slower_vector=obs,rows=out,phone_observed=False,causality_established=False,scope="ordinary predeclared assignment null; not empirical device measurement")
+def time_block_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    out=[]
+    for obs in ("ABABABAB","AAAABBBB"):
+        for label,targets in (("global_balance",global_targets),("pair_balance",pair_targets),("time_block_balance",block_targets)):
+            counts=[sum(sum(a==b for a,b in zip(t,obs))==k for t in targets) for k in range(9)]
+            out.append(dict(synthetic_slower_vector=obs,plan=label,n=len(targets),match_counts=counts,at_least_seven=str(Fraction(sum(counts[7:]),len(targets)))))
+    assert [x["at_least_seven"] for x in out]==["1/70","1/16","1/36","1/70","0","0"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="fixed synthetic vector, no device measurement; temporal drift confounding changes null")
+def selection_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1,v2="ABABABAB","AAAABBBB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+        tab=[0,0,0,0]
+        for t in targets:
+            a=sum(x==y for x,y in zip(t,v1))>=7;b=sum(x==y for x,y in zip(t,v2))>=7
+            tab[2*int(a)+int(b)]+=1
+        out.append(dict(plan=plan,n=len(targets),neither=tab[0],second_only=tab[1],first_only=tab[2],both=tab[3],predeclared_first=str(Fraction(tab[2]+tab[3],len(targets))),selected_max=str(Fraction(sum(tab[1:]),len(targets)))))
+    assert [x["selected_max"] for x in out]==["1/35","1/16","1/36","9/128"] and all(x["both"]==0 for x in out)
+    return dict(vectors=[v1,v2],rows=out,phone_observed=False,causality_established=False,scope="fixed ordinary synthetic vectors on common target assignment, post-selection accounted; no physical measurement")
+def shared_outcome_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for v2 in (v1,"ABABABAA","ABABABBA"):
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            a={t for t in targets if sum(x==y for x,y in zip(t,v1))>=7};b={t for t in targets if sum(x==y for x,y in zip(t,v2))>=7};n=len(targets)
+            out.append(dict(vectors=[v1,v2],distance=sum(x!=y for x,y in zip(v1,v2)),plan=plan,n=n,first=len(a),second=len(b),intersection=len(a&b),union=len(a|b),joint_probability=str(Fraction(len(a&b),n)),union_probability=str(Fraction(len(a|b),n)),independence_union_proxy=str(Fraction(len(a)+len(b),n)-Fraction(len(a)*len(b),n*n))))
+    assert [x["union_probability"] for x in out]==["1/70","1/16","1/36","9/256","1/14","1/8","1/12","1/16","1/35","1/8","1/18","1/16"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="shared assignment and correlated ordinary synthetic outcomes; independence proxy is not valid unless justified")
+def conditional_dependence_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for v2 in (v1,"ABABABAA","ABABABBA"):
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            for threshold in (4,6,7):
+                a={t for t in targets if sum(x==y for x,y in zip(t,v1))>=threshold};b={t for t in targets if sum(x==y for x,y in zip(t,v2))>=7};n=len(targets);j=len(a&b)
+                out.append(dict(vectors=[v1,v2],plan=plan,n=n,first_threshold=threshold,second_threshold=7,first=len(a),second=len(b),intersection=j,conditional_second_given_first=str(Fraction(j,len(a))) if a else None,conditional_second_given_not_first=str(Fraction(len(b)-j,n-len(a))) if len(a)<n else None,unconditional_second=str(Fraction(len(b),n))))
+    assert len(out)==36
+    assert [r["conditional_second_given_first"] for r in out if r["plan"]=="iid" and r["first_threshold"]==7]==["1","2/9","2/9"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic conditional probability under shared assignment with predeclared thresholds; no causal inference")
+def missing_tie_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for obs in ("ABABABAT","ABABABT?"):
+        ambiguous=sum(x not in "AB" for x in obs);observed=8-ambiguous
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            n=len(targets);scores=[sum(x==y for x,y in zip(obs,t) if x in "AB") for t in targets]
+            strict=sum(k>=7 for k in scores);optimistic=sum(k+ambiguous>=7 for k in scores);complete=sum(k==observed for k in scores)
+            out.append(dict(vector=obs,plan=plan,n=n,observed=observed,ambiguous=ambiguous,strict_count=strict,optimistic_count=optimistic,complete_count=complete,strict=str(Fraction(strict,n)),optimistic=str(Fraction(optimistic,n)),complete_case_all_match=str(Fraction(complete,n))))
+    assert [r["strict_count"] for r in out]==[1,1,1,2,0,0,0,0]
+    assert [r["optimistic_count"] for r in out]==[5,2,3,16,8,2,4,28]
+    assert [r["complete_count"] for r in out]==[1,1,1,2,2,2,2,4]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary fixed synthetic outcome; T tie and ? missing are not binary evidence; optimistic score only a sensitivity bound, not a valid inference")
+def informative_missingness_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    obs="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+        for k in (1,2):
+            fixed=best=worst=0
+            for t in targets:
+                matches=[a==b for a,b in zip(t,obs)]
+                fixed+=all(matches[:8-k]);best+=sum(matches)>=8-k;worst+=all(matches)
+            n=len(targets)
+            out.append(dict(plan=plan,n=n,missing=k,retained=8-k,fixed=fixed,best_after_inspection=best,worst_after_inspection=worst,fixed_probability=str(Fraction(fixed,n)),best_probability=str(Fraction(best,n)),worst_probability=str(Fraction(worst,n))))
+    assert [r["best_after_inspection"] for r in out]==[1,17,1,5,1,9,9,37]
+    assert [r["fixed"] for r in out]==[1,2,1,2,1,2,2,4]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="fixed ordinary synthetic vector; informative censoring ex post is a sensitivity bound, not admissible inference")
+def selection_weight_null():
+    from itertools import combinations,product
+    from fractions import Fraction as F
+    obs="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+        n=len(targets);hit=sum(sum(a==b for a,b in zip(t,obs))>=7 for t in targets);miss=n-hit
+        for u,v in ((F(1),F(1)),(F(1),F(1,4)),(F(1,4),F(1)),(F(1),F(0)),(F(0),F(1))):
+            hu=hit*u;mv=miss*v;den=hu+mv
+            out.append(dict(plan=plan,n=n,hit=hit,miss=miss,report_hit=str(u),report_miss=str(v),report_mass=str(den/n),unconditional=str(F(hit,n)),reported_tail=str(hu/den) if den else None,reweighted_tail=str((hu/u)/(hu/u+mv/v)) if u and v else None,identification="known positive toy weights" if u and v else "positivity-hold"))
+    assert all(x["reweighted_tail"]==x["unconditional"] for x in out if x["identification"]=="known positive toy weights")
+    assert [x["reported_tail"] for x in out if x["plan"]=="iid"]==["9/256","36/283","9/997","1","0"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="stipulated synthetic outcome-conditioned reporting weights; no causal/measurement inference, positivity holds retained")
+def unknown_weight_bounds():
+    from fractions import Fraction as F
+    out=[]
+    for r in selection_weight_null()["rows"]:
+        q=F(r["reported_tail"]);truth=F(r["unconditional"])
+        if q in (0,1):
+            out.append(dict(plan=r["plan"],q=str(q),scope="zero reporting stratum; positivity-held",lower=None,upper=None,truth_contained=None));continue
+        for low,high in ((F(1),F(1)),(F(1,2),F(2)),(F(1,4),F(4))):
+            pmin=q/(q+high*(1-q));pmax=q/(q+low*(1-q));out.append(dict(plan=r["plan"],q=str(q),ratio_min=str(low),ratio_max=str(high),lower=str(pmin),upper=str(pmax),truth_contained=pmin<=truth<=pmax,scope="positive stipulated ratio interval"))
+        out.append(dict(plan=r["plan"],q=str(q),ratio_min="0+",ratio_max="unbounded",lower="0",upper="1",endpoints_attained=False,truth_contained=True,scope="unbounded positive ratio, only infimum/supremum"))
+    assert len(out)==56
+    assert all(r["truth_contained"] for r in out if r.get("ratio_min")=="1/4")
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic partial identification conditional on stated reporting ratios; not actual measurements")
+def mass_ratio_bounds():
+    from fractions import Fraction as F
+    def interval(q,m,low,high):
+        pl=m*q;ph=1-m*(1-q)
+        rlo=q*(1-ph)/(ph*(1-q));rhi=q*(1-pl)/(pl*(1-q))
+        a=max(low,rlo);b=min(high,rhi)
+        return a,b
+    def p(q,r):return q/(q+r*(1-q))
+    rows=[];cases=selection_weight_null()["rows"]
+    for r in cases:
+        q=F(r["reported_tail"]);m=F(r["report_mass"])
+        if q in (0,1):rows.append(dict(plan=r["plan"],q=str(q),mass=str(m),mass_lower=str(m*q),mass_upper=str(1-m*(1-q)),ratio_bound=None,scope="mass-only; zero reporting stratum held"));continue
+        a,b=interval(q,m,F(1,4),F(4));assert a<=b
+        rows.append(dict(plan=r["plan"],q=str(q),mass=str(m),mass_lower=str(m*q),mass_upper=str(1-m*(1-q)),ratio_bound=[str(a),str(b)],p_lower=str(p(q,b)),p_upper=str(p(q,a)),scope="positive ratio plus known synthetic report mass"))
+    pairs=[]
+    for i,j in ((0,15),(1,16),(1,17),(2,16),(2,17),(0,16)):
+        x,y=cases[i],cases[j];q1,q2=F(x["reported_tail"]),F(y["reported_tail"]);m1,m2=F(x["report_mass"]),F(y["report_mass"]);a,b=interval(q1,m1,F(1,4),F(4));c,d=interval(q2,m2,F(1,4),F(4))
+        # Only external predeclared incompatible stratum bands can exclude r=1 here.
+        if (i,j)==(1,17):a,b=interval(q1,m1,F(2),F(4));c,d=interval(q2,m2,F(1,4),F(1,2))
+        assert a<=b and c<=d
+        lo=max(a,c);hi=min(b,d)
+        independent=[str((p(q1,b)+p(q2,d))/2),str((p(q1,a)+p(q2,c))/2)]
+        shared=[str((p(q1,hi)+p(q2,hi))/2),str((p(q1,lo)+p(q2,lo))/2)] if lo<=hi else None
+        pairs.append(dict(first_index=i,second_index=j,q=[str(q1),str(q2)],mass=[str(m1),str(m2)],independent_ratio_bounds=[[str(a),str(b)],[str(c),str(d)]],shared_ratio_bound=[str(lo),str(hi)] if lo<=hi else None,independent_equal_population_mean=independent,shared_equal_population_mean=shared,scope="equal stipulated population weights, not reported mixture"))
+    assert len(rows)==20 and len(pairs)==6 and any(x["shared_ratio_bound"] is None for x in pairs)
+    return dict(rows=rows,pairs=pairs,phone_observed=False,causality_established=False,scope="ordinary synthetic partial bounds; known actual report mass not assumed")
+def population_mix_bounds():
+    from fractions import Fraction as F
+    def p(q,r):return q/(q+r*(1-q))
+    rows=[]
+    for r in mass_ratio_bounds()["pairs"]:
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);(a,b),(c,d)=[list(map(F,x)) for x in r["independent_ratio_bounds"]]
+        shared=list(map(F,r["shared_ratio_bound"])) if r["shared_ratio_bound"] is not None else None
+        def vals(w):
+            z=w*m1+(1-w)*m2
+            ind=(w*p(q1,b)+(1-w)*p(q2,d),w*p(q1,a)+(1-w)*p(q2,c))
+            same=(w*p(q1,shared[1])+(1-w)*p(q2,shared[1]),w*p(q1,shared[0])+(1-w)*p(q2,shared[0])) if shared else None
+            return (w*m1/z,(w*m1*q1+(1-w)*m2*q2)/z,ind,same)
+        for w1,w2 in ((F(1,4),F(1,4)),(F(1,2),F(1,2)),(F(3,4),F(3,4)),(F(1,4),F(3,4))):
+            x,y=vals(w1),vals(w2)
+            independent=[min(x[2][0],y[2][0]),max(x[2][1],y[2][1])]
+            same=[min(x[3][0],y[3][0]),max(x[3][1],y[3][1])] if shared else None
+            if same:assert independent[0]<=same[0]<=same[1]<=independent[1]
+            rows.append(dict(pair=[r["first_index"],r["second_index"]],population_weight=[str(w1),str(w2)],reported_weight=[str(min(x[0],y[0])),str(max(x[0],y[0]))],reported_tail=[str(min(x[1],y[1])),str(max(x[1],y[1]))],independent_population_tail=list(map(str,independent)),shared_population_tail=list(map(str,same)) if same else None))
+    assert len(rows)==24 and sum(x["shared_population_tail"] is None for x in rows)==4
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="stipulated population-weight bounds and reported mixture weights are distinct; ordinary synthetic mathematical null only")
+def uncertain_mass_mix_bounds():
+    from fractions import Fraction as F
+    from itertools import product
+    def p(q,r):return q/(q+r*(1-q))
+    def interval(q,m,low,high):
+        pl=m*q;ph=1-m*(1-q)
+        return max(low,q*(1-ph)/(ph*(1-q))),min(high,q*(1-pl)/(pl*(1-q)))
+    rows=[];prior=population_mix_bounds()["rows"]
+    for i,r in enumerate(mass_ratio_bounds()["pairs"]):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);ml1,mh1=m1/2,min(F(1),m1*F(3,2));ml2,mh2=m2/2,min(F(1),m2*F(3,2))
+        ext1,ext2=(F(2),F(4)),(F(1,4),F(1,2)) if (r["first_index"],r["second_index"])==(1,17) else (F(1,4),F(4))
+        if (r["first_index"],r["second_index"])!=(1,17):ext1=(F(1,4),F(4))
+        a,b=interval(q1,ml1,*ext1);c,d=interval(q2,ml2,*ext2);lo=max(a,c);hi=min(b,d)
+        assert a<=b and c<=d
+        for j,(w1,w2) in enumerate(((F(1,4),F(1,4)),(F(1,2),F(1,2)),(F(3,4),F(3,4)),(F(1,4),F(3,4)))):
+            ind=[min(w*p(q1,b)+(1-w)*p(q2,d) for w in (w1,w2)),max(w*p(q1,a)+(1-w)*p(q2,c) for w in (w1,w2))]
+            shared=[min(w*p(q1,hi)+(1-w)*p(q2,hi) for w in (w1,w2)),max(w*p(q1,lo)+(1-w)*p(q2,lo) for w in (w1,w2))] if lo<=hi else None
+            weights=[w*x/(w*x+(1-w)*y) for w,x,y in product((w1,w2),(ml1,mh1),(ml2,mh2))];tails=[z*q1+(1-z)*q2 for z in weights]
+            old=prior[4*i+j];ol,oh=map(F,old["independent_population_tail"]);assert ind[0]<=ol<=oh<=ind[1]
+            if shared and old["shared_population_tail"] is not None:
+                ol,oh=map(F,old["shared_population_tail"]);assert shared[0]<=ol<=oh<=shared[1]
+            rows.append(dict(pair=[r["first_index"],r["second_index"]],w=[str(w1),str(w2)],report_mass_bounds=[[str(ml1),str(mh1)],[str(ml2),str(mh2)]],reported_weight=[str(min(weights)),str(max(weights))],reported_tail=[str(min(tails)),str(max(tails))],independent_population_tail=list(map(str,ind)),shared_population_tail=list(map(str,shared)) if shared is not None else None))
+    assert len(rows)==24 and sum(x["shared_population_tail"] is None for x in rows)==4
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="stipulated reporting-mass uncertainty rectangle; population feasibility nested as mass increases; ordinary synthetic null only")
+def aggregate_mass_slice():
+    from fractions import Fraction as F
+    out=[];prior=uncertain_mass_mix_bounds()["rows"]
+    for i,r in enumerate(mass_ratio_bounds()["pairs"]):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2))
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            M=w*m1+(1-w)*m2;lo=max(a,(M-(1-w)*d)/w);hi=min(b,(M-(1-w)*c)/w);assert lo<=m1<=hi
+            v=[w*x/M for x in (lo,hi)];t=[z*q1+(1-z)*q2 for z in v]
+            old=prior[4*i+j];ol,oh=map(F,old["reported_weight"]);assert ol<=min(v)<=max(v)<=oh
+            ol,oh=map(F,old["reported_tail"]);assert ol<=min(t)<=max(t)<=oh
+            out.append(dict(pair=[r["first_index"],r["second_index"]],population_weight=str(w),aggregate_report_mass=str(M),feasible_m1=[str(lo),str(hi)],feasible_m2=[str((M-w*hi)/(1-w)),str((M-w*lo)/(1-w))],reported_weight=list(map(str,v)),reported_tail=[str(min(t)),str(max(t))],prior_reported_weight=old["reported_weight"],prior_reported_tail=old["reported_tail"],population_tail_outer_only=old["independent_population_tail"],scope="exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"))
+    assert len(out)==18
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic aggregate report mass stipulated, exact affine slice; no empirical measurement")
+def aggregate_mass_strip():
+    from fractions import Fraction as F
+    from itertools import product
+    out=[];prior=aggregate_mass_slice()["rows"];outer=uncertain_mass_mix_bounds()["rows"]
+    for i,r in enumerate(mass_ratio_bounds()["pairs"]):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2))
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            M=w*m1+(1-w)*m2;L=M*F(9,10);H=min(F(1),M*F(11,10));v=set(product((a,b),(c,d)))
+            for x,t in product((a,b),(L,H)):v.add((x,(t-w*x)/(1-w)))
+            for y,t in product((c,d),(L,H)):v.add(((t-(1-w)*y)/w,y))
+            v=sorted((x,y) for x,y in v if a<=x<=b and c<=y<=d and L<=w*x+(1-w)*y<=H);assert v
+            z=[w*x/(w*x+(1-w)*y) for x,y in v];tail=[t*q1+(1-t)*q2 for t in z]
+            inner=prior[3*i+j];o=outer[4*i+j]
+            for field,values in (("reported_weight",z),("reported_tail",tail)):
+                ol,oh=map(F,o[field]);il,ih=map(F,inner[field]);assert ol<=min(values)<=il<=ih<=max(values)<=oh
+            out.append(dict(pair=[r["first_index"],r["second_index"]],w=str(w),mass_interval=[str(L),str(H)],vertices=[list(map(str,xy)) for xy in v],reported_weight=[str(min(z)),str(max(z))],reported_tail=[str(min(tail)),str(max(tail))],exact_slice_weight=inner["reported_weight"],outer_rectangle_weight=o["reported_weight"],population_tail_outer_only=o["independent_population_tail"],scope="positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"))
+    assert len(out)==18
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic aggregate mass interval, exact polygon vertices and reported mixture bounds")
+def ratio_grid_strip_feasibility():
+    from fractions import Fraction as F
+    from itertools import product
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strips=aggregate_mass_strip()["rows"];grid=(F(1,4),F(1,2),F(1),F(2),F(4))
+    for i,r in enumerate(pairs):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(r["first_index"],r["second_index"])==(1,17)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strips[3*i+j]["mass_interval"]);result=[]
+            for x,y in product(grid,repeat=2):
+                p1=q1/(q1+x*(1-q1));p2=q2/(q2+y*(1-q2));u1=min(b,p1/q1,(1-p1)/(1-q1));u2=min(d,p2/q2,(1-p2)/(1-q2))
+                possible=(not special or (F(2)<=x<=4 and F(1,4)<=y<=F(1,2))) and a<=u1 and c<=u2 and w*a+(1-w)*c<=H and w*u1+(1-w)*u2>=L
+                if possible:result.append((x,y,w*p1+(1-w)*p2))
+            same=[z for x,y,z in result if x==y];all_p=[z for _,_,z in result]
+            rows.append(dict(pair=[r["first_index"],r["second_index"]],w=str(w),mass_interval=[str(L),str(H)],grid=[str(g) for g in grid],independent_grid_pass=len(result),shared_grid_pass=len(same),feasible_ratio_pairs=[[str(x),str(y)] for x,y,_ in result],independent_grid_population_tail=[str(min(all_p)),str(max(all_p))] if all_p else None,shared_grid_population_tail=[str(min(same)),str(max(same))] if same else None,scope="exact feasibility per declared ratio grid point; finite-grid extrema not continuous bounds"))
+    assert len(rows)==18 and all(r["shared_grid_pass"]==0 for r in rows if r["pair"]==[1,17])
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="ordinary synthetic feasibility; no actual device measurement")
+def continuous_shared_ratio_brackets():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strip=aggregate_mass_strip()["rows"];prior=ratio_grid_strip_feasibility()["rows"]
+    def p(q,r):return q/(q+r*(1-q))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strip[3*i+j]["mass_interval"])
+            def feasible(r):
+                p1,p2=p(q1,r),p(q2,r);u1=min(b,p1/q1,(1-p1)/(1-q1));u2=min(d,p2/q2,(1-p2)/(1-q2))
+                return not special and a<=u1 and c<=u2 and w*a+(1-w)*c<=H and w*u1+(1-w)*u2>=L
+            if special:rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),status="incompatible external ratio bands",ratio_inner=None,ratio_outer=None,population_inner=None,population_outer=None));continue
+            assert feasible(F(1))
+            left_o,left_i=F(1,4),F(1);right_i,right_o=F(1),F(4)
+            if feasible(left_o):left_i=left_o
+            else:
+                for _ in range(32):
+                    mid=(left_o+left_i)/2
+                    if feasible(mid):left_i=mid
+                    else:left_o=mid
+            if feasible(right_o):right_i=right_o
+            else:
+                for _ in range(32):
+                    mid=(right_i+right_o)/2
+                    if feasible(mid):right_i=mid
+                    else:right_o=mid
+            assert feasible(left_i) and feasible(right_i)
+            assert left_o==left_i or not feasible(left_o)
+            assert right_o==right_i or not feasible(right_o)
+            def score(r):return w*p(q1,r)+(1-w)*p(q2,r)
+            inner=[score(right_i),score(left_i)];outer=[score(right_o),score(left_o)]
+            old=prior[3*i+j]["shared_grid_population_tail"];ol,oh=map(F,old);assert outer[0]<=ol<=oh<=outer[1]
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),status="certified monotone bracket",ratio_inner=[str(left_i),str(right_i)],ratio_outer=[str(left_o),str(right_o)],population_inner=list(map(str,inner)),population_outer=list(map(str,outer)),boundary_widths=[str(left_i-left_o),str(right_o-right_i)],grid_tail=old))
+    assert len(rows)==18 and sum(r["ratio_inner"] is None for r in rows)==3
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="ordinary synthetic shared ratio. mass upper feasibility increases for r<=1 and decreases for r>=1. inner/outer rational certificates, not exact roots or physical effects")
+def conditional_ratio_slice_exact():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strips=aggregate_mass_strip()["rows"];grids=ratio_grid_strip_feasibility()["rows"];grid=(F(1,4),F(1,2),F(1),F(2),F(4))
+    def p(q,r):return q/(q+r*(1-q))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strips[3*i+j]["mass_interval"]);prior=grids[3*i+j]["feasible_ratio_pairs"]
+            for r1 in grid:
+                p1=p(q1,r1);u1=min(b,p1/q1,(1-p1)/(1-q1));needed=max(c,(L-w*u1)/(1-w));bounds=None
+                if (not special or F(2)<=r1<=4) and a<=u1 and w*a+(1-w)*c<=H and needed<=d:
+                    lo=max(F(1,4),needed*q2/(1-needed*(1-q2)));hi=min(F(1,2) if special else F(4),(1/needed-q2)/(1-q2))
+                    if lo<=hi:bounds=(lo,hi)
+                reconstructed=[[str(r1),str(r2)] for r2 in grid if bounds and bounds[0]<=r2<=bounds[1]]
+                assert reconstructed==[v for v in prior if v[0]==str(r1)]
+                rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),r1=str(r1),needed_mass2=str(needed),r2_interval=list(map(str,bounds)) if bounds else None,population_interval=[str(w*p1+(1-w)*p(q2,bounds[1])),str(w*p1+(1-w)*p(q2,bounds[0]))] if bounds else None,grid_count=len(reconstructed)))
+    assert len(rows)==90
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="ordinary synthetic exact continuous second-ratio slice conditional on fixed first-ratio grid; not full continuous joint extrema")
+def joint_population_polygon():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strips=aggregate_mass_strip()["rows"];grids=ratio_grid_strip_feasibility()["rows"]
+    def p(q,r):return q/(q+r*(1-q))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        lo1,hi1=max(p(q1,4),a*q1),min(p(q1,2 if special else F(1,4)),1-a*(1-q1))
+        lo2,hi2=max(p(q2,F(1,2) if special else 4),c*q2),min(p(q2,F(1,4)),1-c*(1-q2))
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strips[3*i+j]["mass_interval"])
+            # Each triple is A*x+B*y>=C. A minimum of affine upper mass caps is equivalent to every paired cap inequality.
+            h=[(F(1),F(0),lo1),(-F(1),F(0),-hi1),(F(0),F(1),lo2),(F(0),-F(1),-hi2)]
+            f1=[(F(0),b),(1/q1,F(0)),(-1/(1-q1),1/(1-q1))]
+            f2=[(F(0),d),(1/q2,F(0)),(-1/(1-q2),1/(1-q2))]
+            h += [(w*A,(1-w)*B,L-w*C-(1-w)*D) for A,C in f1 for B,D in f2]
+            vertices=set()
+            if w*a+(1-w)*c<=H:
+                for (A,B,C),(D,E,G) in itertools.combinations(h,2):
+                    det=A*E-B*D
+                    if det:
+                        x,y=(C*E-B*G)/det,(A*G-C*D)/det
+                        if all(k*x+l*y>=v for k,l,v in h):vertices.add((x,y))
+            extrema=[min(w*x+(1-w)*y for x,y in vertices),max(w*x+(1-w)*y for x,y in vertices)] if vertices else None
+            # Recover an actual feasible mass witness for each vertex, not merely an outer envelope.
+            witnesses=[]
+            for x,y in sorted(vertices):
+                u1=min(b,x/q1,(1-x)/(1-q1));u2=min(d,y/q2,(1-y)/(1-q2))
+                t=max(L,w*a+(1-w)*c);v1=min(u1,(t-(1-w)*c)/w);v2=(t-w*v1)/(1-w)
+                assert a<=v1<=u1 and c<=v2<=u2 and L<=w*v1+(1-w)*v2<=H
+                witnesses.append([str(x),str(y),str(v1),str(v2)])
+            gr=grids[3*i+j]["independent_grid_population_tail"]
+            if gr:assert extrema and extrema[0]<=F(gr[0])<=F(gr[1])<=extrema[1]
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),population_interval=list(map(str,extrema)) if extrema else None,vertices=witnesses,grid_population_interval=gr,strict_extension=bool(gr and (extrema[0]<F(gr[0]) or extrema[1]>F(gr[1])))))
+    assert len(rows)==18
+    return dict(rows=rows,scope="ordinary synthetic continuous joint population tail extrema over external ratio bands and aggregate mass strip; exact vertices and feasible mass witnesses",phone_observed=False,causality_established=False)
+
+def joint_population_four_dimensional():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strips=aggregate_mass_strip()["rows"];projected=joint_population_polygon()["rows"]
+    def solve(active):
+        r=[list(v)+[k] for v,k in active]
+        for j in range(4):
+            k=next((i for i in range(j,4) if r[i][j]),None)
+            if k is None:return None
+            r[j],r[k]=r[k],r[j];t=r[j][j];r[j]=[x/t for x in r[j]]
+            for i in range(4):
+                if i!=j:
+                    t=r[i][j];r[i]=[x-t*y for x,y in zip(r[i],r[j])]
+        return tuple(v[4] for v in r)
+    def p(q,r):return q/(q+r*(1-q))
+    # Independent four-dimensional halfspaces; coordinates p1,p2,m1,m2.
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strips[3*i+j]["mass_interval"])
+            h=[((1,0,0,0),p(q1,4)),((-1,0,0,0),-p(q1,2 if special else F(1,4))),((0,1,0,0),p(q2,F(1,2) if special else 4)),((0,-1,0,0),-p(q2,F(1,4))),((0,0,1,0),a),((0,0,-1,0),-b),((0,0,0,1),c),((0,0,0,-1),-d),((1,0,-q1,0),0),((-1,0,-(1-q1),0),-1),((0,1,0,-q2),0),((0,-1,0,-(1-q2)),-1),((0,0,w,1-w),L),((0,0,-w,-(1-w)),-H)]
+            h=[(tuple(map(F,v)),F(k)) for v,k in h];vertices=set()
+            for active in itertools.combinations(h,4):
+                v=solve(active)
+                if v is not None and all(sum(x*y for x,y in zip(v,coef))>=k for coef,k in h):vertices.add(v)
+            scores=[(w*v[0]+(1-w)*v[1],v) for v in vertices]
+            lo,hi=(min(scores),max(scores)) if scores else (None,None)
+            ext=[str(lo[0]),str(hi[0])] if scores else None
+            assert ext==projected[3*i+j]["population_interval"]
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),vertices=len(vertices),population_interval=ext,minimum_witness=list(map(str,lo[1])) if lo else None,maximum_witness=list(map(str,hi[1])) if hi else None,active_constraint_sets=1001,projection_agrees=True))
+    assert len(rows)==18
+    return dict(rows=rows,scope="independent exact rational four-dimensional vertex enumeration; full mass and population inequalities; ordinary synthetic only",phone_observed=False,causality_established=False)
+
+def exact_mass_strip_boundary():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strips=aggregate_mass_strip()["rows"];prior=joint_population_polygon()["rows"];eps=F(1,10000)
+    def p(q,r):return q/(q+r*(1-q))
+    def clamp(x,a,b):return min(b,max(a,x))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        lo1,hi1=p(q1,4),p(q1,2 if special else F(1,4));lo2,hi2=p(q2,F(1,2) if special else 4),p(q2,F(1,4))
+        # Concave triangular mass cap is maximized nearest q; this is independent of aggregate strip.
+        x,y=clamp(q1,lo1,hi1),clamp(q2,lo2,hi2)
+        u1=min(b,x/q1,(1-x)/(1-q1));u2=min(d,y/q2,(1-y)/(1-q2))
+        assert a<=u1 and c<=u2
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strips[3*i+j]["mass_interval"]);lo=w*a+(1-w)*c;hi=w*u1+(1-w)*u2
+            assert lo<hi
+            cases=[("original",L,H),("low_boundary",lo,lo),("high_boundary",hi,hi),("interior",(lo+hi)/2,(lo+hi)/2),("below",lo-eps,lo-eps),("above",hi+eps,hi+eps),("upper_endpoint_cut",lo,hi-eps),("lower_endpoint_cut",lo+eps,hi)]
+            results=[]
+            for label,l,h in cases:
+                left,right=max(l,lo),min(h,hi);feasible=left<=right
+                witness=None
+                if feasible:
+                    t=(left+right)/2;v1=min(u1,(t-(1-w)*c)/w);v2=(t-w*v1)/(1-w)
+                    assert a<=v1<=u1 and c<=v2<=u2 and l<=w*v1+(1-w)*v2<=h
+                    assert lo1<=x<=hi1 and lo2<=y<=hi2 and v1*q1<=x<=1-(1-q1)*v1 and v2*q2<=y<=1-(1-q2)*v2
+                    witness=list(map(str,(x,y,v1,v2,t)))
+                assert feasible==(label not in ("below","above"))
+                if label=="original":assert feasible==bool(prior[3*i+j]["population_interval"])
+                results.append(dict(case=label,strip=list(map(str,(l,h))),feasible=feasible,witness=witness))
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),report_mass_interval=list(map(str,(lo,hi))),cases=results))
+    assert len(rows)==18
+    return dict(rows=rows,scope="ordinary synthetic exact aggregate mass boundary/interior witnesses over external ratio and stratum mass bands; out-of-range point strips held",phone_observed=False,causality_established=False)
+
+def conditional_population_fixed_mass():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];boundaries=exact_mass_strip_boundary()["rows"];projected=joint_population_polygon()["rows"];strips=aggregate_mass_strip()["rows"]
+    def p(q,r):return q/(q+r*(1-q))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        l1,h1=p(q1,4),p(q1,2 if special else F(1,4));l2,h2=p(q2,F(1,2) if special else 4),p(q2,F(1,4))
+        x,y=min(h1,max(l1,q1)),min(h2,max(l2,q2))
+        u1=min(b,x/q1,(1-x)/(1-q1));u2=min(d,y/q2,(1-y)/(1-q2))
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            low,high=map(F,boundaries[3*i+j]["report_mass_interval"]);L,H=map(F,strips[3*i+j]["mass_interval"]);out=[]
+            for zeta in (F(0),F(1,4),F(1,2),F(3,4),F(1)):
+                t=low+zeta*(high-low);vmin=max(a,(t-(1-w)*u2)/w);vmax=min(u1,(t-(1-w)*c)/w)
+                assert vmin<=vmax
+                # Min/max p_i at fixed m_i are max/min of affine functions; objective piecewise affine in m_1.
+                knots={vmin,vmax,l1/q1,(1-h1)/(1-q1),(t-(1-w)*l2/q2)/w,(t-(1-w)*(1-h2)/(1-q2))/w}
+                candidates=[]
+                for v in sorted(k for k in knots if vmin<=k<=vmax):
+                    u=(t-w*v)/(1-w);p1lo,p1hi=max(l1,q1*v),min(h1,1-(1-q1)*v);p2lo,p2hi=max(l2,q2*u),min(h2,1-(1-q2)*u)
+                    assert a<=v<=u1 and c<=u<=u2 and p1lo<=p1hi and p2lo<=p2hi
+                    candidates.append((w*p1lo+(1-w)*p2lo,w*p1hi+(1-w)*p2hi,(p1lo,p2lo,v,u),(p1hi,p2hi,v,u)))
+                mn=min(candidates,key=lambda r:r[0]);mx=max(candidates,key=lambda r:r[1])
+                assert mn[0]<=mx[1]
+                if L<=t<=H:
+                    gl,gh=map(F,projected[3*i+j]["population_interval"]);assert gl<=mn[0]<=mx[1]<=gh
+                out.append(dict(fraction=str(zeta),mass=str(t),mass_split_interval=list(map(str,(vmin,vmax))),population_interval=list(map(str,(mn[0],mx[1]))),minimum_witness=list(map(str,mn[2])),maximum_witness=list(map(str,mx[3])),knot_count=len(candidates),inside_original_strip=L<=t<=H))
+            # Nested feasible sets: increasing mass only tightens upper/lower p constraints and can reduce mass to lower target.
+            assert all(F(a["population_interval"][0])<=F(b["population_interval"][0])<=F(b["population_interval"][1])<=F(a["population_interval"][1]) for a,b in zip(out,out[1:]))
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),cases=out))
+    assert len(rows)==18
+    return dict(rows=rows,scope="ordinary synthetic fixed exact aggregate reporting mass conditional population extrema, piecewise affine knot witnesses, not empirical",phone_observed=False,causality_established=False)
+
+def conditional_mass_fixed_population():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];prior=conditional_population_fixed_mass()["rows"];bounds=exact_mass_strip_boundary()["rows"]
+    def p(q,r):return q/(q+r*(1-q))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        l1,h1=max(p(q1,4),q1*a),min(p(q1,2 if special else F(1,4)),1-(1-q1)*a)
+        l2,h2=max(p(q2,F(1,2) if special else 4),q2*c),min(p(q2,F(1,4)),1-(1-q2)*c)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            ref=prior[3*i+j]["cases"];lo,hi=w*l1+(1-w)*l2,w*h1+(1-w)*h2;lower=w*a+(1-w)*c
+            assert [str(lo),str(hi)]==ref[0]["population_interval"]
+            def ext(t):
+                vmin=max(l1,(t-(1-w)*h2)/w);vmax=min(h1,(t-(1-w)*l2)/w)
+                assert vmin<=vmax
+                knots={vmin,vmax,b*q1,1-b*(1-q1),q1,(t-(1-w)*d*q2)/w,(t-(1-w)*(1-d*(1-q2)))/w,(t-(1-w)*q2)/w}
+                candidates=[]
+                for v in sorted(k for k in knots if vmin<=k<=vmax):
+                    u=(t-w*v)/(1-w);m1max=min(b,v/q1,(1-v)/(1-q1));m2max=min(d,u/q2,(1-u)/(1-q2))
+                    assert a<=m1max and c<=m2max
+                    candidates.append((w*m1max+(1-w)*m2max,(v,u,m1max,m2max)))
+                mx=max(candidates);return mx,len(candidates),(vmin,vmax)
+            out=[]
+            for fraction in (F(0),F(1,4),F(1,2),F(3,4),F(1)):
+                t=lo+fraction*(hi-lo);mx,n,split=ext(t);v,u,_,_=mx[1]
+                assert lower<=mx[0]<=F(bounds[3*i+j]["report_mass_interval"][1])
+                out.append(dict(fraction=str(fraction),population=str(t),mass_interval=[str(lower),str(mx[0])],minimum_witness=list(map(str,(v,u,a,c))),maximum_witness=list(map(str,mx[1])),population_split_interval=list(map(str,split)),knot_count=n))
+            checked=0
+            for k in ref:
+                # Dual consistency at all prior min/max population endpoints for every fixed mass.
+                for t in map(F,k["population_interval"]):
+                    mx,_,_=ext(t);assert lower<=F(k["mass"])<=mx[0];checked+=1
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),cases=out,prior_endpoint_checks=checked))
+    assert len(rows)==18
+    return dict(rows=rows,scope="ordinary synthetic fixed population exact reporting mass extrema; piecewise affine cap knots and dual endpoint consistency",phone_observed=False,causality_established=False)
+
+def exact_joint_score_mass_frontier():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];prior=conditional_mass_fixed_population()["rows"];dual=conditional_population_fixed_mass()["rows"]
+    def p(q,r):return q/(q+r*(1-q))
+    def stratum(q,a,b,l,h):
+        l,h=max(l,q*a),min(h,1-(1-q)*a)
+        knots={l,h,b*q,1-b*(1-q),q}
+        return [(x,y) for x in sorted(k for k in knots if l<=k<=h) for y in {a,min(b,x/q,(1-x)/(1-q))}]
+    def cross(a,b,c):return (b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0])
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        A=stratum(q1,a,b,p(q1,4),p(q1,2 if special else F(1,4)));B=stratum(q2,c,d,p(q2,F(1,2) if special else 4),p(q2,F(1,4)))
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            combined={}
+            for x,u in A:
+                for y,v in B:combined[(w*x+(1-w)*y,w*u+(1-w)*v)]=(x,y,u,v)
+            lower=w*a+(1-w)*c;top={}
+            for x,y in combined:top[x]=max(top.get(x,y),y)
+            hull=[]
+            for v in sorted(top.items()):
+                while len(hull)>=2 and cross(hull[-2],hull[-1],v)>=0:hull.pop()
+                hull.append(v)
+            slopes=[(b[1]-a[1])/(b[0]-a[0]) for a,b in zip(hull,hull[1:])]
+            assert all(a>b for a,b in zip(slopes,slopes[1:]))
+            for k in prior[3*i+j]["cases"]:
+                t=F(k["population"]);y=next((a[1]+(t-a[0])*(b[1]-a[1])/(b[0]-a[0]) for a,b in zip(hull,hull[1:]) if a[0]<=t<=b[0]),None)
+                assert [str(lower),str(y)]==k["mass_interval"]
+            for k in dual[3*i+j]["cases"]:
+                t=F(k["mass"]);xs=[x for x,y in hull if y>=t]
+                for aa,bb in zip(hull,hull[1:]):
+                    if aa[1]!=bb[1] and min(aa[1],bb[1])<=t<=max(aa[1],bb[1]):xs.append(aa[0]+(t-aa[1])*(bb[0]-aa[0])/(bb[1]-aa[1]))
+                assert [str(min(xs)),str(max(xs))]==k["population_interval"]
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),lower_mass=str(lower),upper_frontier=[list(map(str,v)) for v in hull],vertex_witnesses=[list(map(str,combined[v])) for v in hull],slopes=list(map(str,slopes)),minkowski_candidates=len(combined),fixed_population_checks=5,fixed_mass_checks=5))
+    assert len(rows)==18
+    return dict(rows=rows,scope="ordinary synthetic exact weighted Minkowski projection of independent stratum population/report-mass polygons; concave frontier, exact slopes and witnesses",phone_observed=False,causality_established=False)
+
+def exact_support_alternative_weights():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];front=exact_joint_score_mass_frontier()["rows"]
+    weights=(F(1,5),F(1,4),F(2,5),F(1,2),F(3,5),F(3,4),F(4,5))
+    dirs=((1,0),(-1,0),(0,1),(0,-1),(1,1),(-1,1),(1,-1),(-1,-1))
+    def p(q,r):return q/(q+r*(1-q))
+    def stratum(q,a,b,l,h):
+        l,h=max(l,q*a),min(h,1-(1-q)*a)
+        return [(x,y) for x in sorted(k for k in {l,h,b*q,1-b*(1-q),q} if l<=k<=h) for y in {a,min(b,x/q,(1-x)/(1-q))}]
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        A=stratum(q1,a,b,p(q1,4),p(q1,2 if special else F(1,4)));B=stratum(q2,c,d,p(q2,F(1,2) if special else 4),p(q2,F(1,4)))
+        for alpha,beta in dirs:
+            h1,v1=max((alpha*x+beta*y,(x,y)) for x,y in A);h2,v2=max((alpha*x+beta*y,(x,y)) for x,y in B)
+            vals=[];checks=0
+            for w in weights:
+                h=w*h1+(1-w)*h2;point=(w*v1[0]+(1-w)*v2[0],w*v1[1]+(1-w)*v2[1])
+                assert h==alpha*point[0]+beta*point[1]
+                exhaustive=max(alpha*(w*x+(1-w)*u)+beta*(w*y+(1-w)*v) for x,y in A for u,v in B)
+                assert h==exhaustive
+                if w in (F(1,4),F(1,2),F(3,4)):
+                    j=(F(1,4),F(1,2),F(3,4)).index(w);ref=front[3*i+j];upper=[tuple(map(F,r)) for r in ref["upper_frontier"]];lo=F(ref["lower_mass"])
+                    polygon=upper+[(upper[0][0],lo),(upper[-1][0],lo)]
+                    assert h==max(alpha*x+beta*y for x,y in polygon);checks+=1
+                vals.append(dict(w=str(w),support=str(h),witness=list(map(str,point))))
+            assert all((F(v["support"])-F(u["support"]))/(F(v["w"])-F(u["w"]))==h1-h2 for u,v in zip(vals,vals[1:]))
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],direction=[alpha,beta],stratum_supports=list(map(str,(h1,h2))),stratum_witnesses=[list(map(str,v1)),list(map(str,v2))],weight_slope=str(h1-h2),values=vals,prior_frontier_checks=checks))
+    assert len(rows)==48
+    return dict(rows=rows,scope="ordinary synthetic exact support of weighted independent polytope; alternative weights and positive/negative objectives; affine in fixed direction",phone_observed=False,causality_established=False)
+
+def support_uncertain_weight_direction():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];prior=exact_support_alternative_weights()["rows"]
+    dirs=(((1,0),(-1,0)),((1,1),(-1,1)),((1,-1),(-1,-1)),((1,0),(0,1)))
+    bands=((F(1,5),F(4,5)),(F(2,5),F(3,5)))
+    def p(q,r):return q/(q+r*(1-q))
+    def stratum(q,a,b,l,h):
+        l,h=max(l,q*a),min(h,1-(1-q)*a)
+        return [(x,y) for x in sorted(k for k in {l,h,b*q,1-b*(1-q),q} if l<=k<=h) for y in {a,min(b,x/q,(1-x)/(1-q))}]
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        A=stratum(q1,a,b,p(q1,4),p(q1,2 if special else F(1,4)));B=stratum(q2,c,d,p(q2,F(1,2) if special else 4),p(q2,F(1,4)))
+        ref={tuple(r["direction"]):{F(v["w"]):F(v["support"]) for v in r["values"]} for r in prior[8*i:8*i+8]}
+        for first,second in dirs:
+            def affine(v):return (first[0]*v[0]+first[1]*v[1],(second[0]-first[0])*v[0]+(second[1]-first[1])*v[1],v)
+            LA,LB=list(map(affine,A)),list(map(affine,B));knots={F(0),F(1)}
+            for ls in (LA,LB):
+                for (c1,d1,_),(c2,d2,_) in itertools.combinations(ls,2):
+                    if d1!=d2:
+                        t=(c2-c1)/(d1-d2)
+                        if 0<t<1:knots.add(t)
+            def support(t,w):
+                h1,v1=max((c+s*t,v) for c,s,v in LA);h2,v2=max((c+s*t,v) for c,s,v in LB)
+                return w*h1+(1-w)*h2,t,w,v1,v2
+            for low,high in bands:
+                candidates=[support(t,w) for t in sorted(knots) for w in (low,high)]
+                lo,hi=min(candidates),max(candidates)
+                corners=[support(t,w) for t in (F(0),F(1)) for w in (low,high)]
+                assert hi[0]==max(corners)[0]
+                for vv in (low,high):assert support(F(0),vv)[0]==ref[first][vv] and support(F(1),vv)[0]==ref[second][vv]
+                def wire(row):
+                    h,t,w,v1,v2=row
+                    return dict(support=str(h),t=str(t),w=str(w),stratum_witnesses=[list(map(str,v1)),list(map(str,v2))])
+                rows.append(dict(pair=[z["first_index"],z["second_index"]],direction_endpoints=[list(first),list(second)],weight_interval=list(map(str,(low,high))),support_interval=list(map(str,(lo[0],hi[0]))),minimum=wire(lo),maximum=wire(hi),direction_knot_count=len(knots),strict_interior_min=lo[0]<min(corners)[0],corner_checks=4))
+    assert len(rows)==48
+    return dict(rows=rows,scope="ordinary synthetic exact extrema of support value over independent direction segment and population weight interval; weight linear, direction piecewise affine convex; no empirical interpretation",phone_observed=False,causality_established=False)
+
+def support_coupled_weight_direction():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];prior=support_uncertain_weight_direction()["rows"]
+    dirs=(((1,0),(-1,0)),((1,1),(-1,1)),((1,-1),(-1,-1)),((1,0),(0,1)))
+    bands=((F(1,5),F(4,5)),(F(2,5),F(3,5)))
+    def p(q,r):return q/(q+r*(1-q))
+    def stratum(q,a,b,l,h):
+        l,h=max(l,q*a),min(h,1-(1-q)*a)
+        return [(x,y) for x in sorted(k for k in {l,h,b*q,1-b*(1-q),q} if l<=k<=h) for y in {a,min(b,x/q,(1-x)/(1-q))}]
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        A=stratum(q1,a,b,p(q1,4),p(q1,2 if special else F(1,4)));B=stratum(q2,c,d,p(q2,F(1,2) if special else 4),p(q2,F(1,4)))
+        for j,(first,second) in enumerate(dirs):
+            def affine(v):return (first[0]*v[0]+first[1]*v[1],(second[0]-first[0])*v[0]+(second[1]-first[1])*v[1],v)
+            LA,LB=list(map(affine,A)),list(map(affine,B));knots={F(0),F(1)}
+            for ls in (LA,LB):
+                for (c1,d1,_),(c2,d2,_) in itertools.combinations(ls,2):
+                    if d1!=d2:
+                        t=(c2-c1)/(d1-d2)
+                        if 0<t<1:knots.add(t)
+            knots=sorted(knots)
+            for k,(low,high) in enumerate(bands):
+                rect=list(map(F,prior[8*i+2*j+k]["support_interval"]))
+                for name,w0,w1 in (("increasing",low,high),("decreasing",high,low)):
+                    slope=w1-w0
+                    def support(t):
+                        w=w0+slope*t;h1,v1=max((c+s*t,v) for c,s,v in LA);h2,v2=max((c+s*t,v) for c,s,v in LB)
+                        return w*h1+(1-w)*h2,t,w,v1,v2
+                    ts=set(knots);stationary=set()
+                    for left,right in zip(knots,knots[1:]):
+                        mid=(left+right)/2
+                        c1,d1,_=max(LA,key=lambda row:row[0]+row[1]*mid);c2,d2,_=max(LB,key=lambda row:row[0]+row[1]*mid)
+                        C=c2+w0*(c1-c2);D=d2+w0*(d1-d2)+slope*(c1-c2);E=slope*(d1-d2)
+                        assert all(C+D*t+E*t*t==support(t)[0] for t in (left,mid,right))
+                        if E:
+                            t=-D/(2*E)
+                            if left<t<right:ts.add(t);stationary.add(t)
+                    allv=[support(t) for t in ts];lo,hi=min(allv),max(allv);ends=[support(F(0))[0],support(F(1))[0]]
+                    assert rect[0]<=lo[0]<=hi[0]<=rect[1]
+                    def wire(row):
+                        h,t,w,v1,v2=row
+                        return dict(support=str(h),t=str(t),w=str(w),stratum_witnesses=[list(map(str,v1)),list(map(str,v2))])
+                    rows.append(dict(pair=[z["first_index"],z["second_index"]],direction_endpoints=[list(first),list(second)],weight_route=name,weight_endpoints=list(map(str,(w0,w1))),interval=list(map(str,(lo[0],hi[0]))),rectangle_interval=list(map(str,rect)),minimum=wire(lo),maximum=wire(hi),stationary_points=list(map(str,sorted(stationary))),strict_interior_min=lo[0]<min(ends),strict_interior_max=hi[0]>max(ends),strict_rectangle_contraction=lo[0]>rect[0] or hi[0]<rect[1],piece_count=len(knots)-1))
+    assert len(rows)==96
+    return dict(rows=rows,scope="ordinary synthetic coupled affine weight/direction paths; piecewise quadratic support with exact stationary candidates, prior rectangle containment",phone_observed=False,causality_established=False)
+
+def support_coupled_corridor():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];prior=support_coupled_weight_direction()["rows"]
+    dirs=(((1,0),(-1,0)),((1,1),(-1,1)),((1,-1),(-1,-1)),((1,0),(0,1)))
+    bands=((F(1,5),F(4,5)),(F(2,5),F(3,5)))
+    def p(q,r):return q/(q+r*(1-q))
+    def stratum(q,a,b,l,h):
+        l,h=max(l,q*a),min(h,1-(1-q)*a)
+        return [(x,y) for x in sorted(k for k in {l,h,b*q,1-b*(1-q),q} if l<=k<=h) for y in {a,min(b,x/q,(1-x)/(1-q))}]
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        A=stratum(q1,a,b,p(q1,4),p(q1,2 if special else F(1,4)));B=stratum(q2,c,d,p(q2,F(1,2) if special else 4),p(q2,F(1,4)))
+        for j,(first,second) in enumerate(dirs):
+            def affine(v):return (first[0]*v[0]+first[1]*v[1],(second[0]-first[0])*v[0]+(second[1]-first[1])*v[1],v)
+            LA,LB=list(map(affine,A)),list(map(affine,B));baseknots={F(0),F(1)}
+            for ls in (LA,LB):
+                for (c1,d1,_),(c2,d2,_) in itertools.combinations(ls,2):
+                    if d1!=d2:
+                        t=(c2-c1)/(d1-d2)
+                        if 0<t<1:baseknots.add(t)
+            for k,(low,high) in enumerate(bands):
+                for route,(name,w0,w1) in enumerate((("increasing",low,high),("decreasing",high,low))):
+                    ref=prior[16*i+4*j+2*k+route];line=list(map(F,ref["interval"]));rect=list(map(F,ref["rectangle_interval"]));slope=w1-w0;prev=line
+                    for eps in (F(1,20),F(1,10)):
+                        candidates=[];roots=0;pieces=0
+                        for edge,offset in (("lower",-eps),("upper",eps)):
+                            knots=set(baseknots)
+                            for bound in (low,high):
+                                t=(bound-w0-offset)/slope
+                                if 0<t<1:knots.add(t)
+                            knots=sorted(knots)
+                            def weight(t):return min(high,max(low,w0+slope*t+offset))
+                            def support(t):
+                                w=weight(t);h1,v1=max((cc+ss*t,v) for cc,ss,v in LA);h2,v2=max((cc+ss*t,v) for cc,ss,v in LB)
+                                return w*h1+(1-w)*h2,t,w,edge,v1,v2
+                            ts=set(knots)
+                            for left,right in zip(knots,knots[1:]):
+                                mid=(left+right)/2;wm=weight(mid)
+                                edge_slope=slope if low<wm<high else F(0);edge_intercept=wm-edge_slope*mid
+                                c1,d1,_=max(LA,key=lambda row:row[0]+row[1]*mid);c2,d2,_=max(LB,key=lambda row:row[0]+row[1]*mid)
+                                C=c2+edge_intercept*(c1-c2);D=d2+edge_intercept*(d1-d2)+edge_slope*(c1-c2);E=edge_slope*(d1-d2)
+                                assert all(C+D*t+E*t*t==support(t)[0] for t in (left,mid,right));pieces+=1
+                                if E:
+                                    t=-D/(2*E)
+                                    if left<t<right:ts.add(t);roots+=1
+                            candidates.extend(support(t) for t in ts)
+                        mn,mx=min(candidates),max(candidates);interval=[mn[0],mx[0]]
+                        assert rect[0]<=interval[0]<=prev[0]<=prev[1]<=interval[1]<=rect[1]
+                        def wire(row):
+                            h,t,w,edge,v1,v2=row
+                            return dict(support=str(h),t=str(t),w=str(w),edge=edge,stratum_witnesses=[list(map(str,v1)),list(map(str,v2))])
+                        rows.append(dict(pair=[z["first_index"],z["second_index"]],direction_endpoints=[list(first),list(second)],route=name,weight_endpoints=list(map(str,(w0,w1))),epsilon=str(eps),interval=list(map(str,interval)),path_interval=list(map(str,line)),rectangle_interval=list(map(str,rect)),minimum=wire(mn),maximum=wire(mx),piece_count=pieces,stationary_candidates=roots,strict_path_expansion=interval[0]<line[0] or interval[1]>line[1],strict_rectangle_contraction=interval[0]>rect[0] or interval[1]<rect[1]))
+                        prev=interval
+    assert len(rows)==192
+    return dict(rows=rows,scope="ordinary synthetic clipped weight corridor about affine direction path; both edges suffice by linear weight support, exact quadratic certificates and nested bounds",phone_observed=False,causality_established=False)
+
+def corridor_recovery_threshold():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];prior=support_coupled_weight_direction()["rows"];corridors=support_coupled_corridor()["rows"]
+    dirs=(((1,0),(-1,0)),((1,1),(-1,1)),((1,-1),(-1,-1)),((1,0),(0,1)))
+    bands=((F(1,5),F(4,5)),(F(2,5),F(3,5)))
+    def p(q,r):return q/(q+r*(1-q))
+    def stratum(q,a,b,l,h):
+        l,h=max(l,q*a),min(h,1-(1-q)*a)
+        return [(x,y) for x in sorted(k for k in {l,h,b*q,1-b*(1-q),q} if l<=k<=h) for y in {a,min(b,x/q,(1-x)/(1-q))}]
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        A=stratum(q1,a,b,p(q1,4),p(q1,2 if special else F(1,4)));B=stratum(q2,c,d,p(q2,F(1,2) if special else 4),p(q2,F(1,4)))
+        for j,(first,second) in enumerate(dirs):
+            def affine(v):return (first[0]*v[0]+first[1]*v[1],(second[0]-first[0])*v[0]+(second[1]-first[1])*v[1],v)
+            LA,LB=list(map(affine,A)),list(map(affine,B));knots={F(0),F(1)}
+            for ls in (LA,LB):
+                for (c1,d1,_),(c2,d2,_) in itertools.combinations(ls,2):
+                    if d1!=d2:
+                        t=(c2-c1)/(d1-d2)
+                        if 0<t<1:knots.add(t)
+            knots=sorted(knots)
+            for k,(low,high) in enumerate(bands):
+                for route,(name,w0,w1) in enumerate((("increasing",low,high),("decreasing",high,low))):
+                    index=16*i+4*j+2*k+route;ref=prior[index];line=list(map(F,ref["interval"]));rect=list(map(F,ref["rectangle_interval"]));slope=w1-w0;out=[]
+                    for side,target in enumerate(rect):
+                        candidates=[]
+                        for t in knots:
+                            center=w0+slope*t;h1,v1=max((cc+ss*t,v) for cc,ss,v in LA);h2,v2=max((cc+ss*t,v) for cc,ss,v in LB)
+                            hl=low*h1+(1-low)*h2;hh=high*h1+(1-high)*h2
+                            # At a global extremum either endpoint weight attains target, or all weights do.
+                            if hl==target and hh==target:candidates.append((F(0),t,center,v1,v2))
+                            else:
+                                for ww,h in ((low,hl),(high,hh)):
+                                    if h==target:candidates.append((abs(ww-center),t,ww,v1,v2))
+                        # Level sets within a knot interval are affine; a globally extremal level can only be constant
+                        # or attained at an endpoint. Distance to a fixed edge is monotone on the affine center path.
+                        assert candidates
+                        radius,t,ww,v1,v2=min(candidates);assert 0<=radius<=high-low
+                        assert (radius==0)==(line[side]==target)
+                        for ccase in corridors[2*index:2*index+2]:
+                            eps=F(ccase["epsilon"]);assert (F(ccase["interval"][side])==target)==(eps>=radius)
+                        out.append(dict(endpoint="min" if side==0 else "max",target=str(target),minimum_epsilon=str(radius),t=str(t),w=str(ww),center=str(w0+slope*t),stratum_witnesses=[list(map(str,v1)),list(map(str,v2))],candidate_count=len(candidates)))
+                    rows.append(dict(pair=[z["first_index"],z["second_index"]],direction_endpoints=[list(first),list(second)],route=name,weight_endpoints=list(map(str,(w0,w1))),thresholds=out,full_recovery_epsilon=str(max(F(v["minimum_epsilon"]) for v in out)),prior_corridor_checks=4))
+    assert len(rows)==96
+    return dict(rows=rows,scope="ordinary synthetic exact minimum clipped corridor radius attaining each independent rectangular support endpoint; affine level-set knots and witnesses",phone_observed=False,causality_established=False)
+
+def asymmetric_corridor_pareto():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];prior=corridor_recovery_threshold()["rows"]
+    dirs=(((1,0),(-1,0)),((1,1),(-1,1)),((1,-1),(-1,-1)),((1,0),(0,1)))
+    bands=((F(1,5),F(4,5)),(F(2,5),F(3,5)))
+    def p(q,r):return q/(q+r*(1-q))
+    def stratum(q,a,b,l,h):
+        l,h=max(l,q*a),min(h,1-(1-q)*a)
+        return [(x,y) for x in sorted(k for k in {l,h,b*q,1-b*(1-q),q} if l<=k<=h) for y in {a,min(b,x/q,(1-x)/(1-q))}]
+    def nondominated(keys):
+        return sorted(x for x in keys if not any(y!=x and y[0]<=x[0] and y[1]<=x[1] for y in keys))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        A=stratum(q1,a,b,p(q1,4),p(q1,2 if special else F(1,4)));B=stratum(q2,c,d,p(q2,F(1,2) if special else 4),p(q2,F(1,4)))
+        for j,(first,second) in enumerate(dirs):
+            def affine(v):return (first[0]*v[0]+first[1]*v[1],(second[0]-first[0])*v[0]+(second[1]-first[1])*v[1],v)
+            LA,LB=list(map(affine,A)),list(map(affine,B));knots={F(0),F(1)}
+            for ls in (LA,LB):
+                for (c1,d1,_),(c2,d2,_) in itertools.combinations(ls,2):
+                    if d1!=d2:
+                        t=(c2-c1)/(d1-d2)
+                        if 0<t<1:knots.add(t)
+            for k,(low,high) in enumerate(bands):
+                for route,(name,w0,w1) in enumerate((("increasing",low,high),("decreasing",high,low))):
+                    ref=prior[16*i+4*j+2*k+route];slope=w1-w0;ends=[]
+                    for side in ref["thresholds"]:
+                        target=F(side["target"]);opts={}
+                        for t in sorted(knots):
+                            center=w0+slope*t;h1,v1=max((cc+ss*t,v) for cc,ss,v in LA);h2,v2=max((cc+ss*t,v) for cc,ss,v in LB)
+                            hl=low*h1+(1-low)*h2;hh=high*h1+(1-high)*h2
+                            feasible=[center] if hl==target and hh==target else [ww for ww,h in ((low,hl),(high,hh)) if h==target]
+                            for ww in feasible:
+                                vec=(max(F(0),center-ww),max(F(0),ww-center));opts[vec]=(t,ww,center,v1,v2)
+                        opts={key:opts[key] for key in nondominated(opts)}
+                        assert min(max(v) for v in opts)==F(side["minimum_epsilon"])
+                        ends.append(opts)
+                    joint={}
+                    for v1,t1 in ends[0].items():
+                        for v2,t2 in ends[1].items():joint[(max(v1[0],v2[0]),max(v1[1],v2[1]))]=(t1,t2)
+                    front=nondominated(joint);sym=F(ref["full_recovery_epsilon"]);assert min(max(v) for v in front)==sym
+                    total=min(sum(v) for v in front)
+                    def wire(t):return dict(t=str(t[0]),w=str(t[1]),center=str(t[2]),stratum_witnesses=[list(map(str,t[3])),list(map(str,t[4]))])
+                    rows.append(dict(pair=[z["first_index"],z["second_index"]],direction_endpoints=[list(first),list(second)],route=name,weight_endpoints=list(map(str,(w0,w1))),pareto=[dict(radii=list(map(str,v)),minimum_witness=wire(joint[v][0]),maximum_witness=wire(joint[v][1])) for v in front],minimum_total_radius=str(total),symmetric_total_radius=str(2*sym),strict_total_width_saving=total<2*sym,endpoint_frontier_sizes=[len(v) for v in ends]))
+    assert len(rows)==96
+    return dict(rows=rows,scope="ordinary synthetic asymmetric lower/upper corridor Pareto minima, exact global endpoint level set witnesses and symmetric threshold consistency",phone_observed=False,causality_established=False)
+
+def shared_corridor_budget():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];rows=[]
+    # A common pair of allowances must satisfy each case's own exact endpoint width requirements.
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]],abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))) for i,z in enumerate(prior)]
+    cohorts=[("all",profiles),("wide",[r for r in profiles if r[2]==F(3,5)]),("narrow",[r for r in profiles if r[2]==F(1,5)])]
+    for cohort,cases in cohorts:
+        L=sorted({F(0)}|{v[0] for _,vs,_ in cases for v in vs});R=sorted({F(0)}|{v[1] for _,vs,_ in cases for v in vs})
+        def covered(l,r):return [i for i,vs,_ in cases if any(a<=l and b<=r for a,b in vs)]
+        for lower_cost,upper_cost in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+            candidates=[(lower_cost*l+upper_cost*r,l,r,covered(l,r)) for l in L for r in R]
+            full=min((cost,l,r) for cost,l,r,ids in candidates if len(ids)==len(cases))
+            # All current profiles are singletons; coordinatewise maxima independently establish minimum shared pair.
+            assert all(len(vs)==1 for _,vs,_ in cases)
+            assert [full[1],full[2]]==[max(vs[0][0] for _,vs,_ in cases),max(vs[0][1] for _,vs,_ in cases)]
+            out=[]
+            for budget in (F(0),F(1,5),F(2,5),F(3,5),F(4,5),F(1),F(6,5),F(2),F(3),F(4)):
+                admissible=[r for r in candidates if r[0]<=budget];best=max(len(r[3]) for r in admissible)
+                winner=min((cost,l,r,ids) for cost,l,r,ids in admissible if len(ids)==best)
+                cost,l,r,ids=winner
+                assert (best==len(cases))==(budget>=full[0])
+                # Continuum complete: snap arbitrary feasible pair downward to latest candidate breakpoints,
+                # which maintains recovery decisions and never increases positive cost.
+                out.append(dict(budget=str(budget),maximum_covered=best,minimum_cost_for_max=str(cost),radii=list(map(str,(l,r))),covered_indices=ids,tied_max_candidates=sum(len(r[3])==best for r in admissible)))
+            assert all(a["maximum_covered"]<=b["maximum_covered"] for a,b in zip(out,out[1:]))
+            rows.append(dict(cohort=cohort,case_count=len(cases),unit_costs=[lower_cost,upper_cost],candidate_count=len(candidates),full_recovery_cost=str(full[0]),full_recovery_radii=list(map(str,full[1:])),budget_results=out))
+    assert len(rows)==15
+    return dict(rows=rows,scope="ordinary synthetic common lower/upper corridor allowances under unequal positive costs; exact finite breakpoint enumeration and continuum snap-down certificate; case indices not persons",phone_observed=False,causality_established=False)
+
+def shared_minimum_cohort_coverage():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=shared_corridor_budget()["rows"][:5];rows=[]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    partitions=[("width",{"wide":wide,"narrow":set(range(len(prior)))-wide}),("pair",{str(pair):{i for i,z in enumerate(prior) if tuple(z["pair"])==pair} for pair in sorted({tuple(z["pair"]) for z in prior})})]
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    for name,groups in partitions:
+        for ri,(lc,uc) in enumerate(((1,1),(1,2),(2,1),(1,4),(4,1))):
+            candidates=[]
+            for l,r in itertools.product(L,R):
+                ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)}
+                counts={key:len(ids&v) for key,v in groups.items()};rates={key:F(counts[key],len(v)) for key,v in groups.items()}
+                candidates.append(dict(cost=lc*l+uc*r,radii=(l,r),total=len(ids),minimum=min(rates.values()),counts=counts,rates=rates,ids=sorted(ids)))
+            for old in ref[ri]["budget_results"]:
+                budget=F(old["budget"]);ok=[v for v in candidates if v["cost"]<=budget]
+                total=min(ok,key=lambda v:(-v["total"],v["cost"],v["radii"]))
+                fair=min(ok,key=lambda v:(-v["minimum"],-v["total"],v["cost"],v["radii"]))
+                assert total["total"]==old["maximum_covered"] and list(map(str,total["radii"]))==old["radii"]
+                assert fair["minimum"]>=total["minimum"] and fair["total"]<=total["total"]
+                def wire(v):
+                    return dict(radii=list(map(str,v["radii"])),cost=str(v["cost"]),total=v["total"],minimum_rate=str(v["minimum"]),cohort_counts=v["counts"],cohort_rates={k:str(x) for k,x in v["rates"].items()},covered_indices=v["ids"])
+                rows.append(dict(partition=name,unit_costs=[lc,uc],budget=str(budget),cohort_sizes={k:len(v) for k,v in groups.items()},total_first=wire(total),maximin_first=wire(fair),strict_minimum_rate_gain=fair["minimum"]>total["minimum"],total_count_tradeoff=total["total"]-fair["total"],total_objective_ties=sum(v["total"]==total["total"] for v in ok),maximin_objective_ties=sum(v["minimum"]==fair["minimum"] for v in ok),maximin_secondary_ties=sum(v["minimum"]==fair["minimum"] and v["total"]==fair["total"] for v in ok)))
+    assert len(rows)==100
+    return dict(rows=rows,scope="ordinary synthetic maximum minimum cohort recovery policy versus total count, exact denominators and deterministic cost/radii tie-break; cohorts are synthetic parameter profiles, not persons",phone_observed=False,causality_established=False)
+
+def shared_cohort_floor_thresholds():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=shared_minimum_cohort_coverage()["rows"];rows=[]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    partitions=[("width",{"wide":wide,"narrow":set(range(len(prior)))-wide}),("pair",{str(pair):{i for i,z in enumerate(prior) if tuple(z["pair"])==pair} for pair in sorted({tuple(z["pair"]) for z in prior})})]
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    for name,groups in partitions:
+        floors=[("uniform_"+str(f),{key:f for key in groups}) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]
+        if name=="width":floors.extend([("wide_high",{"wide":F(3,4),"narrow":F(1,4)}),("narrow_high",{"wide":F(1,4),"narrow":F(3,4)}),("wide_complete",{"wide":F(1),"narrow":F(1,2)}),("narrow_complete",{"wide":F(1,2),"narrow":F(1)})])
+        for lc,uc in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+            candidates=[]
+            for l,r in itertools.product(L,R):
+                ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)}
+                counts={key:len(ids&v) for key,v in groups.items()};rates={key:F(counts[key],len(v)) for key,v in groups.items()}
+                candidates.append(dict(cost=lc*l+uc*r,radii=(l,r),total=len(ids),minimum=min(rates.values()),counts=counts,rates=rates,ids=sorted(ids)))
+            old=[v for v in ref if v["partition"]==name and v["unit_costs"]==[lc,uc]]
+            for label,fs in floors:
+                ok=[v for v in candidates if all(v["rates"][key]>=f for key,f in fs.items())]
+                assert ok
+                best=min(v["cost"] for v in ok);ties=[v for v in ok if v["cost"]==best]
+                chosen=min(ties,key=lambda v:(-v["total"],-v["minimum"],v["radii"]))
+                checks=0
+                if label.startswith("uniform"):
+                    f=next(iter(fs.values()))
+                    for v in old:
+                        assert (F(v["budget"])>=best)==(F(v["maximin_first"]["minimum_rate"])>=f);checks+=1
+                rows.append(dict(partition=name,unit_costs=[lc,uc],floor_label=label,floors={k:str(v) for k,v in fs.items()},required_counts={k:(len(groups[k])*v.numerator+v.denominator-1)//v.denominator for k,v in fs.items()},minimum_budget=str(best),radii=list(map(str,chosen["radii"])),covered_indices=chosen["ids"],counts=chosen["counts"],rates={k:str(v) for k,v in chosen["rates"].items()},minimum_cost_ties=len(ties),secondary_total_ties=sum(v["total"]==chosen["total"] for v in ties),prior_budget_checks=checks))
+    assert len(rows)==70
+    return dict(rows=rows,scope="ordinary synthetic cohort floor inverse budget thresholds, exact ceil count and deterministic cost-total-minimum-radii policy; not human classification",phone_observed=False,causality_established=False)
+
+def bounded_unknown_membership_floors():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=shared_cohort_floor_thresholds()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;n1,n2=len(wide),len(narrow);assert n1==n2==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs});rows=[]
+    floors=[("uniform_"+str(f),f,f) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]+[("wide_high",F(3,4),F(1,4)),("narrow_high",F(1,4),F(3,4))]
+    for lc,uc in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+        candidates=[]
+        for l,r in itertools.product(L,R):
+            ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)}
+            candidates.append((lc*l+uc*r,l,r,len(ids&wide),len(ids&narrow),ids))
+        for label,f1,f2 in floors:
+            want1=(n1*f1.numerator+f1.denominator-1)//f1.denominator;want2=(n2*f2.numerator+f2.denominator-1)//f2.denominator
+            baseline=F(next(v["minimum_budget"] for v in ref if v["partition"]=="width" and v["unit_costs"]==[lc,uc] and v["floor_label"]==label))
+            prevP=prevR=baseline
+            for k in (0,2,4):
+                possible=[];robust=[]
+                for cost,l,r,c1,c2,ids in candidates:
+                    dlo=-min(k,c1,n2-c2);dhi=min(k,n1-c1,c2)
+                    # Independent count reconstruction via the number of covered/uncovered swapped across both groups.
+                    shifts=set()
+                    for n in range(k+1):
+                        for a in range(max(0,n-(n1-c1)),min(n,c1)+1):
+                            for b in range(max(0,n-(n2-c2)),min(n,c2)+1):shifts.add(b-a)
+                    assert shifts==set(range(dlo,dhi+1))
+                    lo,hi=max(dlo,want1-c1),min(dhi,c2-want2)
+                    rec=(cost,-len(ids),l,r,c1,c2,dlo,dhi,lo,hi)
+                    if lo<=hi:possible.append(rec)
+                    if dlo>=want1-c1 and dhi<=c2-want2:robust.append(rec)
+                P=min(possible);Q=min(robust);assert P[0]<=baseline<=Q[0] and P[0]<=prevP<=prevR<=Q[0]
+                if k==0:assert P[0]==Q[0]==baseline
+                def wire(v):
+                    cost,_,l,r,c1,c2,dlo,dhi,lo,hi=v
+                    return dict(cost=str(cost),radii=list(map(str,(l,r))),nominal_counts=[c1,c2],attainable_shift=[dlo,dhi],floor_satisfying_shift=[lo,hi],worst_counts=[c1+dlo,c2-dhi])
+                rows.append(dict(unit_costs=[lc,uc],floor_label=label,floors=list(map(str,(f1,f2))),required_counts=[want1,want2],swap_cap=k,nominal_budget=str(baseline),possible=wire(P),robust=wire(Q),strict_budget_band=P[0]<Q[0]))
+                prevP,prevR=P[0],Q[0]
+    assert len(rows)==105
+    return dict(rows=rows,scope="ordinary synthetic unknown width cohort labels via at most k balanced swaps preserving both denominators and coverage decisions; exact integer shift interval, possible versus robust floor costs; not human classification",phone_observed=False,causality_established=False)
+
+def unbalanced_unknown_denominator_floors():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=shared_cohort_floor_thresholds()["rows"];rows=[]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;n1,n2=len(wide),len(narrow);assert n1==n2==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    floors=[("uniform_"+str(f),f,f) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]+[("wide_high",F(3,4),F(1,4)),("narrow_high",F(1,4),F(3,4))]
+    def states(c1,c2,k):
+        out={}
+        for a in range(min(c1,k)+1):
+            for b in range(min(n1-c1,k-a)+1):
+                for c in range(min(c2,k-a-b)+1):
+                    for d in range(min(n2-c2,k-a-b-c)+1):
+                        N1=n1-a-b+c+d;N2=n2+a+b-c-d;C1=c1-a+c;C2=c2+a-c
+                        assert N1+N2==96 and C1+C2==c1+c2 and 0<=C1<=N1 and 0<=C2<=N2
+                        out[(N1,N2,C1,C2)]=(a,b,c,d)
+        return out
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)}
+        c1,c2=len(ids&wide),len(ids&narrow);candidates.append((l,r,c1,c2,{k:states(c1,c2,k) for k in (0,2,4)}))
+    for lc,uc in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+        for label,f1,f2 in floors:
+            baseline=F(next(v["minimum_budget"] for v in ref if v["partition"]=="width" and v["unit_costs"]==[lc,uc] and v["floor_label"]==label))
+            prevP=prevR=baseline
+            for k in (0,2,4):
+                possible=[];robust=[]
+                for l,r,c1,c2,allstates in candidates:
+                    ss=allstates[k];ok=[v for v in ss if F(v[2],v[0])>=f1 and F(v[3],v[1])>=f2]
+                    rec=(lc*l+uc*r,-c1-c2,l,r,c1,c2)
+                    if ok:possible.append((rec,ss,ok))
+                    if len(ok)==len(ss):robust.append((rec,ss,ok))
+                P=min(possible,key=lambda x:x[0]);Q=min(robust,key=lambda x:x[0])
+                assert P[0][0]<=baseline<=Q[0][0] and P[0][0]<=prevP<=prevR<=Q[0][0]
+                if k==0:assert P[0][0]==Q[0][0]==baseline
+                def wire(item):
+                    rec,ss,ok=item;cost,_,l,r,c1,c2=rec;witness=min(ok);worst1=min(ss,key=lambda v:F(v[2],v[0]));worst2=min(ss,key=lambda v:F(v[3],v[1]))
+                    return dict(cost=str(cost),radii=list(map(str,(l,r))),nominal_counts=[c1,c2],state_count=len(ss),satisfying_state_count=len(ok),denominator1_range=[min(v[0] for v in ss),max(v[0] for v in ss)],possible_witness=list(witness),possible_moves=list(ss[witness]),worst_rates=[str(F(worst1[2],worst1[0])),str(F(worst2[3],worst2[1]))],worst_states=[list(worst1),list(worst2)])
+                rows.append(dict(unit_costs=[lc,uc],floor_label=label,floors=list(map(str,(f1,f2))),move_cap=k,nominal_budget=str(baseline),possible=wire(P),robust=wire(Q),strict_budget_band=P[0][0]<Q[0][0]))
+                prevP,prevR=P[0][0],Q[0][0]
+    assert len(rows)==105
+    return dict(rows=rows,scope="ordinary synthetic at most k total unbalanced cohort label moves, joint denominator/covered count enumeration, exact possible/robust floor cost; not human classification",phone_observed=False,causality_established=False)
+
+def equal_move_budget_comparison():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=unbalanced_unknown_denominator_floors()["rows"];old=bounded_unknown_membership_floors()["rows"];rows=[]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;n1,n2=len(wide),len(narrow);assert n1==n2==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    floors=[("uniform_"+str(f),f,f) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]+[("wide_high",F(3,4),F(1,4)),("narrow_high",F(1,4),F(3,4))]
+    def states(c1,c2,k):
+        out=set()
+        for a in range(min(c1,k)+1):
+            for b in range(min(n1-c1,k-a)+1):
+                for c in range(min(c2,k-a-b)+1):
+                    for d in range(min(n2-c2,k-a-b-c)+1):
+                        out.add((n1-a-b+c+d,n2+a+b-c-d,c1-a+c,c2+a-c))
+        return out
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};c1,c2=len(ids&wide),len(ids&narrow)
+        scopes={}
+        for k in (0,2,4):
+            ss=states(c1,c2,k);balanced={v for v in ss if v[0]==n1}
+            t=k//2;dlo=-min(t,c1,n2-c2);dhi=min(t,n1-c1,c2)
+            assert balanced=={(n1,n2,c1+d,c2-d) for d in range(dlo,dhi+1)}
+            scopes[k]=(balanced,ss)
+        candidates.append((l,r,c1,c2,scopes))
+    for lc,uc in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+        for label,f1,f2 in floors:
+            for k in (0,2,4):
+                results=[]
+                for fixed in (0,1):
+                    possible=[];robust=[]
+                    for l,r,c1,c2,scopes in candidates:
+                        ss=scopes[k][fixed];ok=[v for v in ss if F(v[2],v[0])>=f1 and F(v[3],v[1])>=f2]
+                        rec=(lc*l+uc*r,-c1-c2,l,r,c1,c2)
+                        if ok:possible.append((rec,ss,ok))
+                        if len(ok)==len(ss):robust.append((rec,ss,ok))
+                    results.append((min(possible,key=lambda v:v[0]),min(robust,key=lambda v:v[0])))
+                (BP,BR),(UP,UR)=results
+                assert UP[0][0]<=BP[0][0]<=BR[0][0]<=UR[0][0]
+                r238=next(v for v in ref if v["unit_costs"]==[lc,uc] and v["floor_label"]==label and v["move_cap"]==k)
+                assert [str(UP[0][0]),str(UR[0][0])]==[r238["possible"]["cost"],r238["robust"]["cost"]]
+                checked_balanced=False
+                if k in (0,4):
+                    r237=next(v for v in old if v["unit_costs"]==[lc,uc] and v["floor_label"]==label and v["swap_cap"]==k//2)
+                    assert [str(BP[0][0]),str(BR[0][0])]==[r237["possible"]["cost"],r237["robust"]["cost"]];checked_balanced=True
+                def wire(item):
+                    rec,ss,ok=item;cost,_,l,r,c1,c2=rec
+                    return dict(cost=str(cost),radii=list(map(str,(l,r))),nominal_counts=[c1,c2],state_count=len(ss),satisfying_state_count=len(ok),denominator1_range=[min(v[0] for v in ss),max(v[0] for v in ss)],witness=list(min(ok)))
+                rows.append(dict(unit_costs=[lc,uc],floor_label=label,total_move_cap=k,balanced_swap_cap=k//2,balanced_possible=wire(BP),balanced_robust=wire(BR),unbalanced_possible=wire(UP),unbalanced_robust=wire(UR),strict_possible_difference=UP[0][0]<BP[0][0],strict_robust_difference=BR[0][0]<UR[0][0],r237_checked=checked_balanced,r238_checked=True))
+    assert len(rows)==105
+    return dict(rows=rows,scope="ordinary synthetic balanced vs unbalanced membership with identical total label move cap; balanced states exactly fixed-denominator slice of unbalanced set; not persons",phone_observed=False,causality_established=False)
+
+def bounded_denominator_interval_thresholds():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=equal_move_budget_comparison()["rows"];rows=[]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;n1,n2=len(wide),len(narrow);assert n1==n2==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    floors=[("uniform_"+str(f),f,f) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]+[("wide_high",F(3,4),F(1,4)),("narrow_high",F(1,4),F(3,4))]
+    def states(c1,c2,k):
+        out=set()
+        for a in range(min(c1,k)+1):
+            for b in range(min(n1-c1,k-a)+1):
+                for c in range(min(c2,k-a-b)+1):
+                    for d in range(min(n2-c2,k-a-b-c)+1):
+                        out.add((n1-a-b+c+d,n2+a+b-c-d,c1-a+c,c2+a-c))
+        return out
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};c1,c2=len(ids&wide),len(ids&narrow);scopes={}
+        for k in (0,2,4):
+            ss=states(c1,c2,k)
+            scopes[k]={d:{v for v in ss if abs(v[0]-n1)<=d} for d in range(k+1)}
+            assert all(scopes[k][d]<=scopes[k][d+1] for d in range(k))
+            assert scopes[k][k]==ss
+        candidates.append((l,r,c1,c2,scopes))
+    for lc,uc in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+        for label,f1,f2 in floors:
+            for k in (0,2,4):
+                old=next(v for v in ref if v["unit_costs"]==[lc,uc] and v["floor_label"]==label and v["total_move_cap"]==k);prev=None
+                for d in range(k+1):
+                    possible=[];robust=[]
+                    for l,r,c1,c2,scopes in candidates:
+                        ss=scopes[k][d];ok=[v for v in ss if F(v[2],v[0])>=f1 and F(v[3],v[1])>=f2]
+                        rec=(lc*l+uc*r,-c1-c2,l,r,c1,c2)
+                        if ok:possible.append((rec,ss,ok))
+                        if len(ok)==len(ss):robust.append((rec,ss,ok))
+                    P=min(possible,key=lambda v:v[0]);Q=min(robust,key=lambda v:v[0]);costs=(P[0][0],Q[0][0])
+                    if prev:assert costs[0]<=prev[0]<=prev[1]<=costs[1]
+                    if d==0:assert list(map(str,costs))==[old["balanced_possible"]["cost"],old["balanced_robust"]["cost"]]
+                    if d==k:assert list(map(str,costs))==[old["unbalanced_possible"]["cost"],old["unbalanced_robust"]["cost"]]
+                    def wire(item):
+                        rec,ss,ok=item;cost,_,l,r,c1,c2=rec
+                        return dict(cost=str(cost),radii=list(map(str,(l,r))),nominal_counts=[c1,c2],state_count=len(ss),satisfying_state_count=len(ok),denominator1_range=[min(v[0] for v in ss),max(v[0] for v in ss)],witness=list(min(ok)))
+                    rows.append(dict(unit_costs=[lc,uc],floor_label=label,total_move_cap=k,denominator_deviation_cap=d,possible=wire(P),robust=wire(Q),strict_possible_drop=bool(prev and costs[0]<prev[0]),strict_robust_rise=bool(prev and costs[1]>prev[1]),endpoint_checks=int(d==0)+int(d==k)))
+                    prev=costs
+    assert len(rows)==315
+    return dict(rows=rows,scope="ordinary synthetic fixed total label move cap and separately bounded denominator deviation; exact nested joint state sets and endpoint consistency, not persons",phone_observed=False,causality_established=False)
+
+def asymmetric_denominator_cap_thresholds():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=bounded_denominator_interval_thresholds()["rows"];rows=[];certificates=[]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;n1,n2=len(wide),len(narrow);assert n1==n2==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    floors=[("uniform_"+str(f),f,f) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]+[("wide_high",F(3,4),F(1,4)),("narrow_high",F(1,4),F(3,4))]
+    def states(c1,c2,k):
+        out=set()
+        for a in range(min(c1,k)+1):
+            for b in range(min(n1-c1,k-a)+1):
+                for c in range(min(c2,k-a-b)+1):
+                    for d in range(min(n2-c2,k-a-b-c)+1):
+                        out.add((n1-a-b+c+d,n2+a+b-c-d,c1-a+c,c2+a-c))
+        return out
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};c1,c2=len(ids&wide),len(ids&narrow);scopes={}
+        for k in (0,2,4):
+            ss=states(c1,c2,k)
+            scopes[k]={(dl,du):{v for v in ss if n1-dl<=v[0]<=n1+du} for dl in range(k+1) for du in range(k+1)}
+            assert all(scopes[k][dl,du]<=scopes[k][min(k,dl+1),min(k,du+1)] for dl,du in scopes[k])
+            assert scopes[k][k,k]==ss
+        candidates.append((l,r,c1,c2,scopes))
+    for lc,uc in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+        for label,f1,f2 in floors:
+            for k in (0,2,4):
+                old={v["denominator_deviation_cap"]:v for v in ref if v["unit_costs"]==[lc,uc] and v["floor_label"]==label and v["total_move_cap"]==k};grid={}
+                for dl,du in itertools.product(range(k+1),repeat=2):
+                    possible=[];robust=[]
+                    for l,r,c1,c2,scopes in candidates:
+                        ss=scopes[k][dl,du];ok=[v for v in ss if F(v[2],v[0])>=f1 and F(v[3],v[1])>=f2]
+                        rec=(lc*l+uc*r,-c1-c2,l,r,c1,c2)
+                        if ok:possible.append((rec,ss,ok))
+                        if len(ok)==len(ss):robust.append((rec,ss,ok))
+                    P=min(possible,key=lambda v:v[0]);Q=min(robust,key=lambda v:v[0]);costs=(P[0][0],Q[0][0])
+                    for prev in (grid.get((dl-1,du)),grid.get((dl,du-1))):
+                        if prev:assert costs[0]<=prev[0]<=prev[1]<=costs[1]
+                    if dl==du:assert list(map(str,costs))==[old[dl]["possible"]["cost"],old[dl]["robust"]["cost"]]
+                    def wire(item):
+                        rec,ss,ok=item;cost,_,l,r,c1,c2=rec
+                        return dict(cost=str(cost),radii=list(map(str,(l,r))),nominal_counts=[c1,c2],state_count=len(ss),satisfying_state_count=len(ok),denominator1_range=[min(v[0] for v in ss),max(v[0] for v in ss)],witness=list(min(ok)))
+                    grid[dl,du]=costs
+                    rows.append(dict(unit_costs=[lc,uc],floor_label=label,total_move_cap=k,down_cap=dl,up_cap=du,possible=wire(P),robust=wire(Q),diagonal_check=dl==du))
+                for mode in (0,1):
+                    eligible={z for z,v in grid.items() if v[mode]==grid[k,k][mode]}
+                    pareto=sorted(z for z in eligible if not any(y!=z and y[0]<=z[0] and y[1]<=z[1] for y in eligible))
+                    certificates.append(dict(unit_costs=[lc,uc],floor_label=label,total_move_cap=k,mode=["possible","robust"][mode],target=str(grid[k,k][mode]),minimal_caps=[list(z) for z in pareto]))
+    assert len(rows)==1225 and len(certificates)==210
+    return dict(rows=rows,certificates=certificates,scope="ordinary synthetic fixed total label move cap and separately bounded asymmetric denominator deviation; exact nested joint state sets and endpoint consistency, not persons",phone_observed=False,causality_established=False)
+
+def directional_move_cap_thresholds():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"];ref=asymmetric_denominator_cap_thresholds()["rows"];rows=[];certificates=[]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;n1,n2=len(wide),len(narrow);assert n1==n2==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    floors=[("uniform_"+str(f),f,f) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]+[("wide_high",F(3,4),F(1,4)),("narrow_high",F(1,4),F(3,4))]
+    def states(c1,c2,k,dl,du):
+        out=set()
+        for a in range(min(c1,k)+1):
+            for b in range(min(n1-c1,k-a)+1):
+                for c in range(min(c2,k-a-b)+1):
+                    for d in range(min(n2-c2,k-a-b-c)+1):
+                        if a+b<=dl and c+d<=du:out.add((n1-a-b+c+d,n2+a+b-c-d,c1-a+c,c2+a-c))
+        return out
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};c1,c2=len(ids&wide),len(ids&narrow);scopes={}
+        for k in (0,2,4):
+            ss=states(c1,c2,k,k,k)
+            scopes[k]={(dl,du):states(c1,c2,k,dl,du) for dl in range(k+1) for du in range(k+1)}
+            assert all(vs<={v for v in ss if n1-dl<=v[0]<=n1+du} for (dl,du),vs in scopes[k].items())
+            assert all(scopes[k][dl,du]<=scopes[k][min(k,dl+1),min(k,du+1)] for dl,du in scopes[k])
+            assert scopes[k][k,k]==ss
+        candidates.append((l,r,c1,c2,scopes))
+    for lc,uc in ((1,1),(1,2),(2,1),(1,4),(4,1)):
+        for label,f1,f2 in floors:
+            for k in (0,2,4):
+                old={(v["down_cap"],v["up_cap"]):v for v in ref if v["unit_costs"]==[lc,uc] and v["floor_label"]==label and v["total_move_cap"]==k};grid={}
+                for dl,du in itertools.product(range(k+1),repeat=2):
+                    possible=[];robust=[]
+                    for l,r,c1,c2,scopes in candidates:
+                        ss=scopes[k][dl,du];ok=[v for v in ss if F(v[2],v[0])>=f1 and F(v[3],v[1])>=f2]
+                        rec=(lc*l+uc*r,-c1-c2,l,r,c1,c2)
+                        if ok:possible.append((rec,ss,ok))
+                        if len(ok)==len(ss):robust.append((rec,ss,ok))
+                    P=min(possible,key=lambda v:v[0]);Q=min(robust,key=lambda v:v[0]);costs=(P[0][0],Q[0][0])
+                    for prev in (grid.get((dl-1,du)),grid.get((dl,du-1))):
+                        if prev:assert costs[0]<=prev[0]<=prev[1]<=costs[1]
+                    net=old[dl,du];nc=(F(net["possible"]["cost"]),F(net["robust"]["cost"]));assert nc[0]<=costs[0]<=costs[1]<=nc[1]
+                    if dl==du==k:assert costs==nc
+                    def wire(item):
+                        rec,ss,ok=item;cost,_,l,r,c1,c2=rec
+                        return dict(cost=str(cost),radii=list(map(str,(l,r))),nominal_counts=[c1,c2],state_count=len(ss),satisfying_state_count=len(ok),denominator1_range=[min(v[0] for v in ss),max(v[0] for v in ss)],witness=list(min(ok)))
+                    grid[dl,du]=costs
+                    rows.append(dict(unit_costs=[lc,uc],floor_label=label,total_move_cap=k,down_cap=dl,up_cap=du,possible=wire(P),robust=wire(Q),net_costs=list(map(str,nc)),strict_possible_rise=costs[0]>nc[0],strict_robust_drop=costs[1]<nc[1],endpoint_check=dl==du==k))
+                for mode in (0,1):
+                    eligible={z for z,v in grid.items() if v[mode]==grid[k,k][mode]}
+                    pareto=sorted(z for z in eligible if not any(y!=z and y[0]<=z[0] and y[1]<=z[1] for y in eligible))
+                    certificates.append(dict(unit_costs=[lc,uc],floor_label=label,total_move_cap=k,mode=["possible","robust"][mode],target=str(grid[k,k][mode]),minimal_caps=[list(z) for z in pareto]))
+    assert len(rows)==1225 and len(certificates)==210
+    return dict(rows=rows,certificates=certificates,scope="ordinary synthetic fixed total label move cap and separately bounded gross directional move counts versus net denominator deviation; exact subset, monotone and endpoint consistency, not persons",phone_observed=False,causality_established=False)
+
+def gross_net_cancellation_state_support():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;assert len(wide)==len(narrow)==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    nominal={}
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};counts=(len(ids&wide),len(ids&narrow))
+        nominal.setdefault(counts,[]).append([str(l),str(r)])
+    rows=[];analytic_checks=0
+    for (c1,c2),radii in sorted(nominal.items()):
+        for k in (0,2,4):
+            paths={}
+            for a in range(min(c1,k)+1):
+                for b in range(min(48-c1,k-a)+1):
+                    for c in range(min(c2,k-a-b)+1):
+                        for d in range(min(48-c2,k-a-b-c)+1):
+                            state=(48-a-b+c+d,48+a+b-c-d,c1-a+c,c2+a-c)
+                            paths.setdefault(state,[]).append((a,b,c,d))
+            def minima(v):
+                dn=v[0]-48;dc=v[2]-c1;df=dn-dc
+                out=max(-dc,0)+max(-df,0);inc=max(dc,0)+max(df,0)
+                return out,inc
+            for v,ps in paths.items():
+                a,b=minima(v)
+                assert a+b<=k and (a,b) in {(x+y,z+t) for x,y,z,t in ps}
+                assert all(x+y>=a and z+t>=b for x,y,z,t in ps)
+                analytic_checks+=1
+            for dl,du in itertools.product(range(k+1),repeat=2):
+                net={v for v in paths if -dl<=v[0]-48<=du}
+                gross={v for v,ps in paths.items() if any(a+b<=dl and c+d<=du for a,b,c,d in ps)}
+                predicted={v for v in paths if minima(v)[0]<=dl and minima(v)[1]<=du}
+                assert gross==predicted and gross<=net
+                lost=net-gross
+                witness=None
+                if lost:
+                    v=min(lost);a,b=minima(v);dn=v[0]-48;dc=v[2]-c1
+                    assert a>dl or b>du
+                    witness=dict(state=list(v),net_delta=dn,selected_delta=dc,unselected_delta=dn-dc,minimal_gross=[a,b],minimum_cancelling_pairs=min(a,b),path=list(min(ps for ps in paths[v] if ps[0]+ps[1]==a and ps[2]+ps[3]==b)))
+                rows.append(dict(nominal_counts=[c1,c2],candidate_radii_count=len(radii),total_move_cap=k,down_cap=dl,up_cap=du,net_states=len(net),gross_states=len(gross),lost_states=len(lost),same_support=not lost,zero_net_lost=sum(v[0]==48 for v in lost),largest_minimum_cancelling_pairs=max((min(minima(v)) for v in lost),default=0),witness=witness))
+    assert len(rows)==len(nominal)*35
+    return dict(rows=rows,unique_nominal_count_pairs=len(nominal),candidate_rectangles=sum(map(len,nominal.values())),analytic_state_minimum_checks=analytic_checks,scope="ordinary synthetic selected/unselected move counts, exact enumeration and analytic per-state gross minima; no persons",phone_observed=False,causality_established=False)
+
+def analytic_fixed_net_count_intervals():
+    from fractions import Fraction as F
+    prior=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide;assert len(wide)==len(narrow)==48
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    nominal=set()
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};nominal.add((len(ids&wide),len(ids&narrow)))
+    rows=[];checks=0
+    def interval(lo,hi):return set(range(lo,hi+1)) if lo<=hi else set()
+    def wire(values):return [min(values),max(values)] if values else None
+    for c1,c2 in sorted(nominal):
+        for k in (0,2,4):
+            paths={}
+            for a in range(min(c1,k)+1):
+                for b in range(min(48-c1,k-a)+1):
+                    for c in range(min(c2,k-a-b)+1):
+                        for d in range(min(48-c2,k-a-b-c)+1):
+                            t=c+d-a-b;x=c-a
+                            paths.setdefault((t,x),[]).append((a+b,c+d))
+            for dl,du in itertools.product(range(k+1),repeat=2):
+                for t in range(-dl,du+1):
+                    # Finite stock, total move budget, then gross directional allowances.
+                    lo=max(-c1,t-(48-c2),-((k-t)//2));hi=min(c2,t+(48-c1),(k+t)//2)
+                    net=interval(lo,hi)
+                    gl=max(lo,-dl,t-du);gh=min(hi,t+dl,du);gross=interval(gl,gh)
+                    actual_net={x for (tt,x) in paths if tt==t}
+                    actual_gross={x for (tt,x),ps in paths.items() if tt==t and any(o<=dl and i<=du for o,i in ps)}
+                    assert net==actual_net and gross==actual_gross and gross<=net
+                    checks+=2
+                    rows.append(dict(nominal_counts=[c1,c2],total_move_cap=k,down_cap=dl,up_cap=du,net_delta=t,net_selected_delta_interval=wire(net),gross_selected_delta_interval=wire(gross),net_count=len(net),gross_count=len(gross),lost_count=len(net-gross),witness=min(net-gross) if net-gross else None))
+    assert len(rows)==153*len(nominal)
+    return dict(rows=rows,unique_nominal_pairs=len(nominal),interval_equality_checks=checks,scope="ordinary synthetic fixed net denominator changes and exact integer selected-count intervals, analytical vs direct enumeration, no persons",phone_observed=False,causality_established=False)
+
+def fixed_net_score_floor_intersections():
+    from fractions import Fraction as F
+    prior=analytic_fixed_net_count_intervals()["rows"]
+    floors=[("uniform_"+str(f),f,f) for f in (F(0),F(1,4),F(1,2),F(3,4),F(1))]+[("wide_high",F(3,4),F(1,4)),("narrow_high",F(1,4),F(3,4))]
+    def ceil(y):return -(-y.numerator//y.denominator)
+    def values(ab):return set(range(ab[0],ab[1]+1)) if ab is not None else set()
+    def wire(xs):return [min(xs),max(xs)] if xs else None
+    rows=[];checks=0;summary={}
+    for r in prior:
+        c1,c2=r["nominal_counts"];t=r["net_delta"]
+        n=values(r["net_selected_delta_interval"]);g=values(r["gross_selected_delta_interval"])
+        key=(c1,c2,r["total_move_cap"],r["down_cap"],r["up_cap"])
+        for label,f1,f2 in floors:
+            lo=ceil(f1*(48+t))-c1;hi=c2-ceil(f2*(48-t))
+            nu={x for x in n if lo<=x<=hi};gu={x for x in g if lo<=x<=hi}
+            en={x for x in n if F(c1+x,48+t)>=f1 and F(c2-x,48-t)>=f2}
+            eg={x for x in g if F(c1+x,48+t)>=f1 and F(c2-x,48-t)>=f2}
+            assert nu==en and gu==eg and gu<=nu
+            checks+=2
+            stats=summary.setdefault((*key,label),[0,0,0,0])
+            stats[0]+=len(n);stats[1]+=len(nu);stats[2]+=len(g);stats[3]+=len(gu)
+            rows.append([*key,t,label,lo,hi,wire(nu),wire(gu),len(n),len(nu),len(g),len(gu)])
+    packed=[]
+    for key,v in sorted(summary.items()):
+        n,ns,g,gs=v
+        assert gs<=ns and g<=n and g>0
+        packed.append([*key,*v,ns>0,gs>0,ns==n,gs==g])
+    assert len(rows)==1377*7 and len(packed)==315*7
+    return dict(columns=["N_selected1","N_selected2","total_move_cap","down_cap","up_cap","net_delta","floor_label","floor_x_min","floor_x_max","net_feasible_interval","gross_feasible_interval","net_support","net_satisfying","gross_support","gross_satisfying"],rows=rows,summary_columns=["N_selected1","N_selected2","total_move_cap","down_cap","up_cap","floor_label","net_support","net_satisfying","gross_support","gross_satisfying","net_possible","gross_possible","net_robust","gross_robust"],summary=packed,exact_rational_check_count=checks,scope="ordinary synthetic fixed net and two-cohort floor conjunction; analytic integer intersection vs exact rational enumeration, no persons",phone_observed=False,causality_established=False)
+
+def analytic_minimum_cost_recovery():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r242-next-lineage-scope-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="23a1069052d0f1bf7b1e23b029d0872cfa6b5d08"
+    ref=json.loads(raw)["directional_move_cap_thresholds"]["rows"]
+    prior=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};candidates.append((l,r,len(ids&wide),len(ids&narrow)))
+    summaries={tuple(z[:6]):z[6:] for z in fixed_net_score_floor_intersections()["summary"]}
+    assert len(summaries)==2205
+    rows=[];checks=0
+    for old in ref:
+        lc,uc=old["unit_costs"];k=old["total_move_cap"];dl=old["down_cap"];du=old["up_cap"];label=old["floor_label"]
+        modes=[]
+        for idx,mode in enumerate(("possible","robust")):
+            for support in ("net","gross"):
+                eligible=[]
+                for l,r,c1,c2 in candidates:
+                    z=summaries[c1,c2,k,dl,du,label]
+                    ok=z[4+idx*2+(support=="gross")]
+                    if ok:eligible.append((lc*l+uc*r,-c1-c2,l,r,c1,c2,z))
+                assert eligible
+                best=min(eligible,key=lambda v:v[:6]);cost,_,l,r,c1,c2,z=best
+                tied=sum(x[0]==cost for x in eligible);higher=[x[0] for x in eligible if x[0]>cost];gap=min(higher)-cost if higher else None
+                if support=="gross":
+                    v=old[mode]
+                    assert str(cost)==v["cost"] and list(map(str,(l,r)))==v["radii"] and [c1,c2]==v["nominal_counts"]
+                    assert z[2]==v["state_count"] and z[3]==v["satisfying_state_count"]
+                else:
+                    assert str(cost)==old["net_costs"][idx]
+                checks+=1
+                modes.append([str(cost),str(l),str(r),c1,c2,z[0 if support=="net" else 2],z[1 if support=="net" else 3],len(eligible),tied,str(gap) if gap is not None else None])
+        rows.append([lc,uc,label,k,dl,du,*modes])
+    assert len(rows)==1225 and checks==4900
+    return dict(columns=["lower_unit_cost","upper_unit_cost","floor_label","total_move_cap","down_cap","up_cap","net_possible","gross_possible","net_robust","gross_robust"],mode_columns=["cost","lower_radius","upper_radius","nominal_selected1","nominal_selected2","state_count","satisfying_count","eligible_rectangles","cost_tie_count","next_distinct_cost_gap"],rows=rows,prior_archive_blob=blob,prior_archive_commit="c62838fdfc28bfdbc0a03e82aa3c173f597851d7",threshold_match_count=checks,scope="ordinary synthetic analytical interval decision minima versus immutable actual R242 archived enumeration, no persons",phone_observed=False,causality_established=False)
+
+def continuous_cost_ratio_optimal_intervals():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r246-next-scope-ancestry-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="b824105032b60396d057041a106a1631e73952d2"
+    ref=json.loads(raw)["analytic_minimum_cost_recovery"]["rows"]
+    prior=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(prior)]
+    wide={i for i,z in enumerate(prior) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(prior)))-wide
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};candidates.append((l,r,len(ids&wide),len(ids&narrow)))
+    summaries={tuple(z[:6]):z[6:] for z in fixed_net_score_floor_intersections()["summary"]}
+    old={}
+    for v in ref:old.setdefault(tuple(v[2:6]),[]).append(v)
+    rows=[];checks=0
+    for (label,k,dl,du),refs in sorted(old.items()):
+        for idx,mode in enumerate(("net_possible","gross_possible","net_robust","gross_robust")):
+            eligible=[(l,r,c1,c2) for l,r,c1,c2 in candidates if summaries[c1,c2,k,dl,du,label][4+idx]]
+            intervals=[]
+            for l,r,c1,c2 in eligible:
+                lo,hi=F(1,4),F(4);ok=True
+                for a,b,_,_ in eligible:
+                    slope=l-a;rhs=b-r
+                    if slope>0:hi=min(hi,rhs/slope)
+                    elif slope<0:lo=max(lo,rhs/slope)
+                    elif rhs<0:ok=False
+                if ok and lo<=hi:intervals.append((l,r,c1,c2,lo,hi))
+            endpoints=sorted({F(1,4),F(4)}|{z for v in intervals for z in v[4:]})
+            probes=sorted(set(endpoints)|{(a+b)/2 for a,b in zip(endpoints,endpoints[1:])})
+            for q in probes:
+                val=min(q*l+r for l,r,_,_ in eligible)
+                actual={(l,r,c1,c2) for l,r,c1,c2 in eligible if q*l+r==val}
+                predicted={(l,r,c1,c2) for l,r,c1,c2,lo,hi in intervals if lo<=q<=hi}
+                assert actual==predicted and actual;checks+=1
+            for v in refs:
+                lc,uc=v[:2];q=F(lc,uc);best=min((q*l+r,-c1-c2,l,r,c1,c2) for l,r,c1,c2 in eligible)
+                assert str(best[0]*uc)==v[6+idx][0] and list(map(str,best[2:4]))==v[6+idx][1:3]
+            rows.append(dict(floor_label=label,total_move_cap=k,down_cap=dl,up_cap=du,mode=mode,eligible_count=len(eligible),intervals=[[str(l),str(r),c1,c2,str(lo),str(hi)] for l,r,c1,c2,lo,hi in intervals],breakpoints=list(map(str,endpoints)),probe_count=len(probes),discrete_checks=len(refs)))
+    assert len(rows)==980
+    return dict(rows=rows,interval_columns=["lower_radius","upper_radius","nominal1","nominal2","ratio_min","ratio_max"],ratio_scope=["1/4","4"],exact_probe_checks=checks,prior_archive_blob=blob,scope="ordinary synthetic continuous relative cost sensitivity, exact rational inequalities, no persons",phone_observed=False,causality_established=False)
+
+def minimax_ratio_regret():
+    from fractions import Fraction as F
+    prior=continuous_cost_ratio_optimal_intervals()["rows"]
+    raw=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(raw)]
+    wide={i for i,z in enumerate(raw) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(raw)))-wide
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    candidates=[]
+    for l,r in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=r for a,b in vs)};candidates.append((l,r,len(ids&wide),len(ids&narrow)))
+    summaries={tuple(z[:6]):z[6:] for z in fixed_net_score_floor_intersections()["summary"]}
+    rows=[];checks=0
+    for p in prior:
+        label,k,dl,du,mode=(p[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))
+        idx=("net_possible","gross_possible","net_robust","gross_robust").index(mode)
+        eligible=[(l,r,c1,c2) for l,r,c1,c2 in candidates if summaries[c1,c2,k,dl,du,label][4+idx]]
+        previous=None
+        for lo,hi in ((F(1,4),F(4)),(F(1,2),F(2)),(F(3,4),F(5,4))):
+            knots=sorted({lo,hi}|{F(x) for x in p["breakpoints"] if lo<F(x)<hi})
+            probes=sorted(set(knots)|{(a+b)/2 for a,b in zip(knots,knots[1:])})
+            opt={q:min(q*l+r for l,r,_,_ in eligible) for q in probes}
+            vals=[]
+            for l,r,c1,c2 in eligible:
+                losses=[q*l+r-opt[q] for q in probes]
+                worst=max(lo*l+r-opt[lo],hi*l+r-opt[hi])
+                assert max(losses)==worst;checks+=1
+                vals.append((worst,-c1-c2,l,r,c1,c2,lo*l+r-opt[lo],hi*l+r-opt[hi]))
+            best=min(vals);v,_,l,r,c1,c2,a,b=best
+            if previous is not None:assert v<=previous
+            previous=v
+            ties=sum(x[0]==v for x in vals)
+            rows.append(dict(floor_label=label,total_move_cap=k,down_cap=dl,up_cap=du,mode=mode,ratio_band=list(map(str,(lo,hi))),regret=str(v),chosen=[str(l),str(r),c1,c2],endpoint_regrets=list(map(str,(a,b))),tie_count=ties,eligible_count=len(eligible),probe_count=len(probes)))
+    assert len(rows)==2940
+    return dict(rows=rows,endpoint_max_checks=checks,scope="ordinary synthetic normalized cost regret over nested uncertain ratio bands, not real money or persons",phone_observed=False,causality_established=False)
+
+def zero_regret_ratio_width():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r248-next-chain-scope-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="73e090b29b433b286adba203e64d0fe7fde263dd"
+    previous=json.loads(raw)["minimax_ratio_regret"]["rows"]
+    prior=continuous_cost_ratio_optimal_intervals()["rows"]
+    key=lambda p:tuple(p[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))
+    old={}
+    for p in previous:old.setdefault(key(p),[]).append(p)
+    rows=[];checks=0
+    for p in prior:
+        intervals=[(F(l),F(r),c1,c2,F(a),F(b)) for l,r,c1,c2,a,b in p["intervals"]]
+        for v in old[key(p)]:
+            lo,hi=map(F,v["ratio_band"])
+            assert any(a<=lo and hi<=b for l,r,c1,c2,a,b in intervals)==(F(v["regret"])==0)
+            checks+=1
+        for center in (F(1,2),F(1),F(2)):
+            options=[(min(center-a,b-center),b-a,-c1-c2,l,r,c1,c2,a,b) for l,r,c1,c2,a,b in intervals if a<=center<=b]
+            assert options
+            rad=max(z[0] for z in options)
+            best=min(z for z in options if z[0]==rad);_,_,_,l,r,c1,c2,a,b=best
+            assert a<=center-rad<=center+rad<=b
+            assert not any(lo<=center-rad and center+rad<=hi and min(center-lo,hi-center)>rad for _,_,_,_,lo,hi in intervals)
+            domain=min(center-F(1,4),F(4)-center)
+            rows.append(dict(floor_label=p["floor_label"],total_move_cap=p["total_move_cap"],down_cap=p["down_cap"],up_cap=p["up_cap"],mode=p["mode"],center=str(center),radius=str(rad),band=list(map(str,(center-rad,center+rad))),chosen=[str(l),str(r),c1,c2],optimal_interval=list(map(str,(a,b))),domain_limited=rad==domain,tie_count=sum(z[0]==rad for z in options)))
+    assert len(rows)==2940 and checks==2940
+    return dict(rows=rows,prior_zero_regret_checks=checks,prior_archive_blob=blob,scope="ordinary synthetic largest symmetric additive zero-regret ratio radius about predeclared center; exact closed intervals, no persons",phone_observed=False,causality_established=False)
+
+def multiplicative_zero_regret_width():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r249-next-scope-lineage-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="0aee0dd475166eacf6e15b3bbf5046cb0925a31a"
+    prior=json.loads(raw)["zero_regret_ratio_width"]["rows"]
+    envelopes=continuous_cost_ratio_optimal_intervals()["rows"]
+    key=lambda p:tuple(p[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))
+    lookup={key(p):p for p in envelopes};rows=[];checks=0
+    for p in prior:
+        c=F(p["center"]);r=F(p["radius"])
+        intervals=[(F(l),F(u),c1,c2,F(a),F(b)) for l,u,c1,c2,a,b in lookup[key(p)]["intervals"]]
+        opts=[(min(c/a,b/c),b-a,-c1-c2,l,u,c1,c2,a,b) for l,u,c1,c2,a,b in intervals if a<=c<=b]
+        factor=max(x[0] for x in opts);_,_,_,l,u,c1,c2,a,b=min(x for x in opts if x[0]==factor)
+        assert a<=c/factor<=c*factor<=b
+        assert (factor==1)==(r==0)
+        assert c*(1-1/factor)<=r<c and factor>=1+r/c
+        checks+=3
+        chosen=[str(l),str(u),c1,c2]
+        rows.append(dict(floor_label=p["floor_label"],total_move_cap=p["total_move_cap"],down_cap=p["down_cap"],up_cap=p["up_cap"],mode=p["mode"],center=str(c),factor=str(factor),band=list(map(str,(c/factor,c*factor))),chosen=chosen,optimal_interval=list(map(str,(a,b))),additive_radius=str(r),additive_chosen=p["chosen"],changed_choice=chosen!=p["chosen"],domain_limited=factor==min(c/F(1,4),F(4)/c),tie_count=sum(x[0]==factor for x in opts)))
+    assert len(rows)==2940 and checks==8820
+    return dict(rows=rows,exact_comparator_checks=checks,prior_archive_blob=blob,scope="ordinary synthetic exact multiplicative zero-regret width and additive containment comparator, no persons",phone_observed=False,causality_established=False)
+
+def randomized_minimax_ratio_regret():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r248-next-chain-scope-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="73e090b29b433b286adba203e64d0fe7fde263dd"
+    prior=json.loads(raw)["minimax_ratio_regret"]["rows"]
+    r=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(r)]
+    wide={i for i,z in enumerate(r) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(r)))-wide
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    candidates=[]
+    for l,u in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=u for a,b in vs)};candidates.append((l,u,len(ids&wide),len(ids&narrow)))
+    summaries={tuple(z[:6]):z[6:] for z in fixed_net_score_floor_intersections()["summary"]}
+    rows=[];checks=0
+    for old in prior:
+        label,k,dl,du,mode=(old[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))
+        idx=("net_possible","gross_possible","net_robust","gross_robust").index(mode)
+        eligible=[(l,u,c1,c2) for l,u,c1,c2 in candidates if summaries[c1,c2,k,dl,du,label][4+idx]]
+        lo,hi=map(F,old["ratio_band"])
+        olo=min(lo*l+u for l,u,_,_ in eligible);ohi=min(hi*l+u for l,u,_,_ in eligible)
+        loss=[(lo*l+u-olo,hi*l+u-ohi) for l,u,_,_ in eligible]
+        pure=min(max(x) for x in loss);assert pure==F(old["regret"])
+        options=[(max(x),i,i,F(1),*x) for i,x in enumerate(loss)]
+        for i,j in itertools.combinations(range(len(loss)),2):
+            a,b=loss[i];c,d=loss[j];den=(a-b)-(c-d)
+            if den:
+                p=(d-c)/den
+                if 0<p<1:
+                    x=p*a+(1-p)*c;y=p*b+(1-p)*d
+                    assert x==y
+                    options.append((max(x,y),i,j,p,x,y));checks+=1
+        value,i,j,p,x,y=min(options)
+        assert value<=pure
+        # A nonnegative convex mixture of the two endpoint losses is a lower bound
+        # for all distributions; obtain a supporting dual alpha by linear inequalities.
+        low,high=F(0),F(1)
+        for a,b in loss:
+            slope=a-b;rhs=value-b
+            if slope>0:low=max(low,rhs/slope)
+            elif slope<0:high=min(high,rhs/slope)
+            else:assert b>=value
+        assert low<=high
+        alpha=low;assert min(alpha*a+(1-alpha)*b for a,b in loss)==value
+        wire=lambda v:[str(v[0]),str(v[1]),v[2],v[3]]
+        rows.append(dict(floor_label=label,total_move_cap=k,down_cap=dl,up_cap=du,mode=mode,ratio_band=old["ratio_band"],pure_regret=str(pure),mixed_regret=str(value),improvement=str(pure-value),first=wire(eligible[i]),second=wire(eligible[j]),first_probability=str(p),endpoint_expected_regrets=list(map(str,(x,y))),dual_endpoint_weight=str(alpha),eligible_count=len(eligible),candidate_pair_crossings=len(options)-len(loss)))
+    assert len(rows)==2940
+    return dict(rows=rows,pair_crossing_checks=checks,dual_certificates=len(rows),prior_archive_blob=blob,scope="ordinary synthetic expected normalized cost comparator only, exact two-action convex combination and dual supporting lower bound; not actual randomized deployment or persons",phone_observed=False,causality_established=False)
+
+def finite_probability_grid_regret():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r251-next-scope-anchor-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="69985b8504f8449e680f64ab4c6206b263490143"
+    prior=json.loads(raw)["randomized_minimax_ratio_regret"]["rows"]
+    r=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(r)]
+    wide={i for i,z in enumerate(r) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(r)))-wide
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    candidates=[]
+    for l,u in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=u for a,b in vs)};candidates.append((l,u,len(ids&wide),len(ids&narrow)))
+    summaries={tuple(z[:6]):z[6:] for z in fixed_net_score_floor_intersections()["summary"]}
+    rows=[];checks=0
+    for old in prior:
+        label,k,dl,du,mode=(old[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))
+        idx=("net_possible","gross_possible","net_robust","gross_robust").index(mode)
+        eligible=[(l,u,c1,c2) for l,u,c1,c2 in candidates if summaries[c1,c2,k,dl,du,label][4+idx]]
+        lo,hi=map(F,old["ratio_band"]);olo=min(lo*l+u for l,u,_,_ in eligible);ohi=min(hi*l+u for l,u,_,_ in eligible)
+        loss=[(lo*l+u-olo,hi*l+u-ohi) for l,u,_,_ in eligible]
+        pure=F(old["pure_regret"]);mixed=F(old["mixed_regret"]);assert pure==min(max(x) for x in loss)
+        previous=pure
+        for n in (2,4,8,16):
+            opts=[(max(x),max(x),i,i,n,*x) for i,x in enumerate(loss)]
+            for i,j in itertools.combinations(range(len(loss)),2):
+                a,b=loss[i];c,d=loss[j]
+                for k0 in range(1,n):
+                    p=F(k0,n);x=p*a+(1-p)*c;y=p*b+(1-p)*d
+                    opts.append((max(x,y),max(a,b,c,d),i,j,k0,x,y));checks+=1
+            best=min(opts);value,realized,i,j,k0,x,y=best
+            assert mixed<=value<=previous and realized>=pure
+            assert min(v[1] for v in opts)==pure
+            previous=value
+            wire=lambda v:[str(v[0]),str(v[1]),v[2],v[3]]
+            rows.append([label,k,dl,du,mode,*old["ratio_band"],n,str(pure),str(mixed),str(value),str(value-mixed),str(realized),wire(eligible[i]),wire(eligible[j]),str(F(k0,n)),str(x),str(y)])
+    assert len(rows)==11760
+    return dict(columns=["floor_label","total_move_cap","down_cap","up_cap","mode","ratio_lo","ratio_hi","denominator","pure_regret","continuous_mixed_regret","grid_expected_regret","grid_gap","worst_realized_regret","first","second","first_probability","expected_lo_regret","expected_hi_regret"],rows=rows,pair_grid_evaluations=checks,prior_archive_blob=blob,scope="ordinary synthetic two-candidate probability grids, exact expected regret versus worst positive-support realization; not arbitrary multi-action grid or deployed policy",phone_observed=False,causality_established=False)
+
+def finite_grid_quantization_bound():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    base=Path(__file__).resolve().parent.parent/"results"
+    def read(name,expected):
+        raw=(base/name).read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==expected
+        return json.loads(raw)
+    prior=read("scm-gate002-r251-next-scope-anchor-bands.json","69985b8504f8449e680f64ab4c6206b263490143")["randomized_minimax_ratio_regret"]["rows"]
+    files={2:"79b7fe9e3e8a52c7ebaf08805dcd2078fe073de0",4:"8ea7b11aec6167f038c6693b571d305b8d4699c6",8:"aff459d164d5236d62c193525c905f24604f96cc",16:"e199289a748605947e318bd52f06e9723b20b734"}
+    rows=[];checks=0
+    for n,blob in files.items():
+        grid=read(f"scm-gate002-r252-next-anchor-scope-bands{n}.json",blob)["finite_probability_grid_regret"]["rows"]
+        assert len(grid)==len(prior)
+        for old,g in zip(prior,grid):
+            label,k,dl,du,mode=(old[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))
+            assert g[:8]==[label,k,dl,du,mode,*old["ratio_band"],n]
+            lo,hi=map(F,old["ratio_band"]);l1,u1=map(F,old["first"][:2]);l2,u2=map(F,old["second"][:2])
+            p=F(old["first_probability"]);v=F(old["mixed_regret"]);a,b=map(F,old["endpoint_expected_regrets"])
+            d1=lo*(l1-l2)+u1-u2;d2=hi*(l1-l2)+u1-u2
+            lipschitz=max(abs(d1),abs(d2))
+            j=(p*n).numerator//(p*n).denominator;nearest=sorted({F(j,n),F(min(n,j+1),n)})
+            test=[(max(a+(q-p)*d1,b+(q-p)*d2),q) for q in nearest]
+            rounded,q=min(test);actual=F(g[10]);gap=actual-v;bound=lipschitz/F(2*n)
+            assert v<=actual<=rounded<=v+bound
+            assert gap<=bound and ((p*n).denominator!=1 or gap==0)
+            checks+=3
+            rows.append([label,k,dl,du,mode,str(lo),str(hi),n,str(p),str(q),str(v),str(actual),str(rounded),str(gap),str(rounded-v),str(bound),str(lipschitz),str(d1),str(d2)])
+    assert len(rows)==11760
+    return dict(columns=["floor_label","total_move_cap","down_cap","up_cap","mode","ratio_lo","ratio_hi","denominator","continuous_p","rounded_p","continuous_regret","grid_optimum","rounded_pair_regret","grid_gap","rounding_gap","uniform_bound","lipschitz","lo_slope","hi_slope"],rows=rows,exact_bound_checks=checks,prior_archive_blobs=files,scope="ordinary synthetic probability quantization using exact rational nearest-grid rounding and Lipschitz envelope, not persons or deployed policy",phone_observed=False,causality_established=False)
+
+def asymmetric_endpoint_loss():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r251-next-scope-anchor-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="69985b8504f8449e680f64ab4c6206b263490143"
+    prior=json.loads(raw)["randomized_minimax_ratio_regret"]["rows"]
+    r=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(r)]
+    wide={i for i,z in enumerate(r) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(r)))-wide
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    candidates=[]
+    for l,u in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=u for a,b in vs)};candidates.append((l,u,len(ids&wide),len(ids&narrow)))
+    summaries={tuple(z[:6]):z[6:] for z in fixed_net_score_floor_intersections()["summary"]}
+    rows=[];checks=0
+    for old in prior:
+        label,k,dl,du,mode=(old[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))
+        idx=("net_possible","gross_possible","net_robust","gross_robust").index(mode)
+        eligible=[(l,u,c1,c2) for l,u,c1,c2 in candidates if summaries[c1,c2,k,dl,du,label][4+idx]]
+        lo,hi=map(F,old["ratio_band"])
+        olo=min(lo*l+u for l,u,_,_ in eligible);ohi=min(hi*l+u for l,u,_,_ in eligible)
+        for weight_lo,weight_hi in ((1,1),(1,2),(2,1)):
+            loss=[(weight_lo*(lo*l+u-olo),weight_hi*(hi*l+u-ohi)) for l,u,_,_ in eligible]
+            pure=min(max(x) for x in loss)
+            if weight_lo==weight_hi==1:assert pure==F(old["pure_regret"])
+            options=[(max(x),i,i,F(1),*x) for i,x in enumerate(loss)]
+            for i,j in itertools.combinations(range(len(loss)),2):
+                a,b=loss[i];c,d=loss[j];den=(a-b)-(c-d)
+                if den:
+                    p=(d-c)/den
+                    if 0<p<1:
+                        x=p*a+(1-p)*c;y=p*b+(1-p)*d
+                        assert x==y
+                        options.append((max(x,y),i,j,p,x,y));checks+=1
+            value,i,j,p,x,y=min(options)
+            assert value<=pure
+            if weight_lo==weight_hi==1:assert value==F(old["mixed_regret"])
+            # A nonnegative convex mixture of the two endpoint losses is a lower bound
+            # for all distributions; obtain a supporting dual alpha by linear inequalities.
+            low,high=F(0),F(1)
+            for a,b in loss:
+                slope=a-b;rhs=value-b
+                if slope>0:low=max(low,rhs/slope)
+                elif slope<0:high=min(high,rhs/slope)
+                else:assert b>=value
+            assert low<=high
+            alpha=low;assert min(alpha*a+(1-alpha)*b for a,b in loss)==value
+            wire=lambda v:[str(v[0]),str(v[1]),v[2],v[3]]
+            rows.append(dict(floor_label=label,total_move_cap=k,down_cap=dl,up_cap=du,mode=mode,ratio_band=old["ratio_band"],weights=[weight_lo,weight_hi],pure_regret=str(pure),mixed_regret=str(value),improvement=str(pure-value),first=wire(eligible[i]),second=wire(eligible[j]),first_probability=str(p),endpoint_expected_regrets=list(map(str,(x,y))),dual_endpoint_weight=str(alpha),eligible_count=len(eligible),candidate_pair_crossings=len(options)-len(loss)))
+    assert len(rows)==8820
+    return dict(rows=rows,pair_crossing_checks=checks,dual_certificates=len(rows),prior_archive_blob=blob,scope="ordinary synthetic asymmetric endpoint penalties on expected normalized regret, exact two-action mix and supporting dual, not actual deployment or persons",phone_observed=False,causality_established=False)
+def continuous_penalty_ratio():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    base=Path(__file__).resolve().parent.parent/"results"
+    pins={"11":"5b97878494259424306b3e4f2417e16eb436dabb","12":"e7e37be6377acc69e152548a6b9073cd3e0e482f","21":"4175f6a3f4cdd32ff8bbbc2ca97b89091d2129a8"}
+    refs={}
+    key=lambda p:tuple(p[x] for x in ("floor_label","total_move_cap","down_cap","up_cap","mode"))+tuple(p["ratio_band"])
+    for tag,blob in pins.items():
+        raw=(base/f"scm-gate002-r254-next-chain-lineage-bands{tag}.json").read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==blob
+        refs[tag]={key(p):p for p in json.loads(raw)["asymmetric_endpoint_loss"]["rows"]}
+    r=asymmetric_corridor_pareto()["rows"]
+    profiles=[(i,[tuple(map(F,v["radii"])) for v in z["pareto"]]) for i,z in enumerate(r)]
+    wide={i for i,z in enumerate(r) if abs(F(z["weight_endpoints"][1])-F(z["weight_endpoints"][0]))==F(3,5)}
+    narrow=set(range(len(r)))-wide
+    L=sorted({F(0)}|{v[0] for _,vs in profiles for v in vs});R=sorted({F(0)}|{v[1] for _,vs in profiles for v in vs})
+    candidates=[]
+    for l,u in itertools.product(L,R):
+        ids={i for i,vs in profiles if any(a<=l and b<=u for a,b in vs)};candidates.append((l,u,len(ids&wide),len(ids&narrow)))
+    summaries={tuple(z[:6]):z[6:] for z in fixed_net_score_floor_intersections()["summary"]}
+    rows=[];checks=0;sample_checks=0
+    for z,old in refs["11"].items():
+        label,k,dl,du,mode,los,his=z;lo,hi=map(F,(los,his))
+        idx=("net_possible","gross_possible","net_robust","gross_robust").index(mode)
+        eligible=[(l,u,c1,c2) for l,u,c1,c2 in candidates if summaries[c1,c2,k,dl,du,label][4+idx]]
+        olo=min(lo*l+u for l,u,_,_ in eligible);ohi=min(hi*l+u for l,u,_,_ in eligible)
+        loss=[(lo*l+u-olo,hi*l+u-ohi) for l,u,_,_ in eligible]
+        edges=[]
+        if (F(0),F(0)) in loss:
+            i=loss.index((F(0),F(0)));edges=[(i,i,F(1,2),F(2))]
+        else:
+            for i,j in itertools.permutations(range(len(loss)),2):
+                a,b=loss[i];c,d=loss[j]
+                if not (a<c and b>d):continue
+                beta=(b-d)/(c-a+b-d)
+                v=beta*a+(1-beta)*b
+                if any(beta*x+(1-beta)*y<v for x,y in loss):continue
+                lower=max(F(1,2),d/c)
+                upper=min(F(2),b/a) if a else F(2)
+                if lower<=upper:edges.append((i,j,lower,upper))
+        assert edges
+        def mix(i,j,t):
+            a,b=loss[i];c,d=loss[j]
+            if i==j:return F(0),F(1)
+            p=(t*c-d)/(b-d+t*(c-a));assert 0<=p<=1
+            return t*(p*a+(1-p)*c),p
+        points=sorted({F(1,2),F(2)}|{x for e in edges for x in e[2:]})
+        probes=sorted(set(points)|{(a+b)/2 for a,b in zip(points,points[1:])}|{F(1)})
+        for t in probes:
+            pred=[mix(i,j,t)[0] for i,j,a,b in edges if a<=t<=b];assert pred and len(set(pred))==1
+            vals=[max(t*a,b) for a,b in loss]
+            for i,j in itertools.combinations(range(len(loss)),2):
+                a,b=loss[i];c,d=loss[j];den=t*(a-c)-(b-d)
+                if den:
+                    p=(d-t*c)/den
+                    if 0<p<1:vals.append(max(t*(p*a+(1-p)*c),p*b+(1-p)*d))
+            assert min(vals)==pred[0];checks+=1
+            for tag,ratio,scale in (("11",F(1),1),("12",F(1,2),2),("21",F(2),1)):
+                if t==ratio:assert pred[0]*scale==F(refs[tag][z]["mixed_regret"]);sample_checks+=1
+        wire=lambda v:[str(v[0]),str(v[1]),v[2],v[3]]
+        rows.append(dict(floor_label=label,total_move_cap=k,down_cap=dl,up_cap=du,mode=mode,ratio_band=[los,his],eligible_count=len(eligible),segments=[[wire(eligible[i]),wire(eligible[j]),list(map(str,loss[i])),list(map(str,loss[j])),str(a),str(b)] for i,j,a,b in edges],breakpoints=list(map(str,points)),probe_count=len(probes)))
+    assert len(rows)==2940 and sample_checks==8820
+    return dict(rows=rows,segment_columns=["first","second","first_unweighted_endpoint_losses","second_unweighted_endpoint_losses","penalty_ratio_min","penalty_ratio_max"],penalty_ratio_domain=["1/2","2"],exact_probe_checks=checks,prior_sample_checks=sample_checks,prior_archive_blobs=pins,scope="ordinary synthetic endpoint penalty ratio lower convex hull segments, exact expected regret; no actual deployment or persons",phone_observed=False,causality_established=False)
+
+def fixed_mixture_penalty_uncertainty():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    base=Path(__file__).resolve().parent.parent/"results"
+    pins={"wide":"113c11065178cf53a6a0f67fa9ecacd80ca40322","middle":"4cdcd38c01fbd104c1fcc5a4427b10cb0ef18f7f","narrow":"224aaaa47d32bdfef2476866be3a86713cabb78c"}
+    prior=[]
+    for tag,blob in pins.items():
+        raw=(base/f"scm-gate002-r255-next-lineage-scope-bands{tag}.json").read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==blob
+        prior+=json.loads(raw)["continuous_penalty_ratio"]["rows"]
+    rows=[];checks=0
+    for r in prior:
+        assert len(r["segments"])==1
+        A,B,loss_A,loss_B,tlo,thi=r["segments"][0];a,b=map(F,loss_A);c,d=map(F,loss_B)
+        assert [tlo,thi]==["1/2","2"]
+        assert a==d==0 and ((b==c==0) or (b>0 and c>0))
+        def informed(t):
+            return t*b*c/(b+t*c) if b+c else F(0)
+        for lo,hi in ((F(1,2),F(2)),(F(3,4),F(5,4)),(F(1),F(2))):
+            vlo,vhi=informed(lo),informed(hi)
+            # For fixed p on A, expected losses are X=(1-p)c, Y=p*b.
+            # Any nonnegative feasible loss pair is weakly dominated by a point on
+            # this certified axis-intercept supporting segment.
+            # Informed value increasing and concave: max regret excess is at endpoints.
+            lines=[(-lo*c,lo*c-vlo), (b,-vlo),(-hi*c,hi*c-vhi),(b,-vhi)]
+            options={F(0),F(1)}
+            for (u,v),(x,y) in itertools.combinations(lines,2):
+                if u!=x:
+                    p=(y-v)/(u-x)
+                    if 0<=p<=1:options.add(p)
+            excess,p=min((max(u*p+v for u,v in lines),p) for p in options)
+            x,y=(1-p)*c,p*b
+            endpoint=[max(t*x,y)-informed(t) for t in (lo,hi)]
+            assert max(endpoint)==excess and excess>=0
+            assert all(max(t*x,y)-informed(t)<=excess for t in (lo,(lo+hi)/2,hi))
+            absolute_p=hi*c/(b+hi*c) if b+c else F(0)
+            absolute=informed(hi)
+            assert max(hi*(1-absolute_p)*c,absolute_p*b)==absolute
+            checks+=3
+            rows.append(dict(floor_label=r["floor_label"],total_move_cap=r["total_move_cap"],down_cap=r["down_cap"],up_cap=r["up_cap"],mode=r["mode"],ratio_band=r["ratio_band"],penalty_uncertainty=list(map(str,(lo,hi))),first=A,second=B,loss_A=loss_A,loss_B=loss_B,informed_endpoints=list(map(str,(vlo,vhi))),absolute_fixed_p=str(absolute_p),absolute_worst=str(absolute),informed_worst=str(vhi),excess_fixed_p=str(p),excess_worst=str(excess),excess_endpoints=list(map(str,endpoint)),candidate_probability_count=len(options)))
+    assert len(rows)==8820 and checks==26460
+    return dict(rows=rows,exact_checks=checks,prior_archive_blobs=pins,scope="ordinary synthetic fixed mixture vs informed penalty ratio; absolute worst and worst excess over informed are distinct, no actual deployment or persons",phone_observed=False,causality_established=False)
+
+def finite_penalty_excess_grid():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    base=Path(__file__).resolve().parent.parent/"results"
+    pins={"wide":"15f5d8c41082799cd2f8827fb156cb713d9d91d1","middle":"6c3f4c664487a1fc87bef71315f5c636613d63e5","narrow":"ef25509f4df840d1b66fef3d74f150a426fad10d"}
+    prior=[]
+    for tag,blob in pins.items():
+        raw=(base/f"scm-gate002-r256-next-scope-anchor-bands{tag}.json").read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==blob
+        prior+=json.loads(raw)["fixed_mixture_penalty_uncertainty"]["rows"]
+    rows=[];checks=0;evals=0
+    for r in prior:
+        a,b=map(F,r["loss_A"]);c,d=map(F,r["loss_B"]);L,H=map(F,r["penalty_uncertainty"])
+        assert a==d==0
+        pL=L*c/(b+L*c) if b+c else F(0);pH=H*c/(b+H*c) if b+c else F(0)
+        VL=b*pL;VH=b*pH
+        pstar=(H*c+VL-VH)/(b+H*c) if b+c else F(0)
+        e=pH*(VH-VL)
+        assert pstar==F(r["excess_fixed_p"]) and e==F(r["excess_worst"])
+        prev=None;grid=[]
+        def excess(p):return max(max(L*(1-p)*c,p*b)-VL,max(H*(1-p)*c,p*b)-VH)
+        for n in (2,4,8,16):
+            v,p=min((excess(F(j,n)),F(j,n)) for j in range(n+1));evals+=n+1
+            j=(pstar*n).numerator//(pstar*n).denominator
+            bound=max(b,H*c)/F(2*n);near,q=min((excess(x),x) for x in {F(j,n),F(min(n,j+1),n)})
+            assert near==v and e<=v<=e+bound
+            if prev is not None:assert v<=prev
+            prev=v;checks+=3
+            grid.append([n,str(p),str(v),str(v-e),str(bound),str(q)])
+        rows.append([r["floor_label"],r["total_move_cap"],r["down_cap"],r["up_cap"],r["mode"],*r["ratio_band"],*r["penalty_uncertainty"],str(pstar),str(e),grid])
+    assert len(rows)==8820 and checks==105840
+    return dict(columns=["floor_label","total_move_cap","down_cap","up_cap","mode","ratio_lo","ratio_hi","penalty_lo","penalty_hi","continuous_p","continuous_excess","grids"],grid_columns=["denominator","best_p","finite_excess","gap","lipschitz_bound","adjacent_best_p"],rows=rows,exact_grid_checks=checks,grid_evaluations=evals,prior_archive_blobs=pins,scope="ordinary synthetic axis edge finite probability excess comparator, exact closed form and uniform bound; no deployed policy or persons",phone_observed=False,causality_established=False)
+
+def exact_grid_probability_threshold():
+    import hashlib,math
+    from pathlib import Path
+    from collections import Counter
+    from fractions import Fraction as F
+    base=Path(__file__).resolve().parent.parent/"results"
+    pins={"wide":"f1310d4a6d0ee961df6042b2df8da2e931808810","middle":"2d0efad3bb12c3c633427f27c54bfd15dd48a6e8","narrow":"db92ec769d1a37e13f7f230e6226edb578e6df7e"}
+    rows=[];summary=[];checks=0;global_step=1
+    for tag,blob in pins.items():
+        raw=(base/f"scm-gate002-r257-next-anchor-lineage-bands{tag}.json").read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==blob
+        prior=json.loads(raw)["finite_penalty_excess_grid"]["rows"]
+        hist=Counter();step=1
+        for r in prior:
+            p=F(r[9]);e=F(r[10]);d=p.denominator
+            assert math.gcd(p.numerator,d)==1 and (d==1)==(e==0)
+            hist[d]+=1;step=math.lcm(step,d)
+            for g in r[11]:
+                n=g[0];assert (F(g[3])==0)==(n%d==0);checks+=1
+            probes=[max(1,d-1),d,d+1,2*d]
+            aligned=[n%d==0 for n in probes]
+            assert aligned[1] and aligned[3] and (aligned[0] and aligned[2])==(d==1)
+            checks+=4
+            rows.append([*r[:9],str(p),str(e),d,probes,aligned])
+        assert len(prior)==2940 and all(step%d==0 for d in hist)
+        # Remove each prime factor once; at least one required denominator then fails.
+        factors=[];v=step;t=2
+        while t*t<=v:
+            if v%t==0:
+                factors.append(t)
+                while v%t==0:v//=t
+            t+=1
+        if v>1:factors.append(v)
+        cert=[[str(f),next(d for d in sorted(hist) if (step//f)%d)] for f in factors]
+        summary.append(dict(band=tag,denominator_histogram=[[d,hist[d]] for d in sorted(hist)],common_exact_denominator=str(step),prime_minimality_witnesses=cert))
+        global_step=math.lcm(global_step,step)
+    assert len(rows)==8820 and checks==70560
+    assert all(global_step%int(x["common_exact_denominator"])==0 for x in summary)
+    return dict(columns=["floor_label","total_move_cap","down_cap","up_cap","mode","ratio_lo","ratio_hi","penalty_lo","penalty_hi","closed_form_p","continuous_excess","minimum_exact_grid_denominator","probe_denominators","probe_alignment"],rows=rows,band_summary=summary,global_exact_denominator=str(global_step),exact_modular_checks=checks,prior_archive_blobs=pins,scope="ordinary synthetic unique positive-excess minimizer p and modular grid exactness; zero case canonical p=0; huge common denominators computed algebraically, not enumerated or deployed",phone_observed=False,causality_established=False)
+
+def capped_exact_grid_coverage():
+    import hashlib,math
+    from pathlib import Path
+    from collections import Counter
+    from fractions import Fraction as F
+    pins={"wide":"7e8aca1b467ab08fb4fc3b3285bb9c03451de3ba","middle":"ccf06ca44f10550a729b3c2c71c9faa787ae2758","narrow":"0c08987d46ef1a95c060e2ffb03787491af130f0"}
+    base=Path(__file__).resolve().parent.parent/"results";hists={}
+    for tag,blob in pins.items():
+        raw=(base/f"scm-gate002-r258-next-lineage-scope-bands{tag}.json").read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==blob
+        packet=json.loads(raw)["exact_grid_probability_threshold"];hist=Counter(r[11] for r in packet["rows"])
+        assert hist==Counter(dict(next(x["denominator_histogram"] for x in packet["band_summary"] if x["band"]==tag)))
+        hists[tag]=hist
+    hists["global"]=sum(hists.values(),Counter())
+    rows=[];frontiers={};checks=0
+    for tag,h in hists.items():
+        # Any n aligns a subset of denominators; its subset LCM m divides n,
+        # achieves identical coverage, and is no larger. Enumerate LCM states only.
+        candidates={1}
+        for d in sorted(h):
+            candidates|={math.lcm(v,d) for v in candidates}
+        def coverage(n):return sum(v for d,v in h.items() if n%d==0)
+        frontier=[];best=-1
+        for n in sorted(candidates):
+            c=coverage(n)
+            if c>best:frontier.append([str(n),c]);best=c
+        assert best==sum(h.values())
+        frontiers[tag]=dict(unique_lcm_candidates=len(candidates),frontier=frontier)
+        for cap in (16,32,64,128,256,1000,10000):
+            n,c=max((entry for entry in frontier if int(entry[0])<=cap),key=lambda x:x[1])
+            # Independent finite small-cap check, not huge grid enumeration.
+            brute=min((-coverage(i),i) for i in range(1,cap+1))
+            assert brute==(-c,int(n));checks+=cap
+            rows.append(dict(band=tag,cap=cap,least_denominator=n,exact_profiles=c,total_profiles=sum(h.values()),coverage_fraction=str(F(c,sum(h.values()))),aligned_denominators=[d for d in sorted(h) if int(n)%d==0]))
+    return dict(rows=rows,frontiers=frontiers,small_cap_checks=checks,prior_archive_blobs=pins,scope="ordinary synthetic maximum exact probability alignment under denominator cap, finite subset LCM frontier and bounded small-cap verification; no deployed policy or persons",phone_observed=False,causality_established=False)
+
+def modular_residue_coverage_gap():
+    import hashlib
+    from pathlib import Path
+    from collections import Counter
+    from fractions import Fraction as F
+    base=Path(__file__).resolve().parent.parent/"results"
+    pins={"wide":"15f5d8c41082799cd2f8827fb156cb713d9d91d1","middle":"6c3f4c664487a1fc87bef71315f5c636613d63e5","narrow":"ef25509f4df840d1b66fef3d74f150a426fad10d"}
+    groups=Counter()
+    for tag,blob in pins.items():
+        raw=(base/f"scm-gate002-r256-next-scope-anchor-bands{tag}.json").read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==blob
+        for r in json.loads(raw)["fixed_mixture_penalty_uncertainty"]["rows"]:
+            a,b=map(F,r["loss_A"]);c,d=map(F,r["loss_B"]);L,H=map(F,r["penalty_uncertainty"]);p=F(r["excess_fixed_p"]);e=F(r["excess_worst"])
+            assert a==d==0
+            groups[p,b,c,L,H,e]+=1
+    assert sum(groups.values())==8820
+    rows=[];checks=0
+    for n in range(1,1001):
+        total=F(0);worst=F(0);aligned=0
+        for (p,b,c,L,H,e),count in groups.items():
+            a,d=p.numerator,p.denominator;rem=(n*a)%d
+            gap=min(H*c*F(rem,d*n),b*F(d-rem,d*n)) if rem else F(0)
+            j=n*a//d;VL=b*L*c/(b+L*c) if b+c else F(0);VH=b*H*c/(b+H*c) if b+c else F(0)
+            def loss(q):return max(max(L*(1-q)*c,q*b)-VL,max(H*(1-q)*c,q*b)-VH)
+            assert gap==min(loss(F(j,n)),loss(F(min(n,j+1),n)))-e
+            assert (gap==0)==(rem==0)
+            checks+=2;aligned+=count if rem==0 else 0;total+=count*gap;worst=max(worst,gap)
+        rows.append([n,aligned,str(total/F(8820)),str(worst)])
+    frontier=[]
+    for n,c,mn,mx in rows:
+        mean,worst=F(mn),F(mx)
+        if not any(c0>=c and F(a)<=mean and F(b)<=worst and (c0>c or F(a)<mean or F(b)<worst or n0<n) for n0,c0,a,b in rows if n0<=n):
+            frontier.append([n,c,mn,mx])
+    caps=[]
+    for cap in (16,32,64,128,256,1000):
+        scope=rows[:cap]
+        cov=min(scope,key=lambda z:(-z[1],z[0]));mean=min(scope,key=lambda z:(F(z[2]),z[0]));worst=min(scope,key=lambda z:(F(z[3]),z[0]))
+        caps.append(dict(cap=cap,max_coverage=cov,min_mean_gap=mean,min_worst_gap=worst))
+    return dict(columns=["denominator","exact_profiles","mean_excess_gap","worst_excess_gap"],rows=rows,resource_aware_pareto=frontier,caps=caps,unique_group_count=len(groups),exact_residue_checks=checks,prior_archive_blobs=pins,scope="ordinary synthetic finite moderate denominator tradeoffs; exact modular residue formula, coverage versus gap, not deployed policy or persons",phone_observed=False,causality_established=False)
+
+def epsilon_constrained_denominator():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results/scm-gate002-r260-next-chain-scope-bands.json").read_bytes()
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+    assert blob=="07461a25a845661c864f4e5ee93001ab5adf04c7"
+    prior=json.loads(raw)["modular_residue_coverage_gap"]
+    full=[(n,c,F(m),F(w)) for n,c,m,w in prior["rows"]]
+    frontier=[(n,c,F(m),F(w)) for n,c,m,w in prior["resource_aware_pareto"]]
+    rows=[];checks=0;lookup={}
+    coverage=(6801,7022,7243,7464,7685,7906,8127,8820)
+    worst=(F(1,10),F(1,50),F(1,100),F(1,500),F(1,1000),F(1,5000),F(0))
+    mean=(F(1,100),F(1,1000),F(1,10000),F(1,100000),F(0))
+    for i,c in enumerate(coverage):
+        for j,w in enumerate(worst):
+            for k,m in enumerate(mean):
+                feasible=lambda x:x[1]>=c and x[2]<=m and x[3]<=w
+                actual=[x for x in full if feasible(x)]
+                pf=[x for x in frontier if feasible(x)]
+                best=min(actual) if actual else None
+                assert best==(min(pf) if pf else None)
+                if best:assert all(not feasible(x) for x in full if x[0]<best[0])
+                checks+=1
+                n=best[0] if best else 1001
+                for prev in ((i-1,j,k),(i,j-1,k),(i,j,k-1)):
+                    if prev in lookup:assert lookup[prev]<=n
+                lookup[i,j,k]=n
+                rows.append(dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),minimum_N=best[0] if best else None,achieved=[best[1],str(best[2]),str(best[3])] if best else None,feasible_count=len(actual),frontier_feasible_count=len(pf),scope="N<=1000"))
+    assert len(rows)==280
+    return dict(rows=rows,exact_minimum_checks=checks,prior_archive_blob=blob,frontier_size=len(frontier),scope="ordinary synthetic epsilon constraints minimum denominator within N<=1000 only, no global infeasibility inference or actual deployed policy",phone_observed=False,causality_established=False)
+
+def certified_extended_epsilon_feasibility():
+    import hashlib,math
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    base=Path(__file__).resolve().parent.parent/"results"
+    def read(name,sha):
+        raw=(base/name).read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==sha
+        return json.loads(raw)
+    eps=read("scm-gate002-r261-next-scope-lineage-bands.json","bda58a80ba845929a839cf4e19228208bc17f71a")["epsilon_constrained_denominator"]["rows"]
+    fr=read("scm-gate002-r259-next-scope-chain-bands.json","4debda19dbe2e4bf436cd0ac4dd78a434ad0940b")["capped_exact_grid_coverage"]["frontiers"]["global"]["frontier"]
+    pins={"wide":"15f5d8c41082799cd2f8827fb156cb713d9d91d1","middle":"6c3f4c664487a1fc87bef71315f5c636613d63e5","narrow":"ef25509f4df840d1b66fef3d74f150a426fad10d"}
+    groups=Counter()
+    for tag,blob in pins.items():
+        for r in read(f"scm-gate002-r256-next-scope-anchor-bands{tag}.json",blob)["fixed_mixture_penalty_uncertainty"]["rows"]:
+            a,b=map(F,r["loss_A"]);c,d=map(F,r["loss_B"]);L,H=map(F,r["penalty_uncertainty"]);p=F(r["excess_fixed_p"])
+            groups[p,b,H*c]+=1
+    assert sum(groups.values())==8820
+    def ceil(x):return -(-x.numerator//x.denominator)
+    def actual(n):
+        aligned=0;total=F(0);worst=F(0)
+        for (p,b,h),count in groups.items():
+            d=p.denominator;rem=n*p.numerator%d
+            gap=min(h*F(rem,d*n),b*F(d-rem,d*n)) if rem else F(0)
+            aligned+=count if rem==0 else 0;total+=count*gap;worst=max(worst,gap)
+        return aligned,total/8820,worst
+    full=int(fr[-1][0]);rows=[];checks=0
+    for z in eps:
+        c=z["coverage_floor"];w=F(z["worst_ceiling"]);m=F(z["mean_ceiling"])
+        cov=min(int(n) for n,v in fr if v>=c)
+        if z["minimum_N"] is not None:
+            n=z["minimum_N"];lower=n;method="exact_R261_moderate";bound_base=n
+        elif w==0 or m==0:
+            n=full;lower=full;method="exact_zero_gap_LCM";bound_base=full
+        else:
+            opts=[]
+            for ns,v in fr:
+                if v<c:continue
+                step=int(ns)
+                pending=[(max(b,h),count) for (p,b,h),count in groups.items() if step%p.denominator]
+                Cmax=max((x for x,_ in pending),default=F(0));Cmean=sum((x*count for x,count in pending),F(0))/8820
+                N0=max(step,ceil(Cmax/(2*w)),ceil(Cmean/(2*m)))
+                nn=((N0+step-1)//step)*step
+                opts.append((nn,step))
+            n,bound_base=min(opts);lower=max(1001,cov);method="certified_multiple_upper_bound"
+        cc,mm,ww=actual(n)
+        assert cc>=c and mm<=m and ww<=w and lower<=n
+        checks+=1
+        rows.append(dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),prior_minimum=z["minimum_N"],certified_N=str(n),lower_bound=str(lower),certificate_method=method,base_multiple=str(bound_base),actual_coverage=cc,actual_mean=str(mm),actual_worst=str(ww),globally_minimal=lower==n))
+    assert len(rows)==280
+    return dict(rows=rows,exact_witness_checks=checks,prior_epsilon_blob="bda58a80ba845929a839cf4e19228208bc17f71a",scope="ordinary synthetic epsilon feasibility beyond moderate cap; positive-gap multiple bound sufficient not generally minimal; exact zero-gap global LCM necessity; not deployed policy or persons",phone_observed=False,causality_established=False)
+
+def exact_bracket_resolution():
+    import hashlib,math
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    base=Path(__file__).resolve().parent.parent/"results"
+    def read(name,sha):
+        raw=(base/name).read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==sha
+        return json.loads(raw)
+    eps=read("scm-gate002-r261-next-scope-lineage-bands.json","bda58a80ba845929a839cf4e19228208bc17f71a")["epsilon_constrained_denominator"]["rows"]
+    fr=read("scm-gate002-r259-next-scope-chain-bands.json","4debda19dbe2e4bf436cd0ac4dd78a434ad0940b")["capped_exact_grid_coverage"]["frontiers"]["global"]["frontier"]
+    pins={"wide":"15f5d8c41082799cd2f8827fb156cb713d9d91d1","middle":"6c3f4c664487a1fc87bef71315f5c636613d63e5","narrow":"ef25509f4df840d1b66fef3d74f150a426fad10d"}
+    groups=Counter()
+    for tag,blob in pins.items():
+        for r in read(f"scm-gate002-r256-next-scope-anchor-bands{tag}.json",blob)["fixed_mixture_penalty_uncertainty"]["rows"]:
+            a,b=map(F,r["loss_A"]);c,d=map(F,r["loss_B"]);L,H=map(F,r["penalty_uncertainty"]);p=F(r["excess_fixed_p"])
+            groups[p,b,H*c]+=1
+    assert sum(groups.values())==8820
+    def ceil(x):return -(-x.numerator//x.denominator)
+    def actual(n):
+        aligned=0;total=F(0);worst=F(0)
+        for (p,b,h),count in groups.items():
+            d=p.denominator;rem=n*p.numerator%d
+            gap=min(h*F(rem,d*n),b*F(d-rem,d*n)) if rem else F(0)
+            aligned+=count if rem==0 else 0;total+=count*gap;worst=max(worst,gap)
+        return aligned,total/8820,worst
+    prior=read("scm-gate002-r262-next-lineage-scope-bands.json","4ebb82a4ea064b5a138e019b1b6ff2f22e493587")["certified_extended_epsilon_feasibility"]["rows"]
+    scan={n:actual(n) for n in range(1001,1081)}
+    resolutions=[]
+    for z in prior:
+        if z["globally_minimal"]:continue
+        c=z["coverage_floor"];w=F(z["worst_ceiling"]);m=F(z["mean_ceiling"]);lo=int(z["lower_bound"]);hi=int(z["certified_N"])
+        assert lo>=1001
+        candidates=[n for n,(cc,mm,ww) in scan.items() if lo<=n<=hi and cc>=c and mm<=m and ww<=w]
+        if not candidates:
+            resolutions.append(dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),prior_lower=str(lo),prior_upper=str(hi),minimum_N=None,checked_through=min(hi,1080)))
+            continue
+        n=min(candidates);cc,mm,ww=scan[n]
+        resolutions.append(dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),prior_lower=str(lo),prior_upper=str(hi),minimum_N=n,earlier_failures=n-lo,actual_coverage=cc,actual_mean=str(mm),actual_worst=str(ww)))
+    assert len(prior)==280 and len(resolutions)==51
+    return dict(rows=resolutions,scan=[dict(N=n,coverage=c,mean=str(m),worst=str(w)) for n,(c,m,w) in scan.items()],retained_exact=sum(z["globally_minimal"] for z in prior),new_exact=sum(z["minimum_N"] is not None for z in resolutions),prior_blob="4ebb82a4ea064b5a138e019b1b6ff2f22e493587",scope="ordinary synthetic finite exact scan with prior proved lower bounds; no actual sensing or deployment")
+
+def exact_minimum_threshold_slack():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    base=Path(__file__).resolve().parent.parent/"results"
+    def read(name,sha):
+        raw=(base/name).read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==sha
+        return json.loads(raw)
+    prior=read("scm-gate002-r262-next-lineage-scope-bands.json","4ebb82a4ea064b5a138e019b1b6ff2f22e493587")["certified_extended_epsilon_feasibility"]["rows"]
+    new=read("scm-gate002-r263-next-scope-anchor-bands.json","a8a58a475c9071e4e3a98474851458aa8219734f")["exact_bracket_resolution"]["rows"]
+    updates={(r["coverage_floor"],r["worst_ceiling"],r["mean_ceiling"]):r for r in new}
+    rows=[];hist=Counter()
+    for z in prior:
+        c=z["coverage_floor"];w=F(z["worst_ceiling"]);m=F(z["mean_ceiling"])
+        r=z if z["globally_minimal"] else updates[c,str(w),str(m)]
+        n=int(r["certified_N"] if z["globally_minimal"] else r["minimum_N"])
+        cc=r["actual_coverage"];ww=F(r["actual_worst"]);mm=F(r["actual_mean"])
+        assert cc>=c and ww<=w and mm<=m
+        # Tightening any constraints cannot create a feasible earlier N; if the exact prior N still passes, it remains minimal.
+        checks={"coverage_plus_one":cc>=c+1,"worst_half":ww<=w/2,"mean_half":mm<=m/2,"joint":cc>=c+1 and ww<=w/2 and mm<=m/2}
+        for a,v in checks.items():hist[a]+=int(v)
+        rows.append(dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),minimum_N=str(n),actual_coverage=cc,actual_mean=str(mm),actual_worst=str(ww),coverage_slack=cc-c,worst_slack=str(w-ww),mean_slack=str(m-mm),same_exact_minimum=checks,exact_at_full_tightening=True))
+    assert len(rows)==280
+    return dict(rows=rows,retains_minimum=dict(hist),full_tightening_exact=280,scope="ordinary synthetic tightening only; failed same-N tests require a new minimum search, not global infeasibility; no actual sensing or deployment")
+
+def tightened_joint_minima():
+    import hashlib,math
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    base=Path(__file__).resolve().parent.parent/"results"
+    def read(name,sha):
+        raw=(base/name).read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==sha
+        return json.loads(raw)
+    eps=read("scm-gate002-r261-next-scope-lineage-bands.json","bda58a80ba845929a839cf4e19228208bc17f71a")["epsilon_constrained_denominator"]["rows"]
+    fr=read("scm-gate002-r259-next-scope-chain-bands.json","4debda19dbe2e4bf436cd0ac4dd78a434ad0940b")["capped_exact_grid_coverage"]["frontiers"]["global"]["frontier"]
+    pins={"wide":"15f5d8c41082799cd2f8827fb156cb713d9d91d1","middle":"6c3f4c664487a1fc87bef71315f5c636613d63e5","narrow":"ef25509f4df840d1b66fef3d74f150a426fad10d"}
+    groups=Counter()
+    for tag,blob in pins.items():
+        for r in read(f"scm-gate002-r256-next-scope-anchor-bands{tag}.json",blob)["fixed_mixture_penalty_uncertainty"]["rows"]:
+            a,b=map(F,r["loss_A"]);c,d=map(F,r["loss_B"]);L,H=map(F,r["penalty_uncertainty"]);p=F(r["excess_fixed_p"])
+            groups[p,b,H*c]+=1
+    assert sum(groups.values())==8820
+    def ceil(x):return -(-x.numerator//x.denominator)
+    def actual(n):
+        aligned=0;total=F(0);worst=F(0)
+        for (p,b,h),count in groups.items():
+            d=p.denominator;rem=n*p.numerator%d
+            gap=min(h*F(rem,d*n),b*F(d-rem,d*n)) if rem else F(0)
+            aligned+=count if rem==0 else 0;total+=count*gap;worst=max(worst,gap)
+        return aligned,total/8820,worst
+    prior=read("scm-gate002-r264-next-anchor-lineage-bands.json","7b17a957ab4d1c21842d884c22e6053f4907e562")["exact_minimum_threshold_slack"]["rows"]
+    cap=2160
+    scan={n:actual(n) for n in range(1,cap+1)}
+    full=int(fr[-1][0]);rows=[];hist=Counter()
+    for z in prior:
+        c=z["coverage_floor"]+1;w=F(z["worst_ceiling"])/2;m=F(z["mean_ceiling"])/2
+        old=int(z["minimum_N"])
+        row=dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),prior_N=str(old),minimum_N=None,lower_bound=None,upper_bound=None)
+        if c>8820:
+            status="impossible_coverage"
+        elif z["same_exact_minimum"]["joint"]:
+            status="retained";row.update(minimum_N=str(old),lower_bound=str(old),upper_bound=str(old),actual_coverage=z["actual_coverage"],actual_mean=z["actual_mean"],actual_worst=z["actual_worst"])
+        elif w==0 or m==0:
+            status="exact_zero_gap_LCM";row.update(minimum_N=str(full),lower_bound=str(full),upper_bound=str(full),actual_coverage=8820,actual_mean="0",actual_worst="0")
+        else:
+            valid=[n for n,(cc,mm,ww) in scan.items() if n>=old and cc>=c and mm<=m and ww<=w]
+            if valid:
+                n=min(valid);cc,mm,ww=scan[n];status="exact_bounded_scan"
+                row.update(minimum_N=str(n),lower_bound=str(n),upper_bound=str(n),actual_coverage=cc,actual_mean=str(mm),actual_worst=str(ww))
+            else:
+                lower=max(old,cap+1,min(int(n) for n,v in fr if v>=c))
+                status="held_exact_minimum";row.update(lower_bound=str(lower),upper_bound=str(full),actual_coverage=8820,actual_mean="0",actual_worst="0")
+        row["status"]=status;hist[status]+=1;rows.append(row)
+    assert len(rows)==280
+    return dict(rows=rows,status_counts=dict(hist),scan_cap=cap,scan_rows=len(scan),zero_gap_global_witness=str(full),scope="ordinary synthetic joint threshold tightening; held denotes proved lower bound and sufficient global witness, not impossible; no actual sensing or deployment")
+
+def exact_coverage_lower_witnesses():
+    import hashlib,math
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    base=Path(__file__).resolve().parent.parent/"results"
+    def read(name,sha):
+        raw=(base/name).read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==sha
+        return json.loads(raw)
+    eps=read("scm-gate002-r261-next-scope-lineage-bands.json","bda58a80ba845929a839cf4e19228208bc17f71a")["epsilon_constrained_denominator"]["rows"]
+    fr=read("scm-gate002-r259-next-scope-chain-bands.json","4debda19dbe2e4bf436cd0ac4dd78a434ad0940b")["capped_exact_grid_coverage"]["frontiers"]["global"]["frontier"]
+    pins={"wide":"15f5d8c41082799cd2f8827fb156cb713d9d91d1","middle":"6c3f4c664487a1fc87bef71315f5c636613d63e5","narrow":"ef25509f4df840d1b66fef3d74f150a426fad10d"}
+    groups=Counter()
+    for tag,blob in pins.items():
+        for r in read(f"scm-gate002-r256-next-scope-anchor-bands{tag}.json",blob)["fixed_mixture_penalty_uncertainty"]["rows"]:
+            a,b=map(F,r["loss_A"]);c,d=map(F,r["loss_B"]);L,H=map(F,r["penalty_uncertainty"]);p=F(r["excess_fixed_p"])
+            groups[p,b,H*c]+=1
+    assert sum(groups.values())==8820
+    def ceil(x):return -(-x.numerator//x.denominator)
+    def actual(n):
+        aligned=0;total=F(0);worst=F(0)
+        for (p,b,h),count in groups.items():
+            d=p.denominator;rem=n*p.numerator%d
+            gap=min(h*F(rem,d*n),b*F(d-rem,d*n)) if rem else F(0)
+            aligned+=count if rem==0 else 0;total+=count*gap;worst=max(worst,gap)
+        return aligned,total/8820,worst
+    prior=read("scm-gate002-r265-next-lineage-scope-bands.json","22d549bf1fd6971c07468507e5acfc6780d8cf2e")["tightened_joint_minima"]["rows"]
+    rows=[]
+    for z in prior:
+        if z["status"]!="held_exact_minimum":continue
+        c=z["coverage_floor"];w=F(z["worst_ceiling"]);m=F(z["mean_ceiling"]);lo=int(z["lower_bound"])
+        cov=min(int(n) for n,v in fr if v>=c)
+        assert lo>=cov
+        cc,mm,ww=actual(lo);passed=cc>=c and mm<=m and ww<=w
+        rows.append(dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),coverage_only_minimum=str(cov),prior_lower=str(lo),actual_coverage=cc,actual_mean=str(mm),actual_worst=str(ww),coverage_pass=cc>=c,mean_pass=mm<=m,worst_pass=ww<=w,minimum_N=str(lo) if passed else None,lower_bound=str(lo if passed else lo+1),upper_bound=str(lo) if passed else z["upper_bound"]))
+    assert len(rows)==24
+    return dict(rows=rows,new_exact=sum(r["minimum_N"] is not None for r in rows),coverage_pass=sum(r["coverage_pass"] for r in rows),mean_pass=sum(r["mean_pass"] for r in rows),worst_pass=sum(r["worst_pass"] for r in rows),prior_exact=221,prior_impossible=35,scope="ordinary synthetic exact coverage lower endpoint, gap feasibility separately checked; failure is not global impossibility; no actual sensing")
+
+def exact_coverage_threshold_regions():
+    import hashlib,math
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    base=Path(__file__).resolve().parent.parent/"results"
+    def read(name,sha):
+        raw=(base/name).read_bytes()
+        assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==sha
+        return json.loads(raw)
+    eps=read("scm-gate002-r261-next-scope-lineage-bands.json","bda58a80ba845929a839cf4e19228208bc17f71a")["epsilon_constrained_denominator"]["rows"]
+    fr=read("scm-gate002-r259-next-scope-chain-bands.json","4debda19dbe2e4bf436cd0ac4dd78a434ad0940b")["capped_exact_grid_coverage"]["frontiers"]["global"]["frontier"]
+    pins={"wide":"15f5d8c41082799cd2f8827fb156cb713d9d91d1","middle":"6c3f4c664487a1fc87bef71315f5c636613d63e5","narrow":"ef25509f4df840d1b66fef3d74f150a426fad10d"}
+    groups=Counter()
+    for tag,blob in pins.items():
+        for r in read(f"scm-gate002-r256-next-scope-anchor-bands{tag}.json",blob)["fixed_mixture_penalty_uncertainty"]["rows"]:
+            a,b=map(F,r["loss_A"]);c,d=map(F,r["loss_B"]);L,H=map(F,r["penalty_uncertainty"]);p=F(r["excess_fixed_p"])
+            groups[p,b,H*c]+=1
+    assert sum(groups.values())==8820
+    def ceil(x):return -(-x.numerator//x.denominator)
+    def actual(n):
+        aligned=0;total=F(0);worst=F(0)
+        for (p,b,h),count in groups.items():
+            d=p.denominator;rem=n*p.numerator%d
+            gap=min(h*F(rem,d*n),b*F(d-rem,d*n)) if rem else F(0)
+            aligned+=count if rem==0 else 0;total+=count*gap;worst=max(worst,gap)
+        return aligned,total/8820,worst
+    rows=[];previous=-1
+    for ns,vc in fr:
+        n=int(ns);cc,mm,ww=actual(n)
+        assert cc==vc and cc>previous
+        rows.append(dict(coverage_floor_min=previous+1,coverage_floor_max=cc,minimum_N=str(n),minimum_mean_ceiling=str(mm),minimum_worst_ceiling=str(ww),coverage_count=cc,strict_mean_tightening_fails=mm>0,strict_worst_tightening_fails=ww>0))
+        previous=cc
+    assert previous==8820
+    prior=read("scm-gate002-r265-next-lineage-scope-bands.json","22d549bf1fd6971c07468507e5acfc6780d8cf2e")["tightened_joint_minima"]["rows"]
+    resolved=read("scm-gate002-r266-next-scope-chain-bands.json","78d21b15bf6f5e08da0d64b0e9bb474c2fe40b91")["exact_coverage_lower_witnesses"]["rows"]
+    updates={(r["coverage_floor"],r["worst_ceiling"],r["mean_ceiling"]):r for r in resolved}
+    comparisons=[]
+    for z in prior:
+        if z["status"]=="impossible_coverage":continue
+        c=z["coverage_floor"];w=F(z["worst_ceiling"]);m=F(z["mean_ceiling"])
+        a=next(r for r in rows if r["coverage_floor_min"]<=c<=r["coverage_floor_max"])
+        n=int(a["minimum_N"]);mn=int(z["minimum_N"] if z["minimum_N"] is not None else updates[c,str(w),str(m)]["minimum_N"])
+        match=F(a["minimum_mean_ceiling"])<=m and F(a["minimum_worst_ceiling"])<=w
+        assert mn>=n and match==(mn==n)
+        comparisons.append(dict(coverage_floor=c,worst_ceiling=str(w),mean_ceiling=str(m),coverage_only_N=str(n),joint_N=str(mn),coverage_endpoint_sufficient=match,extra_N=str(mn-n)))
+    return dict(regions=rows,comparisons=comparisons,coverage_endpoint_sufficient=sum(r["coverage_endpoint_sufficient"] for r in comparisons),prior_impossible=35,scope="ordinary synthetic exact coverage-driven lower endpoint region; both gap ceilings must meet realized thresholds; otherwise minimum strictly larger, not globally impossible")
+
+def exact_extra_denominator_cost_sensitivity():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r267-next-chain-lineage-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="7b5225be96ae74e6503b7a351cd83cfeb7efa6e6"
+    prior=json.loads(raw)["exact_coverage_threshold_regions"]["comparisons"]
+    rows=[];hist=Counter();extras=Counter()
+    for z in prior:
+        c=int(z["coverage_only_N"]);j=int(z["joint_N"]);d=j-c;r=F(j,c)
+        assert d==int(z["extra_N"]) and (d==0)==z["coverage_endpoint_sufficient"]
+        rows.append(dict(coverage_floor=z["coverage_floor"],worst_ceiling=z["worst_ceiling"],mean_ceiling=z["mean_ceiling"],coverage_only_N=str(c),joint_N=str(j),extra_N=str(d),joint_over_coverage=str(r),relative_extra_N=str(r-1)))
+        hist[r]+=1;extras[d]+=1
+    caps=[F(1),F(3,2),F(2),F(4),F(8),F(16),F(32),F(64),F(128),F(256),F(1024)]
+    return dict(rows=rows,ratio_histogram=[[str(k),v] for k,v in sorted(hist.items())],extra_histogram=[[str(k),v] for k,v in sorted(extras.items())],ratio_caps=[dict(cap=str(k),feasible_count=sum(v for r,v in hist.items() if r<=k),held_by_cap=sum(v for r,v in hist.items() if r>k)) for k in caps],positive_count=sum(v for k,v in extras.items() if k>0),max_ratio=str(max(hist)),max_extra_N=str(max(extras)),prior_impossible=35,scope="ordinary synthetic exact denominator size as abstract resource count, not measured money, energy, runtime, or physical performance")
+
+def exact_inverse_ratio_cap_minima():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    from collections import Counter
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r268-next-lineage-scope-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="335980c906f3f8efcaf6f00efab172195ad641bf"
+    prior=json.loads(raw)["exact_extra_denominator_cost_sensitivity"]
+    values=sorted(F(z["joint_over_coverage"]) for z in prior["rows"])
+    hist=Counter(values);regions=[];prev=0
+    for k,v in sorted(hist.items()):
+        regions.append(dict(target_min=prev+1,target_max=prev+v,minimum_ratio_cap=str(k),admitted_at_cap=prev+v,admitted_strictly_below=prev))
+        prev+=v
+    out=[]
+    for target in range(1,281):
+        if target>len(values):
+            out.append(dict(target=target,minimum_ratio_cap=None,admitted_at_cap=None,admitted_strictly_below=None,status="impossible_count"))
+            continue
+        k=values[target-1];a=sum(v for r,v in hist.items() if r<=k);b=sum(v for r,v in hist.items() if r<k)
+        assert b<target<=a
+        out.append(dict(target=target,minimum_ratio_cap=str(k),admitted_at_cap=a,admitted_strictly_below=b,status="exact"))
+    return dict(rows=out,regions=regions,exact_count=len(values),impossible_count=280-len(values),scope="ordinary synthetic inverse stipulated ratio cap across exact feasible queries; target >245 impossible in this fixed universe, not measured costs or deployment")
+
+def exact_joint_absolute_relative_cap_frontier():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r268-next-lineage-scope-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="335980c906f3f8efcaf6f00efab172195ad641bf"
+    prior=json.loads(raw)["exact_extra_denominator_cost_sensitivity"]["rows"]
+    pairs=[(int(z["joint_N"]),F(z["joint_over_coverage"])) for z in prior]
+    ns=sorted({n for n,r in pairs});rs=sorted({r for n,r in pairs})
+    counts=[[sum(n<=a and r<=b for n,r in pairs) for b in rs] for a in ns]
+    groups=[]
+    for target in range(1,246):
+        opts=[]
+        for i,a in enumerate(ns):
+            for j,b in enumerate(rs):
+                count=counts[i][j]
+                if count>=target and (i==0 or counts[i-1][j]<target) and (j==0 or counts[i][j-1]<target):
+                    opts.append([str(a),str(b),count])
+        assert opts
+        if groups and groups[-1]["frontier"]==opts:
+            groups[-1]["target_max"]=target
+        else:groups.append(dict(target_min=target,target_max=target,frontier=opts))
+    return dict(absolute_caps=list(map(str,ns)),ratio_caps=list(map(str,rs)),joint_counts=counts,regions=groups,grid_cells=len(ns)*len(rs),frontier_points=sum(len(z["frontier"]) for z in groups),exact_targets=245,impossible_targets=35,scope="ordinary synthetic joint cap on exact denominator N and ratio, Pareto minimal for stipulated target counts; no actual cost or sensing")
+
+def exact_supported_cap_tradeoffs():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r270-next-anchor-lineage-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="33189435a52b9da3889a49823df94a3fb36e9abd"
+    prior=json.loads(raw)["exact_joint_absolute_relative_cap_frontier"]["regions"]
+    rows=[];supported=0;ties=0
+    for z in prior:
+        points=[(F(n),F(r),c) for n,r,c in z["frontier"]]
+        for i,(n,r,c) in enumerate(points):
+            lower=max(((n-a)/(b-r) for a,b,_ in points if b>r),default=F(0))
+            upper=min(((a-n)/(r-b) for a,b,_ in points if b<r),default=None)
+            ok=upper is None or lower<=upper
+            tie=ok and upper is not None and lower==upper
+            supported+=ok;ties+=tie
+            witness=lower if ok and lower>0 else (upper/2 if ok and upper is not None else F(1)) if ok else None
+            if ok:
+                assert witness>0
+                assert all(n+witness*r<=a+witness*b for a,b,_ in points)
+            rows.append(dict(target_min=z["target_min"],target_max=z["target_max"],absolute_cap=str(n),ratio_cap=str(r),admitted=c,lambda_lower=str(lower),lambda_upper=None if upper is None else str(upper),supported=ok,single_weight_tie=tie,witness=None if witness is None else str(witness)))
+    return dict(rows=rows,regions=len(prior),supported=supported,unsupported=len(rows)-supported,single_weight_ties=ties,scope="ordinary synthetic positive-weight scalarization N + lambda*ratio of nondominated stipulated cap points; unsupported not dominated, not actual measured cost")
+
+def exact_unsupported_convex_certificates():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r271-next-lineage-scope-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="29d503757d7803b68ddc58ca4c399e6e157f7c55"
+    prior=json.loads(raw)["exact_supported_cap_tradeoffs"]["rows"]
+    rows=[]
+    for z in prior:
+        if z["supported"]:continue
+        n=F(z["absolute_cap"]);r=F(z["ratio_cap"])
+        peers=[p for p in prior if p["supported"] and p["target_min"]==z["target_min"] and p["target_max"]==z["target_max"]]
+        left=max((p for p in peers if F(p["absolute_cap"])<n),key=lambda p:F(p["absolute_cap"]))
+        right=min((p for p in peers if F(p["absolute_cap"])>n),key=lambda p:F(p["absolute_cap"]))
+        a,b=F(left["absolute_cap"]),F(left["ratio_cap"]);c,d=F(right["absolute_cap"]),F(right["ratio_cap"])
+        t=(n-a)/(c-a);mix_r=(1-t)*b+t*d
+        u=(b-r)/(b-d);mix_n=(1-u)*a+u*c
+        assert 0<t<1 and 0<u<1 and mix_r<r and mix_n<n
+        rows.append(dict(target_min=z["target_min"],target_max=z["target_max"],point=[str(n),str(r)],left=[str(a),str(b)],right=[str(c),str(d)],right_weight_at_equal_N=str(t),mixed_ratio=str(mix_r),ratio_improvement=str(r-mix_r),right_weight_at_equal_ratio=str(u),mixed_N=str(mix_n),N_improvement=str(n-mix_n),strict_both_weight_interval=[str(u),str(t)],deterministic_cap_certified=False))
+    assert len(rows)==15
+    return dict(rows=rows,exact_certificates=len(rows),scope="ordinary synthetic convex interpolation of cap coordinates, not a feasible deterministic cap or actual randomized deployment; interior weights strictly improve both expected coordinates")
+
+def exact_strict_mixture_denominators():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r272-next-scope-anchor-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="eec523c2e0c9d9da5ad6765e6923da1f2dc7a632"
+    prior=json.loads(raw)["exact_unsupported_convex_certificates"]["rows"]
+    rows=[]
+    for z in prior:
+        l,h=map(F,z["strict_both_weight_interval"])
+        # Mediant always strictly inside; bound search with floor arithmetic, never enumerate numerator grid.
+        cap=l.denominator+h.denominator
+        for n in range(1,cap+1):
+            k=(l*n).numerator//(l*n).denominator+1
+            if F(k,n)<h:break
+        t=F(k,n);assert l<t<h and t.denominator==n
+        a,b=map(F,z["left"]);c,d=map(F,z["right"]);N,R=map(F,z["point"])
+        mn=(1-t)*a+t*c;mr=(1-t)*b+t*d
+        assert mn<N and mr<R
+        rows.append(dict(target_min=z["target_min"],target_max=z["target_max"],point=z["point"],open_interval=[str(l),str(h)],minimum_denominator=n,numerator=k,weight=str(t),earlier_denominators_excluded=n-1,mediant_upper=cap,mixed_N=str(mn),mixed_ratio=str(mr),N_improvement=str(N-mn),ratio_improvement=str(R-mr),deterministic_cap_certified=False))
+    assert len(rows)==15
+    return dict(rows=rows,exact_certificates=len(rows),max_minimum_denominator=max(z["minimum_denominator"] for z in rows),scope="ordinary synthetic rational strict interval membership and minimum denominator certification; convex expectation only, no actual deployment or deterministic capability")
+
+def exact_common_strict_mixture_grid():
+    import hashlib,math
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r273-next-anchor-lineage-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="1b8fd7dd20b9c92e9cec521ba1ba121ac564a2d5"
+    prior=json.loads(raw)["exact_strict_mixture_denominators"]["rows"]
+    intervals=[tuple(map(F,z["open_interval"])) for z in prior]
+    upper=math.lcm(*(z["minimum_denominator"] for z in prior))
+    scan=[]
+    for n in range(1,upper+1):
+        feasible=[]
+        for l,h in intervals:
+            k=(l*n).numerator//(l*n).denominator+1
+            feasible.append(k if F(k,n)<h else None)
+        scan.append(dict(N=n,coverage=sum(k is not None for k in feasible),numerators=feasible))
+        if all(k is not None for k in feasible):break
+    assert len(scan[-1]["numerators"])==15 and scan[-1]["coverage"]==15
+    n=scan[-1]["N"];rows=[]
+    for z,k,(l,h) in zip(prior,scan[-1]["numerators"],intervals):
+        assert l<F(k,n)<h
+        rows.append(dict(target_min=z["target_min"],target_max=z["target_max"],open_interval=z["open_interval"],individual_minimum=z["minimum_denominator"],common_N=n,numerator=k,reduced_weight=str(F(k,n))))
+    return dict(rows=rows,scan=scan,minimum_common_N=n,LCM_upper=upper,excluded_smaller=n-1,scope="ordinary synthetic common denominator with distinct per-interval numerators; not a single shared weight, deterministic cap, or actual deployment")
+
+def exact_eventual_common_mixture_grid():
+    import hashlib
+    from pathlib import Path
+    from fractions import Fraction as F
+    raw=(Path(__file__).resolve().parent.parent/"results"/"scm-gate002-r274-next-lineage-scope-bands.json").read_bytes()
+    assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()=="9b837298dbe74dd4f410c4279c3e90afe3c16caf"
+    prior=json.loads(raw)["exact_common_strict_mixture_grid"]["rows"]
+    intervals=[tuple(map(F,z["open_interval"])) for z in prior]
+    bounds=[(1/(h-l)).numerator//(1/(h-l)).denominator+1 for l,h in intervals]
+    cap=max(bounds);scan=[];misses=[[] for _ in intervals]
+    for n in range(1,cap+1):
+        bad=[]
+        for i,(l,h) in enumerate(intervals):
+            k=(l*n).numerator//(l*n).denominator+1
+            if F(k,n)>=h:bad.append(i);misses[i].append(n)
+        scan.append(dict(N=n,coverage=len(intervals)-len(bad),missing_indices=bad))
+    assert scan[-1]["coverage"]==len(intervals)
+    thresholds=[max(v,default=0)+1 for v in misses]
+    rows=[dict(index=i,target_min=z["target_min"],target_max=z["target_max"],open_interval=z["open_interval"],width=str(intervals[i][1]-intervals[i][0]),analytic_tail_bound=bounds[i],last_failure=max(misses[i],default=0),eventual_threshold=thresholds[i],all_failures=misses[i]) for i,z in enumerate(prior)]
+    return dict(rows=rows,scan=scan,analytic_tail_bound=cap,exact_eventual_common_threshold=max(thresholds),last_failed_N=max(thresholds)-1,scope="ordinary synthetic open rational intervals, finite exceptions below sufficient width bound; above bound strict interior integer exists; not actual deterministic cap or deployment")
+
+def packet(include_methods=True):
+    out=[];source=[]
+    for g,it in itertools.groupby(sorted(prior()["rows"],key=group_key),key=group_key):
+        source_rows=list(it);ctx={"group":list(g),"domain":"ordinary-synthetic","source":"R151","revision":151}
+        base=[{"payload":x,"margin":margins(x),"context_pin":pin(ctx)} for x in source_rows]
+        expected={key(x["payload"]):(x["margin"],pin(x["payload"])) for x in base}
+        d={"source":"R151","context":ctx,"context_lineage":pin({"prior":ctx,"revision":172}),"context_chain":pin({"prior_lineage":pin({"prior":ctx,"revision":172}),"source":"R151","revision":173}),"payloads":sorted([v[1] for v in expected.values()])};d["context_frame"]=pin({"chain":d["context_chain"],"scope":"ordinary-synthetic","revision":174});d["frame_manifest"]=pin({"frame":d["context_frame"],"payloads":d["payloads"],"revision":175});d["payload_count"]=len(expected);d["payload_count_pin"]=pin({"manifest":d["frame_manifest"],"count":len(expected)});d["count_scope_pin"]=pin({"context":ctx,"count_pin":d["payload_count_pin"],"source":"R151","revision":178});d["count_lineage_pin"]=pin({"prior_scope":d["count_scope_pin"],"group":ctx["group"],"count_type":"int","revision":179});d["count_expected_pin"]=pin({"lineage":d["count_lineage_pin"],"count":len(expected),"source":"R151","revision":180});d["expected_lineage_pin"]=pin({"prior_expected":d["count_expected_pin"],"type":"int","group":ctx["group"],"revision":181});d["expected_scope_pin"]=pin({"lineage":d["expected_lineage_pin"],"count":len(expected),"type":"int","source":"R151","domain":ctx["domain"],"revision":182});d["expected_ancestry_pin"]=pin({"prior_scope":d["expected_scope_pin"],"previous_revision":182,"revision":183,"group":ctx["group"]});d["ancestry_scope_pin"]=pin({"ancestry":d["expected_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":184});d["ancestry_chain_pin"]=pin({"prior_scope":d["ancestry_scope_pin"],"prior_revision":184,"next_revision":185,"source":"R151","group":ctx["group"]});d["chain_scope_pin"]=pin({"chain":d["ancestry_chain_pin"],"count":len(expected),"type":"int","domain":ctx["domain"],"revision":186});d["chain_lineage_pin"]=pin({"prior_scope":d["chain_scope_pin"],"prior_revision":186,"current_revision":187,"group":ctx["group"]});d["lineage_scope_pin"]=pin({"lineage":d["chain_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":188});d["lineage_ancestry_pin"]=pin({"prior_scope":d["lineage_scope_pin"],"prior_revision":188,"current_revision":189,"group":ctx["group"]});d["ancestry_declaration_pin"]=pin({"prior_ancestry":d["lineage_ancestry_pin"],"domain":ctx["domain"],"count":len(expected),"revision":190});d["declaration_scope_pin"]=pin({"prior_declaration":d["ancestry_declaration_pin"],"source":"R151","domain":ctx["domain"],"group":ctx["group"],"revision":191});d["declaration_lineage_pin"]=pin({"prior_scope":d["declaration_scope_pin"],"prior_revision":191,"current_revision":192,"group":ctx["group"]});d["declaration_anchor_pin"]=pin({"lineage":d["declaration_lineage_pin"],"count":len(expected),"source":"R151","domain":ctx["domain"],"revision":193});d["anchor_scope_pin"]=pin({"anchor":d["declaration_anchor_pin"],"group":ctx["group"],"count":len(expected),"type":"int","revision":194});d["anchor_lineage_pin"]=pin({"prior_scope":d["anchor_scope_pin"],"prior_revision":194,"current_revision":195,"group":ctx["group"]});d["anchor_lineage_scope_pin"]=pin({"lineage":d["anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":196});d["anchor_ancestry_pin"]=pin({"prior_scope":d["anchor_lineage_scope_pin"],"prior_revision":196,"current_revision":197,"group":ctx["group"]});d["anchor_ancestry_scope_pin"]=pin({"prior_ancestry":d["anchor_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":198});d["anchor_ancestry_lineage_pin"]=pin({"prior_scope":d["anchor_ancestry_scope_pin"],"prior_revision":198,"current_revision":199,"group":ctx["group"]});d["ancestry_lineage_scope_pin"]=pin({"lineage":d["anchor_ancestry_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":200});d["next_ancestry_chain_pin"]=pin({"prior_scope":d["ancestry_lineage_scope_pin"],"prior_revision":200,"current_revision":201,"group":ctx["group"]});d["next_ancestry_scope_pin"]=pin({"chain":d["next_ancestry_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":202});d["next_ancestry_scope_lineage_pin"]=pin({"prior_scope":d["next_ancestry_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":202,"revision":203});d["next_lineage_declaration_pin"]=pin({"prior_lineage":d["next_ancestry_scope_lineage_pin"],"source":"R151","group":ctx["group"],"domain":ctx["domain"],"revision":204});d["next_declaration_scope_pin"]=pin({"prior_declaration":d["next_lineage_declaration_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":205});d["next_declaration_lineage_pin"]=pin({"prior_scope":d["next_declaration_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":205,"revision":206});d["next_lineage_scope_pin"]=pin({"prior_lineage":d["next_declaration_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":207});d["next_scope_ancestry_pin"]=pin({"prior_scope":d["next_lineage_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":207,"revision":208});d["next_ancestry_declaration_pin"]=pin({"prior_ancestry":d["next_scope_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":209});d["r210_declaration_scope_pin"]=pin({"prior_declaration":d["next_ancestry_declaration_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":210});d["r211_scope_lineage_pin"]=pin({"prior_scope":d["r210_declaration_scope_pin"],"source":"R151","group":ctx["group"],"previous_revision":210,"revision":211});d["r212_lineage_anchor_pin"]=pin({"prior_lineage":d["r211_scope_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":212});d["r213_anchor_scope_pin"]=pin({"prior_anchor":d["r212_lineage_anchor_pin"],"source":"R151","group":ctx["group"],"prior_revision":212,"revision":213});d["r214_anchor_lineage_pin"]=pin({"prior_scope":d["r213_anchor_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":214});d["r215_lineage_scope_pin"]=pin({"prior_lineage":d["r214_anchor_lineage_pin"],"source":"R151","group":ctx["group"],"prior_revision":214,"revision":215});d["r216_scope_chain_pin"]=pin({"prior_scope":d["r215_lineage_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":216});d["r217_chain_lineage_pin"]=pin({"prior_chain":d["r216_scope_chain_pin"],"source":"R151","group":ctx["group"],"prior_revision":216,"revision":217});d["r218_lineage_scope_pin"]=pin({"prior_lineage":d["r217_chain_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":218});d["r219_scope_anchor_pin"]=pin({"prior_scope":d["r218_lineage_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":218,"revision":219});d["r220_anchor_lineage_pin"]=pin({"prior_anchor":d["r219_scope_anchor_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":220});d["r221_lineage_scope_pin"]=pin({"prior_lineage":d["r220_anchor_lineage_pin"],"source":"R151","group":ctx["group"],"prior_revision":220,"revision":221});d["r222_scope_declaration_pin"]=pin({"prior_scope":d["r221_lineage_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":222});d["r223_declaration_lineage_pin"]=pin({"prior_declaration":d["r222_scope_declaration_pin"],"source":"R151","group":ctx["group"],"prior_revision":222,"revision":223});d["r224_lineage_scope_pin"]=pin({"prior_lineage":d["r223_declaration_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":224});d["r225_scope_ancestry_pin"]=pin({"prior_scope":d["r224_lineage_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":224,"revision":225});d["r226_ancestry_declaration_pin"]=pin({"prior_ancestry":d["r225_scope_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":226});d["r227_declaration_scope_pin"]=pin({"prior_declaration":d["r226_ancestry_declaration_pin"],"source":"R151","group":ctx["group"],"prior_revision":226,"revision":227});d["r228_scope_lineage_pin"]=pin({"prior_scope":d["r227_declaration_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":228});d["r229_lineage_anchor_pin"]=pin({"prior_lineage":d["r228_scope_lineage_pin"],"source":"R151","group":ctx["group"],"prior_revision":228,"revision":229});d["r230_anchor_scope_pin"]=pin({"prior_anchor":d["r229_lineage_anchor_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":230});d["r231_scope_chain_pin"]=pin({"prior_scope":d["r230_anchor_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":230,"revision":231});d["r232_chain_lineage_pin"]=pin({"prior_chain":d["r231_scope_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":232});d["r233_lineage_scope_pin"]=pin({"prior_lineage":d["r232_chain_lineage_pin"],"source":"R151","group":ctx["group"],"prior_revision":232,"revision":233});d["r234_scope_anchor_pin"]=pin({"prior_scope":d["r233_lineage_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":234});d["r235_anchor_lineage_pin"]=pin({"prior_anchor":d["r234_scope_anchor_pin"],"source":"R151","group":ctx["group"],"prior_revision":234,"revision":235});d["r236_lineage_anchor_pin"]=pin({"prior_lineage":d["r235_anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":236});d["r237_anchor_scope_pin"]=pin({"prior_anchor":d["r236_lineage_anchor_pin"],"source":"R151","group":ctx["group"],"prior_revision":236,"revision":237});d["r238_scope_lineage_pin"]=pin({"prior_scope":d["r237_anchor_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":238});d["r239_lineage_scope_pin"]=pin({"prior_lineage":d["r238_scope_lineage_pin"],"source":"R151","group":ctx["group"],"prior_revision":238,"revision":239});d["r240_scope_anchor_pin"]=pin({"prior_scope":d["r239_lineage_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":240});d["r241_anchor_lineage_pin"]=pin({"prior_anchor":d["r240_scope_anchor_pin"],"group":ctx["group"],"source":"R151","prior_revision":240,"revision":241});d["r242_lineage_scope_pin"]=pin({"prior_lineage":d["r241_anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":242});d["r243_scope_chain_pin"]=pin({"prior_scope":d["r242_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":242,"revision":243});d["r244_chain_lineage_pin"]=pin({"prior_chain":d["r243_scope_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":244});d["r245_lineage_scope_pin"]=pin({"prior_lineage":d["r244_chain_lineage_pin"],"group":ctx["group"],"source":"R151","prior_revision":244,"revision":245});d["r246_scope_ancestry_pin"]=pin({"prior_scope":d["r245_lineage_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":246});d["r247_ancestry_chain_pin"]=pin({"prior_ancestry":d["r246_scope_ancestry_pin"],"group":ctx["group"],"source":"R151","prior_revision":246,"revision":247});d["r248_chain_scope_pin"]=pin({"prior_chain":d["r247_ancestry_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":248});d["r249_scope_lineage_pin"]=pin({"prior_scope":d["r248_chain_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":248,"revision":249});d["r250_lineage_scope_pin"]=pin({"prior_lineage":d["r249_scope_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":250});d["r251_scope_anchor_pin"]=pin({"prior_scope":d["r250_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":250,"revision":251});d["r252_anchor_scope_pin"]=pin({"prior_anchor":d["r251_scope_anchor_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":252});d["r253_scope_chain_pin"]=pin({"prior_scope":d["r252_anchor_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":252,"revision":253});d["r254_chain_lineage_pin"]=pin({"prior_chain":d["r253_scope_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":254});d["r255_lineage_scope_pin"]=pin({"prior_lineage":d["r254_chain_lineage_pin"],"group":ctx["group"],"source":"R151","prior_revision":254,"revision":255});d["r256_scope_anchor_pin"]=pin({"prior_scope":d["r255_lineage_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":256});d["r257_anchor_lineage_pin"]=pin({"prior_anchor":d["r256_scope_anchor_pin"],"group":ctx["group"],"source":"R151","prior_revision":256,"revision":257});d["r258_lineage_scope_pin"]=pin({"prior_lineage":d["r257_anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":258});d["r259_scope_chain_pin"]=pin({"prior_scope":d["r258_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":258,"revision":259});d["r260_chain_scope_pin"]=pin({"prior_chain":d["r259_scope_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":260});d["r261_scope_lineage_pin"]=pin({"prior_scope":d["r260_chain_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":260,"revision":261});d["r262_lineage_scope_pin"]=pin({"prior_lineage":d["r261_scope_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":262});d["r263_scope_anchor_pin"]=pin({"prior_scope":d["r262_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":262,"revision":263});d["r264_anchor_lineage_pin"]=pin({"prior_anchor":d["r263_scope_anchor_pin"],"group":ctx["group"],"source":"R151","prior_revision":263,"revision":264});d["r265_lineage_scope_pin"]=pin({"prior_lineage":d["r264_anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":265});d["r266_scope_chain_pin"]=pin({"prior_scope":d["r265_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":265,"revision":266});d["r267_chain_lineage_pin"]=pin({"prior_chain":d["r266_scope_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":267});d["r268_lineage_scope_pin"]=pin({"prior_lineage":d["r267_chain_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":268});d["r269_scope_anchor_pin"]=pin({"prior_scope":d["r268_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":268,"revision":269});d["r270_anchor_lineage_pin"]=pin({"prior_anchor":d["r269_scope_anchor_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":270});d["r271_lineage_scope_pin"]=pin({"prior_lineage":d["r270_anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":271});d["r272_scope_anchor_pin"]=pin({"prior_scope":d["r271_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":271,"revision":272});d["r273_anchor_lineage_pin"]=pin({"prior_anchor":d["r272_scope_anchor_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":273});d["r274_lineage_scope_pin"]=pin({"prior_lineage":d["r273_anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":274});d["r275_scope_anchor_pin"]=pin({"prior_scope":d["r274_lineage_scope_pin"],"group":ctx["group"],"source":"R151","prior_revision":274,"revision":275});p=pin(d)
+        wrong=copy.deepcopy(base);wrong[0]["context_pin"]="wrong"
+        missing=copy.deepcopy(base);del missing[0]["context_pin"]
+        altered=copy.deepcopy(base);altered[0]["margin"]["support"]="invalid"
+        changed=copy.deepcopy(base);changed[0]["payload"]["selected_score_exact"]=["invalid","invalid"]
+        cases=[("valid",d,base,"accepted"),("reordered",d,base[::-1],"accepted"),("wrong_source",dict(d,source="unknown"),base,"source-hold"),("wrong_context",dict(d,context=dict(ctx,domain="other")),base,"context-declaration-hold"),("wrong_lineage",dict(d,context_lineage="wrong"),base,"context-lineage-hold"),("missing_lineage",{k:v for k,v in d.items() if k!="context_lineage"},base,"context-lineage-hold"),("wrong_chain",dict(d,context_chain="wrong"),base,"context-chain-hold"),("missing_chain",{k:v for k,v in d.items() if k!="context_chain"},base,"context-chain-hold"),("wrong_frame",dict(d,context_frame="wrong"),base,"context-frame-hold"),("missing_frame",{k:v for k,v in d.items() if k!="context_frame"},base,"context-frame-hold"),("wrong_frame_manifest",dict(d,frame_manifest="wrong"),base,"frame-manifest-hold"),("missing_frame_manifest",{k:v for k,v in d.items() if k!="frame_manifest"},base,"frame-manifest-hold"),("wrong_count",dict(d,payload_count=2),base,"payload-count-hold"),("bool_count",dict(d,payload_count=True),base,"payload-count-type-hold"),("float_count",dict(d,payload_count=3.0),base,"payload-count-type-hold"),("string_count",dict(d,payload_count="3"),base,"payload-count-type-hold"),("missing_count",{k:v for k,v in d.items() if k!="payload_count"},base,"payload-count-missing"),("wrong_count_pin",dict(d,payload_count_pin="wrong"),base,"payload-count-pin-hold"),("missing_count_pin",{k:v for k,v in d.items() if k!="payload_count_pin"},base,"payload-count-pin-hold"),("wrong_count_scope",dict(d,count_scope_pin="wrong"),base,"count-scope-hold"),("missing_count_scope",{k:v for k,v in d.items() if k!="count_scope_pin"},base,"count-scope-hold"),("zero_count",dict(d,payload_count=0),base,"payload-count-hold"),("wrong_count_lineage",dict(d,count_lineage_pin="wrong"),base,"count-lineage-hold"),("missing_count_lineage",{k:v for k,v in d.items() if k!="count_lineage_pin"},base,"count-lineage-hold"),("wrong_count_expected",dict(d,count_expected_pin="wrong"),base,"count-expected-hold"),("missing_count_expected",{k:v for k,v in d.items() if k!="count_expected_pin"},base,"count-expected-hold"),("wrong_expected_lineage",dict(d,expected_lineage_pin="wrong"),base,"expected-lineage-hold"),("missing_expected_lineage",{k:v for k,v in d.items() if k!="expected_lineage_pin"},base,"expected-lineage-hold"),("wrong_expected_scope",dict(d,expected_scope_pin="wrong"),base,"expected-scope-hold"),("missing_expected_scope",{k:v for k,v in d.items() if k!="expected_scope_pin"},base,"expected-scope-hold"),("wrong_expected_ancestry",dict(d,expected_ancestry_pin="wrong"),base,"expected-ancestry-hold"),("missing_expected_ancestry",{k:v for k,v in d.items() if k!="expected_ancestry_pin"},base,"expected-ancestry-hold"),("wrong_ancestry_scope",dict(d,ancestry_scope_pin="wrong"),base,"ancestry-scope-hold"),("missing_ancestry_scope",{k:v for k,v in d.items() if k!="ancestry_scope_pin"},base,"ancestry-scope-hold"),("wrong_ancestry_chain",dict(d,ancestry_chain_pin="wrong"),base,"ancestry-chain-hold"),("missing_ancestry_chain",{k:v for k,v in d.items() if k!="ancestry_chain_pin"},base,"ancestry-chain-hold"),("wrong_chain_scope",dict(d,chain_scope_pin="wrong"),base,"chain-scope-hold"),("missing_chain_scope",{k:v for k,v in d.items() if k!="chain_scope_pin"},base,"chain-scope-hold"),("wrong_chain_lineage",dict(d,chain_lineage_pin="wrong"),base,"chain-lineage-hold"),("missing_chain_lineage",{k:v for k,v in d.items() if k!="chain_lineage_pin"},base,"chain-lineage-hold"),("wrong_lineage_scope",dict(d,lineage_scope_pin="wrong"),base,"lineage-scope-hold"),("missing_lineage_scope",{k:v for k,v in d.items() if k!="lineage_scope_pin"},base,"lineage-scope-hold"),("wrong_lineage_ancestry",dict(d,lineage_ancestry_pin="wrong"),base,"lineage-ancestry-hold"),("missing_lineage_ancestry",{k:v for k,v in d.items() if k!="lineage_ancestry_pin"},base,"lineage-ancestry-hold"),("wrong_ancestry_declaration",dict(d,ancestry_declaration_pin="wrong"),base,"ancestry-declaration-hold"),("missing_ancestry_declaration",{k:v for k,v in d.items() if k!="ancestry_declaration_pin"},base,"ancestry-declaration-hold"),("wrong_declaration_scope",dict(d,declaration_scope_pin="wrong"),base,"declaration-scope-hold"),("missing_declaration_scope",{k:v for k,v in d.items() if k!="declaration_scope_pin"},base,"declaration-scope-hold"),("wrong_declaration_lineage",dict(d,declaration_lineage_pin="wrong"),base,"declaration-lineage-hold"),("missing_declaration_lineage",{k:v for k,v in d.items() if k!="declaration_lineage_pin"},base,"declaration-lineage-hold"),("wrong_declaration_anchor",dict(d,declaration_anchor_pin="wrong"),base,"declaration-anchor-hold"),("missing_declaration_anchor",{k:v for k,v in d.items() if k!="declaration_anchor_pin"},base,"declaration-anchor-hold"),("wrong_anchor_scope",dict(d,anchor_scope_pin="wrong"),base,"anchor-scope-hold"),("missing_anchor_scope",{k:v for k,v in d.items() if k!="anchor_scope_pin"},base,"anchor-scope-hold"),("wrong_anchor_lineage",dict(d,anchor_lineage_pin="wrong"),base,"anchor-lineage-hold"),("missing_anchor_lineage",{k:v for k,v in d.items() if k!="anchor_lineage_pin"},base,"anchor-lineage-hold"),("wrong_anchor_lineage_scope",dict(d,anchor_lineage_scope_pin="wrong"),base,"anchor-lineage-scope-hold"),("missing_anchor_lineage_scope",{k:v for k,v in d.items() if k!="anchor_lineage_scope_pin"},base,"anchor-lineage-scope-hold"),("wrong_anchor_ancestry",dict(d,anchor_ancestry_pin="wrong"),base,"anchor-ancestry-hold"),("missing_anchor_ancestry",{k:v for k,v in d.items() if k!="anchor_ancestry_pin"},base,"anchor-ancestry-hold"),("wrong_anchor_ancestry_scope",dict(d,anchor_ancestry_scope_pin="wrong"),base,"anchor-ancestry-scope-hold"),("missing_anchor_ancestry_scope",{k:v for k,v in d.items() if k!="anchor_ancestry_scope_pin"},base,"anchor-ancestry-scope-hold"),("wrong_anchor_ancestry_lineage",dict(d,anchor_ancestry_lineage_pin="wrong"),base,"anchor-ancestry-lineage-hold"),("missing_anchor_ancestry_lineage",{k:v for k,v in d.items() if k!="anchor_ancestry_lineage_pin"},base,"anchor-ancestry-lineage-hold"),("wrong_ancestry_lineage_scope",dict(d,ancestry_lineage_scope_pin="wrong"),base,"ancestry-lineage-scope-hold"),("missing_ancestry_lineage_scope",{k:v for k,v in d.items() if k!="ancestry_lineage_scope_pin"},base,"ancestry-lineage-scope-hold"),("wrong_ancestry_chain_next",dict(d,next_ancestry_chain_pin="wrong"),base,"ancestry-chain-next-hold"),("missing_ancestry_chain_next",{k:v for k,v in d.items() if k!="next_ancestry_chain_pin"},base,"ancestry-chain-next-hold"),("wrong_next_ancestry_scope",dict(d,next_ancestry_scope_pin="wrong"),base,"next-ancestry-scope-hold"),("missing_next_ancestry_scope",{k:v for k,v in d.items() if k!="next_ancestry_scope_pin"},base,"next-ancestry-scope-hold"),("wrong_next_ancestry_scope_lineage",dict(d,next_ancestry_scope_lineage_pin="wrong"),base,"next-ancestry-scope-lineage-hold"),("missing_next_ancestry_scope_lineage",{k:v for k,v in d.items() if k!="next_ancestry_scope_lineage_pin"},base,"next-ancestry-scope-lineage-hold"),("wrong_next_lineage_declaration",dict(d,next_lineage_declaration_pin="wrong"),base,"next-lineage-declaration-hold"),("missing_next_lineage_declaration",{k:v for k,v in d.items() if k!="next_lineage_declaration_pin"},base,"next-lineage-declaration-hold"),("wrong_next_declaration_scope",dict(d,next_declaration_scope_pin="wrong"),base,"next-declaration-scope-hold"),("missing_next_declaration_scope",{k:v for k,v in d.items() if k!="next_declaration_scope_pin"},base,"next-declaration-scope-hold"),("wrong_next_declaration_lineage",dict(d,next_declaration_lineage_pin="wrong"),base,"next-declaration-lineage-hold"),("missing_next_declaration_lineage",{k:v for k,v in d.items() if k!="next_declaration_lineage_pin"},base,"next-declaration-lineage-hold"),("wrong_next_lineage_scope",dict(d,next_lineage_scope_pin="wrong"),base,"next-lineage-scope-hold"),("missing_next_lineage_scope",{k:v for k,v in d.items() if k!="next_lineage_scope_pin"},base,"next-lineage-scope-hold"),("wrong_next_scope_ancestry",dict(d,next_scope_ancestry_pin="wrong"),base,"next-scope-ancestry-hold"),("missing_next_scope_ancestry",{k:v for k,v in d.items() if k!="next_scope_ancestry_pin"},base,"next-scope-ancestry-hold"),("wrong_next_ancestry_declaration",dict(d,next_ancestry_declaration_pin="wrong"),base,"next-ancestry-declaration-hold"),("missing_next_ancestry_declaration",{k:v for k,v in d.items() if k!="next_ancestry_declaration_pin"},base,"next-ancestry-declaration-hold"),("wrong_r210_declaration_scope",dict(d,r210_declaration_scope_pin="wrong"),base,"r210-declaration-scope-hold"),("missing_r210_declaration_scope",{k:v for k,v in d.items() if k!="r210_declaration_scope_pin"},base,"r210-declaration-scope-hold"),("wrong_r211_scope_lineage",dict(d,r211_scope_lineage_pin="wrong"),base,"r211-scope-lineage-hold"),("missing_r211_scope_lineage",{k:v for k,v in d.items() if k!="r211_scope_lineage_pin"},base,"r211-scope-lineage-hold"),("wrong_r212_lineage_anchor",dict(d,r212_lineage_anchor_pin="wrong"),base,"r212-lineage-anchor-hold"),("missing_r212_lineage_anchor",{k:v for k,v in d.items() if k!="r212_lineage_anchor_pin"},base,"r212-lineage-anchor-hold"),("wrong_r213_anchor_scope",dict(d,r213_anchor_scope_pin="wrong"),base,"r213-anchor-scope-hold"),("missing_r213_anchor_scope",{k:v for k,v in d.items() if k!="r213_anchor_scope_pin"},base,"r213-anchor-scope-hold"),("wrong_r214_anchor_lineage",dict(d,r214_anchor_lineage_pin="wrong"),base,"r214-anchor-lineage-hold"),("missing_r214_anchor_lineage",{k:v for k,v in d.items() if k!="r214_anchor_lineage_pin"},base,"r214-anchor-lineage-hold"),("wrong_r215_lineage_scope",dict(d,r215_lineage_scope_pin="wrong"),base,"r215-lineage-scope-hold"),("missing_r215_lineage_scope",{k:v for k,v in d.items() if k!="r215_lineage_scope_pin"},base,"r215-lineage-scope-hold"),("wrong_r216_scope_chain",dict(d,r216_scope_chain_pin="wrong"),base,"r216-scope-chain-hold"),("missing_r216_scope_chain",{k:v for k,v in d.items() if k!="r216_scope_chain_pin"},base,"r216-scope-chain-hold"),("wrong_r217_chain_lineage",dict(d,r217_chain_lineage_pin="wrong"),base,"r217-chain-lineage-hold"),("missing_r217_chain_lineage",{k:v for k,v in d.items() if k!="r217_chain_lineage_pin"},base,"r217-chain-lineage-hold"),("wrong_r218_lineage_scope",dict(d,r218_lineage_scope_pin="wrong"),base,"r218-lineage-scope-hold"),("missing_r218_lineage_scope",{k:v for k,v in d.items() if k!="r218_lineage_scope_pin"},base,"r218-lineage-scope-hold"),("wrong_r219_scope_anchor",dict(d,r219_scope_anchor_pin="wrong"),base,"r219-scope-anchor-hold"),("missing_r219_scope_anchor",{k:v for k,v in d.items() if k!="r219_scope_anchor_pin"},base,"r219-scope-anchor-hold"),("wrong_r220_anchor_lineage",dict(d,r220_anchor_lineage_pin="wrong"),base,"r220-anchor-lineage-hold"),("missing_r220_anchor_lineage",{k:v for k,v in d.items() if k!="r220_anchor_lineage_pin"},base,"r220-anchor-lineage-hold"),("wrong_r221_lineage_scope",dict(d,r221_lineage_scope_pin="wrong"),base,"r221-lineage-scope-hold"),("missing_r221_lineage_scope",{k:v for k,v in d.items() if k!="r221_lineage_scope_pin"},base,"r221-lineage-scope-hold"),("wrong_r222_scope_declaration",dict(d,r222_scope_declaration_pin="wrong"),base,"r222-scope-declaration-hold"),("missing_r222_scope_declaration",{k:v for k,v in d.items() if k!="r222_scope_declaration_pin"},base,"r222-scope-declaration-hold"),("wrong_r223_declaration_lineage",dict(d,r223_declaration_lineage_pin="wrong"),base,"r223-declaration-lineage-hold"),("missing_r223_declaration_lineage",{k:v for k,v in d.items() if k!="r223_declaration_lineage_pin"},base,"r223-declaration-lineage-hold"),("wrong_r224_lineage_scope",dict(d,r224_lineage_scope_pin="wrong"),base,"r224-lineage-scope-hold"),("missing_r224_lineage_scope",{k:v for k,v in d.items() if k!="r224_lineage_scope_pin"},base,"r224-lineage-scope-hold"),("wrong_r225_scope_ancestry",dict(d,r225_scope_ancestry_pin="wrong"),base,"r225-scope-ancestry-hold"),("missing_r225_scope_ancestry",{k:v for k,v in d.items() if k!="r225_scope_ancestry_pin"},base,"r225-scope-ancestry-hold"),("wrong_r226_ancestry_declaration",dict(d,r226_ancestry_declaration_pin="wrong"),base,"r226-ancestry-declaration-hold"),("missing_r226_ancestry_declaration",{k:v for k,v in d.items() if k!="r226_ancestry_declaration_pin"},base,"r226-ancestry-declaration-hold"),("wrong_r227_declaration_scope",dict(d,r227_declaration_scope_pin="wrong"),base,"r227-declaration-scope-hold"),("missing_r227_declaration_scope",{k:v for k,v in d.items() if k!="r227_declaration_scope_pin"},base,"r227-declaration-scope-hold"),("wrong_r228_scope_lineage",dict(d,r228_scope_lineage_pin="wrong"),base,"r228-scope-lineage-hold"),("missing_r228_scope_lineage",{k:v for k,v in d.items() if k!="r228_scope_lineage_pin"},base,"r228-scope-lineage-hold"),("wrong_r229_lineage_anchor",dict(d,r229_lineage_anchor_pin="wrong"),base,"r229-lineage-anchor-hold"),("missing_r229_lineage_anchor",{k:v for k,v in d.items() if k!="r229_lineage_anchor_pin"},base,"r229-lineage-anchor-hold"),("wrong_r230_anchor_scope",dict(d,r230_anchor_scope_pin="wrong"),base,"r230-anchor-scope-hold"),("missing_r230_anchor_scope",{k:v for k,v in d.items() if k!="r230_anchor_scope_pin"},base,"r230-anchor-scope-hold"),("wrong_r231_scope_chain",dict(d,r231_scope_chain_pin="wrong"),base,"r231-scope-chain-hold"),("missing_r231_scope_chain",{k:v for k,v in d.items() if k!="r231_scope_chain_pin"},base,"r231-scope-chain-hold"),("wrong_r232_chain_lineage",dict(d,r232_chain_lineage_pin="wrong"),base,"r232-chain-lineage-hold"),("missing_r232_chain_lineage",{k:v for k,v in d.items() if k!="r232_chain_lineage_pin"},base,"r232-chain-lineage-hold"),("wrong_r233_lineage_scope",dict(d,r233_lineage_scope_pin="wrong"),base,"r233-lineage-scope-hold"),("missing_r233_lineage_scope",{k:v for k,v in d.items() if k!="r233_lineage_scope_pin"},base,"r233-lineage-scope-hold"),("wrong_r234_scope_anchor",dict(d,r234_scope_anchor_pin="wrong"),base,"r234-scope-anchor-hold"),("missing_r234_scope_anchor",{k:v for k,v in d.items() if k!="r234_scope_anchor_pin"},base,"r234-scope-anchor-hold"),("wrong_r235_anchor_lineage",dict(d,r235_anchor_lineage_pin="wrong"),base,"r235-anchor-lineage-hold"),("missing_r235_anchor_lineage",{k:v for k,v in d.items() if k!="r235_anchor_lineage_pin"},base,"r235-anchor-lineage-hold"),("wrong_r236_lineage_anchor",dict(d,r236_lineage_anchor_pin="wrong"),base,"r236-lineage-anchor-hold"),("missing_r236_lineage_anchor",{k:v for k,v in d.items() if k!="r236_lineage_anchor_pin"},base,"r236-lineage-anchor-hold"),("wrong_r237_anchor_scope",dict(d,r237_anchor_scope_pin="wrong"),base,"r237-anchor-scope-hold"),("missing_r237_anchor_scope",{k:v for k,v in d.items() if k!="r237_anchor_scope_pin"},base,"r237-anchor-scope-hold"),("wrong_r238_scope_lineage",dict(d,r238_scope_lineage_pin="wrong"),base,"r238-scope-lineage-hold"),("missing_r238_scope_lineage",{k:v for k,v in d.items() if k!="r238_scope_lineage_pin"},base,"r238-scope-lineage-hold"),("wrong_r239_lineage_scope",dict(d,r239_lineage_scope_pin="wrong"),base,"r239-lineage-scope-hold"),("missing_r239_lineage_scope",{k:v for k,v in d.items() if k!="r239_lineage_scope_pin"},base,"r239-lineage-scope-hold"),("wrong_r240_scope_anchor",dict(d,r240_scope_anchor_pin="wrong"),base,"r240-scope-anchor-hold"),("missing_r240_scope_anchor",{k:v for k,v in d.items() if k!="r240_scope_anchor_pin"},base,"r240-scope-anchor-hold"),("wrong_r241_anchor_lineage",dict(d,r241_anchor_lineage_pin="wrong"),base,"r241-anchor-lineage-hold"),("missing_r241_anchor_lineage",{k:v for k,v in d.items() if k!="r241_anchor_lineage_pin"},base,"r241-anchor-lineage-hold"),("wrong_r242_lineage_scope",dict(d,r242_lineage_scope_pin="wrong"),base,"r242-lineage-scope-hold"),("missing_r242_lineage_scope",{k:v for k,v in d.items() if k!="r242_lineage_scope_pin"},base,"r242-lineage-scope-hold"),("wrong_r243_scope_chain",dict(d,r243_scope_chain_pin="wrong"),base,"r243-scope-chain-hold"),("missing_r243_scope_chain",{k:v for k,v in d.items() if k!="r243_scope_chain_pin"},base,"r243-scope-chain-hold"),("wrong_r244_chain_lineage",dict(d,r244_chain_lineage_pin="wrong"),base,"r244-chain-lineage-hold"),("missing_r244_chain_lineage",{k:v for k,v in d.items() if k!="r244_chain_lineage_pin"},base,"r244-chain-lineage-hold"),("wrong_r245_lineage_scope",dict(d,r245_lineage_scope_pin="wrong"),base,"r245-lineage-scope-hold"),("missing_r245_lineage_scope",{k:v for k,v in d.items() if k!="r245_lineage_scope_pin"},base,"r245-lineage-scope-hold"),("wrong_r246_scope_ancestry",dict(d,r246_scope_ancestry_pin="wrong"),base,"r246-scope-ancestry-hold"),("missing_r246_scope_ancestry",{k:v for k,v in d.items() if k!="r246_scope_ancestry_pin"},base,"r246-scope-ancestry-hold"),("wrong_r247_ancestry_chain",dict(d,r247_ancestry_chain_pin="wrong"),base,"r247-ancestry-chain-hold"),("missing_r247_ancestry_chain",{k:v for k,v in d.items() if k!="r247_ancestry_chain_pin"},base,"r247-ancestry-chain-hold"),("wrong_r248_chain_scope",dict(d,r248_chain_scope_pin="wrong"),base,"r248-chain-scope-hold"),("missing_r248_chain_scope",{k:v for k,v in d.items() if k!="r248_chain_scope_pin"},base,"r248-chain-scope-hold"),("wrong_r249_scope_lineage",dict(d,r249_scope_lineage_pin="wrong"),base,"r249-scope-lineage-hold"),("missing_r249_scope_lineage",{k:v for k,v in d.items() if k!="r249_scope_lineage_pin"},base,"r249-scope-lineage-hold"),("wrong_r250_lineage_scope",dict(d,r250_lineage_scope_pin="wrong"),base,"r250-lineage-scope-hold"),("missing_r250_lineage_scope",{k:v for k,v in d.items() if k!="r250_lineage_scope_pin"},base,"r250-lineage-scope-hold"),("wrong_r251_scope_anchor",dict(d,r251_scope_anchor_pin="wrong"),base,"r251-scope-anchor-hold"),("missing_r251_scope_anchor",{k:v for k,v in d.items() if k!="r251_scope_anchor_pin"},base,"r251-scope-anchor-hold"),("wrong_r252_anchor_scope",dict(d,r252_anchor_scope_pin="wrong"),base,"r252-anchor-scope-hold"),("missing_r252_anchor_scope",{k:v for k,v in d.items() if k!="r252_anchor_scope_pin"},base,"r252-anchor-scope-hold"),("wrong_r253_scope_chain",dict(d,r253_scope_chain_pin="wrong"),base,"r253-scope-chain-hold"),("missing_r253_scope_chain",{k:v for k,v in d.items() if k!="r253_scope_chain_pin"},base,"r253-scope-chain-hold"),("wrong_r254_chain_lineage",dict(d,r254_chain_lineage_pin="wrong"),base,"r254-chain-lineage-hold"),("missing_r254_chain_lineage",{k:v for k,v in d.items() if k!="r254_chain_lineage_pin"},base,"r254-chain-lineage-hold"),("wrong_r255_lineage_scope",dict(d,r255_lineage_scope_pin="wrong"),base,"r255-lineage-scope-hold"),("missing_r255_lineage_scope",{k:v for k,v in d.items() if k!="r255_lineage_scope_pin"},base,"r255-lineage-scope-hold"),("wrong_r256_scope_anchor",dict(d,r256_scope_anchor_pin="wrong"),base,"r256-scope-anchor-hold"),("missing_r256_scope_anchor",{k:v for k,v in d.items() if k!="r256_scope_anchor_pin"},base,"r256-scope-anchor-hold"),("wrong_r257_anchor_lineage",dict(d,r257_anchor_lineage_pin="wrong"),base,"r257-anchor-lineage-hold"),("missing_r257_anchor_lineage",{k:v for k,v in d.items() if k!="r257_anchor_lineage_pin"},base,"r257-anchor-lineage-hold"),("wrong_r258_lineage_scope",dict(d,r258_lineage_scope_pin="wrong"),base,"r258-lineage-scope-hold"),("missing_r258_lineage_scope",{k:v for k,v in d.items() if k!="r258_lineage_scope_pin"},base,"r258-lineage-scope-hold"),("wrong_r259_scope_chain",dict(d,r259_scope_chain_pin="wrong"),base,"r259-scope-chain-hold"),("missing_r259_scope_chain",{k:v for k,v in d.items() if k!="r259_scope_chain_pin"},base,"r259-scope-chain-hold"),("wrong_r260_chain_scope",dict(d,r260_chain_scope_pin="wrong"),base,"r260-chain-scope-hold"),("missing_r260_chain_scope",{k:v for k,v in d.items() if k!="r260_chain_scope_pin"},base,"r260-chain-scope-hold"),("wrong_r261_scope_lineage",dict(d,r261_scope_lineage_pin="wrong"),base,"r261-scope-lineage-hold"),("missing_r261_scope_lineage",{k:v for k,v in d.items() if k!="r261_scope_lineage_pin"},base,"r261-scope-lineage-hold"),("wrong_r262_lineage_scope",dict(d,r262_lineage_scope_pin="wrong"),base,"r262-lineage-scope-hold"),("missing_r262_lineage_scope",{k:v for k,v in d.items() if k!="r262_lineage_scope_pin"},base,"r262-lineage-scope-hold"),("wrong_r263_scope_anchor",dict(d,r263_scope_anchor_pin="wrong"),base,"r263-scope-anchor-hold"),("missing_r263_scope_anchor",{k:v for k,v in d.items() if k!="r263_scope_anchor_pin"},base,"r263-scope-anchor-hold"),("wrong_r264_anchor_lineage",dict(d,r264_anchor_lineage_pin="wrong"),base,"r264-anchor-lineage-hold"),("missing_r264_anchor_lineage",{k:v for k,v in d.items() if k!="r264_anchor_lineage_pin"},base,"r264-anchor-lineage-hold"),("wrong_r265_lineage_scope",dict(d,r265_lineage_scope_pin="wrong"),base,"r265-lineage-scope-hold"),("missing_r265_lineage_scope",{k:v for k,v in d.items() if k!="r265_lineage_scope_pin"},base,"r265-lineage-scope-hold"),("wrong_r266_scope_chain",dict(d,r266_scope_chain_pin="wrong"),base,"r266-scope-chain-hold"),("missing_r266_scope_chain",{k:v for k,v in d.items() if k!="r266_scope_chain_pin"},base,"r266-scope-chain-hold"),("wrong_r267_chain_lineage",dict(d,r267_chain_lineage_pin="wrong"),base,"r267-chain-lineage-hold"),("missing_r267_chain_lineage",{k:v for k,v in d.items() if k!="r267_chain_lineage_pin"},base,"r267-chain-lineage-hold"),("wrong_r268_lineage_scope",dict(d,r268_lineage_scope_pin="wrong"),base,"r268-lineage-scope-hold"),("missing_r268_lineage_scope",{k:v for k,v in d.items() if k!="r268_lineage_scope_pin"},base,"r268-lineage-scope-hold"),("wrong_r269_scope_anchor",dict(d,r269_scope_anchor_pin="wrong"),base,"r269-scope-anchor-hold"),("missing_r269_scope_anchor",{k:v for k,v in d.items() if k!="r269_scope_anchor_pin"},base,"r269-scope-anchor-hold"),("wrong_r270_anchor_lineage",dict(d,r270_anchor_lineage_pin="wrong"),base,"r270-anchor-lineage-hold"),("missing_r270_anchor_lineage",{k:v for k,v in d.items() if k!="r270_anchor_lineage_pin"},base,"r270-anchor-lineage-hold"),("wrong_r271_lineage_scope",dict(d,r271_lineage_scope_pin="wrong"),base,"r271-lineage-scope-hold"),("missing_r271_lineage_scope",{k:v for k,v in d.items() if k!="r271_lineage_scope_pin"},base,"r271-lineage-scope-hold"),("wrong_r272_scope_anchor",dict(d,r272_scope_anchor_pin="wrong"),base,"r272-scope-anchor-hold"),("missing_r272_scope_anchor",{k:v for k,v in d.items() if k!="r272_scope_anchor_pin"},base,"r272-scope-anchor-hold"),("wrong_r273_anchor_lineage",dict(d,r273_anchor_lineage_pin="wrong"),base,"r273-anchor-lineage-hold"),("missing_r273_anchor_lineage",{k:v for k,v in d.items() if k!="r273_anchor_lineage_pin"},base,"r273-anchor-lineage-hold"),("wrong_r274_lineage_scope",dict(d,r274_lineage_scope_pin="wrong"),base,"r274-lineage-scope-hold"),("missing_r274_lineage_scope",{k:v for k,v in d.items() if k!="r274_lineage_scope_pin"},base,"r274-lineage-scope-hold"),("wrong_r275_scope_anchor",dict(d,r275_scope_anchor_pin="wrong"),base,"r275-scope-anchor-hold"),("missing_r275_scope_anchor",{k:v for k,v in d.items() if k!="r275_scope_anchor_pin"},base,"r275-scope-anchor-hold"),("self_redeclared",dict(d,payloads=[]),base,"declaration-hold"),("wrong_row_context",d,wrong,"row-context-hold"),("missing_row_context",d,missing,"row-context-hold"),("missing_key",d,base[:-1],"missing-key-hold"),("duplicate",d,base+[base[0]],"duplicate-hold"),("altered_margin",d,altered,"margin-hold"),("altered_payload",d,changed,"payload-hold")]
+        for x in base:source.append(dict(key=list(key(x["payload"])),margin=x["margin"],context_pin=x["context_pin"]))
+        focus={"valid","reordered","wrong_count","zero_count","bool_count","float_count","string_count","missing_count","wrong_count_pin","missing_count_pin","wrong_anchor_scope","missing_anchor_scope","wrong_anchor_lineage","missing_anchor_lineage","wrong_anchor_lineage_scope","missing_anchor_lineage_scope","wrong_anchor_ancestry","missing_anchor_ancestry","wrong_anchor_ancestry_scope","missing_anchor_ancestry_scope","wrong_anchor_ancestry_lineage","missing_anchor_ancestry_lineage","wrong_ancestry_lineage_scope","missing_ancestry_lineage_scope","wrong_ancestry_chain_next","missing_ancestry_chain_next","wrong_next_ancestry_scope","missing_next_ancestry_scope","wrong_next_ancestry_scope_lineage","missing_next_ancestry_scope_lineage","wrong_next_lineage_declaration","missing_next_lineage_declaration","wrong_next_declaration_scope","missing_next_declaration_scope","wrong_next_declaration_lineage","missing_next_declaration_lineage","wrong_next_lineage_scope","missing_next_lineage_scope","wrong_next_scope_ancestry","missing_next_scope_ancestry","wrong_next_ancestry_declaration","missing_next_ancestry_declaration","wrong_r210_declaration_scope","missing_r210_declaration_scope","wrong_r211_scope_lineage","missing_r211_scope_lineage","wrong_r212_lineage_anchor","missing_r212_lineage_anchor","wrong_r213_anchor_scope","missing_r213_anchor_scope","wrong_r214_anchor_lineage","missing_r214_anchor_lineage","wrong_r215_lineage_scope","missing_r215_lineage_scope","wrong_r216_scope_chain","missing_r216_scope_chain","wrong_r217_chain_lineage","missing_r217_chain_lineage","wrong_r218_lineage_scope","missing_r218_lineage_scope","wrong_r219_scope_anchor","missing_r219_scope_anchor","wrong_r220_anchor_lineage","missing_r220_anchor_lineage","wrong_r221_lineage_scope","missing_r221_lineage_scope","wrong_r222_scope_declaration","missing_r222_scope_declaration","wrong_r223_declaration_lineage","missing_r223_declaration_lineage","wrong_r224_lineage_scope","missing_r224_lineage_scope","wrong_r225_scope_ancestry","missing_r225_scope_ancestry","wrong_r226_ancestry_declaration","missing_r226_ancestry_declaration","wrong_r227_declaration_scope","missing_r227_declaration_scope","wrong_r228_scope_lineage","missing_r228_scope_lineage","wrong_r229_lineage_anchor","missing_r229_lineage_anchor","wrong_r230_anchor_scope","missing_r230_anchor_scope","wrong_r231_scope_chain","missing_r231_scope_chain","wrong_r232_chain_lineage","missing_r232_chain_lineage","wrong_r233_lineage_scope","missing_r233_lineage_scope","wrong_r234_scope_anchor","missing_r234_scope_anchor","wrong_r235_anchor_lineage","missing_r235_anchor_lineage","wrong_r236_lineage_anchor","missing_r236_lineage_anchor","wrong_r237_anchor_scope","missing_r237_anchor_scope","wrong_r238_scope_lineage","missing_r238_scope_lineage","wrong_r239_lineage_scope","missing_r239_lineage_scope","wrong_r240_scope_anchor","missing_r240_scope_anchor","wrong_r241_anchor_lineage","missing_r241_anchor_lineage","wrong_r242_lineage_scope","missing_r242_lineage_scope","wrong_r243_scope_chain","missing_r243_scope_chain","wrong_r244_chain_lineage","missing_r244_chain_lineage","wrong_r245_lineage_scope","missing_r245_lineage_scope","wrong_r246_scope_ancestry","missing_r246_scope_ancestry","wrong_r247_ancestry_chain","missing_r247_ancestry_chain","wrong_r248_chain_scope","missing_r248_chain_scope","wrong_r249_scope_lineage","missing_r249_scope_lineage","wrong_r250_lineage_scope","missing_r250_lineage_scope","wrong_r251_scope_anchor","missing_r251_scope_anchor","wrong_r252_anchor_scope","missing_r252_anchor_scope","wrong_r253_scope_chain","missing_r253_scope_chain","wrong_r254_chain_lineage","missing_r254_chain_lineage","wrong_r255_lineage_scope","missing_r255_lineage_scope","wrong_r256_scope_anchor","missing_r256_scope_anchor","wrong_r257_anchor_lineage","missing_r257_anchor_lineage","wrong_r258_lineage_scope","missing_r258_lineage_scope","wrong_r259_scope_chain","missing_r259_scope_chain","wrong_r260_chain_scope","missing_r260_chain_scope","wrong_r261_scope_lineage","missing_r261_scope_lineage","wrong_r262_lineage_scope","missing_r262_lineage_scope","wrong_r263_scope_anchor","missing_r263_scope_anchor","wrong_r264_anchor_lineage","missing_r264_anchor_lineage","wrong_r265_lineage_scope","missing_r265_lineage_scope","wrong_r266_scope_chain","missing_r266_scope_chain","wrong_r267_chain_lineage","missing_r267_chain_lineage","wrong_r268_lineage_scope","missing_r268_lineage_scope","wrong_r269_scope_anchor","missing_r269_scope_anchor","wrong_r270_anchor_lineage","missing_r270_anchor_lineage","wrong_r271_lineage_scope","missing_r271_lineage_scope","wrong_r272_scope_anchor","missing_r272_scope_anchor","wrong_r273_anchor_lineage","missing_r273_anchor_lineage","wrong_r274_lineage_scope","missing_r274_lineage_scope","wrong_r275_scope_anchor","missing_r275_scope_anchor","self_redeclared","altered_margin","altered_payload"}
+        for n,decl,rs,w in cases:
+            if n not in focus:continue
+            r=gate(decl,rs,p,ctx,expected);assert r==w
+            out.append(dict(group=list(g),case=n,result=r,declaration_pin=p,context_pin=pin(ctx),candidate_count=len(rs)))
+    assert len(out)==5664
+    if not include_methods:return dict(rows=out,source_margins=source)
+    return dict(evidence_class="ACTUAL_HOST_SCM_GROUP_COUNT_R275_NEXT_SCOPE_ANCHOR",rows=out,source_margins=source,electronic_null=electronic_null(),time_block_null=time_block_null(),selection_null=selection_null(),shared_outcome_null=shared_outcome_null(),conditional_dependence_null=conditional_dependence_null(),missing_tie_null=missing_tie_null(),informative_missingness_null=informative_missingness_null(),selection_weight_null=selection_weight_null(),unknown_weight_bounds=unknown_weight_bounds(),mass_ratio_bounds=mass_ratio_bounds(),population_mix_bounds=population_mix_bounds(),uncertain_mass_mix_bounds=uncertain_mass_mix_bounds(),aggregate_mass_slice=aggregate_mass_slice(),aggregate_mass_strip=aggregate_mass_strip(),ratio_grid_strip_feasibility=ratio_grid_strip_feasibility(),continuous_shared_ratio_brackets=continuous_shared_ratio_brackets(),conditional_ratio_slice_exact=conditional_ratio_slice_exact(),joint_population_polygon=joint_population_polygon(),joint_population_four_dimensional=joint_population_four_dimensional(),exact_mass_strip_boundary=exact_mass_strip_boundary(),conditional_population_fixed_mass=conditional_population_fixed_mass(),conditional_mass_fixed_population=conditional_mass_fixed_population(),exact_joint_score_mass_frontier=exact_joint_score_mass_frontier(),exact_support_alternative_weights=exact_support_alternative_weights(),support_uncertain_weight_direction=support_uncertain_weight_direction(),support_coupled_weight_direction=support_coupled_weight_direction(),support_coupled_corridor=support_coupled_corridor(),corridor_recovery_threshold=corridor_recovery_threshold(),asymmetric_corridor_pareto=asymmetric_corridor_pareto(),shared_corridor_budget=shared_corridor_budget(),shared_minimum_cohort_coverage=shared_minimum_cohort_coverage(),shared_cohort_floor_thresholds=shared_cohort_floor_thresholds(),bounded_unknown_membership_floors=bounded_unknown_membership_floors(),unbalanced_unknown_denominator_floors=unbalanced_unknown_denominator_floors(),equal_move_budget_comparison=equal_move_budget_comparison(),bounded_denominator_interval_thresholds=bounded_denominator_interval_thresholds(),asymmetric_denominator_cap_thresholds=asymmetric_denominator_cap_thresholds(),directional_move_cap_thresholds=directional_move_cap_thresholds(),gross_net_cancellation_state_support=gross_net_cancellation_state_support(),analytic_fixed_net_count_intervals=analytic_fixed_net_count_intervals(),fixed_net_score_floor_intersections=fixed_net_score_floor_intersections(),analytic_minimum_cost_recovery=analytic_minimum_cost_recovery(),continuous_cost_ratio_optimal_intervals=continuous_cost_ratio_optimal_intervals(),minimax_ratio_regret=minimax_ratio_regret(),zero_regret_ratio_width=zero_regret_ratio_width(),multiplicative_zero_regret_width=multiplicative_zero_regret_width(),randomized_minimax_ratio_regret=randomized_minimax_ratio_regret(),finite_probability_grid_regret=finite_probability_grid_regret(),finite_grid_quantization_bound=finite_grid_quantization_bound(),asymmetric_endpoint_loss=asymmetric_endpoint_loss(),continuous_penalty_ratio=continuous_penalty_ratio(),fixed_mixture_penalty_uncertainty=fixed_mixture_penalty_uncertainty(),finite_penalty_excess_grid=finite_penalty_excess_grid(),exact_grid_probability_threshold=exact_grid_probability_threshold(),capped_exact_grid_coverage=capped_exact_grid_coverage(),modular_residue_coverage_gap=modular_residue_coverage_gap(),epsilon_constrained_denominator=epsilon_constrained_denominator(),certified_extended_epsilon_feasibility=certified_extended_epsilon_feasibility(),exact_bracket_resolution=exact_bracket_resolution(),exact_minimum_threshold_slack=exact_minimum_threshold_slack(),tightened_joint_minima=tightened_joint_minima(),exact_coverage_lower_witnesses=exact_coverage_lower_witnesses(),exact_coverage_threshold_regions=exact_coverage_threshold_regions(),exact_extra_denominator_cost_sensitivity=exact_extra_denominator_cost_sensitivity(),exact_inverse_ratio_cap_minima=exact_inverse_ratio_cap_minima(),exact_joint_absolute_relative_cap_frontier=exact_joint_absolute_relative_cap_frontier(),exact_supported_cap_tradeoffs=exact_supported_cap_tradeoffs(),exact_unsupported_convex_certificates=exact_unsupported_convex_certificates(),exact_strict_mixture_denominators=exact_strict_mixture_denominators(),exact_common_strict_mixture_grid=exact_common_strict_mixture_grid(),exact_eventual_common_mixture_grid=exact_eventual_common_mixture_grid(),scope="ordinary synthetic typed group payload count, missing/type/value and independent count-pin and declared group-context scope and typed lineage and expected count and typed expected lineage, scope, ancestry and ancestry-scope and next chain distinct",actual_sensing=False,actual_communication=False,entity_identified=False,measured_false_positive_rate=None)
+if __name__=="__main__":print(json.dumps(packet(),indent=2))
