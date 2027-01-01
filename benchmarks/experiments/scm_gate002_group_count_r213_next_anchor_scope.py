@@ -206,7 +206,7 @@ def unknown_weight_bounds():
             out.append(dict(plan=r["plan"],q=str(q),scope="zero reporting stratum; positivity-held",lower=None,upper=None,truth_contained=None));continue
         for low,high in ((F(1),F(1)),(F(1,2),F(2)),(F(1,4),F(4))):
             pmin=q/(q+high*(1-q));pmax=q/(q+low*(1-q));out.append(dict(plan=r["plan"],q=str(q),ratio_min=str(low),ratio_max=str(high),lower=str(pmin),upper=str(pmax),truth_contained=pmin<=truth<=pmax,scope="positive stipulated ratio interval"))
-        out.append(dict(plan=r["plan"],q=str(q),ratio_min="0+","ratio_max":"unbounded",lower="0",upper="1",endpoints_attained=False,truth_contained=True,scope="unbounded positive ratio, only infimum/supremum"))
+        out.append(dict(plan=r["plan"],q=str(q),ratio_min="0+",ratio_max="unbounded",lower="0",upper="1",endpoints_attained=False,truth_contained=True,scope="unbounded positive ratio, only infimum/supremum"))
     assert len(out)==56
     assert all(r["truth_contained"] for r in out if r.get("ratio_min")=="1/4")
     return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic partial identification conditional on stated reporting ratios; not actual measurements")
