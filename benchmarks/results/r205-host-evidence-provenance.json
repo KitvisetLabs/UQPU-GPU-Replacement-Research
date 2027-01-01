@@ -1,0 +1,28 @@
+{
+  "round": 205,
+  "source_commit": "def471c052c1950f7a4241c4352986e38949ca47",
+  "scope": "exact scoped same-source host output packets, not entire broad suite",
+  "run": 53102954180,
+  "jobs": [
+    {
+      "id": 164439801268,
+      "name": "scm",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 164439801612,
+      "name": "w55",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "broad_run": 53102954313,
+  "broad_status": "not asserted",
+  "artifacts": [
+    "benchmarks/results/scm-gate002-r205-next-declaration-scope.json",
+    "benchmarks/results/qgr-exp05-w55-r205-next-declaration-scope.json"
+  ],
+  "historical_scope": "R170 full1088; R180 full1056; R187/R195/R203 focused1056; R201 focused928; R202 focused992; R204 1120; R205 1184 each distinct; R191 checkout fault preserved",
+  "owner": "Kanutsanan Pongpanna"
+}

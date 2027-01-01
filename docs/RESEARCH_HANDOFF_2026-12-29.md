@@ -825,3 +825,5 @@ R204: W54 separate original CPU tasks and B SCM separate ordinary synthetic grou
 R204 actual narrow evidence archived: benchmarks/results/scm-gate002-r204-next-lineage-declaration.json; benchmarks/results/qgr-exp05-w54-r204-next-lineage-declaration.json; provenance benchmarks/results/r204-host-evidence-provenance.json. W54 pin 2a5a79fc3dceef156e2a1ad554e403b2af92df0459e11a816ccf295716510a5d.
 
 R205: W55 separate original CPU tasks and B SCM separate ordinary synthetic declaration scope and assignment-null controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. Next: read exact source-host receipts separately; preserve previous failure provenance.
+
+R205 actual narrow evidence archived: benchmarks/results/scm-gate002-r205-next-declaration-scope.json; benchmarks/results/qgr-exp05-w55-r205-next-declaration-scope.json; provenance benchmarks/results/r205-host-evidence-provenance.json. W55 pin 4f73bfbd02e579d9cc76175fb487f92e9d481680aa2918170ccaf50ad36d55e7.
