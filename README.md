@@ -1757,3 +1757,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W118 525 accepted, 840 stipulated units, 213 adverse controls; no GPU/QPU benchmark.
 - B SCM 5216 focused controls/64 accepted/96 source margins. 245 prior exact profiles,195 positive extra N;34 distinct ratios,38 extra counts incl0, ratio cap1 admits50, cap16 admits116, cap256 admits168. No actual sensing or measured resource cost. Next: exact ratio breakpoints and inverse admissibility targets.
 - Exact provenance `benchmarks/results/r268-host-evidence-provenance.json`.
+
+### R269 independent A and B evidence
+- A W119 525 accepted, 840 stipulated units, 215 adverse controls; no GPU/QPU benchmark.
+- B SCM 5280 focused controls/64 accepted/96 source margins. Inverse ratio cap 280 stipulated targets,245 exact,35 impossible;34 exact regions. Target168 ratio240,169 ratio33056738711997; no actual sensing or measured resource cost. Next: two-dimensional absolute and relative denominator caps with exact nondominated coverage.
+- Exact provenance `benchmarks/results/r269-host-evidence-provenance.json`.

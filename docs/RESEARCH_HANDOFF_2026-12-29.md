@@ -1092,3 +1092,5 @@ R266 A W116525/840/209 and B SCM5088/64/96 separately. All24 held resolved at864
 R267 A W117525/840/211 and B SCM5152/64/96 separately. 17 threshold regions, 245 comparisons, 50 sufficient. Source c7e0ec018acdea09ef6941767f67dddef9bc3e71 scoped run53177532493 success. Next excess N threshold sensitivity. No hardware or sensing.
 
 R268 A W118525/840/213 and B SCM5216/64/96 separately. 245 ratio profiles,195 positive;34 distinct ratio values,38 extra counts. Source acdbe5dc980d4aedfe608702f54140258d4d73d2 scoped run53178535473 success. Next inverse ratio coverage target. No hardware or sensing.
+
+R269 A W119525/840/215 and B SCM5280/64/96 separately. 245 exact inverse targets,35 impossible,34 regions. Source 336733bd52300bf5cbc829d1347e51b9a66e16fc scoped run53179853366 success. Next joint absolute and relative cap frontier. No hardware or sensing.
