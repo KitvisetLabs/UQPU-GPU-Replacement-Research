@@ -1236,6 +1236,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r208_next_scope_ancestry.py
       - name: R208 W58 original CPU
         run: python benchmarks/experiments/qgr_exp05_w58_count_r208_next_scope_ancestry.py
+      - name: R209 SCM independent declaration and conditional null
+        run: python benchmarks/experiments/scm_gate002_group_count_r209_next_ancestry_declaration.py
+      - name: R209 W59 original CPU
+        run: python benchmarks/experiments/qgr_exp05_w59_count_r209_next_ancestry_declaration.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
