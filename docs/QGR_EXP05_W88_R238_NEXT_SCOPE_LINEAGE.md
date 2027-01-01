@@ -1,2 +1,4 @@
 # W88 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w88_count_r238_next_scope_lineage.py; W87 SHA256 prior frame, new scalar tasks and two scope-lineage negatives. Host CPU synthetic only; no hardware/energy comparison. R227 failure retained. Actual CI pending.
+
+R238 actual scoped source e337463a60e3875e55f96affb2f5d5cc1c1040dd, run53137813784: SCM compact controls job164548542511 and bands job164548542534 both success;3296/64 accepted/96 frozen margins,105 unbalanced denominator profiles,30 strict bands,30 possible below nominal,0 robust above nominal. Equal cost floor1/4 move2 possible1/5 vs robust3/5; denominator range46–50, possible2/13 states vs robust13/13. Separate A W88 job164548542196 525 accepted/840 stipulated units/153 adverse. Broad53137813844 unasserted. R237 prior compact and R227 failure retained. Next balanced vs unbalanced comparisons under equal label movement budgets. No physical claim.
