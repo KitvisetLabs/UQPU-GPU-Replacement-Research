@@ -1,0 +1,5 @@
+# B SCM R220
+
+R220: W70 original CPU and separate B SCM ordinary synthetic anchor lineage and continuous shared-ratio brackets. Actual results pending. No native GPU/QPU or physical sensing.
+
+Source [theory-first owner note](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md) (blob 7679c183f1d0e0b64f5328287359b9cc7fa08f36). Owner citta/cetasika/rupa and electronic observations are hypothesis; Abhidhamma semantics distinct from physical claims. For shared ratio, feasible reporting mass cap rises for r<=1 and falls for r>=1, as does stratum feasibility, so feasible continuous ratio interval around 1. Certify rational inside/outside boundaries using 32 bisections per nontrivial endpoint; population mean monotone in r and corresponding brackets. Do not claim exact roots. Three externally incompatible shared cases held. No actual sensing or communication. SCM1/2 reviewed, SCM3 mathematical null advanced. Run `python benchmarks/experiments/scm_gate002_group_count_r220_next_anchor_lineage.py`. Next independent-ratio continuous feasibility.
