@@ -1068,3 +1068,5 @@ Actual host source 7461c7daa7198c0e2cf8687610367c0571e0e79d, scoped run531666790
 - R259 A/W109 and B/SCM separate experiments, source and CI scope pending. Next exact residue gap vs coverage.
 
 Actual host source 3c3cbc6142de5610e4febdaf7bda59eafe7fc1ef, scoped run53167737948 all three jobs successful. B controls 4640 rows/64 accepted/96 margins; 28 cap comparisons,45984 bounded small-denominator checks; LCM candidates44/8/5/252 and frontier lengths8/4/4/17. Global cap16/32/64/128/256/1000/10000 minimum n9/18/36/108/180/540/8640 aligns7022/7243/7464/7685/7906/8127/8137 of8820. Algebraic frontier reaches full exact denominator285610222471654080 without huge grid enumeration. A W109 525 accepted,840 stipulated units,195 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r259-next-scope-chain-controls.json, benchmarks/results/scm-gate002-r259-next-scope-chain-bands.json, benchmarks/results/qgr-exp05-w109-r259-next-scope-chain.json; provenance benchmarks/results/r259-host-evidence-provenance.json.
+
+- R260 A/W110 and B/SCM separate experiments, source and CI scope pending. Next gap constraints.
