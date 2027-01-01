@@ -1,0 +1,1 @@
+R278: separate original W128 and SCM B exact minimum common finite grid for three distinct weights; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.

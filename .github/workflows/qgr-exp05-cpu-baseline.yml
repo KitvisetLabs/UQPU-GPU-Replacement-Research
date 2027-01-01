@@ -1512,6 +1512,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r277_next_lineage_scope.py
       - name: R277 W127 original
         run: python benchmarks/experiments/qgr_exp05_w127_count_r277_next_lineage_scope.py
+      - name: R278 SCM minimum three weight common grid
+        run: python benchmarks/experiments/scm_gate002_group_count_r278_next_scope_anchor.py
+      - name: R278 W128 original
+        run: python benchmarks/experiments/qgr_exp05_w128_count_r278_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
