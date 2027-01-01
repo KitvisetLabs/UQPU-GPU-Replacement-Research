@@ -1392,6 +1392,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r247_next_ancestry_chain.py
       - name: R247 W97 original
         run: python benchmarks/experiments/qgr_exp05_w97_count_r247_next_ancestry_chain.py
+      - name: R248 SCM minimax ratio regret
+        run: python benchmarks/experiments/scm_gate002_group_count_r248_next_chain_scope.py
+      - name: R248 W98 original
+        run: python benchmarks/experiments/qgr_exp05_w98_count_r248_next_chain_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

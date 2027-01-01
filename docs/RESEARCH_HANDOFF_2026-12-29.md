@@ -1020,3 +1020,5 @@ Actual host source 7db18a95cb8c5b0d67ffa2dc2dae7051d5151d69, scoped run531504482
 - R247 A/W97 and B/SCM separate experiments, source and CI scope pending. Next minimax regret.
 
 Actual host source f110f5147c6adddb62986fad746aa3b1c753b694, scoped run53153570434 all three jobs successful. B controls 3872 rows/64 accepted/96 margins; 980 exact ratio envelopes,3402 endpoint/midpoint checks,4900 immutable R246 sampled matches,231 multiple optimal intervals and internal breakpoints. Example narrow_high k0 caps0 net_possible: (1/5,3/5) optimal q∈[1,4], (3/5,1/5) q∈[1/4,1], tie q1. A W97 525 accepted,840 stipulated units,171 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r247-next-ancestry-chain-controls.json, benchmarks/results/scm-gate002-r247-next-ancestry-chain-bands.json, benchmarks/results/qgr-exp05-w97-r247-next-ancestry-chain.json; provenance benchmarks/results/r247-host-evidence-provenance.json.
+
+- R248 A/W98 and B/SCM separate experiments, source and CI scope pending. Next zero-regret ratio width.
