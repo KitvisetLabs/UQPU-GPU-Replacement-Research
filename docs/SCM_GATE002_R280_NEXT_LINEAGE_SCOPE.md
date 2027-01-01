@@ -1,0 +1,1 @@
+R280: separate original W130 and SCM B grid/cardinality coverage frontier for K<=3; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
