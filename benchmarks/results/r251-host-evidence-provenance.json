@@ -1,0 +1,31 @@
+{
+  "source_commit": "bc67449cd0249767d9647ebd80dbbc29c0f5d551",
+  "source_run": 53158134349,
+  "workflow_blob": "de7db34315639455fbc39a10baea2f959a3a0f38",
+  "wrapper_blob": "89b0c8e124a236fbf14d4f0a3538882b32009b9d",
+  "outputs": [
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r251_next_scope_anchor.py",
+      "source_blob": "2f632af71996346cb9a95e7d6ab2f05644bc6aab",
+      "wrapper": "benchmarks/experiments/scm_r251_compact_evidence.py",
+      "job": 164612303039,
+      "output": "benchmarks/results/scm-gate002-r251-next-scope-anchor-controls.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r251_next_scope_anchor.py",
+      "source_blob": "2f632af71996346cb9a95e7d6ab2f05644bc6aab",
+      "wrapper": "benchmarks/experiments/scm_r251_compact_evidence.py",
+      "job": 164612303301,
+      "output": "benchmarks/results/scm-gate002-r251-next-scope-anchor-bands.json"
+    },
+    {
+      "source": "benchmarks/experiments/qgr_exp05_w101_count_r251_next_scope_anchor.py",
+      "source_blob": "7f219bacc964f093b9f48e985e54be6d55f04ba5",
+      "job": 164612303306,
+      "output": "benchmarks/results/qgr-exp05-w101-r251-next-scope-anchor.json"
+    }
+  ],
+  "broad_source_run": 53158134351,
+  "broad_status": "not asserted",
+  "scope": "actual hosted CPU synthetic evidence only"
+}
