@@ -1532,6 +1532,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r282_next_chain_lineage.py
       - name: R282 W132 original
         run: python benchmarks/experiments/qgr_exp05_w132_count_r282_next_chain_lineage.py
+      - name: R283 SCM exact maximin weight radius
+        run: python benchmarks/experiments/scm_gate002_group_count_r283_next_lineage_scope.py
+      - name: R283 W133 original
+        run: python benchmarks/experiments/qgr_exp05_w133_count_r283_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

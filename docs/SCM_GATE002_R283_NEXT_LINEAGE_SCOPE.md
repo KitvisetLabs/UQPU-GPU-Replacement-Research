@@ -1,0 +1,1 @@
+R283: separate original W133 and SCM B exact finite-grid maximin perturbation radius; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
