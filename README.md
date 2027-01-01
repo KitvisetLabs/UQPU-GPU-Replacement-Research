@@ -1822,3 +1822,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W131 525 accepted, 840 stipulated units, 239 adverse controls; initial expected fraction reduction corrected with failed provenance preserved, no GPU/QPU benchmark.
 - B SCM 6048 focused controls/64 accepted/96 source margins. Unrestricted cardinality mask DP 40 grids,10578 transitions,19 exact frontier points; new full coverage target15 at N16 K4, alternative N22 K3. No actual sensing or measured costs. Next: robust tolerance to shared-weight perturbations and common grid constraints.
 - Exact provenance `benchmarks/results/r281-host-evidence-provenance.json`.
+
+### R282 independent A and B evidence
+- A W132 525 accepted, 840 stipulated units, 241 adverse controls; no GPU/QPU benchmark.
+- B SCM 6112 focused controls/64 accepted/96 source margins. Exact per-witness perturbation slack:13 full-grid and19 frontier certificates; full15 N16 K4 radius1/2320, N22 K3 radius1/374. No actual sensing or measured costs. Next optimize robust slack across alternative finite-grid witnesses.
+- Exact provenance `benchmarks/results/r282-host-evidence-provenance.json`.
