@@ -1,0 +1,32 @@
+{
+  "initial_source": "5c5316a7c183ca52f05fc5afe0e0c52c3821743a",
+  "initial_run": 53136737831,
+  "initial_scm_job": 164545183418,
+  "initial_scm_conclusion": "success",
+  "initial_scm_stdout": "unavailable Transport closed",
+  "supplemental_source": "525dbcba96ef7b51fec4c0e6bc2f9636b964683a",
+  "supplemental_run": 53136909077,
+  "jobs": [
+    {
+      "id": 164545735239,
+      "path": "benchmarks/results/scm-gate002-r237-next-anchor-scope-controls.json",
+      "source": "benchmarks/experiments/scm_gate002_group_count_r237_next_anchor_scope.py",
+      "wrapper": "benchmarks/experiments/scm_r237_compact_evidence.py"
+    },
+    {
+      "id": 164545735481,
+      "path": "benchmarks/results/scm-gate002-r237-next-anchor-scope-bands.json",
+      "source": "benchmarks/experiments/scm_gate002_group_count_r237_next_anchor_scope.py",
+      "wrapper": "benchmarks/experiments/scm_r237_compact_evidence.py"
+    },
+    {
+      "id": 164545183200,
+      "path": "benchmarks/results/qgr-exp05-w87-r237-next-anchor-scope.json",
+      "source": "benchmarks/experiments/qgr_exp05_w87_count_r237_next_anchor_scope.py",
+      "source_commit": "5c5316a7c183ca52f05fc5afe0e0c52c3821743a"
+    }
+  ],
+  "initial_broad_run": 53136737770,
+  "broader_success_asserted": false,
+  "scope": "compact actual job stdout controls and new bands; no reconstructed prior cumulative packet"
+}
