@@ -1,2 +1,4 @@
 # W82 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w82_count_r232_next_chain_lineage.py; W81 SHA256 prior frame, new scalar tasks and two chain-lineage negatives. Host CPU synthetic only; no hardware/energy comparison. R227 historical failure retained. Actual CI pending.
+
+R232 actual scoped source 2861f27762bffc87e4f9f0447b11ab0576d2bc97, run53131296363, SCM job164528177161:2912/64 accepted/96 frozen margins;96 path profiles,192 exact endpoint thresholds (100 zero),384 prior corridor checks. Full recovery width histogram22 zero,37 1/5,37 3/5. Pair(0,15) increasing dir(1,0)→(-1,0) min threshold3/5 max0. Separate A W82 job164528177027 525 accepted/840 stipulated units/141 adverse. Broad run53131295456 unasserted. R227 failure retained. Next asymmetric corridor Pareto width. No physical claim.
