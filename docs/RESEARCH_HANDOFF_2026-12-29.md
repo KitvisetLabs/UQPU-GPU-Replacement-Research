@@ -1028,3 +1028,5 @@ Actual host source 09cfce690ce510edc7c60d7e4b0b14ddd3d617e6, scoped run531546321
 - R249 A/W99 and B/SCM separate experiments, source and CI scope pending. Next multiplicative width.
 
 Actual host source ea08b10d92e4aed89bcf7f46bb3e482238dbcd5c, scoped run53155990531 all three jobs successful. B controls 4000 rows/64 accepted/96 margins; 2940 maximal symmetric zero-regret radii,2940 R248 predicate matches,231 zero radii (10/221/0 by center),2468 domain-limited,231 ties. Example narrow_high k0 caps0 net_possible center1 radius0, tie2, chosen(3/5,1/5) interval[1/4,1]. A W99 525 accepted,840 stipulated units,175 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r249-next-scope-lineage-controls.json, benchmarks/results/scm-gate002-r249-next-scope-lineage-bands.json, benchmarks/results/qgr-exp05-w99-r249-next-scope-lineage.json; provenance benchmarks/results/r249-host-evidence-provenance.json.
+
+- R250 A/W100 and B/SCM separate experiments, source and CI scope pending. Next asymmetric or randomized comparator.

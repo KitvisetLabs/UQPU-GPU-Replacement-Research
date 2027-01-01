@@ -1400,6 +1400,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r249_next_scope_lineage.py
       - name: R249 W99 original
         run: python benchmarks/experiments/qgr_exp05_w99_count_r249_next_scope_lineage.py
+      - name: R250 SCM multiplicative zero regret width
+        run: python benchmarks/experiments/scm_gate002_group_count_r250_next_lineage_scope.py
+      - name: R250 W100 original
+        run: python benchmarks/experiments/qgr_exp05_w100_count_r250_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
