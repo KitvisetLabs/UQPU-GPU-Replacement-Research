@@ -1,0 +1,32 @@
+name: R274 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r274-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r274_next_lineage_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w124_count_r274_next_lineage_scope.py"
+      - "benchmarks/experiments/scm_r274_compact_evidence.py"
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r274_compact_evidence.py controls
+  bands:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r274_compact_evidence.py bands
+  w124:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w124_count_r274_next_lineage_scope.py

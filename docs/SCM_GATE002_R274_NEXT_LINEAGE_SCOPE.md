@@ -1,0 +1,1 @@
+R274: separate original W124 and SCM B exact common strict mixture denominator; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
