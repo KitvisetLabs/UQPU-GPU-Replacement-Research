@@ -1558,3 +1558,5 @@ R224 actual scoped source 7c999beec04b40831ff2208e295eb5a04b13fea7, run531230267
 
 ## R225 separate A/B queues (source first)
 A original EXP05 W75 or distinct Kit quant and local Thai controls; B special SCM fixed exact aggregate mass extrema, piecewise affine knots and witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: threshold mass for independent population bounds.
+
+R225 actual scoped source fccfc623230d9614a60cd297c9ca50b60f333bf1, run53123911688, SCM job164505168261: 2464/64 accepted/96 frozen margins; 90 exact fixed mass conditional population extrema and min/max witnesses, 21 compared inside original strips, all nested with increasing mass. Pair(0,16) w1/2 mass4999/8192 [13947/573440,6038/28543]. Separate A W75 job164505168007 525 accepted/840 stipulated units/127 adverse. Broad run53123911744 unasserted. Next fixed-score threshold mass. No physical claim.
