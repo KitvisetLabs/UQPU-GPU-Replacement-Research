@@ -1,0 +1,32 @@
+name: R288 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r288-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r288_next_anchor_lineage.py"
+      - "benchmarks/experiments/qgr_exp05_w138_count_r288_next_anchor_lineage.py"
+      - "benchmarks/experiments/scm_r288_compact_evidence.py"
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r288_compact_evidence.py controls
+  bands:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r288_compact_evidence.py bands
+  w138:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w138_count_r288_next_anchor_lineage.py

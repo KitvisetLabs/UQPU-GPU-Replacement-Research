@@ -1,0 +1,1 @@
+R288: separate original W138 and SCM B exact aggregate formal envelope continuity/integral; formal unweighted sum not actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
