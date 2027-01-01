@@ -1012,3 +1012,5 @@ Actual host source adf68922edfd11b829440b0e5f130884d39e20bd, scoped run531468445
 - R245 A/W95 and B/SCM separate experiments, source and CI scope pending. Next analytical cost recovery.
 
 Actual host source e27bad33b2a12e888f8ab3355148e5e2c537df33, scoped run53147902725 all three jobs successful. B controls 3744 rows/64 accepted/96 R151 margins; 9639 fixed-net floor slices,19278 exact rational comparisons,2205 profile summaries,36 gross possible losses vs net,0 robust gains,1020 slices with fewer satisfying states. Example nominal11/17 k2 caps0,0 uniform1/4: net support3/satisfying1, gross support1/satisfying0. A W95 525 accepted,840 stipulated units,167 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r245-next-lineage-scope-controls.json, benchmarks/results/scm-gate002-r245-next-lineage-scope-bands.json, benchmarks/results/qgr-exp05-w95-r245-next-lineage-scope.json; provenance benchmarks/results/r245-host-evidence-provenance.json.
+
+- R246 A/W96 and B/SCM separate experiments, source and CI scope pending. Next continuous cost-ratio breakpoints.
