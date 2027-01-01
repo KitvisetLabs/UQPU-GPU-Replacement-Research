@@ -827,3 +827,5 @@ R204 actual narrow evidence archived: benchmarks/results/scm-gate002-r204-next-l
 R205: W55 separate original CPU tasks and B SCM separate ordinary synthetic declaration scope and assignment-null controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. Next: read exact source-host receipts separately; preserve previous failure provenance.
 
 R205 actual narrow evidence archived: benchmarks/results/scm-gate002-r205-next-declaration-scope.json; benchmarks/results/qgr-exp05-w55-r205-next-declaration-scope.json; provenance benchmarks/results/r205-host-evidence-provenance.json. W55 pin 4f73bfbd02e579d9cc76175fb487f92e9d481680aa2918170ccaf50ad36d55e7.
+
+R206: W56 original CPU and separate B SCM ordinary synthetic declaration lineage and temporal block null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.

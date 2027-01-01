@@ -1474,3 +1474,5 @@ R204 actual CI: [B SCM](benchmarks/results/scm-gate002-r204-next-lineage-declara
 - R205: W55 separate original CPU tasks and B SCM separate ordinary synthetic declaration scope and assignment-null controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes. [A W55](docs/QGR_EXP05_W55_R205_NEXT_DECLARATION_SCOPE.md) | [B SCM](docs/SCM_GATE002_R205_NEXT_DECLARATION_SCOPE.md).
 
 R205 actual CI: [B SCM](benchmarks/results/scm-gate002-r205-next-declaration-scope.json) 1184/64/96 and assignment null; [A W55](benchmarks/results/qgr-exp05-w55-r205-next-declaration-scope.json) 525/840/87. Scoped host only.
+
+- R206: W56 original CPU and separate B SCM ordinary synthetic declaration lineage and temporal block null. Actual results pending. No native GPU/QPU or physical sensing. [A W56](docs/QGR_EXP05_W56_R206_NEXT_DECLARATION_LINEAGE.md) | [B SCM](docs/SCM_GATE002_R206_NEXT_DECLARATION_LINEAGE.md).
