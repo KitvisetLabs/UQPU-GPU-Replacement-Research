@@ -1617,3 +1617,5 @@ R235 actual scoped source a15ba3a131d755230c83c106fce3bde6266a8905, run531345686
 
 ## R236 separate A/B queues (source first)
 A original EXP05 W86 or distinct Kit quant and local Thai controls; B special SCM inverse minimum cohort floor budget thresholds and deterministic tie rules. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: partial membership/cohort definitions and robust threshold bands.
+
+R236 actual scoped source cefae6b36a8a01e2de90ac3be8acbac7c5913616, run53135915398, SCM job164542599439:3168/64 accepted/96 frozen margins;70 floor policies,500 prior budget checks,3 minimum-cost ties. Equal cost width floors 0,1/4,1/2,3/4,1 require0,3/5,3/5,6/5,6/5. Asymmetric wide high vs narrow high costs6/5 vs4/5. Separate A W86 job164542599761 525 accepted/840 stipulated units/149 adverse. Broad run53135915403 unasserted. R227 failure retained. Next partial membership robustness. No physical claim.
