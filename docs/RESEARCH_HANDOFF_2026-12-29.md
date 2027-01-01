@@ -960,3 +960,5 @@ R233 actual scoped source cc109fbeef70d2c2e24f98549d45cd1bf4fee977, run531326646
 
 ## R234 separate A/B queues (source first)
 A original EXP05 W84 or distinct Kit quant and local Thai controls; B special SCM shared corridor budgets and unequal lower/upper costs, exact maximum covered synthetic profiles. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: weighted or minimum cohort coverage with shared budget.
+
+R234 actual scoped source 5e53fb57dc91a5cf424e9dc1f01913f9beb56eb2, run53133512724, SCM job164535104906:3040/64 accepted/96 frozen margins;15 cohort/cost profiles,150 budget results. Common full recovery radii[3/5,3/5]; equal-cost budget6/5 achieves96. Coverage at budgets0,1/5,2/5,3/5,4/5,1,6/5 is22,44,59,66,81,81,96. Separate A W84 job164535104626 525 accepted/840 stipulated units/145 adverse. Broad run53133512604 unasserted. R227 failure retained. Next equal or minimum cohort coverage. No physical claim.

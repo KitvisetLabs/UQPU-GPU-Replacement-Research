@@ -1,2 +1,4 @@
 # W84 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w84_count_r234_next_scope_anchor.py; W83 SHA256 prior frame, new scalar tasks and two scope-anchor negatives. Host CPU synthetic only; no hardware/energy comparison. R227 historical failure retained. Actual CI pending.
+
+R234 actual scoped source 5e53fb57dc91a5cf424e9dc1f01913f9beb56eb2, run53133512724, SCM job164535104906:3040/64 accepted/96 frozen margins;15 cohort/cost profiles,150 budget results. Common full recovery radii[3/5,3/5]; equal-cost budget6/5 achieves96. Coverage at budgets0,1/5,2/5,3/5,4/5,1,6/5 is22,44,59,66,81,81,96. Separate A W84 job164535104626 525 accepted/840 stipulated units/145 adverse. Broad run53133512604 unasserted. R227 failure retained. Next equal or minimum cohort coverage. No physical claim.
