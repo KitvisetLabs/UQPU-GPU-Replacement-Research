@@ -1484,3 +1484,5 @@ R206 actual CI: [B SCM](benchmarks/results/scm-gate002-r206-next-declaration-lin
 R207 actual CI: [B SCM](benchmarks/results/scm-gate002-r207-next-lineage-scope.json) 1312/64/96 and selection null; [A W57](benchmarks/results/qgr-exp05-w57-r207-next-lineage-scope.json) 525/840/91. Scoped host only.
 
 - R208: W58 original CPU and separate B SCM ordinary synthetic scope ancestry and shared-outcome null. Actual results pending. No native GPU/QPU or physical sensing. [A W58](docs/QGR_EXP05_W58_R208_NEXT_SCOPE_ANCESTRY.md) | [B SCM](docs/SCM_GATE002_R208_NEXT_SCOPE_ANCESTRY.md).
+
+R208 actual CI: [B SCM](benchmarks/results/scm-gate002-r208-next-scope-ancestry.json) 1376/64/96 and shared-outcome null; [A W58](benchmarks/results/qgr-exp05-w58-r208-next-scope-ancestry.json) 525/840/93. Scoped host only.

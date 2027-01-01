@@ -837,3 +837,5 @@ R207: W57 original CPU and separate B SCM ordinary synthetic lineage scope and p
 R207 actual narrow evidence archived: benchmarks/results/scm-gate002-r207-next-lineage-scope.json; benchmarks/results/qgr-exp05-w57-r207-next-lineage-scope.json; provenance benchmarks/results/r207-host-evidence-provenance.json. W57 pin 0dfcbac4cc2f3733ab1b56e488059795812d680722165174dea3aba0dc3aa39f.
 
 R208: W58 original CPU and separate B SCM ordinary synthetic scope ancestry and shared-outcome null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
+
+R208 actual narrow evidence archived: benchmarks/results/scm-gate002-r208-next-scope-ancestry.json; benchmarks/results/qgr-exp05-w58-r208-next-scope-ancestry.json; provenance benchmarks/results/r208-host-evidence-provenance.json. W58 pin 911574f3acd000d2fe16a1405c8ad58e47837c0894b10176dc95b80a3c584e2c.
