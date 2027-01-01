@@ -1372,6 +1372,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r242_next_lineage_scope.py
       - name: R242 W92 original
         run: python benchmarks/experiments/qgr_exp05_w92_count_r242_next_lineage_scope.py
+      - name: R243 SCM cancellation certificates
+        run: python benchmarks/experiments/scm_gate002_group_count_r243_next_scope_chain.py
+      - name: R243 W93 original
+        run: python benchmarks/experiments/qgr_exp05_w93_count_r243_next_scope_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

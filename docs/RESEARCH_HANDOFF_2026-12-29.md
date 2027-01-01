@@ -1000,3 +1000,5 @@ Actual host source 670fbc113264c811a37b8b170af68f5d8a40ab51, scoped run531410127
 - R242 A/W92 and B/SCM separate experiments, source and CI scope pending. Next cancellation state support.
 
 Actual host source 67102f9841a7798faa52259ff58a6de689e17ace, scoped run53143436131 all three jobs successful. B controls 3552 rows/64 accepted/96 R151 margins; 1225 gross versus net cap profiles,105 unrestricted endpoint matches,210 Pareto certificates,90 strict possible-cost increases/zero robust decreases,30 asymmetric certificates,19 multiple minimal gross allowances. A W92 525 accepted,840 stipulated units,161 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r242-next-lineage-scope-controls.json, benchmarks/results/scm-gate002-r242-next-lineage-scope-bands.json, benchmarks/results/qgr-exp05-w92-r242-next-lineage-scope.json; provenance benchmarks/results/r242-host-evidence-provenance.json.
+
+- R243 A/W93 and B/SCM separate experiments, source and CI scope pending. Next fixed net state intervals.
