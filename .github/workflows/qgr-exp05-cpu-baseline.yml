@@ -1328,6 +1328,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r231_next_scope_chain.py
       - name: R231 W81 original
         run: python benchmarks/experiments/qgr_exp05_w81_count_r231_next_scope_chain.py
+      - name: R232 SCM corridor recovery thresholds
+        run: python benchmarks/experiments/scm_gate002_group_count_r232_next_chain_lineage.py
+      - name: R232 W82 original
+        run: python benchmarks/experiments/qgr_exp05_w82_count_r232_next_chain_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
