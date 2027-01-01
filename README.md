@@ -1526,3 +1526,5 @@ R217 actual CI: [B SCM](benchmarks/results/scm-gate002-r217-next-chain-lineage.j
 - R218: W68 original CPU and separate B SCM ordinary synthetic lineage scope and aggregate mass-strip vertices. Actual results pending. No native GPU/QPU or physical sensing. [A W68](docs/QGR_EXP05_W68_R218_NEXT_LINEAGE_SCOPE.md) | [B SCM](docs/SCM_GATE002_R218_NEXT_LINEAGE_SCOPE.md).
 
 R218 actual CI: [B SCM](benchmarks/results/scm-gate002-r218-next-lineage-scope.json) 2016/64/96 and aggregate mass strip; [A W68](benchmarks/results/qgr-exp05-w68-r218-next-lineage-scope.json) 525/840/113. Scoped host only.
+
+- R219: W69 original CPU and separate B SCM ordinary synthetic scope anchor and ratio-grid mass strip feasibility. Actual results pending. No native GPU/QPU or physical sensing. [A W69](docs/QGR_EXP05_W69_R219_NEXT_SCOPE_ANCHOR.md) | [B SCM](docs/SCM_GATE002_R219_NEXT_SCOPE_ANCHOR.md).

@@ -879,3 +879,5 @@ R217 actual narrow evidence archived: benchmarks/results/scm-gate002-r217-next-c
 R218: W68 original CPU and separate B SCM ordinary synthetic lineage scope and aggregate mass-strip vertices. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
 
 R218 actual narrow evidence archived: benchmarks/results/scm-gate002-r218-next-lineage-scope.json; benchmarks/results/qgr-exp05-w68-r218-next-lineage-scope.json; provenance benchmarks/results/r218-host-evidence-provenance.json. W68 pin 126bc719cc15f5389f1bc7cc9f7d20d136be913150392587f2b46cfdd7170806.
+
+R219: W69 original CPU and separate B SCM ordinary synthetic scope anchor and ratio-grid mass strip feasibility. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
