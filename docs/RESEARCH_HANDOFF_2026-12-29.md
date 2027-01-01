@@ -1102,3 +1102,5 @@ R271 A W121525/840/219 and B SCM5408/64/96 separately. 344 supported,15 unsuppor
 R272 A W122525/840/221 and B SCM5472/64/96 separately. 15 strict convex certificates. Source ca1c0b47495660dc4650088b25120bf5ef732042 scoped run53183430916 success. Next finite mixture denominator bound. No hardware or sensing.
 
 R273 A W123525/840/223 and B SCM5536/64/96 separately. 15 minimum mixture denominators, max16. Source 58f90815fb0a56d16bd76eadde034cdb8248828b scoped run53184871452 success. Next common denominator threshold. No hardware or sensing.
+
+R274 A W124525/840/225 and B SCM5600/64/96 separately. Common grid16 exact, not shared weight. Source 3cdb7e31d5d60e196781fccc44828097761b20d7 scoped run53185886143 success. Next eventual full coverage threshold. No hardware or sensing.

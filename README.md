@@ -1782,3 +1782,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W123 525 accepted, 840 stipulated units, 223 adverse controls; no GPU/QPU benchmark.
 - B SCM 5536 focused controls/64 accepted/96 source margins. 15 exact smallest rational denominator certificates, max16, strict interpolation expectations but not deterministic feasible caps. No actual sensing or measured costs. Next: common denominator coverage threshold across strict intervals, exact integer bounds.
 - Exact provenance `benchmarks/results/r273-host-evidence-provenance.json`.
+
+### R274 independent A and B evidence
+- A W124 525 accepted, 840 stipulated units, 225 adverse controls; no GPU/QPU benchmark.
+- B SCM 5600 focused controls/64 accepted/96 source margins. Exact common denominator16 for15 strict intervals, excludes all1..15, LCM sufficient1680. Distinct numerators, not common weight or deterministic practical cap. No actual sensing or measured costs. Next: common denominator tail guarantee and exact nonmonotonic coverage exceptions.
+- Exact provenance `benchmarks/results/r274-host-evidence-provenance.json`.
