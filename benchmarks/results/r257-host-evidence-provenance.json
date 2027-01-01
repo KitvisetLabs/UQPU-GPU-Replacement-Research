@@ -1,0 +1,45 @@
+{
+  "source_commit": "df705ee2a04a3d4edc7295a544673f35efd83eb4",
+  "source_run": 53165225171,
+  "workflow_blob": "2dbe1e716d638f82929a5273fdb9bf913bc6e33b",
+  "wrapper_blob": "7d5c517ae04920073d613d4cae528da24d9a0d5b",
+  "outputs": [
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r257_next_anchor_lineage.py",
+      "source_blob": "ca2b0ecc45310c186eb4e6e2c9bb71ed6015f280",
+      "wrapper": "benchmarks/experiments/scm_r257_compact_evidence.py",
+      "job": 164634616278,
+      "output": "benchmarks/results/scm-gate002-r257-next-anchor-lineage-controls.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r257_next_anchor_lineage.py",
+      "source_blob": "ca2b0ecc45310c186eb4e6e2c9bb71ed6015f280",
+      "wrapper": "benchmarks/experiments/scm_r257_compact_evidence.py",
+      "job": 164634616052,
+      "output": "benchmarks/results/scm-gate002-r257-next-anchor-lineage-bandswide.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r257_next_anchor_lineage.py",
+      "source_blob": "ca2b0ecc45310c186eb4e6e2c9bb71ed6015f280",
+      "wrapper": "benchmarks/experiments/scm_r257_compact_evidence.py",
+      "job": 164634616291,
+      "output": "benchmarks/results/scm-gate002-r257-next-anchor-lineage-bandsmiddle.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r257_next_anchor_lineage.py",
+      "source_blob": "ca2b0ecc45310c186eb4e6e2c9bb71ed6015f280",
+      "wrapper": "benchmarks/experiments/scm_r257_compact_evidence.py",
+      "job": 164634616109,
+      "output": "benchmarks/results/scm-gate002-r257-next-anchor-lineage-bandsnarrow.json"
+    },
+    {
+      "source": "benchmarks/experiments/qgr_exp05_w107_count_r257_next_anchor_lineage.py",
+      "source_blob": "36874f8d930d3fe5710b1dfeca873d54d68092bf",
+      "job": 164634615945,
+      "output": "benchmarks/results/qgr-exp05-w107-r257-next-anchor-lineage.json"
+    }
+  ],
+  "broad_source_run": 53165225150,
+  "broad_status": "not asserted",
+  "scope": "actual hosted CPU synthetic evidence only"
+}
