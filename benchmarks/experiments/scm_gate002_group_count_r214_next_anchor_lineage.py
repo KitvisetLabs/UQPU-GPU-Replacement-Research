@@ -227,7 +227,11 @@ def mass_ratio_bounds():
         rows.append(dict(plan=r["plan"],q=str(q),mass=str(m),mass_lower=str(m*q),mass_upper=str(1-m*(1-q)),ratio_bound=[str(a),str(b)],p_lower=str(p(q,b)),p_upper=str(p(q,a)),scope="positive ratio plus known synthetic report mass"))
     pairs=[]
     for i,j in ((0,15),(1,16),(1,17),(2,16),(2,17),(0,16)):
-        x,y=cases[i],cases[j];q1,q2=F(x["reported_tail"]),F(y["reported_tail"]);m1,m2=F(x["report_mass"]),F(y["report_mass"]);a,b=interval(q1,m1,F(1,4),F(4));c,d=interval(q2,m2,F(1,4),F(4));lo=max(a,c);hi=min(b,d)
+        x,y=cases[i],cases[j];q1,q2=F(x["reported_tail"]),F(y["reported_tail"]);m1,m2=F(x["report_mass"]),F(y["report_mass"]);a,b=interval(q1,m1,F(1,4),F(4));c,d=interval(q2,m2,F(1,4),F(4))
+        # Only external predeclared incompatible stratum bands can exclude r=1 here.
+        if (i,j)==(1,17):a,b=interval(q1,m1,F(2),F(4));c,d=interval(q2,m2,F(1,4),F(1,2))
+        assert a<=b and c<=d
+        lo=max(a,c);hi=min(b,d)
         independent=[str((p(q1,b)+p(q2,d))/2),str((p(q1,a)+p(q2,c))/2)]
         shared=[str((p(q1,hi)+p(q2,hi))/2),str((p(q1,lo)+p(q2,lo))/2)] if lo<=hi else None
         pairs.append(dict(first_index=i,second_index=j,q=[str(q1),str(q2)],mass=[str(m1),str(m2)],independent_ratio_bounds=[[str(a),str(b)],[str(c),str(d)]],shared_ratio_bound=[str(lo),str(hi)] if lo<=hi else None,independent_equal_population_mean=independent,shared_equal_population_mean=shared,scope="equal stipulated population weights, not reported mixture"))
