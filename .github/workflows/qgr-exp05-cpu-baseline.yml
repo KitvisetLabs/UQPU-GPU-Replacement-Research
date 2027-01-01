@@ -1388,6 +1388,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r246_next_scope_ancestry.py
       - name: R246 W96 original
         run: python benchmarks/experiments/qgr_exp05_w96_count_r246_next_scope_ancestry.py
+      - name: R247 SCM continuous cost ratio
+        run: python benchmarks/experiments/scm_gate002_group_count_r247_next_ancestry_chain.py
+      - name: R247 W97 original
+        run: python benchmarks/experiments/qgr_exp05_w97_count_r247_next_ancestry_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

@@ -702,3 +702,5 @@ R240: [publisher watch](r240-publisher-watch.json), all five catalogues reached,
 - [R245 official publisher watch](r245-publisher-watch.json), 364 unchanged pinned references, four exact API matches, Alibaba held.
 
 - [R246 official publisher watch](r246-publisher-watch.json), 364 unchanged pinned references, four exact API matches, Alibaba held.
+
+- [R247 official publisher watch](r247-publisher-watch.json), 364 unchanged pinned references, four exact API matches, Alibaba held.
