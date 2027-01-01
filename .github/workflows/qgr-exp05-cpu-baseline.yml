@@ -1264,6 +1264,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r215_next_lineage_scope.py
       - name: R215 W65 original CPU
         run: python benchmarks/experiments/qgr_exp05_w65_count_r215_next_lineage_scope.py
+      - name: R216 SCM independent chain and uncertain mass mixtures
+        run: python benchmarks/experiments/scm_gate002_group_count_r216_next_scope_chain.py
+      - name: R216 W66 original CPU
+        run: python benchmarks/experiments/qgr_exp05_w66_count_r216_next_scope_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

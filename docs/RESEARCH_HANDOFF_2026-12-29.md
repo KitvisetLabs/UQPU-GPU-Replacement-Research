@@ -867,3 +867,5 @@ R214 actual corrected narrow evidence archived: benchmarks/results/scm-gate002-r
 R215: W65 original CPU and separate B SCM ordinary synthetic lineage scope and population mixture weights. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
 
 R215 actual narrow evidence archived: benchmarks/results/scm-gate002-r215-next-lineage-scope.json; benchmarks/results/qgr-exp05-w65-r215-next-lineage-scope.json; provenance benchmarks/results/r215-host-evidence-provenance.json. W65 pin 316c2bf415b5bb611f3ea7fddab83c6d700b0e07bd0c1eb0ce2cd047cce0897a.
+
+R216: W66 original CPU and separate B SCM ordinary synthetic scope chain and uncertain report mass mixture. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
