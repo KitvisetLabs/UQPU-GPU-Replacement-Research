@@ -1008,3 +1008,5 @@ Actual host source dd1cc5c53a787f9432ccba2e9e41419f7b28e7f0, scoped run531445028
 - R244 A/W94 and B/SCM separate experiments, source and CI scope pending. Next fixed net floor interval intersection.
 
 Actual host source adf68922edfd11b829440b0e5f130884d39e20bd, scoped run53146844574 all three jobs successful. B controls 3680 rows/64 accepted/96 R151 margins; 1377 fixed-net slices from nine nominal pairs,2754 exact interval equality checks,408 strict reductions,168 zero-net strict,780 summed losses over overlapping profiles matching R243. Example nominal11/11, total2, [0,0] caps, net t=0 selected interval [-1,1], gross [0,0]. A W94 525 accepted,840 stipulated units,165 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r244-next-chain-lineage-controls.json, benchmarks/results/scm-gate002-r244-next-chain-lineage-bands.json, benchmarks/results/qgr-exp05-w94-r244-next-chain-lineage.json; provenance benchmarks/results/r244-host-evidence-provenance.json.
+
+- R245 A/W95 and B/SCM separate experiments, source and CI scope pending. Next analytical cost recovery.
