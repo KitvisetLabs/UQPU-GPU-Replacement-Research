@@ -1,0 +1,26 @@
+{
+  "source_commit": "c50c62a137037a6addfcdd3e36f2b8a08af67676",
+  "scope": "actual corrected scoped job stdout",
+  "source_run": 53126342608,
+  "jobs": [
+    {
+      "id": 164512702905,
+      "path": "benchmarks/results/scm-gate002-r227-next-declaration-scope.json",
+      "source": "benchmarks/experiments/scm_gate002_group_count_r227_next_declaration_scope.py"
+    },
+    {
+      "id": 164512703055,
+      "path": "benchmarks/results/qgr-exp05-w77-r227-next-declaration-scope.json",
+      "source": "benchmarks/experiments/qgr_exp05_w77_count_r227_next_declaration_scope.py"
+    }
+  ],
+  "initial_failed_source": "f761efd17ca0910d06b38f0f23b78eda312f6c3b",
+  "initial_failed_run": 53126245400,
+  "initial_failed_jobs": [
+    164512414353,
+    164512414104
+  ],
+  "initial_failure_archive": "benchmarks/results/r227-initial-scoped-failure.json",
+  "initial_broad_run": 53126245403,
+  "broader_success_asserted": false
+}
