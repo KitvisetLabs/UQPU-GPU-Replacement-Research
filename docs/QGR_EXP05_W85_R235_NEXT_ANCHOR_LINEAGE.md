@@ -1,2 +1,4 @@
 # W85 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w85_count_r235_next_anchor_lineage.py; W84 SHA256 prior frame, new scalar tasks and two anchor-lineage negatives. Host CPU synthetic only; no hardware/energy comparison. R227 failure retained. Actual CI pending.
+
+R235 actual scoped source a15ba3a131d755230c83c106fce3bde6266a8905, run53134568665, SCM job164538417976:3104/64 accepted/96 frozen margins;100 policy comparisons,11 minimum cohort rate gains and11 total count tradeoffs. Width partition cost(2,1), budget3/5 total-first59/96 min11/48 versus maximin34/96 min17/48 (25 fewer). Separate A W85 job164538418264 525 accepted/840 stipulated units/147 adverse. Broad run53134568788 unasserted. R227 failure retained. Next explicit cohort floors and threshold costs. No physical claim.
