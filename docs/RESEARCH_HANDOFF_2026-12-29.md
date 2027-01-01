@@ -1090,3 +1090,5 @@ R265 A W115525/840/207 and B SCM5024/64/96 separately. 221 exact joint tightened
 R266 A W116525/840/209 and B SCM5088/64/96 separately. All24 held resolved at8640, cumulative245 exact and35 impossible. Source e516fbabe0645a7375f671e2951ac1f253abf085 scoped run53176187474 success. Next threshold intervals. No hardware or sensing.
 
 R267 A W117525/840/211 and B SCM5152/64/96 separately. 17 threshold regions, 245 comparisons, 50 sufficient. Source c7e0ec018acdea09ef6941767f67dddef9bc3e71 scoped run53177532493 success. Next excess N threshold sensitivity. No hardware or sensing.
+
+R268 A W118525/840/213 and B SCM5216/64/96 separately. 245 ratio profiles,195 positive;34 distinct ratio values,38 extra counts. Source acdbe5dc980d4aedfe608702f54140258d4d73d2 scoped run53178535473 success. Next inverse ratio coverage target. No hardware or sensing.
