@@ -1088,3 +1088,5 @@ R264 A W114 525/840/205; separate B SCM4960/64/96 and 280 threshold slack profil
 R265 A W115525/840/207 and B SCM5024/64/96 separately. 221 exact joint tightened minima,24 held,35 impossible. Source 7cbfb3fdc8e24fc6b66009f56120facbb88e641a scoped run53175019753 success. Next exact held coverage lower-bound witnesses. No hardware or sensing.
 
 R266 A W116525/840/209 and B SCM5088/64/96 separately. All24 held resolved at8640, cumulative245 exact and35 impossible. Source e516fbabe0645a7375f671e2951ac1f253abf085 scoped run53176187474 success. Next threshold intervals. No hardware or sensing.
+
+R267 A W117525/840/211 and B SCM5152/64/96 separately. 17 threshold regions, 245 comparisons, 50 sufficient. Source c7e0ec018acdea09ef6941767f67dddef9bc3e71 scoped run53177532493 success. Next excess N threshold sensitivity. No hardware or sensing.

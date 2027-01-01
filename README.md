@@ -1747,3 +1747,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W116 525 accepted, 840 stipulated units, 209 adverse controls; no GPU/QPU benchmark.
 - B SCM 5088 focused controls/64 accepted/96 source margins. All24 held tightened queries exact at N8640, coverage8137, mean1058493632789323/2015265729759991188480, worst1/62640. Cumulative245 exact,35 impossible. No actual sensing. Next: derive threshold intervals for coverage lower-bound candidates and distinguish ratio gap limits.
 - Exact provenance `benchmarks/results/r266-host-evidence-provenance.json`.
+
+### R267 independent A and B evidence
+- A W117 525 accepted, 840 stipulated units, 211 adverse controls; no GPU/QPU benchmark.
+- B SCM 5152 focused controls/64 accepted/96 source margins. 17 exact coverage threshold regions spanning floors0..8820;245 prior joint feasible comparisons,50 lower coverage endpoints sufficient,195 need extra N. No actual sensing. Next: quantify excess N by independent threshold scope and examine Pareto cost.
+- Exact provenance `benchmarks/results/r267-host-evidence-provenance.json`.
