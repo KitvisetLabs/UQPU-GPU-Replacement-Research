@@ -1,0 +1,15 @@
+name: R288 envelope supplemental immutable source
+on:
+  push:
+    paths:
+      - '.github/workflows/r288-envelope-supplemental.yml'
+permissions:
+  contents: read
+jobs:
+  envelope:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 4734adfa903b3af7f668fa9a8bd4f7602b663dc4
+      - run: python benchmarks/experiments/scm_r288_compact_evidence.py bands
