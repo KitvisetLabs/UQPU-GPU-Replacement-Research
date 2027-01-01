@@ -1252,6 +1252,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r212_next_lineage_anchor.py
       - name: R212 W62 original CPU
         run: python benchmarks/experiments/qgr_exp05_w62_count_r212_next_lineage_anchor.py
+      - name: R213 SCM independent anchor scope and unknown weights
+        run: python benchmarks/experiments/scm_gate002_group_count_r213_next_anchor_scope.py
+      - name: R213 W63 original CPU
+        run: python benchmarks/experiments/qgr_exp05_w63_count_r213_next_anchor_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

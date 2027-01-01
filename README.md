@@ -1502,3 +1502,5 @@ R211 actual CI: [B SCM](benchmarks/results/scm-gate002-r211-next-scope-lineage.j
 - R212: W62 original CPU and separate B SCM ordinary synthetic lineage anchor and outcome-conditioned reporting null. Actual results pending. No native GPU/QPU or physical sensing. [A W62](docs/QGR_EXP05_W62_R212_NEXT_LINEAGE_ANCHOR.md) | [B SCM](docs/SCM_GATE002_R212_NEXT_LINEAGE_ANCHOR.md).
 
 R212 actual CI: [B SCM](benchmarks/results/scm-gate002-r212-next-lineage-anchor.json) 1632/64/96 and selection weights; [A W62](benchmarks/results/qgr-exp05-w62-r212-next-lineage-anchor.json) 525/840/101. Scoped host only.
+
+- R213: W63 original CPU and separate B SCM ordinary synthetic anchor scope and unknown reporting weight bounds. Actual results pending. No native GPU/QPU or physical sensing. [A W63](docs/QGR_EXP05_W63_R213_NEXT_ANCHOR_SCOPE.md) | [B SCM](docs/SCM_GATE002_R213_NEXT_ANCHOR_SCOPE.md).

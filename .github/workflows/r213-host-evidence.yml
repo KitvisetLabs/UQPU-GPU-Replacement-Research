@@ -1,0 +1,24 @@
+name: R213 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r213-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r213_next_anchor_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w63_count_r213_next_anchor_scope.py"
+permissions:
+  contents: read
+jobs:
+  scm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_gate002_group_count_r213_next_anchor_scope.py
+  w63:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w63_count_r213_next_anchor_scope.py

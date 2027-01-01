@@ -855,3 +855,5 @@ R211 actual narrow evidence archived: benchmarks/results/scm-gate002-r211-next-s
 R212: W62 original CPU and separate B SCM ordinary synthetic lineage anchor and outcome-conditioned reporting null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
 
 R212 actual narrow evidence archived: benchmarks/results/scm-gate002-r212-next-lineage-anchor.json; benchmarks/results/qgr-exp05-w62-r212-next-lineage-anchor.json; provenance benchmarks/results/r212-host-evidence-provenance.json. W62 pin 6766ad525e23a1e34ece43113bbe065ba31dace16ee3f33b9021506548f14d72.
+
+R213: W63 original CPU and separate B SCM ordinary synthetic anchor scope and unknown reporting weight bounds. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
