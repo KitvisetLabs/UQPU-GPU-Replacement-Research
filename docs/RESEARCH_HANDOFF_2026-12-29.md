@@ -1,3 +1,5 @@
+> **หลักบารมี ความสำรวมและสันติภาพ / Research ethics:** [local methodological charter](OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [owner canonical proposal](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Non-harm, humility, dignity and honest evidence are priority; no supernatural retaliation, ranking of persons, or inferred authority.
+
 # Research continuity handoff — 2026-12-29
 
 - Scope: UQPU-GPU-Replacement-Research; maintenance task CI-APACHE-20261229; primary lane A and cross-lane research operations.
@@ -906,3 +908,6 @@ R223 actual scoped source 23b335aa734fde1784ba53dff4f57c4c1a75f6f6, run531218209
 A original EXP05 W74 or distinct Kit quant and local Thai controls as applicable; B special SCM independent exact aggregate mass strip boundaries and interior witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: feasible population extrema as a function of fixed aggregate mass.
 
 R224 actual scoped source 7c999beec04b40831ff2208e295eb5a04b13fea7, run53123026740, SCM job164502353823: 2400/64 accepted/96 frozen margins; 18×8=144 exact strip cases,108 feasible witnesses and36 outside holds. Pair(0,16) w1/2 report mass[1307/4096,2897/4096]. Separate A W74 job164502354017 525 accepted/840 stipulated units/125 adverse. Broad run53123026800 unasserted. Next: conditional population extrema at fixed report mass. No physical claim.
+
+## R225 separate A/B queues (source first)
+A original EXP05 W75 or distinct Kit quant and local Thai controls; B special SCM fixed exact aggregate mass extrema, piecewise affine knots and witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: threshold mass for independent population bounds.

@@ -1,0 +1,6 @@
+# หลักบารมี ความสำรวมและสันติภาพ | Research ethics
+
+**Priority research methodology for all original A and separate B lanes.** Research-owner: Kanutsanan Pongpanna.
+
+[Canonical owner proposal and citations](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) (source blob 1050cfd514e9846739067da3f7781290b5cef99d). This is an ethical/philosophical owner framework, not an empirical law, scriptural quotation or a validated supernatural mechanism. Apply humility, restraint, non-harm, respect, dignity, informed consent, fair access, transparent evidence and willingness to accept negative results. Do not attribute malicious intent, rank or score persons' spiritual worth, punish, retaliate or infer supernatural causality. Safety and appropriate help remain compatible with non-harm. No actual sensing, targeting people/devices, communications, financial authority, native hardware or unvalidated model execution. In A research and B special research maintain separate evidence, methods and credits; report limits and independent alternative explanations. No empirical or permission claims from owner's philosophical premises.
+

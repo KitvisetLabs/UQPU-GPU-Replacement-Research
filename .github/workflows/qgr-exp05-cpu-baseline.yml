@@ -1300,6 +1300,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r224_next_lineage_scope.py
       - name: R224 W74 original
         run: python benchmarks/experiments/qgr_exp05_w74_count_r224_next_lineage_scope.py
+      - name: R225 SCM exact conditional population extrema
+        run: python benchmarks/experiments/scm_gate002_group_count_r225_next_scope_ancestry.py
+      - name: R225 W75 original
+        run: python benchmarks/experiments/qgr_exp05_w75_count_r225_next_scope_ancestry.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
