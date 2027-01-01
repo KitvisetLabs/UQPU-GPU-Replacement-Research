@@ -1,0 +1,31 @@
+{
+  "source_commit": "ea08b10d92e4aed89bcf7f46bb3e482238dbcd5c",
+  "source_run": 53155990531,
+  "workflow_blob": "dd08f35d9aa047c1e10eb0afd7fd3acff703405c",
+  "wrapper_blob": "9ea73536f970d0f51cac6f769e5bb7ae4e3f3161",
+  "outputs": [
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r249_next_scope_lineage.py",
+      "source_blob": "12bdd1246ed0bcd6916109d1a750d359882c6e7c",
+      "wrapper": "benchmarks/experiments/scm_r249_compact_evidence.py",
+      "job": 164605589591,
+      "output": "benchmarks/results/scm-gate002-r249-next-scope-lineage-controls.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r249_next_scope_lineage.py",
+      "source_blob": "12bdd1246ed0bcd6916109d1a750d359882c6e7c",
+      "wrapper": "benchmarks/experiments/scm_r249_compact_evidence.py",
+      "job": 164605589562,
+      "output": "benchmarks/results/scm-gate002-r249-next-scope-lineage-bands.json"
+    },
+    {
+      "source": "benchmarks/experiments/qgr_exp05_w99_count_r249_next_scope_lineage.py",
+      "source_blob": "a6b82e757edf940d1a357678c187cd6bcdf19bf0",
+      "job": 164605589197,
+      "output": "benchmarks/results/qgr-exp05-w99-r249-next-scope-lineage.json"
+    }
+  ],
+  "broad_source_run": 53155990282,
+  "broad_status": "not asserted",
+  "scope": "actual hosted CPU synthetic evidence only"
+}
