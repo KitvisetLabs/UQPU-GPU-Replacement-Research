@@ -1812,3 +1812,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W129 525 accepted, 840 stipulated units, 235 adverse controls; no GPU/QPU benchmark.
 - B SCM 5920 focused controls/64 accepted/96 source margins. Exact eventual three-weight common grid threshold40, last failure39, 91390 direct triple checks; width bound40. No actual sensing or measured costs. Next: exact common-grid complexity frontier for target coverage and number of distinct weights.
 - Exact provenance `benchmarks/results/r279-host-evidence-provenance.json`.
+
+### R280 independent A and B evidence
+- A W130 525 accepted, 840 stipulated units, 237 adverse controls; no GPU/QPU benchmark.
+- B SCM 5984 focused controls/64 accepted/96 source margins. 120 grid/cardinality profiles N<=40,K<=3,102050 candidate combinations,18 Pareto points across15 targets. Larger K not assessed. No actual sensing or costs. Next unrestricted cardinality DP/set-cover frontier, compare K>3.
+- Exact provenance `benchmarks/results/r280-host-evidence-provenance.json`.

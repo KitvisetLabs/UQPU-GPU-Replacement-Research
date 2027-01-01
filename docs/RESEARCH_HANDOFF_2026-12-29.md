@@ -1114,3 +1114,5 @@ R277 A W127525/840/231 and B SCM5792/64/96 separately. Minimum3 distinct weights
 R278 A W128525/840/233 and B SCM5856/64/96 separately. Grid22 exact, sole first triple. Source ccfb39772ba0fe03839b0b8145f7d17217f7b018 scoped run53190679046 success. Next eventual three-weight grid coverage. No hardware or sensing.
 
 R279 A W129525/840/235 and B SCM5920/64/96 separately. Eventual grid40 exact. Source 529235a7baab59966040b9ddab14a03fe3c28e55 scoped run53191876283 success. Next exact grid/cardinality coverage frontier. No hardware or sensing.
+
+R280 A W130525/840/237 and B SCM5984/64/96 separately. K<=3 grid frontier18 points. Source cea93e6b0f9753b0c97c6dfe8f89f11c92662838 scoped run53193194756 success. Next unrestricted cardinality frontier. No hardware or sensing.
