@@ -996,3 +996,5 @@ R240 actual scoped source 84785d015bc26e5f24d5732d82f86e2277267757, run531399625
 - R241 A/W91 and B/SCM separate experiments, source and CI scope pending. Next directional movement bounds.
 
 Actual host source 670fbc113264c811a37b8b170af68f5d8a40ab51, scoped run53141012728 all three jobs successful. B controls 3488 rows/64 accepted/96 R151 margins; 1225 asymmetric cap profiles,315 R240 diagonal matches and210 Pareto certificates,11 asymmetric possible certificates (all [4,0], no multiple minima); A W91 525 accepted,840 stipulated units,159 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r241-next-anchor-lineage-controls.json, benchmarks/results/scm-gate002-r241-next-anchor-lineage-bands.json, benchmarks/results/qgr-exp05-w91-r241-next-anchor-lineage.json; provenance benchmarks/results/r241-host-evidence-provenance.json.
+
+- R242 A/W92 and B/SCM separate experiments, source and CI scope pending. Next cancellation state support.

@@ -1368,6 +1368,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r241_next_anchor_lineage.py
       - name: R241 W91 original
         run: python benchmarks/experiments/qgr_exp05_w91_count_r241_next_anchor_lineage.py
+      - name: R242 SCM directional move caps
+        run: python benchmarks/experiments/scm_gate002_group_count_r242_next_lineage_scope.py
+      - name: R242 W92 original
+        run: python benchmarks/experiments/qgr_exp05_w92_count_r242_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
