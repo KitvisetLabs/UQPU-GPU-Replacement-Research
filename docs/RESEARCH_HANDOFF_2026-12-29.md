@@ -945,3 +945,5 @@ R230 actual scoped source f3ce97f4655b8d51ac5697bf30df39adc58fb407, run531294289
 
 ## R231 separate A/B queues (source first)
 A original EXP05 W81 or distinct Kit quant and local Thai controls; B special SCM bounded clipped corridors around coupled weight/direction paths, exact piecewise quadratic edge certificates and nested bounds. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: threshold corridor width for attaining independent rectangle endpoints.
+
+R231 actual scoped source 53ec4884a23724ec6bd0cebb0619a2afd7ff90b0, run53130318177, SCM job164525112692:2848/64 accepted/96 frozen margins;192 clipped corridors,148 strict path expansions/148 strict rectangle contractions,2184 quadratic pieces/26 stationary candidates. Pair(0,15) increasing eps1/20 interval[-699/71680,11644/103295]. Separate A W81 job164525112581 525 accepted/840 stipulated units/139 adverse. Broad run53130318145 unasserted. R227 failure retained. Next: threshold corridor width for full support recovery. No physical claim.

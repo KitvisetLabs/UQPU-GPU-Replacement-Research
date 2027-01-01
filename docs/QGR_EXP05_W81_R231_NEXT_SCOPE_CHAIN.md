@@ -1,2 +1,4 @@
 # W81 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w81_count_r231_next_scope_chain.py; fixed W80 SHA256 prior frame, new scalar tasks and two scope-chain negatives. Host CPU synthetic only; no hardware/energy comparison. R227 historical failure retained. Actual CI pending.
+
+R231 actual scoped source 53ec4884a23724ec6bd0cebb0619a2afd7ff90b0, run53130318177, SCM job164525112692:2848/64 accepted/96 frozen margins;192 clipped corridors,148 strict path expansions/148 strict rectangle contractions,2184 quadratic pieces/26 stationary candidates. Pair(0,15) increasing eps1/20 interval[-699/71680,11644/103295]. Separate A W81 job164525112581 525 accepted/840 stipulated units/139 adverse. Broad run53130318145 unasserted. R227 failure retained. Next: threshold corridor width for full support recovery. No physical claim.
