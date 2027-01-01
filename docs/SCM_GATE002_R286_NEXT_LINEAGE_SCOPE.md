@@ -1,0 +1,1 @@
+R286: separate original W136 and SCM B exact scalarization of inverse threshold resource frontiers; formal N+lambda*K, not actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
