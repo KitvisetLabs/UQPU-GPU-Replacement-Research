@@ -1508,3 +1508,5 @@ R212 actual CI: [B SCM](benchmarks/results/scm-gate002-r212-next-lineage-anchor.
 R213 corrected actual CI: [B SCM](benchmarks/results/scm-gate002-r213-next-anchor-scope.json) 1696/64/96 and unknown ratio bounds; [A W63](benchmarks/results/qgr-exp05-w63-r213-next-anchor-scope.json) 525/840/103. Scoped host only; initial SCM syntax failure preserved.
 
 - R214: W64 original CPU and separate B SCM ordinary synthetic anchor lineage and reporting mass/ratio bounds. Actual results pending. No native GPU/QPU or physical sensing. [A W64](docs/QGR_EXP05_W64_R214_NEXT_ANCHOR_LINEAGE.md) | [B SCM](docs/SCM_GATE002_R214_NEXT_ANCHOR_LINEAGE.md).
+
+R214 corrected actual CI: [B SCM](benchmarks/results/scm-gate002-r214-next-anchor-lineage.json) 1760/64/96 and mass-ratio bounds; [A W64](benchmarks/results/qgr-exp05-w64-r214-next-anchor-lineage.json) 525/840/105. Scoped host only; initial SCM assertion failure preserved.

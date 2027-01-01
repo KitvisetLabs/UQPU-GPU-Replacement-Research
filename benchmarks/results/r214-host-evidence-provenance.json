@@ -1,0 +1,31 @@
+{
+  "round": 214,
+  "source_commit": "e7c37c844c7a04adb6d86b83217db9db9e002390",
+  "scope": "exact corrected source host output packets; initial SCM assertion fault preserved, no initial result claim",
+  "run": 53112612735,
+  "jobs": [
+    {
+      "id": 164469696981,
+      "name": "w64",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 164469697197,
+      "name": "scm",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "initial_source": "dd232a5aa73d78cc0ca61e89d788aca1325d0881",
+  "initial_run": 53112546158,
+  "initial_failed_job": 164469490258,
+  "initial_failure": "benchmarks/results/r214-initial-scm-failure.json",
+  "broad_initial_run": 53112546113,
+  "broad_status": "not asserted",
+  "artifacts": [
+    "benchmarks/results/scm-gate002-r214-next-anchor-lineage.json",
+    "benchmarks/results/qgr-exp05-w64-r214-next-anchor-lineage.json"
+  ],
+  "owner": "Kanutsanan Pongpanna"
+}
