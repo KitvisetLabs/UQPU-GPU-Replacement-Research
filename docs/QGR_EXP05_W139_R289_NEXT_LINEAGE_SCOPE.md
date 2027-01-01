@@ -1,0 +1,1 @@
+R289: separate original W139 and SCM B exact inverse formal aggregate budget from the pinned R288 envelope, 49 stipulated budgets and open positive domain. No actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
