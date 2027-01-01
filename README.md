@@ -1827,3 +1827,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W132 525 accepted, 840 stipulated units, 241 adverse controls; no GPU/QPU benchmark.
 - B SCM 6112 focused controls/64 accepted/96 source margins. Exact per-witness perturbation slack:13 full-grid and19 frontier certificates; full15 N16 K4 radius1/2320, N22 K3 radius1/374. No actual sensing or measured costs. Next optimize robust slack across alternative finite-grid witnesses.
 - Exact provenance `benchmarks/results/r282-host-evidence-provenance.json`.
+
+### R283 independent A and B evidence
+- A W133 525 accepted, 840 stipulated units, 243 adverse controls; no GPU/QPU benchmark.
+- B SCM 6176 focused controls/64 accepted/96 source margins. Exact target-count maximin radius DP 13 full and19 frontier profiles;2 full improve,6 frontier numerical gains over prior baseline (partial objective differs). N31 K3 full radius1/93, N32 K3 1/208. No actual sensing or measured costs. Next: exact frontier for robust radius targets across N/K.
+- Exact provenance `benchmarks/results/r283-host-evidence-provenance.json`.

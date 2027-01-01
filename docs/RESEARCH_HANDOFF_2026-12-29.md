@@ -1120,3 +1120,5 @@ R280 A W130525/840/237 and B SCM5984/64/96 separately. K<=3 grid frontier18 poin
 R281 A W131525/840/239 and B SCM6048/64/96 separately. Unrestricted cardinality DP19 points, new target15 N16 K4. Corrected source f16cc3092fb4e9b50b62f58464056ed7663ab6c2 scoped run53194441137 success; initial W failure retained. Next robustness slack. No hardware or sensing.
 
 R282 A W132525/840/241 and B SCM6112/64/96 separately. 32 per-witness slack certificates, exact boundary counterexamples. Source 64e0f296a0ff818dd92c3542f260143d1c6d4b21 scoped run53195766063 success. Next maximin witness slack optimization. No hardware or sensing.
+
+R283 A W133525/840/243 and B SCM6176/64/96 separately. 32 exact maximin profiles. Source 72bee7357281cb1666fd8d1cc0717e30fa2e702a scoped run53196724743 success. Next robustness resource frontier. No hardware or sensing.
