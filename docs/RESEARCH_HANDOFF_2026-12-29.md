@@ -1024,3 +1024,5 @@ Actual host source f110f5147c6adddb62986fad746aa3b1c753b694, scoped run531535704
 - R248 A/W98 and B/SCM separate experiments, source and CI scope pending. Next zero-regret ratio width.
 
 Actual host source 09cfce690ce510edc7c60d7e4b0b14ddd3d617e6, scoped run53154632188 all three jobs successful. B controls 3936 rows/64 accepted/96 margins; 2940 minimax normalized regret profiles,10488 endpoint maximum checks,673 positive regrets (231/221/221 nested bands),221 ties. Example narrow_high k0 caps0 net_possible q in [1/4,4], chosen radius(1/5,3/5), nominal17/48, regret3/10, endpoint regrets3/10,0. A W98 525 accepted,840 stipulated units,173 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r248-next-chain-scope-controls.json, benchmarks/results/scm-gate002-r248-next-chain-scope-bands.json, benchmarks/results/qgr-exp05-w98-r248-next-chain-scope.json; provenance benchmarks/results/r248-host-evidence-provenance.json.
+
+- R249 A/W99 and B/SCM separate experiments, source and CI scope pending. Next multiplicative width.
