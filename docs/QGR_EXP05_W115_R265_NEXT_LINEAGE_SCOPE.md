@@ -1,0 +1,1 @@
+R265: separate original W115 and SCM B exact joint tightened threshold bounded scan up to2160, retained exact or LCM witness and impossible coverage separated; no real sensing, hardware, finances or inference. Source CI pending.

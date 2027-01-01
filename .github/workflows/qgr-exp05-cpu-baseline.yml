@@ -1460,6 +1460,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r264_next_anchor_lineage.py
       - name: R264 W114 original
         run: python benchmarks/experiments/qgr_exp05_w114_count_r264_next_anchor_lineage.py
+      - name: R265 SCM tightened joint minima
+        run: python benchmarks/experiments/scm_gate002_group_count_r265_next_lineage_scope.py
+      - name: R265 W115 original
+        run: python benchmarks/experiments/qgr_exp05_w115_count_r265_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
