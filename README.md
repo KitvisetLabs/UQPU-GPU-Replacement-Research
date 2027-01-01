@@ -1742,3 +1742,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W115 525 accepted, 840 stipulated units, 207 adverse controls; no GPU/QPU benchmark.
 - B SCM 5024 focused controls/64 accepted/96 source margins; joint tightened 280 profiles, 107 retained, 114 new exact bounded scan to2160, 24 held with proved lower and LCM upper, 35 impossible coverage8821. No actual sensing. Next: evaluate held lower bound8640 directly, then exact admissible candidates if needed.
 - Exact provenance `benchmarks/results/r265-host-evidence-provenance.json`.
+
+### R266 independent A and B evidence
+- A W116 525 accepted, 840 stipulated units, 209 adverse controls; no GPU/QPU benchmark.
+- B SCM 5088 focused controls/64 accepted/96 source margins. All24 held tightened queries exact at N8640, coverage8137, mean1058493632789323/2015265729759991188480, worst1/62640. Cumulative245 exact,35 impossible. No actual sensing. Next: derive threshold intervals for coverage lower-bound candidates and distinguish ratio gap limits.
+- Exact provenance `benchmarks/results/r266-host-evidence-provenance.json`.

@@ -1086,3 +1086,5 @@ R263 A W113 525/840/203; B SCM separately 4896/64/96 and exact51/51 bracket reso
 R264 A W114 525/840/205; separate B SCM4960/64/96 and 280 threshold slack profiles. Source 9312b8eaee35f31bd973dd02de741e2492a6a999, scoped run53173991468 all jobs success. Next tightened cases bounded search. No hardware or sensing claim.
 
 R265 A W115525/840/207 and B SCM5024/64/96 separately. 221 exact joint tightened minima,24 held,35 impossible. Source 7cbfb3fdc8e24fc6b66009f56120facbb88e641a scoped run53175019753 success. Next exact held coverage lower-bound witnesses. No hardware or sensing.
+
+R266 A W116525/840/209 and B SCM5088/64/96 separately. All24 held resolved at8640, cumulative245 exact and35 impossible. Source e516fbabe0645a7375f671e2951ac1f253abf085 scoped run53176187474 success. Next threshold intervals. No hardware or sensing.
