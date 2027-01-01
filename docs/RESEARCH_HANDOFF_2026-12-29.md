@@ -1072,3 +1072,5 @@ Actual host source 3c3cbc6142de5610e4febdaf7bda59eafe7fc1ef, scoped run531677379
 - R260 A/W110 and B/SCM separate experiments, source and CI scope pending. Next gap constraints.
 
 Actual host source 4420890864dda02b8dd3fcc58777f0895fe255e2, scoped run53168808053 all three jobs successful. B controls 4704 rows/64 accepted/96 margins; 1000 N rows,33 aggregate groups,66000 exact residue checks,92 resource Pareto profiles. At cap1000 coverage optimum n540 aligns8127 with worst107/178752; mean/worst optimum n994 aligns6801 with worst43/330505. At cap64 mean/worst n54 aligns7464 (same as coverage n36) but reduces worst from1/60 to173/29792. A W110 525 accepted,840 stipulated units,197 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r260-next-chain-scope-controls.json, benchmarks/results/scm-gate002-r260-next-chain-scope-bands.json, benchmarks/results/qgr-exp05-w110-r260-next-chain-scope.json; provenance benchmarks/results/r260-host-evidence-provenance.json.
+
+- R261 A/W111 and B/SCM separate experiments, source and CI scope pending. Next modular feasibility extensions.
