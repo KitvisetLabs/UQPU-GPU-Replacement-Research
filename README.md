@@ -1516,3 +1516,5 @@ R214 corrected actual CI: [B SCM](benchmarks/results/scm-gate002-r214-next-ancho
 R215 actual CI: [B SCM](benchmarks/results/scm-gate002-r215-next-lineage-scope.json) 1824/64/96 and population mixtures; [A W65](benchmarks/results/qgr-exp05-w65-r215-next-lineage-scope.json) 525/840/107. Scoped host only.
 
 - R216: W66 original CPU and separate B SCM ordinary synthetic scope chain and uncertain report mass mixture. Actual results pending. No native GPU/QPU or physical sensing. [A W66](docs/QGR_EXP05_W66_R216_NEXT_SCOPE_CHAIN.md) | [B SCM](docs/SCM_GATE002_R216_NEXT_SCOPE_CHAIN.md).
+
+R216 actual CI: [B SCM](benchmarks/results/scm-gate002-r216-next-scope-chain.json) 1888/64/96 and uncertain mass; [A W66](benchmarks/results/qgr-exp05-w66-r216-next-scope-chain.json) 525/840/109. Scoped host only.
