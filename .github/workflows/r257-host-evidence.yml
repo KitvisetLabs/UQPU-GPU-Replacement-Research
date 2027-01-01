@@ -1,0 +1,46 @@
+name: R257 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r257-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r257_next_anchor_lineage.py"
+      - "benchmarks/experiments/qgr_exp05_w107_count_r257_next_anchor_lineage.py"
+      - "benchmarks/experiments/scm_r257_compact_evidence.py"
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r257_compact_evidence.py controls
+  bandswide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r257_compact_evidence.py bandswide
+  bandsmiddle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r257_compact_evidence.py bandsmiddle
+  bandsnarrow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r257_compact_evidence.py bandsnarrow
+  w107:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w107_count_r257_next_anchor_lineage.py
