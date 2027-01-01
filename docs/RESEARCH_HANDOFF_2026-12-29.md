@@ -831,3 +831,5 @@ R205 actual narrow evidence archived: benchmarks/results/scm-gate002-r205-next-d
 R206: W56 original CPU and separate B SCM ordinary synthetic declaration lineage and temporal block null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
 
 R206 actual narrow evidence archived: benchmarks/results/scm-gate002-r206-next-declaration-lineage.json; benchmarks/results/qgr-exp05-w56-r206-next-declaration-lineage.json; provenance benchmarks/results/r206-host-evidence-provenance.json. W56 pin 92f330413fe0119408dee6101cfe0445b02fa3db8992b7a56fb37b2782d46279.
+
+R207: W57 original CPU and separate B SCM ordinary synthetic lineage scope and post-selection null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.

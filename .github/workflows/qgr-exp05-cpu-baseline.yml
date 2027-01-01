@@ -1228,6 +1228,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r206_next_declaration_lineage.py
       - name: R206 W56 original CPU
         run: python benchmarks/experiments/qgr_exp05_w56_count_r206_next_declaration_lineage.py
+      - name: R207 SCM independent scope and selection null
+        run: python benchmarks/experiments/scm_gate002_group_count_r207_next_lineage_scope.py
+      - name: R207 W57 original CPU
+        run: python benchmarks/experiments/qgr_exp05_w57_count_r207_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
