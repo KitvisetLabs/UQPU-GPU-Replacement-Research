@@ -1,0 +1,53 @@
+name: R252 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r252-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r252_next_anchor_scope.py"
+      - "benchmarks/experiments/qgr_exp05_w102_count_r252_next_anchor_scope.py"
+      - "benchmarks/experiments/scm_r252_compact_evidence.py"
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r252_compact_evidence.py controls
+  bands2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r252_compact_evidence.py bands2
+  bands4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r252_compact_evidence.py bands4
+  bands8:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r252_compact_evidence.py bands8
+  bands16:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r252_compact_evidence.py bands16
+  w102:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w102_count_r252_next_anchor_scope.py
