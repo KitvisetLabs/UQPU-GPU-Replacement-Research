@@ -833,3 +833,5 @@ R206: W56 original CPU and separate B SCM ordinary synthetic declaration lineage
 R206 actual narrow evidence archived: benchmarks/results/scm-gate002-r206-next-declaration-lineage.json; benchmarks/results/qgr-exp05-w56-r206-next-declaration-lineage.json; provenance benchmarks/results/r206-host-evidence-provenance.json. W56 pin 92f330413fe0119408dee6101cfe0445b02fa3db8992b7a56fb37b2782d46279.
 
 R207: W57 original CPU and separate B SCM ordinary synthetic lineage scope and post-selection null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
+
+R207 actual narrow evidence archived: benchmarks/results/scm-gate002-r207-next-lineage-scope.json; benchmarks/results/qgr-exp05-w57-r207-next-lineage-scope.json; provenance benchmarks/results/r207-host-evidence-provenance.json. W57 pin 0dfcbac4cc2f3733ab1b56e488059795812d680722165174dea3aba0dc3aa39f.
