@@ -1464,6 +1464,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r265_next_lineage_scope.py
       - name: R265 W115 original
         run: python benchmarks/experiments/qgr_exp05_w115_count_r265_next_lineage_scope.py
+      - name: R266 SCM exact coverage lower witnesses
+        run: python benchmarks/experiments/scm_gate002_group_count_r266_next_scope_chain.py
+      - name: R266 W116 original
+        run: python benchmarks/experiments/qgr_exp05_w116_count_r266_next_scope_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
