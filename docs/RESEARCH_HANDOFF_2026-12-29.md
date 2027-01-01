@@ -847,3 +847,5 @@ R209 actual narrow evidence archived: benchmarks/results/scm-gate002-r209-next-a
 R210: W60 original CPU and separate B SCM ordinary synthetic declaration scope and missing/tie null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
 
 R210 actual narrow evidence archived: benchmarks/results/scm-gate002-r210-next-declaration-scope.json; benchmarks/results/qgr-exp05-w60-r210-next-declaration-scope.json; provenance benchmarks/results/r210-host-evidence-provenance.json. W60 pin 84aed356e448b03c633ca9b278d9aa1cdc9132fef9885556776243bedd6f98f3.
+
+R211: W61 original CPU and separate B SCM ordinary synthetic scope lineage and informative-missingness null. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.

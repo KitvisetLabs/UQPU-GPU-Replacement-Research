@@ -1244,6 +1244,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r210_next_declaration_scope.py
       - name: R210 W60 original CPU
         run: python benchmarks/experiments/qgr_exp05_w60_count_r210_next_declaration_scope.py
+      - name: R211 SCM independent lineage and informative missingness
+        run: python benchmarks/experiments/scm_gate002_group_count_r211_next_scope_lineage.py
+      - name: R211 W61 original CPU
+        run: python benchmarks/experiments/qgr_exp05_w61_count_r211_next_scope_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
