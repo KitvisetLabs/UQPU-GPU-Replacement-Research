@@ -1344,6 +1344,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r235_next_anchor_lineage.py
       - name: R235 W85 original
         run: python benchmarks/experiments/qgr_exp05_w85_count_r235_next_anchor_lineage.py
+      - name: R236 SCM inverse cohort floor thresholds
+        run: python benchmarks/experiments/scm_gate002_group_count_r236_next_lineage_anchor.py
+      - name: R236 W86 original
+        run: python benchmarks/experiments/qgr_exp05_w86_count_r236_next_lineage_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
