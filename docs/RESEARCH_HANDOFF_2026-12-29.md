@@ -1126,3 +1126,5 @@ R283 A W133525/840/243 and B SCM6176/64/96 separately. 32 exact maximin profiles
 R284 A W134525/840/245 and B SCM6240/64/96 separately. 126 robust Pareto points. Source 643279c14ce94e7fea25c3afe213691f1fe48e31 scoped run53197879856 success. Next inverse robust thresholds. No hardware or sensing.
 
 R285 A W135525/840/247 and B SCM6304/64/96 separately. 587 inverse exact regions. Source 885ec103669f649a69dd5388823ee649b759a32a scoped run53199274968 success. Next bounded inverse robustness tradeoff. No hardware or sensing.
+
+R286 A W136525/840/249 and B SCM6368/64/96 separately. 842 supported points, no unsupported. Source e8bd9911fda1e36a961462c2601ce7819c7c4db0 scoped run53200393255 success. Next weight sensitivity. No hardware or sensing.
