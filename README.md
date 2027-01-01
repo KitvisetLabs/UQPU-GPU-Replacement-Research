@@ -1679,3 +1679,5 @@ Actual host source ea08b10d92e4aed89bcf7f46bb3e482238dbcd5c, scoped run531559905
 - R250 independent A [W100](docs/QGR_EXP05_W100_R250_NEXT_LINEAGE_SCOPE.md) and B [SCM multiplicative width](docs/SCM_GATE002_R250_NEXT_LINEAGE_SCOPE.md); actual scoped evidence success.
 
 Actual host source 6408470579bb6378be7b6a8a863ad0bf2950145d, scoped run53156925992 all three jobs successful. B controls 4064 rows/64 accepted/96 margins; 2940 multiplicative ratio widths,8820 exact comparator checks,231 unit-factor,2699 domain-limited,231 ties,0 changed optimal rectangle vs additive. A W100 525 accepted,840 stipulated units,177 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r250-next-lineage-scope-controls.json, benchmarks/results/scm-gate002-r250-next-lineage-scope-bands.json, benchmarks/results/qgr-exp05-w100-r250-next-lineage-scope.json; provenance benchmarks/results/r250-host-evidence-provenance.json.
+
+- R251 independent A [W101](docs/QGR_EXP05_W101_R251_NEXT_SCOPE_ANCHOR.md) and B [SCM randomized comparator](docs/SCM_GATE002_R251_NEXT_SCOPE_ANCHOR.md); actual scoped evidence pending.

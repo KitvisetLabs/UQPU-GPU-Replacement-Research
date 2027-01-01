@@ -710,3 +710,5 @@ R240: [publisher watch](r240-publisher-watch.json), all five catalogues reached,
 - [R249 official publisher watch](r249-publisher-watch.json), unchanged 364 references, four exact API matches; Alibaba catalog/API held.
 
 - [R250 official publisher watch](r250-publisher-watch.json), unchanged 364 references, four exact API matches; Alibaba catalog/API held.
+
+- [R251 official publisher watch](r251-publisher-watch.json), unchanged 364 references, four exact API matches; Alibaba catalog/API held.
