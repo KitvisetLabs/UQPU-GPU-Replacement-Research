@@ -1,0 +1,23 @@
+name: R237 compact SCM evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r237-compact-scm-evidence.yml"
+      - "benchmarks/experiments/scm_r237_compact_evidence.py"
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r237_compact_evidence.py controls
+  bands:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r237_compact_evidence.py bands
