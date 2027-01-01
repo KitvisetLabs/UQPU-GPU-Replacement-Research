@@ -1551,3 +1551,5 @@ R223 actual scoped source 23b335aa734fde1784ba53dff4f57c4c1a75f6f6, run531218209
 
 ## R224 separate A/B queues (source first)
 A original EXP05 W74 or distinct Kit quant and local Thai controls as applicable; B special SCM independent exact aggregate mass strip boundaries and interior witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: feasible population extrema as a function of fixed aggregate mass.
+
+R224 actual scoped source 7c999beec04b40831ff2208e295eb5a04b13fea7, run53123026740, SCM job164502353823: 2400/64 accepted/96 frozen margins; 18×8=144 exact strip cases,108 feasible witnesses and36 outside holds. Pair(0,16) w1/2 report mass[1307/4096,2897/4096]. Separate A W74 job164502354017 525 accepted/840 stipulated units/125 adverse. Broad run53123026800 unasserted. Next: conditional population extrema at fixed report mass. No physical claim.
