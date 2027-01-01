@@ -1,0 +1,411 @@
+import json,itertools,copy
+from scm_gate002_grid_identity_manifest import pin,group_key,key,prior
+from scm_gate002_margin_context_binding import margins
+def gate(decl,rows,expected_decl,expected_context,expected):
+    if decl.get("source")!="R151":return "source-hold"
+    if decl.get("context")!=expected_context:return "context-declaration-hold"
+    if decl.get("context_lineage")!=pin({"prior":expected_context,"revision":172}):return "context-lineage-hold"
+    if decl.get("context_chain")!=pin({"prior_lineage":decl["context_lineage"],"source":"R151","revision":173}):return "context-chain-hold"
+    if decl.get("context_frame")!=pin({"chain":decl["context_chain"],"scope":"ordinary-synthetic","revision":174}):return "context-frame-hold"
+    if decl.get("frame_manifest")!=pin({"frame":decl["context_frame"],"payloads":sorted(v[1] for v in expected.values()),"revision":175}):return "frame-manifest-hold"
+    if "payload_count" not in decl:return "payload-count-missing"
+    if type(decl.get("payload_count")) is not int:return "payload-count-type-hold"
+    if decl["payload_count"]!=len(expected):return "payload-count-hold"
+    if decl.get("payload_count_pin")!=pin({"manifest":decl["frame_manifest"],"count":len(expected)}):return "payload-count-pin-hold"
+    if decl.get("count_scope_pin")!=pin({"context":expected_context,"count_pin":decl["payload_count_pin"],"source":"R151","revision":178}):return "count-scope-hold"
+    if decl.get("count_lineage_pin")!=pin({"prior_scope":decl["count_scope_pin"],"group":expected_context["group"],"count_type":"int","revision":179}):return "count-lineage-hold"
+    if decl.get("count_expected_pin")!=pin({"lineage":decl["count_lineage_pin"],"count":len(expected),"source":"R151","revision":180}):return "count-expected-hold"
+    if decl.get("expected_lineage_pin")!=pin({"prior_expected":decl["count_expected_pin"],"type":"int","group":expected_context["group"],"revision":181}):return "expected-lineage-hold"
+    if decl.get("expected_scope_pin")!=pin({"lineage":decl["expected_lineage_pin"],"count":len(expected),"type":"int","source":"R151","domain":expected_context["domain"],"revision":182}):return "expected-scope-hold"
+    if decl.get("expected_ancestry_pin")!=pin({"prior_scope":decl["expected_scope_pin"],"previous_revision":182,"revision":183,"group":expected_context["group"]}):return "expected-ancestry-hold"
+    if decl.get("ancestry_scope_pin")!=pin({"ancestry":decl["expected_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":184}):return "ancestry-scope-hold"
+    if decl.get("ancestry_chain_pin")!=pin({"prior_scope":decl["ancestry_scope_pin"],"prior_revision":184,"next_revision":185,"source":"R151","group":expected_context["group"]}):return "ancestry-chain-hold"
+    if decl.get("chain_scope_pin")!=pin({"chain":decl["ancestry_chain_pin"],"count":len(expected),"type":"int","domain":expected_context["domain"],"revision":186}):return "chain-scope-hold"
+    if decl.get("chain_lineage_pin")!=pin({"prior_scope":decl["chain_scope_pin"],"prior_revision":186,"current_revision":187,"group":expected_context["group"]}):return "chain-lineage-hold"
+    if decl.get("lineage_scope_pin")!=pin({"lineage":decl["chain_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":188}):return "lineage-scope-hold"
+    if decl.get("lineage_ancestry_pin")!=pin({"prior_scope":decl["lineage_scope_pin"],"prior_revision":188,"current_revision":189,"group":expected_context["group"]}):return "lineage-ancestry-hold"
+    if decl.get("ancestry_declaration_pin")!=pin({"prior_ancestry":decl["lineage_ancestry_pin"],"domain":expected_context["domain"],"count":len(expected),"revision":190}):return "ancestry-declaration-hold"
+    if decl.get("declaration_scope_pin")!=pin({"prior_declaration":decl["ancestry_declaration_pin"],"source":"R151","domain":expected_context["domain"],"group":expected_context["group"],"revision":191}):return "declaration-scope-hold"
+    if decl.get("declaration_lineage_pin")!=pin({"prior_scope":decl["declaration_scope_pin"],"prior_revision":191,"current_revision":192,"group":expected_context["group"]}):return "declaration-lineage-hold"
+    if decl.get("declaration_anchor_pin")!=pin({"lineage":decl["declaration_lineage_pin"],"count":len(expected),"source":"R151","domain":expected_context["domain"],"revision":193}):return "declaration-anchor-hold"
+    if decl.get("anchor_scope_pin")!=pin({"anchor":decl["declaration_anchor_pin"],"group":expected_context["group"],"count":len(expected),"type":"int","revision":194}):return "anchor-scope-hold"
+    if decl.get("anchor_lineage_pin")!=pin({"prior_scope":decl["anchor_scope_pin"],"prior_revision":194,"current_revision":195,"group":expected_context["group"]}):return "anchor-lineage-hold"
+    if decl.get("anchor_lineage_scope_pin")!=pin({"lineage":decl["anchor_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":196}):return "anchor-lineage-scope-hold"
+    if decl.get("anchor_ancestry_pin")!=pin({"prior_scope":decl["anchor_lineage_scope_pin"],"prior_revision":196,"current_revision":197,"group":expected_context["group"]}):return "anchor-ancestry-hold"
+    if decl.get("anchor_ancestry_scope_pin")!=pin({"prior_ancestry":decl["anchor_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":198}):return "anchor-ancestry-scope-hold"
+    if decl.get("anchor_ancestry_lineage_pin")!=pin({"prior_scope":decl["anchor_ancestry_scope_pin"],"prior_revision":198,"current_revision":199,"group":expected_context["group"]}):return "anchor-ancestry-lineage-hold"
+    if decl.get("ancestry_lineage_scope_pin")!=pin({"lineage":decl["anchor_ancestry_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":200}):return "ancestry-lineage-scope-hold"
+    if decl.get("next_ancestry_chain_pin")!=pin({"prior_scope":decl["ancestry_lineage_scope_pin"],"prior_revision":200,"current_revision":201,"group":expected_context["group"]}):return "ancestry-chain-next-hold"
+    if decl.get("next_ancestry_scope_pin")!=pin({"chain":decl["next_ancestry_chain_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":202}):return "next-ancestry-scope-hold"
+    if decl.get("next_ancestry_scope_lineage_pin")!=pin({"prior_scope":decl["next_ancestry_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":202,"revision":203}):return "next-ancestry-scope-lineage-hold"
+    if decl.get("next_lineage_declaration_pin")!=pin({"prior_lineage":decl["next_ancestry_scope_lineage_pin"],"source":"R151","group":expected_context["group"],"domain":expected_context["domain"],"revision":204}):return "next-lineage-declaration-hold"
+    if decl.get("next_declaration_scope_pin")!=pin({"prior_declaration":decl["next_lineage_declaration_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":205}):return "next-declaration-scope-hold"
+    if decl.get("next_declaration_lineage_pin")!=pin({"prior_scope":decl["next_declaration_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":205,"revision":206}):return "next-declaration-lineage-hold"
+    if decl.get("next_lineage_scope_pin")!=pin({"prior_lineage":decl["next_declaration_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":207}):return "next-lineage-scope-hold"
+    if decl.get("next_scope_ancestry_pin")!=pin({"prior_scope":decl["next_lineage_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":207,"revision":208}):return "next-scope-ancestry-hold"
+    if decl.get("next_ancestry_declaration_pin")!=pin({"prior_ancestry":decl["next_scope_ancestry_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":209}):return "next-ancestry-declaration-hold"
+    if decl.get("r210_declaration_scope_pin")!=pin({"prior_declaration":decl["next_ancestry_declaration_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":210}):return "r210-declaration-scope-hold"
+    if decl.get("r211_scope_lineage_pin")!=pin({"prior_scope":decl["r210_declaration_scope_pin"],"source":"R151","group":expected_context["group"],"previous_revision":210,"revision":211}):return "r211-scope-lineage-hold"
+    if decl.get("r212_lineage_anchor_pin")!=pin({"prior_lineage":decl["r211_scope_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":212}):return "r212-lineage-anchor-hold"
+    if decl.get("r213_anchor_scope_pin")!=pin({"prior_anchor":decl["r212_lineage_anchor_pin"],"source":"R151","group":expected_context["group"],"prior_revision":212,"revision":213}):return "r213-anchor-scope-hold"
+    if decl.get("r214_anchor_lineage_pin")!=pin({"prior_scope":decl["r213_anchor_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":214}):return "r214-anchor-lineage-hold"
+    if decl.get("r215_lineage_scope_pin")!=pin({"prior_lineage":decl["r214_anchor_lineage_pin"],"source":"R151","group":expected_context["group"],"prior_revision":214,"revision":215}):return "r215-lineage-scope-hold"
+    if decl.get("r216_scope_chain_pin")!=pin({"prior_scope":decl["r215_lineage_scope_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":216}):return "r216-scope-chain-hold"
+    if decl.get("r217_chain_lineage_pin")!=pin({"prior_chain":decl["r216_scope_chain_pin"],"source":"R151","group":expected_context["group"],"prior_revision":216,"revision":217}):return "r217-chain-lineage-hold"
+    if decl.get("r218_lineage_scope_pin")!=pin({"prior_lineage":decl["r217_chain_lineage_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":218}):return "r218-lineage-scope-hold"
+    if decl.get("r219_scope_anchor_pin")!=pin({"prior_scope":decl["r218_lineage_scope_pin"],"source":"R151","group":expected_context["group"],"prior_revision":218,"revision":219}):return "r219-scope-anchor-hold"
+    if decl.get("r220_anchor_lineage_pin")!=pin({"prior_anchor":decl["r219_scope_anchor_pin"],"source":"R151","domain":expected_context["domain"],"count":len(expected),"revision":220}):return "r220-anchor-lineage-hold"
+    if decl.get("r221_lineage_scope_pin")!=pin({"prior_lineage":decl["r220_anchor_lineage_pin"],"source":"R151","group":expected_context["group"],"prior_revision":220,"revision":221}):return "r221-lineage-scope-hold"
+    if pin(decl)!=expected_decl:return "declaration-hold"
+    seen=set()
+    for row in rows:
+        k=key(row["payload"])
+        if k in seen:return "duplicate-hold"
+        if k not in expected:return "key-hold"
+        if row.get("context_pin")!=pin(expected_context):return "row-context-hold"
+        if row.get("margin")!=expected[k][0]:return "margin-hold"
+        if pin(row["payload"])!=expected[k][1]:return "payload-hold"
+        seen.add(k)
+    if seen!=expected.keys():return "missing-key-hold"
+    return "accepted"
+def electronic_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    obs="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    independent=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for label,targets in (("global_balance",global_targets),("pair_balance",pair_targets),("independent",independent)):
+        counts=[sum(sum(a==b for a,b in zip(t,obs))==k for t in targets) for k in range(9)]
+        out.append(dict(plan=label,n=len(targets),match_counts=counts,at_least_seven=str(Fraction(sum(counts[7:]),len(targets)))))
+    assert [x["at_least_seven"] for x in out]==["1/70","1/16","9/256"]
+    return dict(synthetic_slower_vector=obs,rows=out,phone_observed=False,causality_established=False,scope="ordinary predeclared assignment null; not empirical device measurement")
+def time_block_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    out=[]
+    for obs in ("ABABABAB","AAAABBBB"):
+        for label,targets in (("global_balance",global_targets),("pair_balance",pair_targets),("time_block_balance",block_targets)):
+            counts=[sum(sum(a==b for a,b in zip(t,obs))==k for t in targets) for k in range(9)]
+            out.append(dict(synthetic_slower_vector=obs,plan=label,n=len(targets),match_counts=counts,at_least_seven=str(Fraction(sum(counts[7:]),len(targets)))))
+    assert [x["at_least_seven"] for x in out]==["1/70","1/16","1/36","1/70","0","0"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="fixed synthetic vector, no device measurement; temporal drift confounding changes null")
+def selection_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1,v2="ABABABAB","AAAABBBB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+        tab=[0,0,0,0]
+        for t in targets:
+            a=sum(x==y for x,y in zip(t,v1))>=7;b=sum(x==y for x,y in zip(t,v2))>=7
+            tab[2*int(a)+int(b)]+=1
+        out.append(dict(plan=plan,n=len(targets),neither=tab[0],second_only=tab[1],first_only=tab[2],both=tab[3],predeclared_first=str(Fraction(tab[2]+tab[3],len(targets))),selected_max=str(Fraction(sum(tab[1:]),len(targets)))))
+    assert [x["selected_max"] for x in out]==["1/35","1/16","1/36","9/128"] and all(x["both"]==0 for x in out)
+    return dict(vectors=[v1,v2],rows=out,phone_observed=False,causality_established=False,scope="fixed ordinary synthetic vectors on common target assignment, post-selection accounted; no physical measurement")
+def shared_outcome_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for v2 in (v1,"ABABABAA","ABABABBA"):
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            a={t for t in targets if sum(x==y for x,y in zip(t,v1))>=7};b={t for t in targets if sum(x==y for x,y in zip(t,v2))>=7};n=len(targets)
+            out.append(dict(vectors=[v1,v2],distance=sum(x!=y for x,y in zip(v1,v2)),plan=plan,n=n,first=len(a),second=len(b),intersection=len(a&b),union=len(a|b),joint_probability=str(Fraction(len(a&b),n)),union_probability=str(Fraction(len(a|b),n)),independence_union_proxy=str(Fraction(len(a)+len(b),n)-Fraction(len(a)*len(b),n*n))))
+    assert [x["union_probability"] for x in out]==["1/70","1/16","1/36","9/256","1/14","1/8","1/12","1/16","1/35","1/8","1/18","1/16"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="shared assignment and correlated ordinary synthetic outcomes; independence proxy is not valid unless justified")
+def conditional_dependence_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    v1="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for v2 in (v1,"ABABABAA","ABABABBA"):
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            for threshold in (4,6,7):
+                a={t for t in targets if sum(x==y for x,y in zip(t,v1))>=threshold};b={t for t in targets if sum(x==y for x,y in zip(t,v2))>=7};n=len(targets);j=len(a&b)
+                out.append(dict(vectors=[v1,v2],plan=plan,n=n,first_threshold=threshold,second_threshold=7,first=len(a),second=len(b),intersection=j,conditional_second_given_first=str(Fraction(j,len(a))) if a else None,conditional_second_given_not_first=str(Fraction(len(b)-j,n-len(a))) if len(a)<n else None,unconditional_second=str(Fraction(len(b),n))))
+    assert len(out)==36
+    assert [r["conditional_second_given_first"] for r in out if r["plan"]=="iid" and r["first_threshold"]==7]==["1","2/9","2/9"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic conditional probability under shared assignment with predeclared thresholds; no causal inference")
+def missing_tie_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for obs in ("ABABABAT","ABABABT?"):
+        ambiguous=sum(x not in "AB" for x in obs);observed=8-ambiguous
+        for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+            n=len(targets);scores=[sum(x==y for x,y in zip(obs,t) if x in "AB") for t in targets]
+            strict=sum(k>=7 for k in scores);optimistic=sum(k+ambiguous>=7 for k in scores);complete=sum(k==observed for k in scores)
+            out.append(dict(vector=obs,plan=plan,n=n,observed=observed,ambiguous=ambiguous,strict_count=strict,optimistic_count=optimistic,complete_count=complete,strict=str(Fraction(strict,n)),optimistic=str(Fraction(optimistic,n)),complete_case_all_match=str(Fraction(complete,n))))
+    assert [r["strict_count"] for r in out]==[1,1,1,2,0,0,0,0]
+    assert [r["optimistic_count"] for r in out]==[5,2,3,16,8,2,4,28]
+    assert [r["complete_count"] for r in out]==[1,1,1,2,2,2,2,4]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary fixed synthetic outcome; T tie and ? missing are not binary evidence; optimistic score only a sensitivity bound, not a valid inference")
+def informative_missingness_null():
+    from itertools import combinations,product
+    from fractions import Fraction
+    obs="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+        for k in (1,2):
+            fixed=best=worst=0
+            for t in targets:
+                matches=[a==b for a,b in zip(t,obs)]
+                fixed+=all(matches[:8-k]);best+=sum(matches)>=8-k;worst+=all(matches)
+            n=len(targets)
+            out.append(dict(plan=plan,n=n,missing=k,retained=8-k,fixed=fixed,best_after_inspection=best,worst_after_inspection=worst,fixed_probability=str(Fraction(fixed,n)),best_probability=str(Fraction(best,n)),worst_probability=str(Fraction(worst,n))))
+    assert [r["best_after_inspection"] for r in out]==[1,17,1,5,1,9,9,37]
+    assert [r["fixed"] for r in out]==[1,2,1,2,1,2,2,4]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="fixed ordinary synthetic vector; informative censoring ex post is a sensitivity bound, not admissible inference")
+def selection_weight_null():
+    from itertools import combinations,product
+    from fractions import Fraction as F
+    obs="ABABABAB"
+    global_targets=["".join("A" if i in a else "B" for i in range(8)) for a in combinations(range(8),4)]
+    pair_targets=["".join(x) for x in product(("AB","BA"),repeat=4)]
+    blocks=["".join("A" if i in a else "B" for i in range(4)) for a in combinations(range(4),2)]
+    block_targets=[a+b for a,b in product(blocks,repeat=2)]
+    iid=["".join(x) for x in product("AB",repeat=8)]
+    out=[]
+    for plan,targets in (("global",global_targets),("pair",pair_targets),("block",block_targets),("iid",iid)):
+        n=len(targets);hit=sum(sum(a==b for a,b in zip(t,obs))>=7 for t in targets);miss=n-hit
+        for u,v in ((F(1),F(1)),(F(1),F(1,4)),(F(1,4),F(1)),(F(1),F(0)),(F(0),F(1))):
+            hu=hit*u;mv=miss*v;den=hu+mv
+            out.append(dict(plan=plan,n=n,hit=hit,miss=miss,report_hit=str(u),report_miss=str(v),report_mass=str(den/n),unconditional=str(F(hit,n)),reported_tail=str(hu/den) if den else None,reweighted_tail=str((hu/u)/(hu/u+mv/v)) if u and v else None,identification="known positive toy weights" if u and v else "positivity-hold"))
+    assert all(x["reweighted_tail"]==x["unconditional"] for x in out if x["identification"]=="known positive toy weights")
+    assert [x["reported_tail"] for x in out if x["plan"]=="iid"]==["9/256","36/283","9/997","1","0"]
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="stipulated synthetic outcome-conditioned reporting weights; no causal/measurement inference, positivity holds retained")
+def unknown_weight_bounds():
+    from fractions import Fraction as F
+    out=[]
+    for r in selection_weight_null()["rows"]:
+        q=F(r["reported_tail"]);truth=F(r["unconditional"])
+        if q in (0,1):
+            out.append(dict(plan=r["plan"],q=str(q),scope="zero reporting stratum; positivity-held",lower=None,upper=None,truth_contained=None));continue
+        for low,high in ((F(1),F(1)),(F(1,2),F(2)),(F(1,4),F(4))):
+            pmin=q/(q+high*(1-q));pmax=q/(q+low*(1-q));out.append(dict(plan=r["plan"],q=str(q),ratio_min=str(low),ratio_max=str(high),lower=str(pmin),upper=str(pmax),truth_contained=pmin<=truth<=pmax,scope="positive stipulated ratio interval"))
+        out.append(dict(plan=r["plan"],q=str(q),ratio_min="0+",ratio_max="unbounded",lower="0",upper="1",endpoints_attained=False,truth_contained=True,scope="unbounded positive ratio, only infimum/supremum"))
+    assert len(out)==56
+    assert all(r["truth_contained"] for r in out if r.get("ratio_min")=="1/4")
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic partial identification conditional on stated reporting ratios; not actual measurements")
+def mass_ratio_bounds():
+    from fractions import Fraction as F
+    def interval(q,m,low,high):
+        pl=m*q;ph=1-m*(1-q)
+        rlo=q*(1-ph)/(ph*(1-q));rhi=q*(1-pl)/(pl*(1-q))
+        a=max(low,rlo);b=min(high,rhi)
+        return a,b
+    def p(q,r):return q/(q+r*(1-q))
+    rows=[];cases=selection_weight_null()["rows"]
+    for r in cases:
+        q=F(r["reported_tail"]);m=F(r["report_mass"])
+        if q in (0,1):rows.append(dict(plan=r["plan"],q=str(q),mass=str(m),mass_lower=str(m*q),mass_upper=str(1-m*(1-q)),ratio_bound=None,scope="mass-only; zero reporting stratum held"));continue
+        a,b=interval(q,m,F(1,4),F(4));assert a<=b
+        rows.append(dict(plan=r["plan"],q=str(q),mass=str(m),mass_lower=str(m*q),mass_upper=str(1-m*(1-q)),ratio_bound=[str(a),str(b)],p_lower=str(p(q,b)),p_upper=str(p(q,a)),scope="positive ratio plus known synthetic report mass"))
+    pairs=[]
+    for i,j in ((0,15),(1,16),(1,17),(2,16),(2,17),(0,16)):
+        x,y=cases[i],cases[j];q1,q2=F(x["reported_tail"]),F(y["reported_tail"]);m1,m2=F(x["report_mass"]),F(y["report_mass"]);a,b=interval(q1,m1,F(1,4),F(4));c,d=interval(q2,m2,F(1,4),F(4))
+        # Only external predeclared incompatible stratum bands can exclude r=1 here.
+        if (i,j)==(1,17):a,b=interval(q1,m1,F(2),F(4));c,d=interval(q2,m2,F(1,4),F(1,2))
+        assert a<=b and c<=d
+        lo=max(a,c);hi=min(b,d)
+        independent=[str((p(q1,b)+p(q2,d))/2),str((p(q1,a)+p(q2,c))/2)]
+        shared=[str((p(q1,hi)+p(q2,hi))/2),str((p(q1,lo)+p(q2,lo))/2)] if lo<=hi else None
+        pairs.append(dict(first_index=i,second_index=j,q=[str(q1),str(q2)],mass=[str(m1),str(m2)],independent_ratio_bounds=[[str(a),str(b)],[str(c),str(d)]],shared_ratio_bound=[str(lo),str(hi)] if lo<=hi else None,independent_equal_population_mean=independent,shared_equal_population_mean=shared,scope="equal stipulated population weights, not reported mixture"))
+    assert len(rows)==20 and len(pairs)==6 and any(x["shared_ratio_bound"] is None for x in pairs)
+    return dict(rows=rows,pairs=pairs,phone_observed=False,causality_established=False,scope="ordinary synthetic partial bounds; known actual report mass not assumed")
+def population_mix_bounds():
+    from fractions import Fraction as F
+    def p(q,r):return q/(q+r*(1-q))
+    rows=[]
+    for r in mass_ratio_bounds()["pairs"]:
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);(a,b),(c,d)=[list(map(F,x)) for x in r["independent_ratio_bounds"]]
+        shared=list(map(F,r["shared_ratio_bound"])) if r["shared_ratio_bound"] is not None else None
+        def vals(w):
+            z=w*m1+(1-w)*m2
+            ind=(w*p(q1,b)+(1-w)*p(q2,d),w*p(q1,a)+(1-w)*p(q2,c))
+            same=(w*p(q1,shared[1])+(1-w)*p(q2,shared[1]),w*p(q1,shared[0])+(1-w)*p(q2,shared[0])) if shared else None
+            return (w*m1/z,(w*m1*q1+(1-w)*m2*q2)/z,ind,same)
+        for w1,w2 in ((F(1,4),F(1,4)),(F(1,2),F(1,2)),(F(3,4),F(3,4)),(F(1,4),F(3,4))):
+            x,y=vals(w1),vals(w2)
+            independent=[min(x[2][0],y[2][0]),max(x[2][1],y[2][1])]
+            same=[min(x[3][0],y[3][0]),max(x[3][1],y[3][1])] if shared else None
+            if same:assert independent[0]<=same[0]<=same[1]<=independent[1]
+            rows.append(dict(pair=[r["first_index"],r["second_index"]],population_weight=[str(w1),str(w2)],reported_weight=[str(min(x[0],y[0])),str(max(x[0],y[0]))],reported_tail=[str(min(x[1],y[1])),str(max(x[1],y[1]))],independent_population_tail=list(map(str,independent)),shared_population_tail=list(map(str,same)) if same else None))
+    assert len(rows)==24 and sum(x["shared_population_tail"] is None for x in rows)==4
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="stipulated population-weight bounds and reported mixture weights are distinct; ordinary synthetic mathematical null only")
+def uncertain_mass_mix_bounds():
+    from fractions import Fraction as F
+    from itertools import product
+    def p(q,r):return q/(q+r*(1-q))
+    def interval(q,m,low,high):
+        pl=m*q;ph=1-m*(1-q)
+        return max(low,q*(1-ph)/(ph*(1-q))),min(high,q*(1-pl)/(pl*(1-q)))
+    rows=[];prior=population_mix_bounds()["rows"]
+    for i,r in enumerate(mass_ratio_bounds()["pairs"]):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);ml1,mh1=m1/2,min(F(1),m1*F(3,2));ml2,mh2=m2/2,min(F(1),m2*F(3,2))
+        ext1,ext2=(F(2),F(4)),(F(1,4),F(1,2)) if (r["first_index"],r["second_index"])==(1,17) else (F(1,4),F(4))
+        if (r["first_index"],r["second_index"])!=(1,17):ext1=(F(1,4),F(4))
+        a,b=interval(q1,ml1,*ext1);c,d=interval(q2,ml2,*ext2);lo=max(a,c);hi=min(b,d)
+        assert a<=b and c<=d
+        for j,(w1,w2) in enumerate(((F(1,4),F(1,4)),(F(1,2),F(1,2)),(F(3,4),F(3,4)),(F(1,4),F(3,4)))):
+            ind=[min(w*p(q1,b)+(1-w)*p(q2,d) for w in (w1,w2)),max(w*p(q1,a)+(1-w)*p(q2,c) for w in (w1,w2))]
+            shared=[min(w*p(q1,hi)+(1-w)*p(q2,hi) for w in (w1,w2)),max(w*p(q1,lo)+(1-w)*p(q2,lo) for w in (w1,w2))] if lo<=hi else None
+            weights=[w*x/(w*x+(1-w)*y) for w,x,y in product((w1,w2),(ml1,mh1),(ml2,mh2))];tails=[z*q1+(1-z)*q2 for z in weights]
+            old=prior[4*i+j];ol,oh=map(F,old["independent_population_tail"]);assert ind[0]<=ol<=oh<=ind[1]
+            if shared and old["shared_population_tail"] is not None:
+                ol,oh=map(F,old["shared_population_tail"]);assert shared[0]<=ol<=oh<=shared[1]
+            rows.append(dict(pair=[r["first_index"],r["second_index"]],w=[str(w1),str(w2)],report_mass_bounds=[[str(ml1),str(mh1)],[str(ml2),str(mh2)]],reported_weight=[str(min(weights)),str(max(weights))],reported_tail=[str(min(tails)),str(max(tails))],independent_population_tail=list(map(str,ind)),shared_population_tail=list(map(str,shared)) if shared is not None else None))
+    assert len(rows)==24 and sum(x["shared_population_tail"] is None for x in rows)==4
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="stipulated reporting-mass uncertainty rectangle; population feasibility nested as mass increases; ordinary synthetic null only")
+def aggregate_mass_slice():
+    from fractions import Fraction as F
+    out=[];prior=uncertain_mass_mix_bounds()["rows"]
+    for i,r in enumerate(mass_ratio_bounds()["pairs"]):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2))
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            M=w*m1+(1-w)*m2;lo=max(a,(M-(1-w)*d)/w);hi=min(b,(M-(1-w)*c)/w);assert lo<=m1<=hi
+            v=[w*x/M for x in (lo,hi)];t=[z*q1+(1-z)*q2 for z in v]
+            old=prior[4*i+j];ol,oh=map(F,old["reported_weight"]);assert ol<=min(v)<=max(v)<=oh
+            ol,oh=map(F,old["reported_tail"]);assert ol<=min(t)<=max(t)<=oh
+            out.append(dict(pair=[r["first_index"],r["second_index"]],population_weight=str(w),aggregate_report_mass=str(M),feasible_m1=[str(lo),str(hi)],feasible_m2=[str((M-w*hi)/(1-w)),str((M-w*lo)/(1-w))],reported_weight=list(map(str,v)),reported_tail=[str(min(t)),str(max(t))],prior_reported_weight=old["reported_weight"],prior_reported_tail=old["reported_tail"],population_tail_outer_only=old["independent_population_tail"],scope="exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"))
+    assert len(out)==18
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic aggregate report mass stipulated, exact affine slice; no empirical measurement")
+def aggregate_mass_strip():
+    from fractions import Fraction as F
+    from itertools import product
+    out=[];prior=aggregate_mass_slice()["rows"];outer=uncertain_mass_mix_bounds()["rows"]
+    for i,r in enumerate(mass_ratio_bounds()["pairs"]):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2))
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            M=w*m1+(1-w)*m2;L=M*F(9,10);H=min(F(1),M*F(11,10));v=set(product((a,b),(c,d)))
+            for x,t in product((a,b),(L,H)):v.add((x,(t-w*x)/(1-w)))
+            for y,t in product((c,d),(L,H)):v.add(((t-(1-w)*y)/w,y))
+            v=sorted((x,y) for x,y in v if a<=x<=b and c<=y<=d and L<=w*x+(1-w)*y<=H);assert v
+            z=[w*x/(w*x+(1-w)*y) for x,y in v];tail=[t*q1+(1-t)*q2 for t in z]
+            inner=prior[3*i+j];o=outer[4*i+j]
+            for field,values in (("reported_weight",z),("reported_tail",tail)):
+                ol,oh=map(F,o[field]);il,ih=map(F,inner[field]);assert ol<=min(values)<=il<=ih<=max(values)<=oh
+            out.append(dict(pair=[r["first_index"],r["second_index"]],w=str(w),mass_interval=[str(L),str(H)],vertices=[list(map(str,xy)) for xy in v],reported_weight=[str(min(z)),str(max(z))],reported_tail=[str(min(tail)),str(max(tail))],exact_slice_weight=inner["reported_weight"],outer_rectangle_weight=o["reported_weight"],population_tail_outer_only=o["independent_population_tail"],scope="positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"))
+    assert len(out)==18
+    return dict(rows=out,phone_observed=False,causality_established=False,scope="ordinary synthetic aggregate mass interval, exact polygon vertices and reported mixture bounds")
+def ratio_grid_strip_feasibility():
+    from fractions import Fraction as F
+    from itertools import product
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strips=aggregate_mass_strip()["rows"];grid=(F(1,4),F(1,2),F(1),F(2),F(4))
+    for i,r in enumerate(pairs):
+        q1,q2=map(F,r["q"]);m1,m2=map(F,r["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(r["first_index"],r["second_index"])==(1,17)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strips[3*i+j]["mass_interval"]);result=[]
+            for x,y in product(grid,repeat=2):
+                p1=q1/(q1+x*(1-q1));p2=q2/(q2+y*(1-q2));u1=min(b,p1/q1,(1-p1)/(1-q1));u2=min(d,p2/q2,(1-p2)/(1-q2))
+                possible=(not special or (F(2)<=x<=4 and F(1,4)<=y<=F(1,2))) and a<=u1 and c<=u2 and w*a+(1-w)*c<=H and w*u1+(1-w)*u2>=L
+                if possible:result.append((x,y,w*p1+(1-w)*p2))
+            same=[z for x,y,z in result if x==y];all_p=[z for _,_,z in result]
+            rows.append(dict(pair=[r["first_index"],r["second_index"]],w=str(w),mass_interval=[str(L),str(H)],grid=[str(g) for g in grid],independent_grid_pass=len(result),shared_grid_pass=len(same),feasible_ratio_pairs=[[str(x),str(y)] for x,y,_ in result],independent_grid_population_tail=[str(min(all_p)),str(max(all_p))] if all_p else None,shared_grid_population_tail=[str(min(same)),str(max(same))] if same else None,scope="exact feasibility per declared ratio grid point; finite-grid extrema not continuous bounds"))
+    assert len(rows)==18 and all(r["shared_grid_pass"]==0 for r in rows if r["pair"]==[1,17])
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="ordinary synthetic feasibility; no actual device measurement")
+def continuous_shared_ratio_brackets():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strip=aggregate_mass_strip()["rows"];prior=ratio_grid_strip_feasibility()["rows"]
+    def p(q,r):return q/(q+r*(1-q))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strip[3*i+j]["mass_interval"])
+            def feasible(r):
+                p1,p2=p(q1,r),p(q2,r);u1=min(b,p1/q1,(1-p1)/(1-q1));u2=min(d,p2/q2,(1-p2)/(1-q2))
+                return not special and a<=u1 and c<=u2 and w*a+(1-w)*c<=H and w*u1+(1-w)*u2>=L
+            if special:rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),status="incompatible external ratio bands",ratio_inner=None,ratio_outer=None,population_inner=None,population_outer=None));continue
+            assert feasible(F(1))
+            left_o,left_i=F(1,4),F(1);right_i,right_o=F(1),F(4)
+            if feasible(left_o):left_i=left_o
+            else:
+                for _ in range(32):
+                    mid=(left_o+left_i)/2
+                    if feasible(mid):left_i=mid
+                    else:left_o=mid
+            if feasible(right_o):right_i=right_o
+            else:
+                for _ in range(32):
+                    mid=(right_i+right_o)/2
+                    if feasible(mid):right_i=mid
+                    else:right_o=mid
+            assert feasible(left_i) and feasible(right_i)
+            assert left_o==left_i or not feasible(left_o)
+            assert right_o==right_i or not feasible(right_o)
+            def score(r):return w*p(q1,r)+(1-w)*p(q2,r)
+            inner=[score(right_i),score(left_i)];outer=[score(right_o),score(left_o)]
+            old=prior[3*i+j]["shared_grid_population_tail"];ol,oh=map(F,old);assert outer[0]<=ol<=oh<=outer[1]
+            rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),status="certified monotone bracket",ratio_inner=[str(left_i),str(right_i)],ratio_outer=[str(left_o),str(right_o)],population_inner=list(map(str,inner)),population_outer=list(map(str,outer)),boundary_widths=[str(left_i-left_o),str(right_o-right_i)],grid_tail=old))
+    assert len(rows)==18 and sum(r["ratio_inner"] is None for r in rows)==3
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="ordinary synthetic shared ratio. mass upper feasibility increases for r<=1 and decreases for r>=1. inner/outer rational certificates, not exact roots or physical effects")
+def conditional_ratio_slice_exact():
+    from fractions import Fraction as F
+    rows=[];pairs=mass_ratio_bounds()["pairs"];strips=aggregate_mass_strip()["rows"];grids=ratio_grid_strip_feasibility()["rows"];grid=(F(1,4),F(1,2),F(1),F(2),F(4))
+    def p(q,r):return q/(q+r*(1-q))
+    for i,z in enumerate(pairs):
+        q1,q2=map(F,z["q"]);m1,m2=map(F,z["mass"]);a,b=m1/2,min(F(1),m1*F(3,2));c,d=m2/2,min(F(1),m2*F(3,2));special=(z["first_index"],z["second_index"])==(1,17)
+        for j,w in enumerate((F(1,4),F(1,2),F(3,4))):
+            L,H=map(F,strips[3*i+j]["mass_interval"]);prior=grids[3*i+j]["feasible_ratio_pairs"]
+            for r1 in grid:
+                p1=p(q1,r1);u1=min(b,p1/q1,(1-p1)/(1-q1));needed=max(c,(L-w*u1)/(1-w));bounds=None
+                if (not special or F(2)<=r1<=4) and a<=u1 and w*a+(1-w)*c<=H and needed<=d:
+                    lo=max(F(1,4),needed*q2/(1-needed*(1-q2)));hi=min(F(1,2) if special else F(4),(1/needed-q2)/(1-q2))
+                    if lo<=hi:bounds=(lo,hi)
+                reconstructed=[[str(r1),str(r2)] for r2 in grid if bounds and bounds[0]<=r2<=bounds[1]]
+                assert reconstructed==[v for v in prior if v[0]==str(r1)]
+                rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),r1=str(r1),needed_mass2=str(needed),r2_interval=list(map(str,bounds)) if bounds else None,population_interval=[str(w*p1+(1-w)*p(q2,bounds[1])),str(w*p1+(1-w)*p(q2,bounds[0]))] if bounds else None,grid_count=len(reconstructed)))
+    assert len(rows)==90
+    return dict(rows=rows,phone_observed=False,causality_established=False,scope="ordinary synthetic exact continuous second-ratio slice conditional on fixed first-ratio grid; not full continuous joint extrema")
+def packet():
+    out=[];source=[]
+    for g,it in itertools.groupby(sorted(prior()["rows"],key=group_key),key=group_key):
+        source_rows=list(it);ctx={"group":list(g),"domain":"ordinary-synthetic","source":"R151","revision":151}
+        base=[{"payload":x,"margin":margins(x),"context_pin":pin(ctx)} for x in source_rows]
+        expected={key(x["payload"]):(x["margin"],pin(x["payload"])) for x in base}
+        d={"source":"R151","context":ctx,"context_lineage":pin({"prior":ctx,"revision":172}),"context_chain":pin({"prior_lineage":pin({"prior":ctx,"revision":172}),"source":"R151","revision":173}),"payloads":sorted([v[1] for v in expected.values()])};d["context_frame"]=pin({"chain":d["context_chain"],"scope":"ordinary-synthetic","revision":174});d["frame_manifest"]=pin({"frame":d["context_frame"],"payloads":d["payloads"],"revision":175});d["payload_count"]=len(expected);d["payload_count_pin"]=pin({"manifest":d["frame_manifest"],"count":len(expected)});d["count_scope_pin"]=pin({"context":ctx,"count_pin":d["payload_count_pin"],"source":"R151","revision":178});d["count_lineage_pin"]=pin({"prior_scope":d["count_scope_pin"],"group":ctx["group"],"count_type":"int","revision":179});d["count_expected_pin"]=pin({"lineage":d["count_lineage_pin"],"count":len(expected),"source":"R151","revision":180});d["expected_lineage_pin"]=pin({"prior_expected":d["count_expected_pin"],"type":"int","group":ctx["group"],"revision":181});d["expected_scope_pin"]=pin({"lineage":d["expected_lineage_pin"],"count":len(expected),"type":"int","source":"R151","domain":ctx["domain"],"revision":182});d["expected_ancestry_pin"]=pin({"prior_scope":d["expected_scope_pin"],"previous_revision":182,"revision":183,"group":ctx["group"]});d["ancestry_scope_pin"]=pin({"ancestry":d["expected_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":184});d["ancestry_chain_pin"]=pin({"prior_scope":d["ancestry_scope_pin"],"prior_revision":184,"next_revision":185,"source":"R151","group":ctx["group"]});d["chain_scope_pin"]=pin({"chain":d["ancestry_chain_pin"],"count":len(expected),"type":"int","domain":ctx["domain"],"revision":186});d["chain_lineage_pin"]=pin({"prior_scope":d["chain_scope_pin"],"prior_revision":186,"current_revision":187,"group":ctx["group"]});d["lineage_scope_pin"]=pin({"lineage":d["chain_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":188});d["lineage_ancestry_pin"]=pin({"prior_scope":d["lineage_scope_pin"],"prior_revision":188,"current_revision":189,"group":ctx["group"]});d["ancestry_declaration_pin"]=pin({"prior_ancestry":d["lineage_ancestry_pin"],"domain":ctx["domain"],"count":len(expected),"revision":190});d["declaration_scope_pin"]=pin({"prior_declaration":d["ancestry_declaration_pin"],"source":"R151","domain":ctx["domain"],"group":ctx["group"],"revision":191});d["declaration_lineage_pin"]=pin({"prior_scope":d["declaration_scope_pin"],"prior_revision":191,"current_revision":192,"group":ctx["group"]});d["declaration_anchor_pin"]=pin({"lineage":d["declaration_lineage_pin"],"count":len(expected),"source":"R151","domain":ctx["domain"],"revision":193});d["anchor_scope_pin"]=pin({"anchor":d["declaration_anchor_pin"],"group":ctx["group"],"count":len(expected),"type":"int","revision":194});d["anchor_lineage_pin"]=pin({"prior_scope":d["anchor_scope_pin"],"prior_revision":194,"current_revision":195,"group":ctx["group"]});d["anchor_lineage_scope_pin"]=pin({"lineage":d["anchor_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":196});d["anchor_ancestry_pin"]=pin({"prior_scope":d["anchor_lineage_scope_pin"],"prior_revision":196,"current_revision":197,"group":ctx["group"]});d["anchor_ancestry_scope_pin"]=pin({"prior_ancestry":d["anchor_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":198});d["anchor_ancestry_lineage_pin"]=pin({"prior_scope":d["anchor_ancestry_scope_pin"],"prior_revision":198,"current_revision":199,"group":ctx["group"]});d["ancestry_lineage_scope_pin"]=pin({"lineage":d["anchor_ancestry_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":200});d["next_ancestry_chain_pin"]=pin({"prior_scope":d["ancestry_lineage_scope_pin"],"prior_revision":200,"current_revision":201,"group":ctx["group"]});d["next_ancestry_scope_pin"]=pin({"chain":d["next_ancestry_chain_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":202});d["next_ancestry_scope_lineage_pin"]=pin({"prior_scope":d["next_ancestry_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":202,"revision":203});d["next_lineage_declaration_pin"]=pin({"prior_lineage":d["next_ancestry_scope_lineage_pin"],"source":"R151","group":ctx["group"],"domain":ctx["domain"],"revision":204});d["next_declaration_scope_pin"]=pin({"prior_declaration":d["next_lineage_declaration_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":205});d["next_declaration_lineage_pin"]=pin({"prior_scope":d["next_declaration_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":205,"revision":206});d["next_lineage_scope_pin"]=pin({"prior_lineage":d["next_declaration_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":207});d["next_scope_ancestry_pin"]=pin({"prior_scope":d["next_lineage_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":207,"revision":208});d["next_ancestry_declaration_pin"]=pin({"prior_ancestry":d["next_scope_ancestry_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":209});d["r210_declaration_scope_pin"]=pin({"prior_declaration":d["next_ancestry_declaration_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":210});d["r211_scope_lineage_pin"]=pin({"prior_scope":d["r210_declaration_scope_pin"],"source":"R151","group":ctx["group"],"previous_revision":210,"revision":211});d["r212_lineage_anchor_pin"]=pin({"prior_lineage":d["r211_scope_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":212});d["r213_anchor_scope_pin"]=pin({"prior_anchor":d["r212_lineage_anchor_pin"],"source":"R151","group":ctx["group"],"prior_revision":212,"revision":213});d["r214_anchor_lineage_pin"]=pin({"prior_scope":d["r213_anchor_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":214});d["r215_lineage_scope_pin"]=pin({"prior_lineage":d["r214_anchor_lineage_pin"],"source":"R151","group":ctx["group"],"prior_revision":214,"revision":215});d["r216_scope_chain_pin"]=pin({"prior_scope":d["r215_lineage_scope_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":216});d["r217_chain_lineage_pin"]=pin({"prior_chain":d["r216_scope_chain_pin"],"source":"R151","group":ctx["group"],"prior_revision":216,"revision":217});d["r218_lineage_scope_pin"]=pin({"prior_lineage":d["r217_chain_lineage_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":218});d["r219_scope_anchor_pin"]=pin({"prior_scope":d["r218_lineage_scope_pin"],"source":"R151","group":ctx["group"],"prior_revision":218,"revision":219});d["r220_anchor_lineage_pin"]=pin({"prior_anchor":d["r219_scope_anchor_pin"],"source":"R151","domain":ctx["domain"],"count":len(expected),"revision":220});d["r221_lineage_scope_pin"]=pin({"prior_lineage":d["r220_anchor_lineage_pin"],"source":"R151","group":ctx["group"],"prior_revision":220,"revision":221});p=pin(d)
+        wrong=copy.deepcopy(base);wrong[0]["context_pin"]="wrong"
+        missing=copy.deepcopy(base);del missing[0]["context_pin"]
+        altered=copy.deepcopy(base);altered[0]["margin"]["support"]="invalid"
+        changed=copy.deepcopy(base);changed[0]["payload"]["selected_score_exact"]=["invalid","invalid"]
+        cases=[("valid",d,base,"accepted"),("reordered",d,base[::-1],"accepted"),("wrong_source",dict(d,source="unknown"),base,"source-hold"),("wrong_context",dict(d,context=dict(ctx,domain="other")),base,"context-declaration-hold"),("wrong_lineage",dict(d,context_lineage="wrong"),base,"context-lineage-hold"),("missing_lineage",{k:v for k,v in d.items() if k!="context_lineage"},base,"context-lineage-hold"),("wrong_chain",dict(d,context_chain="wrong"),base,"context-chain-hold"),("missing_chain",{k:v for k,v in d.items() if k!="context_chain"},base,"context-chain-hold"),("wrong_frame",dict(d,context_frame="wrong"),base,"context-frame-hold"),("missing_frame",{k:v for k,v in d.items() if k!="context_frame"},base,"context-frame-hold"),("wrong_frame_manifest",dict(d,frame_manifest="wrong"),base,"frame-manifest-hold"),("missing_frame_manifest",{k:v for k,v in d.items() if k!="frame_manifest"},base,"frame-manifest-hold"),("wrong_count",dict(d,payload_count=2),base,"payload-count-hold"),("bool_count",dict(d,payload_count=True),base,"payload-count-type-hold"),("float_count",dict(d,payload_count=3.0),base,"payload-count-type-hold"),("string_count",dict(d,payload_count="3"),base,"payload-count-type-hold"),("missing_count",{k:v for k,v in d.items() if k!="payload_count"},base,"payload-count-missing"),("wrong_count_pin",dict(d,payload_count_pin="wrong"),base,"payload-count-pin-hold"),("missing_count_pin",{k:v for k,v in d.items() if k!="payload_count_pin"},base,"payload-count-pin-hold"),("wrong_count_scope",dict(d,count_scope_pin="wrong"),base,"count-scope-hold"),("missing_count_scope",{k:v for k,v in d.items() if k!="count_scope_pin"},base,"count-scope-hold"),("zero_count",dict(d,payload_count=0),base,"payload-count-hold"),("wrong_count_lineage",dict(d,count_lineage_pin="wrong"),base,"count-lineage-hold"),("missing_count_lineage",{k:v for k,v in d.items() if k!="count_lineage_pin"},base,"count-lineage-hold"),("wrong_count_expected",dict(d,count_expected_pin="wrong"),base,"count-expected-hold"),("missing_count_expected",{k:v for k,v in d.items() if k!="count_expected_pin"},base,"count-expected-hold"),("wrong_expected_lineage",dict(d,expected_lineage_pin="wrong"),base,"expected-lineage-hold"),("missing_expected_lineage",{k:v for k,v in d.items() if k!="expected_lineage_pin"},base,"expected-lineage-hold"),("wrong_expected_scope",dict(d,expected_scope_pin="wrong"),base,"expected-scope-hold"),("missing_expected_scope",{k:v for k,v in d.items() if k!="expected_scope_pin"},base,"expected-scope-hold"),("wrong_expected_ancestry",dict(d,expected_ancestry_pin="wrong"),base,"expected-ancestry-hold"),("missing_expected_ancestry",{k:v for k,v in d.items() if k!="expected_ancestry_pin"},base,"expected-ancestry-hold"),("wrong_ancestry_scope",dict(d,ancestry_scope_pin="wrong"),base,"ancestry-scope-hold"),("missing_ancestry_scope",{k:v for k,v in d.items() if k!="ancestry_scope_pin"},base,"ancestry-scope-hold"),("wrong_ancestry_chain",dict(d,ancestry_chain_pin="wrong"),base,"ancestry-chain-hold"),("missing_ancestry_chain",{k:v for k,v in d.items() if k!="ancestry_chain_pin"},base,"ancestry-chain-hold"),("wrong_chain_scope",dict(d,chain_scope_pin="wrong"),base,"chain-scope-hold"),("missing_chain_scope",{k:v for k,v in d.items() if k!="chain_scope_pin"},base,"chain-scope-hold"),("wrong_chain_lineage",dict(d,chain_lineage_pin="wrong"),base,"chain-lineage-hold"),("missing_chain_lineage",{k:v for k,v in d.items() if k!="chain_lineage_pin"},base,"chain-lineage-hold"),("wrong_lineage_scope",dict(d,lineage_scope_pin="wrong"),base,"lineage-scope-hold"),("missing_lineage_scope",{k:v for k,v in d.items() if k!="lineage_scope_pin"},base,"lineage-scope-hold"),("wrong_lineage_ancestry",dict(d,lineage_ancestry_pin="wrong"),base,"lineage-ancestry-hold"),("missing_lineage_ancestry",{k:v for k,v in d.items() if k!="lineage_ancestry_pin"},base,"lineage-ancestry-hold"),("wrong_ancestry_declaration",dict(d,ancestry_declaration_pin="wrong"),base,"ancestry-declaration-hold"),("missing_ancestry_declaration",{k:v for k,v in d.items() if k!="ancestry_declaration_pin"},base,"ancestry-declaration-hold"),("wrong_declaration_scope",dict(d,declaration_scope_pin="wrong"),base,"declaration-scope-hold"),("missing_declaration_scope",{k:v for k,v in d.items() if k!="declaration_scope_pin"},base,"declaration-scope-hold"),("wrong_declaration_lineage",dict(d,declaration_lineage_pin="wrong"),base,"declaration-lineage-hold"),("missing_declaration_lineage",{k:v for k,v in d.items() if k!="declaration_lineage_pin"},base,"declaration-lineage-hold"),("wrong_declaration_anchor",dict(d,declaration_anchor_pin="wrong"),base,"declaration-anchor-hold"),("missing_declaration_anchor",{k:v for k,v in d.items() if k!="declaration_anchor_pin"},base,"declaration-anchor-hold"),("wrong_anchor_scope",dict(d,anchor_scope_pin="wrong"),base,"anchor-scope-hold"),("missing_anchor_scope",{k:v for k,v in d.items() if k!="anchor_scope_pin"},base,"anchor-scope-hold"),("wrong_anchor_lineage",dict(d,anchor_lineage_pin="wrong"),base,"anchor-lineage-hold"),("missing_anchor_lineage",{k:v for k,v in d.items() if k!="anchor_lineage_pin"},base,"anchor-lineage-hold"),("wrong_anchor_lineage_scope",dict(d,anchor_lineage_scope_pin="wrong"),base,"anchor-lineage-scope-hold"),("missing_anchor_lineage_scope",{k:v for k,v in d.items() if k!="anchor_lineage_scope_pin"},base,"anchor-lineage-scope-hold"),("wrong_anchor_ancestry",dict(d,anchor_ancestry_pin="wrong"),base,"anchor-ancestry-hold"),("missing_anchor_ancestry",{k:v for k,v in d.items() if k!="anchor_ancestry_pin"},base,"anchor-ancestry-hold"),("wrong_anchor_ancestry_scope",dict(d,anchor_ancestry_scope_pin="wrong"),base,"anchor-ancestry-scope-hold"),("missing_anchor_ancestry_scope",{k:v for k,v in d.items() if k!="anchor_ancestry_scope_pin"},base,"anchor-ancestry-scope-hold"),("wrong_anchor_ancestry_lineage",dict(d,anchor_ancestry_lineage_pin="wrong"),base,"anchor-ancestry-lineage-hold"),("missing_anchor_ancestry_lineage",{k:v for k,v in d.items() if k!="anchor_ancestry_lineage_pin"},base,"anchor-ancestry-lineage-hold"),("wrong_ancestry_lineage_scope",dict(d,ancestry_lineage_scope_pin="wrong"),base,"ancestry-lineage-scope-hold"),("missing_ancestry_lineage_scope",{k:v for k,v in d.items() if k!="ancestry_lineage_scope_pin"},base,"ancestry-lineage-scope-hold"),("wrong_ancestry_chain_next",dict(d,next_ancestry_chain_pin="wrong"),base,"ancestry-chain-next-hold"),("missing_ancestry_chain_next",{k:v for k,v in d.items() if k!="next_ancestry_chain_pin"},base,"ancestry-chain-next-hold"),("wrong_next_ancestry_scope",dict(d,next_ancestry_scope_pin="wrong"),base,"next-ancestry-scope-hold"),("missing_next_ancestry_scope",{k:v for k,v in d.items() if k!="next_ancestry_scope_pin"},base,"next-ancestry-scope-hold"),("wrong_next_ancestry_scope_lineage",dict(d,next_ancestry_scope_lineage_pin="wrong"),base,"next-ancestry-scope-lineage-hold"),("missing_next_ancestry_scope_lineage",{k:v for k,v in d.items() if k!="next_ancestry_scope_lineage_pin"},base,"next-ancestry-scope-lineage-hold"),("wrong_next_lineage_declaration",dict(d,next_lineage_declaration_pin="wrong"),base,"next-lineage-declaration-hold"),("missing_next_lineage_declaration",{k:v for k,v in d.items() if k!="next_lineage_declaration_pin"},base,"next-lineage-declaration-hold"),("wrong_next_declaration_scope",dict(d,next_declaration_scope_pin="wrong"),base,"next-declaration-scope-hold"),("missing_next_declaration_scope",{k:v for k,v in d.items() if k!="next_declaration_scope_pin"},base,"next-declaration-scope-hold"),("wrong_next_declaration_lineage",dict(d,next_declaration_lineage_pin="wrong"),base,"next-declaration-lineage-hold"),("missing_next_declaration_lineage",{k:v for k,v in d.items() if k!="next_declaration_lineage_pin"},base,"next-declaration-lineage-hold"),("wrong_next_lineage_scope",dict(d,next_lineage_scope_pin="wrong"),base,"next-lineage-scope-hold"),("missing_next_lineage_scope",{k:v for k,v in d.items() if k!="next_lineage_scope_pin"},base,"next-lineage-scope-hold"),("wrong_next_scope_ancestry",dict(d,next_scope_ancestry_pin="wrong"),base,"next-scope-ancestry-hold"),("missing_next_scope_ancestry",{k:v for k,v in d.items() if k!="next_scope_ancestry_pin"},base,"next-scope-ancestry-hold"),("wrong_next_ancestry_declaration",dict(d,next_ancestry_declaration_pin="wrong"),base,"next-ancestry-declaration-hold"),("missing_next_ancestry_declaration",{k:v for k,v in d.items() if k!="next_ancestry_declaration_pin"},base,"next-ancestry-declaration-hold"),("wrong_r210_declaration_scope",dict(d,r210_declaration_scope_pin="wrong"),base,"r210-declaration-scope-hold"),("missing_r210_declaration_scope",{k:v for k,v in d.items() if k!="r210_declaration_scope_pin"},base,"r210-declaration-scope-hold"),("wrong_r211_scope_lineage",dict(d,r211_scope_lineage_pin="wrong"),base,"r211-scope-lineage-hold"),("missing_r211_scope_lineage",{k:v for k,v in d.items() if k!="r211_scope_lineage_pin"},base,"r211-scope-lineage-hold"),("wrong_r212_lineage_anchor",dict(d,r212_lineage_anchor_pin="wrong"),base,"r212-lineage-anchor-hold"),("missing_r212_lineage_anchor",{k:v for k,v in d.items() if k!="r212_lineage_anchor_pin"},base,"r212-lineage-anchor-hold"),("wrong_r213_anchor_scope",dict(d,r213_anchor_scope_pin="wrong"),base,"r213-anchor-scope-hold"),("missing_r213_anchor_scope",{k:v for k,v in d.items() if k!="r213_anchor_scope_pin"},base,"r213-anchor-scope-hold"),("wrong_r214_anchor_lineage",dict(d,r214_anchor_lineage_pin="wrong"),base,"r214-anchor-lineage-hold"),("missing_r214_anchor_lineage",{k:v for k,v in d.items() if k!="r214_anchor_lineage_pin"},base,"r214-anchor-lineage-hold"),("wrong_r215_lineage_scope",dict(d,r215_lineage_scope_pin="wrong"),base,"r215-lineage-scope-hold"),("missing_r215_lineage_scope",{k:v for k,v in d.items() if k!="r215_lineage_scope_pin"},base,"r215-lineage-scope-hold"),("wrong_r216_scope_chain",dict(d,r216_scope_chain_pin="wrong"),base,"r216-scope-chain-hold"),("missing_r216_scope_chain",{k:v for k,v in d.items() if k!="r216_scope_chain_pin"},base,"r216-scope-chain-hold"),("wrong_r217_chain_lineage",dict(d,r217_chain_lineage_pin="wrong"),base,"r217-chain-lineage-hold"),("missing_r217_chain_lineage",{k:v for k,v in d.items() if k!="r217_chain_lineage_pin"},base,"r217-chain-lineage-hold"),("wrong_r218_lineage_scope",dict(d,r218_lineage_scope_pin="wrong"),base,"r218-lineage-scope-hold"),("missing_r218_lineage_scope",{k:v for k,v in d.items() if k!="r218_lineage_scope_pin"},base,"r218-lineage-scope-hold"),("wrong_r219_scope_anchor",dict(d,r219_scope_anchor_pin="wrong"),base,"r219-scope-anchor-hold"),("missing_r219_scope_anchor",{k:v for k,v in d.items() if k!="r219_scope_anchor_pin"},base,"r219-scope-anchor-hold"),("wrong_r220_anchor_lineage",dict(d,r220_anchor_lineage_pin="wrong"),base,"r220-anchor-lineage-hold"),("missing_r220_anchor_lineage",{k:v for k,v in d.items() if k!="r220_anchor_lineage_pin"},base,"r220-anchor-lineage-hold"),("wrong_r221_lineage_scope",dict(d,r221_lineage_scope_pin="wrong"),base,"r221-lineage-scope-hold"),("missing_r221_lineage_scope",{k:v for k,v in d.items() if k!="r221_lineage_scope_pin"},base,"r221-lineage-scope-hold"),("self_redeclared",dict(d,payloads=[]),base,"declaration-hold"),("wrong_row_context",d,wrong,"row-context-hold"),("missing_row_context",d,missing,"row-context-hold"),("missing_key",d,base[:-1],"missing-key-hold"),("duplicate",d,base+[base[0]],"duplicate-hold"),("altered_margin",d,altered,"margin-hold"),("altered_payload",d,changed,"payload-hold")]
+        for x in base:source.append(dict(key=list(key(x["payload"])),margin=x["margin"],context_pin=x["context_pin"]))
+        focus={"valid","reordered","wrong_count","zero_count","bool_count","float_count","string_count","missing_count","wrong_count_pin","missing_count_pin","wrong_anchor_scope","missing_anchor_scope","wrong_anchor_lineage","missing_anchor_lineage","wrong_anchor_lineage_scope","missing_anchor_lineage_scope","wrong_anchor_ancestry","missing_anchor_ancestry","wrong_anchor_ancestry_scope","missing_anchor_ancestry_scope","wrong_anchor_ancestry_lineage","missing_anchor_ancestry_lineage","wrong_ancestry_lineage_scope","missing_ancestry_lineage_scope","wrong_ancestry_chain_next","missing_ancestry_chain_next","wrong_next_ancestry_scope","missing_next_ancestry_scope","wrong_next_ancestry_scope_lineage","missing_next_ancestry_scope_lineage","wrong_next_lineage_declaration","missing_next_lineage_declaration","wrong_next_declaration_scope","missing_next_declaration_scope","wrong_next_declaration_lineage","missing_next_declaration_lineage","wrong_next_lineage_scope","missing_next_lineage_scope","wrong_next_scope_ancestry","missing_next_scope_ancestry","wrong_next_ancestry_declaration","missing_next_ancestry_declaration","wrong_r210_declaration_scope","missing_r210_declaration_scope","wrong_r211_scope_lineage","missing_r211_scope_lineage","wrong_r212_lineage_anchor","missing_r212_lineage_anchor","wrong_r213_anchor_scope","missing_r213_anchor_scope","wrong_r214_anchor_lineage","missing_r214_anchor_lineage","wrong_r215_lineage_scope","missing_r215_lineage_scope","wrong_r216_scope_chain","missing_r216_scope_chain","wrong_r217_chain_lineage","missing_r217_chain_lineage","wrong_r218_lineage_scope","missing_r218_lineage_scope","wrong_r219_scope_anchor","missing_r219_scope_anchor","wrong_r220_anchor_lineage","missing_r220_anchor_lineage","wrong_r221_lineage_scope","missing_r221_lineage_scope","self_redeclared","altered_margin","altered_payload"}
+        for n,decl,rs,w in cases:
+            if n not in focus:continue
+            r=gate(decl,rs,p,ctx,expected);assert r==w
+            out.append(dict(group=list(g),case=n,result=r,declaration_pin=p,context_pin=pin(ctx),candidate_count=len(rs)))
+    assert len(out)==2208
+    return dict(evidence_class="ACTUAL_HOST_SCM_GROUP_COUNT_R221_NEXT_LINEAGE_SCOPE",rows=out,source_margins=source,electronic_null=electronic_null(),time_block_null=time_block_null(),selection_null=selection_null(),shared_outcome_null=shared_outcome_null(),conditional_dependence_null=conditional_dependence_null(),missing_tie_null=missing_tie_null(),informative_missingness_null=informative_missingness_null(),selection_weight_null=selection_weight_null(),unknown_weight_bounds=unknown_weight_bounds(),mass_ratio_bounds=mass_ratio_bounds(),population_mix_bounds=population_mix_bounds(),uncertain_mass_mix_bounds=uncertain_mass_mix_bounds(),aggregate_mass_slice=aggregate_mass_slice(),aggregate_mass_strip=aggregate_mass_strip(),ratio_grid_strip_feasibility=ratio_grid_strip_feasibility(),continuous_shared_ratio_brackets=continuous_shared_ratio_brackets(),conditional_ratio_slice_exact=conditional_ratio_slice_exact(),scope="ordinary synthetic typed group payload count, missing/type/value and independent count-pin and declared group-context scope and typed lineage and expected count and typed expected lineage, scope, ancestry and ancestry-scope and next chain distinct",actual_sensing=False,actual_communication=False,entity_identified=False,measured_false_positive_rate=None)
+if __name__=="__main__":print(json.dumps(packet(),indent=2))
