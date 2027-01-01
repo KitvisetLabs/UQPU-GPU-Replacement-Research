@@ -1112,3 +1112,5 @@ R276 A W126525/840/229 and B SCM5728/64/96 separately. 18 endpoints17 cells, max
 R277 A W127525/840/231 and B SCM5792/64/96 separately. Minimum3 distinct weights, exact cover and disjoint certificate. Source 6c9d99d448ffd831390d0fc27b91c1083dfc846a scoped run53189526029 success. Next minimum common finite grid with3 weights. No hardware or sensing.
 
 R278 A W128525/840/233 and B SCM5856/64/96 separately. Grid22 exact, sole first triple. Source ccfb39772ba0fe03839b0b8145f7d17217f7b018 scoped run53190679046 success. Next eventual three-weight grid coverage. No hardware or sensing.
+
+R279 A W129525/840/235 and B SCM5920/64/96 separately. Eventual grid40 exact. Source 529235a7baab59966040b9ddab14a03fe3c28e55 scoped run53191876283 success. Next exact grid/cardinality coverage frontier. No hardware or sensing.
