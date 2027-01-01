@@ -1,0 +1,1 @@
+R263: independent EXP05 W113 and SCM B exact bracket resolution of prior held51 by N1001..1080; ordinary synthetic only, not actual sensing, devices, funds, models, or hardware. Retain prior229 exact and R262 evidence. Kit independent quant/mobile local prototypes. Official catalog watch reference only. Source CI pending.
