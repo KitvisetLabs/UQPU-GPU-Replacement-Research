@@ -1541,3 +1541,5 @@ R221 actual CI: [B SCM](benchmarks/results/scm-gate002-r221-next-lineage-scope.j
 
 ## R222 (separate A/B queues; source first)
 A original EXP05 W72 or Kit separate quant/mobile as applicable; B special SCM only in UQ. New scope declaration controls; SCM continuous exact population polygon with feasible mass witnesses. Synthetic only, no device, people, physical effects, sensing, communications, supernatural proof, live assets/trades or model inference. See round host archives once actual CI completes. Owner: Kanutsanan Pongpanna. Next: independent analytic bound comparison and distinct source scopes.
+
+R222 actual scoped source be5bc2bbd7a4504dbc2e23eedb95f0f11fb31334 run53120834327, SCM job164495488355: 2272/64 accepted/96 frozen margins; all18 continuous independent ratio polygons feasible,84 exact vertex witnesses and12 strict extensions of finite-grid population bounds. Pair(0,16) w=1/2 [34133/1433600,6038/28543]. Separate A W72 job164495488542 525 accepted/840 stipulated units/121 adverse. Broad run53120834215 not yet asserted. Next independent mass assignment and projected-polytope proof comparison. No physical claims.

@@ -1,2 +1,4 @@
 # W72 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w72_count_r222_next_scope_declaration.py, prior W71 frame fixed SHA256, distinct five scalar tasks and two new adverse scope declaration controls. CPU-only, no hardware performance or energy comparison. Actual CI pending.
+
+R222 actual scoped source be5bc2bbd7a4504dbc2e23eedb95f0f11fb31334 run53120834327, SCM job164495488355: 2272/64 accepted/96 frozen margins; all18 continuous independent ratio polygons feasible,84 exact vertex witnesses and12 strict extensions of finite-grid population bounds. Pair(0,16) w=1/2 [34133/1433600,6038/28543]. Separate A W72 job164495488542 525 accepted/840 stipulated units/121 adverse. Broad run53120834215 not yet asserted. Next independent mass assignment and projected-polytope proof comparison. No physical claims.
