@@ -1,0 +1,5 @@
+# B SCM R205
+
+R205: W55 separate original CPU tasks and B SCM separate ordinary synthetic declaration scope and assignment-null controls. Actual results pending. No native GPU/QPU, real sensing/entities or physical outcomes.
+
+Independent next declaration scope binds frozen source and typed count. Theory-first owner research source [SCM citta/rupa electricity](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md), blob 7679c183f1d0e0b64f5328287359b9cc7fa08f36. Observation is owner hypothesis, not empirical evidence; Abhidhamma semantic framework distinct from physical mechanism. Under ordinary fixed synthetic ABABABAB slower-vector null, enumerate global balance vs pair balance and IID; >=7 matches expected 1/70 vs 1/16 vs 9/256. Assignment plan changes reference distribution; no phone was measured, no cause asserted. SCM1/2 reviewed, SCM3 mathematical null advanced, no real sensing. Next: predeclared tie/missing outcome and temporal confounding. Run `python benchmarks/experiments/scm_gate002_group_count_r205_next_declaration_scope.py`.
