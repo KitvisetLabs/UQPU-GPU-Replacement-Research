@@ -652,3 +652,5 @@ R199 [publisher watch](r199-publisher-watch.json), 364/16/2 unchanged.
 R200 [publisher watch](r200-publisher-watch.json), 364/16/2 unchanged.
 
 R201 [publisher watch](r201-publisher-watch.json), 364/16/2 unchanged.
+
+R222: [publisher watch](r222-publisher-watch.json) retains 364/16/2; Nvidia catalog and Alibaba exact detail held.

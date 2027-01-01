@@ -1288,6 +1288,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r221_next_lineage_scope.py
       - name: R221 W71 original CPU
         run: python benchmarks/experiments/qgr_exp05_w71_count_r221_next_lineage_scope.py
+      - name: R222 SCM joint polygon
+        run: python benchmarks/experiments/scm_gate002_group_count_r222_next_scope_declaration.py
+      - name: R222 W72 original
+        run: python benchmarks/experiments/qgr_exp05_w72_count_r222_next_scope_declaration.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

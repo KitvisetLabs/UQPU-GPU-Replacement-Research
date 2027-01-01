@@ -1,0 +1,24 @@
+name: R222 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r222-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r222_next_scope_declaration.py"
+      - "benchmarks/experiments/qgr_exp05_w72_count_r222_next_scope_declaration.py"
+permissions:
+  contents: read
+jobs:
+  scm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_gate002_group_count_r222_next_scope_declaration.py
+  w72:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w72_count_r222_next_scope_declaration.py

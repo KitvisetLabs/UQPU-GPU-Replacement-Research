@@ -891,3 +891,6 @@ R220 actual narrow evidence archived: benchmarks/results/scm-gate002-r220-next-a
 R221: W71 original CPU and separate B SCM ordinary synthetic lineage scope and exact conditional ratio slices. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
 
 R221 actual narrow evidence archived: benchmarks/results/scm-gate002-r221-next-lineage-scope.json; benchmarks/results/qgr-exp05-w71-r221-next-lineage-scope.json; provenance benchmarks/results/r221-host-evidence-provenance.json. W71 pin e3fc7bcc14fd5cfa44094e0b55b71e6fd5dbf1c84a1bc5b7d29961b926ce7245.
+
+## R222 (separate A/B queues; source first)
+A original EXP05 W72 or Kit separate quant/mobile as applicable; B special SCM only in UQ. New scope declaration controls; SCM continuous exact population polygon with feasible mass witnesses. Synthetic only, no device, people, physical effects, sensing, communications, supernatural proof, live assets/trades or model inference. See round host archives once actual CI completes. Owner: Kanutsanan Pongpanna. Next: independent analytic bound comparison and distinct source scopes.
