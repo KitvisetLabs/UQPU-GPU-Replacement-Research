@@ -1412,6 +1412,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r252_next_anchor_scope.py
       - name: R252 W102 original
         run: python benchmarks/experiments/qgr_exp05_w102_count_r252_next_anchor_scope.py
+      - name: R253 SCM quantization bound
+        run: python benchmarks/experiments/scm_gate002_group_count_r253_next_scope_chain.py
+      - name: R253 W103 original
+        run: python benchmarks/experiments/qgr_exp05_w103_count_r253_next_scope_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
