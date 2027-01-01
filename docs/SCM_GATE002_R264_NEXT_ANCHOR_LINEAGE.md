@@ -1,0 +1,1 @@
+R264: independent EXP05 W114 and SCM B exact threshold slack and monotonic tightening certificate for all280 previously exact minima; synthetic only. No actual sensing, devices, funds, models, or hardware. Kit independent quant/mobile local prototypes. Official catalog watch metadata only. Source CI pending.
