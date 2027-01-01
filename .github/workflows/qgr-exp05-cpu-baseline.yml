@@ -1324,6 +1324,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r230_next_anchor_scope.py
       - name: R230 W80 original
         run: python benchmarks/experiments/qgr_exp05_w80_count_r230_next_anchor_scope.py
+      - name: R231 SCM clipped coupled corridors
+        run: python benchmarks/experiments/scm_gate002_group_count_r231_next_scope_chain.py
+      - name: R231 W81 original
+        run: python benchmarks/experiments/qgr_exp05_w81_count_r231_next_scope_chain.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
