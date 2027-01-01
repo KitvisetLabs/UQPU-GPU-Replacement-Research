@@ -1,0 +1,1 @@
+R273: separate original W123 and SCM B minimum rational strict mixture denominators; no deterministic capability, actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.

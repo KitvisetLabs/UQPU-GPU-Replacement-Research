@@ -1492,6 +1492,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r272_next_scope_anchor.py
       - name: R272 W122 original
         run: python benchmarks/experiments/qgr_exp05_w122_count_r272_next_scope_anchor.py
+      - name: R273 SCM strict mixture denominators
+        run: python benchmarks/experiments/scm_gate002_group_count_r273_next_anchor_lineage.py
+      - name: R273 W123 original
+        run: python benchmarks/experiments/qgr_exp05_w123_count_r273_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
