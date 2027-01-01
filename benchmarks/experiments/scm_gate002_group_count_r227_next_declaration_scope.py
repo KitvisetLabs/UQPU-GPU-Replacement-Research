@@ -590,8 +590,8 @@ def exact_joint_score_mass_frontier():
                 assert [str(lower),str(y)]==k["mass_interval"]
             for k in dual[3*i+j]["cases"]:
                 t=F(k["mass"]);xs=[x for x,y in hull if y>=t]
-                for a,b in zip(hull,hull[1:]):
-                    if a[1]!=b[1] and min(a[1],b[1])<=t<=max(a[1],b[1]):xs.append(a[0]+(t-a[1])*(b[0]-a[0])/(b[1]-a[1]))
+                for aa,bb in zip(hull,hull[1:]):
+                    if aa[1]!=bb[1] and min(aa[1],bb[1])<=t<=max(aa[1],bb[1]):xs.append(aa[0]+(t-aa[1])*(bb[0]-aa[0])/(bb[1]-aa[1]))
                 assert [str(min(xs)),str(max(xs))]==k["population_interval"]
             rows.append(dict(pair=[z["first_index"],z["second_index"]],w=str(w),lower_mass=str(lower),upper_frontier=[list(map(str,v)) for v in hull],vertex_witnesses=[list(map(str,combined[v])) for v in hull],slopes=list(map(str,slopes)),minkowski_candidates=len(combined),fixed_population_checks=5,fixed_mass_checks=5))
     assert len(rows)==18
