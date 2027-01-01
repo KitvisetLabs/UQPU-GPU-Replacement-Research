@@ -1,0 +1,1 @@
+R271: separate original W121 and SCM B exact supported/nonsupported positive-weight scalarization certificates; no actual hardware/sensing, finances, inference or measured resource costs. Source CI pending.
