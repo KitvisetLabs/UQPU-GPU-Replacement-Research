@@ -1772,3 +1772,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W121 525 accepted, 840 stipulated units, 219 adverse controls; no GPU/QPU benchmark.
 - B SCM 5408 focused controls/64 accepted/96 source margins. 359 nondominated points,344 supported by positive weighted scalarization,15 unsupported,1 singleton tie. Unsupported is not dominated. No actual sensing or measured resource costs. Next: exact convex interpolation certificate for unsupported points, distinguish mixture from feasible deterministic cap.
 - Exact provenance `benchmarks/results/r271-host-evidence-provenance.json`.
+
+### R272 independent A and B evidence
+- A W122 525 accepted, 840 stipulated units, 221 adverse controls; no GPU/QPU benchmark.
+- B SCM 5472 focused controls/64 accepted/96 source margins. 15 exact convex interpolation certificates for unsupported nondominated points, open strict-both improvement intervals, not deterministic feasible caps. No actual sensing or measured costs. Next: exact finite probability grid feasibility for strict interpolation intervals.
+- Exact provenance `benchmarks/results/r272-host-evidence-provenance.json`.

@@ -1098,3 +1098,5 @@ R269 A W119525/840/215 and B SCM5280/64/96 separately. 245 exact inverse targets
 R270 A W120525/840/217 and B SCM5344/64/96 separately. 646 joint cells,107 regions,359 frontier points. Source 66c0090446c1e6c217f972e69671b6a1a259f0aa scoped run53181287697 success. Next supported tradeoff certificates. No hardware or sensing.
 
 R271 A W121525/840/219 and B SCM5408/64/96 separately. 344 supported,15 unsupported,1 singleton tie. Source a4d7eca19d28fc0f992d076c8cedc36405e7c2dc scoped run53182226308 success. Next exact convex interpolation certificates. No hardware or sensing.
+
+R272 A W122525/840/221 and B SCM5472/64/96 separately. 15 strict convex certificates. Source ca1c0b47495660dc4650088b25120bf5ef732042 scoped run53183430916 success. Next finite mixture denominator bound. No hardware or sensing.
