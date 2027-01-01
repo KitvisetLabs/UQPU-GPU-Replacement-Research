@@ -1420,6 +1420,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r254_next_chain_lineage.py
       - name: R254 W104 original
         run: python benchmarks/experiments/qgr_exp05_w104_count_r254_next_chain_lineage.py
+      - name: R255 SCM continuous penalty ratio
+        run: python benchmarks/experiments/scm_gate002_group_count_r255_next_lineage_scope.py
+      - name: R255 W105 original
+        run: python benchmarks/experiments/qgr_exp05_w105_count_r255_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
