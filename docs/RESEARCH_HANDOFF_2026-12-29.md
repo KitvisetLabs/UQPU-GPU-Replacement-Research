@@ -930,3 +930,5 @@ R227 actual corrected scoped source c50c62a137037a6addfcdd3e36f2b8a08af67676, ru
 
 ## R228 separate A/B queues (source first)
 A original EXP05 W78 or distinct Kit quant and local Thai controls; B special SCM exact independent support functions under alternative weights and all objective signs. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: support certificates under intervals in weights and objective direction.
+
+R228 actual scoped source 0979a77f38faded22fbef346e2aae24ab5f349ee, run53127017637, SCM job164514813152: 2656/64 accepted/96 frozen margins; 48 pair×direction profiles,336 exact support values over seven weights,144 prior frontier checks and exact affine slopes. Pair(0,16) direction(1,1) slope6486779/28026880; w=2/5 support122675983/140134400. Separate A W78 job164514813397 525 accepted/840 stipulated units/133 adverse. Broad run53127017584 unasserted. R227 failure history retained. Next: exact support intervals under weight uncertainty. No physical claim.

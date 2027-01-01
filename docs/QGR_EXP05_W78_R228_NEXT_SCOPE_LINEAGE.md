@@ -1,2 +1,4 @@
 # W78 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w78_count_r228_next_scope_lineage.py; fixed W77 SHA256 prior frame, new scalar tasks and two scope-lineage negatives. Host CPU synthetic only, no hardware/energy comparison. R227 historical failure retained. Actual CI pending.
+
+R228 actual scoped source 0979a77f38faded22fbef346e2aae24ab5f349ee, run53127017637, SCM job164514813152: 2656/64 accepted/96 frozen margins; 48 pair×direction profiles,336 exact support values over seven weights,144 prior frontier checks and exact affine slopes. Pair(0,16) direction(1,1) slope6486779/28026880; w=2/5 support122675983/140134400. Separate A W78 job164514813397 525 accepted/840 stipulated units/133 adverse. Broad run53127017584 unasserted. R227 failure history retained. Next: exact support intervals under weight uncertainty. No physical claim.
