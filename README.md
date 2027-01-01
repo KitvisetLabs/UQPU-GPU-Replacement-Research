@@ -1767,3 +1767,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W120 525 accepted, 840 stipulated units, 217 adverse controls; no GPU/QPU benchmark.
 - B SCM 5344 focused controls/64 accepted/96 source margins. Exact 19×34 joint cap grid,646 cells,107 target regions,359 Pareto frontier points max6, target245 feasible and246..280 impossible. No actual sensing or measured resource costs. Next: exact discrete tradeoff between absolute and relative caps; nondominated versus supported points.
 - Exact provenance `benchmarks/results/r270-host-evidence-provenance.json`.
+
+### R271 independent A and B evidence
+- A W121 525 accepted, 840 stipulated units, 219 adverse controls; no GPU/QPU benchmark.
+- B SCM 5408 focused controls/64 accepted/96 source margins. 359 nondominated points,344 supported by positive weighted scalarization,15 unsupported,1 singleton tie. Unsupported is not dominated. No actual sensing or measured resource costs. Next: exact convex interpolation certificate for unsupported points, distinguish mixture from feasible deterministic cap.
+- Exact provenance `benchmarks/results/r271-host-evidence-provenance.json`.
