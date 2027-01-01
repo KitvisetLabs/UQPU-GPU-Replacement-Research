@@ -1498,3 +1498,5 @@ R210 actual CI: [B SCM](benchmarks/results/scm-gate002-r210-next-declaration-sco
 - R211: W61 original CPU and separate B SCM ordinary synthetic scope lineage and informative-missingness null. Actual results pending. No native GPU/QPU or physical sensing. [A W61](docs/QGR_EXP05_W61_R211_NEXT_SCOPE_LINEAGE.md) | [B SCM](docs/SCM_GATE002_R211_NEXT_SCOPE_LINEAGE.md).
 
 R211 actual CI: [B SCM](benchmarks/results/scm-gate002-r211-next-scope-lineage.json) 1568/64/96 and informative missingness; [A W61](benchmarks/results/qgr-exp05-w61-r211-next-scope-lineage.json) 525/840/99. Scoped host only.
+
+- R212: W62 original CPU and separate B SCM ordinary synthetic lineage anchor and outcome-conditioned reporting null. Actual results pending. No native GPU/QPU or physical sensing. [A W62](docs/QGR_EXP05_W62_R212_NEXT_LINEAGE_ANCHOR.md) | [B SCM](docs/SCM_GATE002_R212_NEXT_LINEAGE_ANCHOR.md).
