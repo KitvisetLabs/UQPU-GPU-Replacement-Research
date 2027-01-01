@@ -1532,3 +1532,5 @@ R218 actual CI: [B SCM](benchmarks/results/scm-gate002-r218-next-lineage-scope.j
 R219 actual CI: [B SCM](benchmarks/results/scm-gate002-r219-next-scope-anchor.json) 2080/64/96 and ratio-grid feasibility; [A W69](benchmarks/results/qgr-exp05-w69-r219-next-scope-anchor.json) 525/840/115. Scoped host only.
 
 - R220: W70 original CPU and separate B SCM ordinary synthetic anchor lineage and continuous shared-ratio brackets. Actual results pending. No native GPU/QPU or physical sensing. [A W70](docs/QGR_EXP05_W70_R220_NEXT_ANCHOR_LINEAGE.md) | [B SCM](docs/SCM_GATE002_R220_NEXT_ANCHOR_LINEAGE.md).
+
+R220 actual CI: [B SCM](benchmarks/results/scm-gate002-r220-next-anchor-lineage.json) 2144/64/96 and continuous brackets; [A W70](benchmarks/results/qgr-exp05-w70-r220-next-anchor-lineage.json) 525/840/117. Scoped host only.

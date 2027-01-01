@@ -885,3 +885,5 @@ R219: W69 original CPU and separate B SCM ordinary synthetic scope anchor and ra
 R219 actual narrow evidence archived: benchmarks/results/scm-gate002-r219-next-scope-anchor.json; benchmarks/results/qgr-exp05-w69-r219-next-scope-anchor.json; provenance benchmarks/results/r219-host-evidence-provenance.json. W69 pin 7998a065438c2a83e4cff7ac9d1c75a3226f1e57f13962ec2872e4e5b1e7de02.
 
 R220: W70 original CPU and separate B SCM ordinary synthetic anchor lineage and continuous shared-ratio brackets. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
+
+R220 actual narrow evidence archived: benchmarks/results/scm-gate002-r220-next-anchor-lineage.json; benchmarks/results/qgr-exp05-w70-r220-next-anchor-lineage.json; provenance benchmarks/results/r220-host-evidence-provenance.json. W70 pin f442002fa1e1126b9b8982dcbc1752b93eed05c0211635dd6e1b8d6d5fc3dcf3.
