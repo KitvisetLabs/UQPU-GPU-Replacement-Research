@@ -1488,3 +1488,5 @@ R207 actual CI: [B SCM](benchmarks/results/scm-gate002-r207-next-lineage-scope.j
 R208 actual CI: [B SCM](benchmarks/results/scm-gate002-r208-next-scope-ancestry.json) 1376/64/96 and shared-outcome null; [A W58](benchmarks/results/qgr-exp05-w58-r208-next-scope-ancestry.json) 525/840/93. Scoped host only.
 
 - R209: W59 original CPU and separate B SCM ordinary synthetic ancestry declaration and conditional dependence null. Actual results pending. No native GPU/QPU or physical sensing. [A W59](docs/QGR_EXP05_W59_R209_NEXT_ANCESTRY_DECLARATION.md) | [B SCM](docs/SCM_GATE002_R209_NEXT_ANCESTRY_DECLARATION.md).
+
+R209 actual CI: [B SCM](benchmarks/results/scm-gate002-r209-next-ancestry-declaration.json) 1440/64/96 and conditional null; [A W59](benchmarks/results/qgr-exp05-w59-r209-next-ancestry-declaration.json) 525/840/95. Scoped host only.
