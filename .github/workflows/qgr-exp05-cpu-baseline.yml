@@ -1424,6 +1424,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r255_next_lineage_scope.py
       - name: R255 W105 original
         run: python benchmarks/experiments/qgr_exp05_w105_count_r255_next_lineage_scope.py
+      - name: R256 SCM fixed mixture penalty uncertainty
+        run: python benchmarks/experiments/scm_gate002_group_count_r256_next_scope_anchor.py
+      - name: R256 W106 original
+        run: python benchmarks/experiments/qgr_exp05_w106_count_r256_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
