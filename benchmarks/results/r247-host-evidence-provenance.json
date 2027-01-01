@@ -1,0 +1,31 @@
+{
+  "source_commit": "f110f5147c6adddb62986fad746aa3b1c753b694",
+  "source_run": 53153570434,
+  "workflow_blob": "7cdbb4ae454126ab9df3217f432acd39d66a3b02",
+  "wrapper_blob": "0813887b8f059e41a429672571fa8dd572bf1fe5",
+  "outputs": [
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r247_next_ancestry_chain.py",
+      "source_blob": "71fd7c66b8805481fcd5d2516da27d5e03bf5dc1",
+      "wrapper": "benchmarks/experiments/scm_r247_compact_evidence.py",
+      "job": 164598017410,
+      "output": "benchmarks/results/scm-gate002-r247-next-ancestry-chain-controls.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r247_next_ancestry_chain.py",
+      "source_blob": "71fd7c66b8805481fcd5d2516da27d5e03bf5dc1",
+      "wrapper": "benchmarks/experiments/scm_r247_compact_evidence.py",
+      "job": 164598017048,
+      "output": "benchmarks/results/scm-gate002-r247-next-ancestry-chain-bands.json"
+    },
+    {
+      "source": "benchmarks/experiments/qgr_exp05_w97_count_r247_next_ancestry_chain.py",
+      "source_blob": "0148b38ccad261b551ee78de88af2e33836f86c2",
+      "job": 164598017384,
+      "output": "benchmarks/results/qgr-exp05-w97-r247-next-ancestry-chain.json"
+    }
+  ],
+  "broad_source_run": 53153570458,
+  "broad_status": "not asserted",
+  "scope": "actual hosted CPU synthetic evidence only"
+}
