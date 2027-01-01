@@ -1,0 +1,45 @@
+{
+  "source_commit": "7461c7daa7198c0e2cf8687610367c0571e0e79d",
+  "source_run": 53166679025,
+  "workflow_blob": "e512f4cb8a4f1a7a1c77be821ffb072f518e7240",
+  "wrapper_blob": "87792c5afa7869133fe0e7b0c3922ba96f23cf9a",
+  "outputs": [
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r258_next_lineage_scope.py",
+      "source_blob": "c6dca904cdbd1d312e930299518d6ed28c6cb87e",
+      "wrapper": "benchmarks/experiments/scm_r258_compact_evidence.py",
+      "job": 164639195332,
+      "output": "benchmarks/results/scm-gate002-r258-next-lineage-scope-controls.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r258_next_lineage_scope.py",
+      "source_blob": "c6dca904cdbd1d312e930299518d6ed28c6cb87e",
+      "wrapper": "benchmarks/experiments/scm_r258_compact_evidence.py",
+      "job": 164639195305,
+      "output": "benchmarks/results/scm-gate002-r258-next-lineage-scope-bandswide.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r258_next_lineage_scope.py",
+      "source_blob": "c6dca904cdbd1d312e930299518d6ed28c6cb87e",
+      "wrapper": "benchmarks/experiments/scm_r258_compact_evidence.py",
+      "job": 164639195023,
+      "output": "benchmarks/results/scm-gate002-r258-next-lineage-scope-bandsmiddle.json"
+    },
+    {
+      "source": "benchmarks/experiments/scm_gate002_group_count_r258_next_lineage_scope.py",
+      "source_blob": "c6dca904cdbd1d312e930299518d6ed28c6cb87e",
+      "wrapper": "benchmarks/experiments/scm_r258_compact_evidence.py",
+      "job": 164639195258,
+      "output": "benchmarks/results/scm-gate002-r258-next-lineage-scope-bandsnarrow.json"
+    },
+    {
+      "source": "benchmarks/experiments/qgr_exp05_w108_count_r258_next_lineage_scope.py",
+      "source_blob": "443b7c9d03311c0a3f72262f365519f1c2a10ed5",
+      "job": 164639195306,
+      "output": "benchmarks/results/qgr-exp05-w108-r258-next-lineage-scope.json"
+    }
+  ],
+  "broad_source_run": 53166679057,
+  "broad_status": "not asserted",
+  "scope": "actual hosted CPU synthetic evidence only"
+}
