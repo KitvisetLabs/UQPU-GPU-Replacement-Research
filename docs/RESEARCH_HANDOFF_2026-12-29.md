@@ -873,3 +873,5 @@ R216: W66 original CPU and separate B SCM ordinary synthetic scope chain and unc
 R216 actual narrow evidence archived: benchmarks/results/scm-gate002-r216-next-scope-chain.json; benchmarks/results/qgr-exp05-w66-r216-next-scope-chain.json; provenance benchmarks/results/r216-host-evidence-provenance.json. W66 pin 302e112b665ab0b602a630fd53196cab9539bfc3c95a385fc5155ddbaa6ca245.
 
 R217: W67 original CPU and separate B SCM ordinary synthetic chain lineage and aggregate report-mass slice. Actual results pending. No native GPU/QPU or physical sensing. Preserve provenance and actual receipt scopes.
+
+R217 actual narrow evidence archived: benchmarks/results/scm-gate002-r217-next-chain-lineage.json; benchmarks/results/qgr-exp05-w67-r217-next-chain-lineage.json; provenance benchmarks/results/r217-host-evidence-provenance.json. W67 pin f919e1294af56e913dc87ef39521b99e7933ff878329f41f8a705a606fc6c5d0.
