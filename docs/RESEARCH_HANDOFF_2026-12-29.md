@@ -1076,3 +1076,5 @@ Actual host source 4420890864dda02b8dd3fcc58777f0895fe255e2, scoped run531688080
 - R261 A/W111 and B/SCM separate experiments, source and CI scope pending. Next modular feasibility extensions.
 
 Actual host source 34661a1e77c4df4f222f862d6c744b232f825b7f, scoped run53170284018 all three jobs successful. B controls 4768 rows/64 accepted/96 margins; 280 exact epsilon-constrained minimum N queries, full scan and Pareto agree every time,117 feasible/163 held within N<=1000, maximum feasible minimal N945. No global infeasibility inference. A W111 525 accepted,840 stipulated units,199 adverse. No actual sensing, money, hardware or native execution. Raw archives benchmarks/results/scm-gate002-r261-next-scope-lineage-controls.json, benchmarks/results/scm-gate002-r261-next-scope-lineage-bands.json, benchmarks/results/qgr-exp05-w111-r261-next-scope-lineage.json; provenance benchmarks/results/r261-host-evidence-provenance.json.
+
+- R262 A/W112 and B/SCM separate experiments, source and CI scope pending. Next tighter witness bracket.
