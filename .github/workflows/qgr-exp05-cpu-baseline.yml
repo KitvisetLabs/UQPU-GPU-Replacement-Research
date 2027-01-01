@@ -1304,6 +1304,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r225_next_scope_ancestry.py
       - name: R225 W75 original
         run: python benchmarks/experiments/qgr_exp05_w75_count_r225_next_scope_ancestry.py
+      - name: R226 SCM exact conditional mass extrema
+        run: python benchmarks/experiments/scm_gate002_group_count_r226_next_ancestry_declaration.py
+      - name: R226 W76 original
+        run: python benchmarks/experiments/qgr_exp05_w76_count_r226_next_ancestry_declaration.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

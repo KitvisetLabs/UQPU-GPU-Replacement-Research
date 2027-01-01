@@ -1,3 +1,5 @@
+> **สำรวมกาย วาจา ใจ ลมหายใจ และเสรีภาพ / Research ethics extension:** [local charter](docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md) · [owner canonical extension](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md). Voluntary natural breath, bodily/speech/mental restraint, autonomy, non-harm and dignity; no supernatural reward, retaliation or ranking.
+
 > **หลักบารมี ความสำรวมและสันติภาพ / Research ethics:** [local methodological charter](docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [owner canonical proposal](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Non-harm, humility, dignity and honest evidence are priority; no supernatural retaliation, ranking of persons, or inferred authority.
 
 ## R156 separate original and special research
@@ -1560,3 +1562,6 @@ R224 actual scoped source 7c999beec04b40831ff2208e295eb5a04b13fea7, run531230267
 A original EXP05 W75 or distinct Kit quant and local Thai controls; B special SCM fixed exact aggregate mass extrema, piecewise affine knots and witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: threshold mass for independent population bounds.
 
 R225 actual scoped source fccfc623230d9614a60cd297c9ca50b60f333bf1, run53123911688, SCM job164505168261: 2464/64 accepted/96 frozen margins; 90 exact fixed mass conditional population extrema and min/max witnesses, 21 compared inside original strips, all nested with increasing mass. Pair(0,16) w1/2 mass4999/8192 [13947/573440,6038/28543]. Separate A W75 job164505168007 525 accepted/840 stipulated units/127 adverse. Broad run53123911744 unasserted. Next fixed-score threshold mass. No physical claim.
+
+## R226 separate A/B queues (source first)
+A original EXP05 W76 or distinct Kit quant and local Thai controls; B special SCM fixed population score reporting-mass extrema, exact cap knots and dual prior endpoint containment. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: explicit joint frontier breakpoints and support certificates.

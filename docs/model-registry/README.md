@@ -660,3 +660,5 @@ R223: [publisher watch](r223-publisher-watch.json), all five catalogues reached,
 R224: [publisher watch](r224-publisher-watch.json), all five catalogues reached, four exact metadata matches, Alibaba detail held; 364/16/2 unchanged.
 
 R225: [publisher watch](r225-publisher-watch.json), all five catalogues reached, four exact metadata matches, Alibaba detail held; 364/16/2 unchanged.
+
+R226: [publisher watch](r226-publisher-watch.json), all five catalogues reached, four exact metadata matches, Alibaba detail held; 364/16/2 unchanged.
