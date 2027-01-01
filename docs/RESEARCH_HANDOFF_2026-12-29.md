@@ -1084,3 +1084,5 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 R263 A W113 525/840/203; B SCM separately 4896/64/96 and exact51/51 bracket resolutions, retained229. Source 79b34809b20ea827e5254559d17316f9f0820f7a, scoped run53172590082 all jobs success. Next threshold sensitivity using exact minimal N certificates. No hardware or sensing claim.
 
 R264 A W114 525/840/205; separate B SCM4960/64/96 and 280 threshold slack profiles. Source 9312b8eaee35f31bd973dd02de741e2492a6a999, scoped run53173991468 all jobs success. Next tightened cases bounded search. No hardware or sensing claim.
+
+R265 A W115525/840/207 and B SCM5024/64/96 separately. 221 exact joint tightened minima,24 held,35 impossible. Source 7cbfb3fdc8e24fc6b66009f56120facbb88e641a scoped run53175019753 success. Next exact held coverage lower-bound witnesses. No hardware or sensing.

@@ -1737,3 +1737,8 @@ Actual host source 8fc4ea28a7dc7a0db66f4d4396fef16581b17534, scoped run531712706
 - A W114 525 accepted, 840 stipulated units, 205 adverse controls; no GPU/QPU benchmark.
 - B SCM 4960 focus controls, 64 approved synthetic rows, 96 source margins; 280 exact slack profiles. Coverage+1 preserves min165, worst/2 197, mean/2 245, all three107. Tightening directly to realized thresholds preserves exact minimum all280, by monotonicity. Failed same-N tests require new minimum search, not global infeasibility. No actual sensing or communication.
 - Exact provenance `benchmarks/results/r264-host-evidence-provenance.json`. Next: resolve tightened cases with bounded search or certificate, separately from prior minima.
+
+### R265 independent A and B evidence
+- A W115 525 accepted, 840 stipulated units, 207 adverse controls; no GPU/QPU benchmark.
+- B SCM 5024 focused controls/64 accepted/96 source margins; joint tightened 280 profiles, 107 retained, 114 new exact bounded scan to2160, 24 held with proved lower and LCM upper, 35 impossible coverage8821. No actual sensing. Next: evaluate held lower bound8640 directly, then exact admissible candidates if needed.
+- Exact provenance `benchmarks/results/r265-host-evidence-provenance.json`.
