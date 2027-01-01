@@ -1122,3 +1122,5 @@ R281 A W131525/840/239 and B SCM6048/64/96 separately. Unrestricted cardinality 
 R282 A W132525/840/241 and B SCM6112/64/96 separately. 32 per-witness slack certificates, exact boundary counterexamples. Source 64e0f296a0ff818dd92c3542f260143d1c6d4b21 scoped run53195766063 success. Next maximin witness slack optimization. No hardware or sensing.
 
 R283 A W133525/840/243 and B SCM6176/64/96 separately. 32 exact maximin profiles. Source 72bee7357281cb1666fd8d1cc0717e30fa2e702a scoped run53196724743 success. Next robustness resource frontier. No hardware or sensing.
+
+R284 A W134525/840/245 and B SCM6240/64/96 separately. 126 robust Pareto points. Source 643279c14ce94e7fea25c3afe213691f1fe48e31 scoped run53197879856 success. Next inverse robust thresholds. No hardware or sensing.
