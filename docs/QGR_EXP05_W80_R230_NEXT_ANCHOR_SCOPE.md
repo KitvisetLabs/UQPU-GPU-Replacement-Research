@@ -1,2 +1,4 @@
 # W80 original A EXP05
 Independent source benchmarks/experiments/qgr_exp05_w80_count_r230_next_anchor_scope.py; fixed W79 SHA256 prior frame, new scalar tasks and two anchor-scope negatives. Host CPU synthetic only; no hardware/energy comparison. R227 historical failure retained. Actual CI pending.
+
+R230 actual scoped source f3ce97f4655b8d51ac5697bf30df39adc58fb407, run53129428931, SCM job164522316041: 2784/64 accepted/96 frozen margins;96 coupled paths,74 strict rectangle contractions,9 strict interior minima/3 maxima,7 stationary points. Pair(2,16) decreasing path max109641841/1272902064 at t5779/116268. Separate A W80 job164522315791 525 accepted/840 stipulated units/137 adverse. Broad run53129429157 unasserted. R227 failure retained. Next: piecewise coupled path and bounded corridor. No physical claim.

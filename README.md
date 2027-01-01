@@ -1587,3 +1587,5 @@ R229 actual scoped source f535c09888866c6a2e0349418a32929596e9d829, run531280519
 
 ## R230 separate A/B queues (source first)
 A original EXP05 W80 or distinct Kit quant and local Thai controls; B special SCM coupled weight/direction paths, exact quadratic stationary certificates and prior independent rectangle containment. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: piecewise coupled bands and interior extrema sensitivity.
+
+R230 actual scoped source f3ce97f4655b8d51ac5697bf30df39adc58fb407, run53129428931, SCM job164522316041: 2784/64 accepted/96 frozen margins;96 coupled paths,74 strict rectangle contractions,9 strict interior minima/3 maxima,7 stationary points. Pair(2,16) decreasing path max109641841/1272902064 at t5779/116268. Separate A W80 job164522315791 525 accepted/840 stipulated units/137 adverse. Broad run53129429157 unasserted. R227 failure retained. Next: piecewise coupled path and bounded corridor. No physical claim.
