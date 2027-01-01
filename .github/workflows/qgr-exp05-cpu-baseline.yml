@@ -1480,6 +1480,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r269_next_scope_anchor.py
       - name: R269 W119 original
         run: python benchmarks/experiments/qgr_exp05_w119_count_r269_next_scope_anchor.py
+      - name: R270 SCM joint absolute relative cap frontier
+        run: python benchmarks/experiments/scm_gate002_group_count_r270_next_anchor_lineage.py
+      - name: R270 W120 original
+        run: python benchmarks/experiments/qgr_exp05_w120_count_r270_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
