@@ -1348,6 +1348,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r236_next_lineage_anchor.py
       - name: R236 W86 original
         run: python benchmarks/experiments/qgr_exp05_w86_count_r236_next_lineage_anchor.py
+      - name: R237 SCM unknown cohort membership
+        run: python benchmarks/experiments/scm_gate002_group_count_r237_next_anchor_scope.py
+      - name: R237 W87 original
+        run: python benchmarks/experiments/qgr_exp05_w87_count_r237_next_anchor_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
