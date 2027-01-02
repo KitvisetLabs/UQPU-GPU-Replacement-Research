@@ -1648,6 +1648,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r311_next_scope_anchor.py
       - name: R311 W161 original
         run: python benchmarks/experiments/qgr_exp05_w161_count_r311_next_scope_anchor.py
+      - name: R312 SCM coupled path feasible sets
+        run: python benchmarks/experiments/scm_gate002_group_count_r312_next_anchor_lineage.py
+      - name: R312 W162 original
+        run: python benchmarks/experiments/qgr_exp05_w162_count_r312_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
