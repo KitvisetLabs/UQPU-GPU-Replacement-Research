@@ -1,0 +1,1 @@
+R348 separate A W198 stipulated CPU and B SCM exact nonnegative fixed-total one-unit owner transfer, all source/destination pairs and ablation orders, endpoint certificate and fixed first incidence distinction. No proof fixed graph realizability or actual sensing, probability, hardware or costs. Scoped CI pending.

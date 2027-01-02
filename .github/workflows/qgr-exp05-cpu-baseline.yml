@@ -1792,6 +1792,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r347_next_scope_anchor.py
       - name: R347 W197 original
         run: python benchmarks/experiments/qgr_exp05_w197_count_r347_next_scope_anchor.py
+      - name: R348 SCM exact admissible owner transfer
+        run: python benchmarks/experiments/scm_gate002_group_count_r348_next_anchor_lineage.py
+      - name: R348 W198 original
+        run: python benchmarks/experiments/qgr_exp05_w198_count_r348_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
