@@ -1600,6 +1600,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r299_next_scope_anchor.py
       - name: R299 W149 original
         run: python benchmarks/experiments/qgr_exp05_w149_count_r299_next_scope_anchor.py
+      - name: R300 SCM individual caps
+        run: python benchmarks/experiments/scm_gate002_group_count_r300_next_anchor_lineage.py
+      - name: R300 W150 original
+        run: python benchmarks/experiments/qgr_exp05_w150_count_r300_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

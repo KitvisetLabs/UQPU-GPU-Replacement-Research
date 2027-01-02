@@ -1,0 +1,1 @@
+R300: separate original W150 and SCM special ratio strip and individual caps, analytical feasibility. Grand strategy handoff: reproducible computing and rights-scoped evidence, not deployed equipment. No actual cost, efficacy or hardware. Source CI pending.
