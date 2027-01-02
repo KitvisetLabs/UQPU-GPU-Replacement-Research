@@ -8,6 +8,12 @@
 > [จากลมหายใจถึงภาวะผู้นำในโลกาธิบดี](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ce5336f71b13d75cc9b5037b291c381f8ad69db2/PHILOSOPHY/PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) · [สันติภาพจุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/33c912aefe45aedc663bcebbfacb6231352db575/RESEARCH/P008_PEACE_DECISIONS_2027-01-02.md) · [วิธีใช้กับงานวิจัยและแบบบันทึก](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
 
 > [!IMPORTANT]
+> **ทองคำจากตะกั่วและไฟฟ้าฟิวชัน • เป้าหมายร่วมจากชุมชนสู่เมืองใหม่**  
+> เชื่อมวัสดุท้องถิ่นกับแบตเตอรี่ความจุสูง ชิป AI และควอนตัมโฟโตนิกส์ ใช้การคำนวณทดสอบทางเลือกด้านพลังงาน แยกไฟฟ้าสุทธิของโรงงานออกจากสมมติฐานฟิวชันขนาดเล็กบนยาน  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)  
+> **“ไอเสียเป็นทองคำ”** เป็นวิสัยทัศน์ระยะไกล ต้องพิสูจน์การเก็บทองคำจากตะกั่วในระบบปิดพร้อมไฟฟ้าสุทธิ แยกจากสารที่ปล่อยออก ยังไม่มีผลยืนยันบนยานหรือรายได้ที่นำมาค้ำแผนเมืองได้
+
+> [!IMPORTANT]
 > **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ชิปและระบบ AI**  
 > [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
 > เปรียบเทียบแผ่นกระจายความร้อนสำหรับชิป AI ตัวเติมคอมโพสิต และฮาร์ดคาร์บอนสำหรับระบบไฟสำรอง วัดที่รอยต่อชิปและเซลล์เต็มก่อนเทียบกับวัสดุเชิงพาณิชย์ ห้ามอนุมานสมรรถนะของชิปจากผลระดับผง  
