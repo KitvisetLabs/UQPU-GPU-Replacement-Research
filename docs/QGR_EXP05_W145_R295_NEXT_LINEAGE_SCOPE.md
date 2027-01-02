@@ -1,1 +1,3 @@
-R295: separate W145 original and SCM special bounded formal quadratic coefficient boxes (48 corners,6 envelopes), no actual cost, efficacy or hardware. Source CI pending.
+# R295 original W145
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,267 adverse. Prior initial failure retained. No GPU/QPU comparison, native hardware or costs. Separate B SCM. Next W146 independent lineage.
