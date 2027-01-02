@@ -1,1 +1,3 @@
-R344 separate A original W194 stipulated CPU and B SCM exact triple-support removal, all669920 triples compressed by singleton, pair, exact3 owner sets. R334/335/342/343 immutable source pins, fixed160 supports. No actual probability, sensing, hardware or costs. Scoped CI pending.
+# R344 A original W194
+
+Host source 8b862f151240d04a98c5c996e67d156500eb5ffe run53321872736 job165132278964, 525 accepted, 840 stipulated units, 365 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w194-r344-next-scope-anchor.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
