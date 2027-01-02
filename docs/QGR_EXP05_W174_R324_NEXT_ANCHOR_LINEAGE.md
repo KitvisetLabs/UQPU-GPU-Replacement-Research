@@ -1,1 +1,3 @@
-R324 distinct B SCM nested rational candidate grid densification and subset preservation, geometric scores only. Separate original A W174 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R324 A W174
+
+Independent original toy scalar CPU fixture:525 accepted tasks,840 stipulated units,325 negative controls. Historical import-depth and adverse fixture corrections retained, no native GPU/QPU, actual energy, actual model or comparison. Separate SCM not credited. Next independently declared lineage and workload.

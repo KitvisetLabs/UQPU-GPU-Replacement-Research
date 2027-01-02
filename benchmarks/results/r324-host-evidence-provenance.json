@@ -1,0 +1,24 @@
+{
+  "source_commit": "9ad1a3b9fb9490fb7f5b2ef053e781f7ccaf5e04",
+  "run": 53298828161,
+  "jobs": {
+    "controls": 165059784101,
+    "bands": 165059784125,
+    "w174": 165059783907
+  },
+  "conclusion": "success",
+  "prior_broad": {
+    "run": 53298124008,
+    "conclusion": "cancelled"
+  },
+  "prior_failure_provenance": [
+    "benchmarks/results/r318-initial-w168-failure-provenance.json",
+    "benchmarks/results/r320-initial-controls-failure-provenance.json"
+  ],
+  "broad": {
+    "source": "9ad1a3b9fb9490fb7f5b2ef053e781f7ccaf5e04",
+    "run": 53298828126,
+    "status": "not yet confirmed"
+  },
+  "scope": "ordinary synthetic controls and independent original CPU fixture only; no real hardware or sensing"
+}
