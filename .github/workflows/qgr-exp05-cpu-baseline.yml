@@ -1592,6 +1592,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r297_next_anchor_lineage.py
       - name: R297 W147 original
         run: python benchmarks/experiments/qgr_exp05_w147_count_r297_next_anchor_lineage.py
+      - name: R298 SCM conditional ratio strip
+        run: python benchmarks/experiments/scm_gate002_group_count_r298_next_lineage_scope.py
+      - name: R298 W148 original
+        run: python benchmarks/experiments/qgr_exp05_w148_count_r298_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

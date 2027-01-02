@@ -1,0 +1,1 @@
+R298: separate original W148 and SCM special exact conditional ratio strips. Grand strategy handoff: reproducible computing and rights-scoped evidence, not deployed equipment. No actual cost, efficacy or hardware. Source CI pending.
