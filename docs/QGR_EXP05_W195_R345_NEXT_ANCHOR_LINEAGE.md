@@ -1,0 +1,1 @@
+R345 separate A original W195 stipulated CPU and B SCM exact four-support removal aggregate by sparse owner sets, fixed20/36 and160 supports; pinned R334/335/342/343/344, no materializing all quartets. No actual sensing, probability, hardware or cost. Scoped CI pending.
