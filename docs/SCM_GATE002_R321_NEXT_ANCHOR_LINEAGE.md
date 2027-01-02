@@ -1,1 +1,3 @@
-R321 distinct B SCM exact uniform nearest-grid minima and sufficient bounds, geometric scores only. Separate original A W171 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R321 B SCM – exact uniform nearest-grid minima
+
+Pinned R317/R320 archives. 372 targets ×2 envelopes ×4 eps=2976 exact minimum queries,5819028 score evaluations and360220 midpoint gap checks. Both envelopes common min N6,10,11,28 vs sufficient10,19,23,46 at eps1/20,1/40,1/50,1/100. Max individual minima6,10,11,17; strict savings158,168,169,171. Common minimum need not equal largest first individual minimum. No monotonicity assumed; each earlier grid exact failure or analytic pass. 8608 group controls,64 accepted;96 source margins. Formal geometry only; no actual cost/probability/sensing/device. Next exact eventual common-grid feasibility threshold and finite exceptions.
