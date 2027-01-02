@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **บารมีจากความสำรวม • หลักสำคัญสูงสุดด้านจริยธรรมงานวิจัย**
+>
+> สำรวมกาย วาจา ใจ ลดความสำคัญตน ไม่เบียดเบียนหรือครอบงำผู้ที่ทักท้วงเรา
+>
+> **ถ้าผลทดสอบแพ้เครื่องเดิม ทีมเปิดเผยวิธีเทียบและผลรอบที่แพ้พร้อมกับรอบที่ชนะหรือไม่**
+>
+> [จากลมหายใจถึงภาวะผู้นำในโลกาธิบดี](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ce5336f71b13d75cc9b5037b291c381f8ad69db2/PHILOSOPHY/PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) · [สันติภาพจุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/33c912aefe45aedc663bcebbfacb6231352db575/RESEARCH/P008_PEACE_DECISIONS_2027-01-02.md) · [วิธีใช้กับงานวิจัยและแบบบันทึก](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
 > **ไม่ครอบงำ ไม่ด้อยค่า และศักดิ์ศรีมนุษย์ / Priority research ethics:** [local noncoercion charter](docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md) · [owner canonical clarification](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Voluntary refusal, dignity, anti-exploitation, safe boundaries; no classification or supernatural validation.
 
 > **สำรวมกาย วาจา ใจ ลมหายใจ และเสรีภาพ / Research ethics extension:** [local charter](docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md) · [owner canonical extension](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md). Voluntary natural breath, bodily/speech/mental restraint, autonomy, non-harm and dignity; no supernatural reward, retaliation or ranking.
