@@ -1752,6 +1752,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r337_next_lineage_scope.py
       - name: R337 W187 original
         run: python benchmarks/experiments/qgr_exp05_w187_count_r337_next_lineage_scope.py
+      - name: R338 SCM exact fourth extension moments
+        run: python benchmarks/experiments/scm_gate002_group_count_r338_next_scope_anchor.py
+      - name: R338 W188 original
+        run: python benchmarks/experiments/qgr_exp05_w188_count_r338_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

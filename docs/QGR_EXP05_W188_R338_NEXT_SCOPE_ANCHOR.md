@@ -1,0 +1,1 @@
+R338 separate A original W188 stipulated CPU and B SCM exact fourth binomial incidence and central moments, compressed intersection DP over fixed160 maximal support masks and inert36 convolution. Prior pinned R334/335/336/337. No actual probability, sensing, device, physical resilience or cost. Scoped CI pending.
