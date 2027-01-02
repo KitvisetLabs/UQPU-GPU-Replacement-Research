@@ -1,0 +1,12 @@
+{
+  "initial_source": "6f48beb4af4b29bc3306ca671f3e46e359f1cd01",
+  "run": 53282956108,
+  "failed_job": 165009643526,
+  "conclusion": "failure",
+  "error": "TypeError: cannot use tuple as a set element (unhashable type: list) in final distinct-profile assertion",
+  "controls_job": 165009643375,
+  "controls": "success",
+  "w159_job": 165009643574,
+  "w159": "success",
+  "correction": "convert profile list to tuple in uniqueness assertion only; rerun all scoped exact source jobs"
+}
