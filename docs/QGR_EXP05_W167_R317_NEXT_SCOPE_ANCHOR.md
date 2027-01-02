@@ -1,1 +1,3 @@
-R317 distinct B SCM joint denominator-floor/overlap threshold breakpoint frontiers, positive union only. Separate original A W167 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R317 A W167
+
+Independent original toy scalar CPU fixture:525 accepted tasks,840 stipulated units,311 negative controls; no native GPU/QPU, actual energy, actual model or comparison. Separate B SCM not credited. Next independently declared lineage and workload.

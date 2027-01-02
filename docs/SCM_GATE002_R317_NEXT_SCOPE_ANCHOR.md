@@ -1,1 +1,3 @@
-R317 distinct B SCM joint denominator-floor/overlap threshold breakpoint frontiers, positive union only. Separate original A W167 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R317 B SCM – exact joint threshold/floor breakpoints
+
+Pinned R315 and R316 archives. 372 positive pairs; 276 zero-union (224 empty/52 isolated) and 270 zero-baseline held. Each guaranteed-lower and outer-upper envelope has88 floor breakpoints,82 ratio endpoints,2314 nondominated frontier points,22239 dominated cases; 49106 dominance checks,2314 cross-envelope checks,50 prior grid comparisons. k136=(1,1); k372=(1/77,0); k192 has22 points. 8352 group controls,64 accepted;96 source margins. Outer bounds not proof of simultaneous feasibility; geometric only, not probability, actual cost/sensing/entity/communication. Next exact scalarization or threshold tradeoff across target frontier.
