@@ -1,1 +1,3 @@
-R315 distinct B SCM coupled-path overlap ratio, undefined zero union length held, independent complement/partition bounds. Separate original A W165 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R315 A W165
+
+Independent original toy scalar CPU fixture:525 accepted tasks,840 stipulated units,307 negative controls; no native GPU/QPU, actual energy, actual model or comparison. Separate B SCM not credited. Next independently declared lineage and workload.
