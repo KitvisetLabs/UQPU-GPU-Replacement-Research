@@ -1,1 +1,3 @@
-R342 separate A original W192 stipulated CPU and B SCM exact single maximal support removal, fixed160 support masks; sole-owner XOR zeta and independent direct submask count, cardinality convolution inert36. Source R334/335/341 pinned. No real probability, sensing, device, resilience or cost. Scoped CI pending.
+# R342 A original W192
+
+Host source e4651ee6d747956eb51938a6b507caacb2ae62d5 run53319205946 job165123780492, 525 accepted, 840 stipulated units, 361 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w192-r342-next-anchor-lineage.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
