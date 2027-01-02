@@ -1,1 +1,3 @@
-R322 distinct B SCM exact eventual uniform nearest-grid threshold and finite exceptions, geometric scores only. Separate original A W172 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R322 A W172
+
+Independent original toy scalar CPU fixture:525 accepted tasks,840 stipulated units,321 negative controls. Historical import-depth and adverse fixture corrections retained, no native GPU/QPU, actual energy, actual model or comparison. Separate SCM not credited. Next independently declared lineage and workload.
