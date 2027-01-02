@@ -1652,6 +1652,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r312_next_anchor_lineage.py
       - name: R312 W162 original
         run: python benchmarks/experiments/qgr_exp05_w162_count_r312_next_anchor_lineage.py
+      - name: R313 SCM simultaneous path sets
+        run: python benchmarks/experiments/scm_gate002_group_count_r313_next_lineage_scope.py
+      - name: R313 W163 original
+        run: python benchmarks/experiments/qgr_exp05_w163_count_r313_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

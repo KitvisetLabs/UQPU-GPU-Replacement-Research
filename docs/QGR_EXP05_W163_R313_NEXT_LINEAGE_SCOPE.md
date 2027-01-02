@@ -1,0 +1,1 @@
+R313 distinct B SCM simultaneous coupled path union/intersection and geometric fraction bands. Separate original A W163 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
