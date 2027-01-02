@@ -1,1 +1,3 @@
-R331 | Separate A original W181 stipulated CPU and B SCM exact minimal fourth obstruction on fixed74-node graph. Sources R327 cc4cf4cf86fef721db4387b820fecf754f653a98, R329 42f52527a52fd9f1b6b5156a300e92cb77279d37, R330 a69d5653ecfe99953dcb4dddae3eaaf004557097; exclude endpoints and individually infeasible, then blocked pair and triple supersets. Exact bitset family counts and subset witness. No sensing, device, physical resilience, inference or actual cost. Scoped CI pending.
+# R331 A original W181
+
+Host source f0e7560e664afd4156be5bba4aa19a441b1218ec run53306599766 job165084155008, 525 accepted, 840 stipulated units, 339 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w181-r331-next-lineage-scope.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
