@@ -1,0 +1,1 @@
+R309 distinct B SCM inverse inclusive retained area thresholds on positive baseline synthetic R308 profiles; undefined normalization held at zero baseline. Separate original A W159 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.

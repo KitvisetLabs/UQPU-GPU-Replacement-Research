@@ -1636,6 +1636,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r308_next_scope_anchor.py
       - name: R308 W158 original
         run: python benchmarks/experiments/qgr_exp05_w158_count_r308_next_scope_anchor.py
+      - name: R309 SCM inverse retained area
+        run: python benchmarks/experiments/scm_gate002_group_count_r309_next_anchor_lineage.py
+      - name: R309 W159 original
+        run: python benchmarks/experiments/qgr_exp05_w159_count_r309_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
