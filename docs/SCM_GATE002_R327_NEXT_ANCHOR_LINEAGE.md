@@ -1,0 +1,1 @@
+R327 distinct B SCM fixed candidate grid exact simultaneous optimal path union, geometric scores only. Separate original A W177 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
