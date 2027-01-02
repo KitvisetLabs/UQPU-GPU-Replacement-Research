@@ -1,0 +1,1 @@
+R310 distinct B SCM joint threshold and formal-budget independent uncertainty bands; undefined normalization held at zero baseline. Separate original A W160 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
