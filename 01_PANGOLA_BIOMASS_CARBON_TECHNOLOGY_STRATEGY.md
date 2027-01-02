@@ -1,5 +1,11 @@
 # PERMANENT STRATEGIC PILLAR — Pangola & Biomass Carbon for Critical-Material Substitution
 
+> [!IMPORTANT]
+> **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ชิปและระบบ AI**  
+> [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
+> ให้ความสำคัญกับการแยกทางเลือกก่อนและหลังผลิตน้ำมัน ติดตามสิ่งเจือปน ต้นทุนการทำให้บริสุทธิ์และคาร์บอนจากสารเติมก่อนตัดสินใจแทนที่วัสดุเดิม  
+> **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
+
 ## Mission
 
 A central long-term strategy of the UQPU/UQCS program is to build an innovation platform around **carbon-rich powders, chars and advanced carbon materials derived from Pangola grass and agricultural residues**, including carbonaceous streams created through biomass thermochemical conversion and, where applicable, bio-oil upgrading/distillation/refining.
