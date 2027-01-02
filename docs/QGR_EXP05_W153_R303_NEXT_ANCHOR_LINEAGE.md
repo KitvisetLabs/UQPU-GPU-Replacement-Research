@@ -1,1 +1,3 @@
-R303: separate original W153 and SCM special exact geometric cap-region areas and degeneracies. No actual costs, uncertainty, efficacy or hardware. Source CI pending.
+# R303 original W153
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,283 adverse. No hardware or cost findings. Separate B SCM. Next W154 independent lineage.
