@@ -1,0 +1,1 @@
+R319 distinct B SCM exact continuous weight support intervals and grid selection distinction. Separate original A W169 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
