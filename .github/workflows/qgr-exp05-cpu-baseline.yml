@@ -1572,6 +1572,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r292_next_lineage_scope.py
       - name: R292 W142 original
         run: python benchmarks/experiments/qgr_exp05_w142_count_r292_next_lineage_scope.py
+      - name: R293 SCM cumulative integral zero
+        run: python benchmarks/experiments/scm_gate002_group_count_r293_next_scope_anchor.py
+      - name: R293 W143 original
+        run: python benchmarks/experiments/qgr_exp05_w143_count_r293_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
