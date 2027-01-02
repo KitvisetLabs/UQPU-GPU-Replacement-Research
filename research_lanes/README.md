@@ -1,5 +1,8 @@
 # Eight Research Lanes — Repository Architecture
 
+> **หลักสำคัญด้านบารมีและการไม่เบียดเบียน** ถ้าผลทดสอบแพ้เครื่องเดิม ทีมเปิดเผยวิธีเทียบและผลรอบที่แพ้พร้อมกับรอบที่ชนะหรือไม่ [ดูแนวปฏิบัติและบันทึกประกอบงานวิจัย](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
+
 This directory is the canonical lane-oriented workspace for the project.
 
 ## Permanent lanes
