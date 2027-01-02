@@ -1584,6 +1584,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r295_next_lineage_scope.py
       - name: R295 W145 original
         run: python benchmarks/experiments/qgr_exp05_w145_count_r295_next_lineage_scope.py
+      - name: R296 SCM coupled scaling
+        run: python benchmarks/experiments/scm_gate002_group_count_r296_next_scope_anchor.py
+      - name: R296 W146 original
+        run: python benchmarks/experiments/qgr_exp05_w146_count_r296_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

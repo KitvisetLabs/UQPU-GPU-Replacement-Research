@@ -1,0 +1,1 @@
+R296: separate original W146 and SCM special coupled positive coefficient scaling versus independent boxes. Grand strategy crosswalk: reproducible computing evidence, retained adverse tests and permission-scoped metadata support accessible evaluation, not deployed equipment. No actual cost, efficacy or hardware. Source CI pending.
