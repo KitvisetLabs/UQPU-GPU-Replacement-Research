@@ -33,6 +33,8 @@ The accepted cost boundary includes collection, drying/preprocessing, conversion
 
 This pillar is important to agriculture, logistics, construction, mining, manufacturing, backup energy, aviation/shipping pathways and the wider cost base of future industry. See `02_ULTRA_LOW_COST_BIOMASS_BIO_OIL_STRATEGY.md` and **INV-031**.
 
+**[Fusion Jet · ฟิวชั่นเจ็ทและทองคำในอารยธรรมใหม่](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/d54511cf3d2fcb787383a82a6bca92e3f90a72fc/FUSION_JET_GOLD_AND_CIVIL_TRANSPORT_2027-01-02.md)** — ในการประเมินเงินทุน ให้ทดสอบว่าโครงการวัสดุ การจ้างงานและบริการเมืองดำเนินต่อได้เพียงใดเมื่อรายได้จากทองคำเป็นศูนย์ เก็บตัวเลขจากแบบจำลองไว้ต่างหากจากกระแสเงินสดจริง
+
 ## PERMANENT LOW-COST ELECTRICITY PILLAR — FUSION
 
 Fusion is elevated from a secondary long-horizon note to a **permanent strategic cheap-electricity research pillar**. The goal is not merely ignition or plasma gain; it is to minimize **net reliable delivered electricity cost** while satisfying safety, availability, maintainability, materials and manufacturing constraints.
