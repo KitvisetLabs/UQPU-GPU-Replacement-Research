@@ -1,0 +1,1 @@
+R326 distinct B SCM fixed candidate grid node ablation and subset pruning, geometric scores only. Separate original A W176 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
