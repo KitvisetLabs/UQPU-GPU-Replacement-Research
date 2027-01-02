@@ -1,1 +1,3 @@
-R307: separate original W157 and SCM special exact equality-spent toy-budget anisotropic frontier and area extrema. No actual cost, uncertainty, efficacy or hardware. Source CI pending.
+# R307 original W157
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,291 adverse. No hardware or cost findings. Separate B SCM. Next W158 independent lineage.
