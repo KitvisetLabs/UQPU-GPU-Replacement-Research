@@ -1,1 +1,3 @@
-R299: separate original W149 and SCM special independent analytic fixed-ratio envelopes. Grand strategy handoff: reproducible computing and rights-scoped evidence, not deployed equipment. No actual cost, efficacy or hardware. Source CI pending.
+# R299 original W149
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,275 adverse. Grand strategy contribution reproducible computing evidence, not hardware or cost claims. Separate B SCM. Next W150 independent lineage.
