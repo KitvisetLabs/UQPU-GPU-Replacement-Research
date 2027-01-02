@@ -1,1 +1,3 @@
-R304: separate original W154 and SCM special dimensional boundary metrics, exact L1 and squared edge lengths. No actual cost, uncertainty, efficacy or hardware. Source CI pending.
+# R304 original W154
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,285 adverse. No hardware or cost findings. Separate B SCM. Next W155 independent lineage.
