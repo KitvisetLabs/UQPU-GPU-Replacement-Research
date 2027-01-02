@@ -1,1 +1,3 @@
-R346 separate A original W196 stipulated CPU and B SCM exact all support-removal aggregate order0..160, independent owner multiplicity enumeration, triangular forward/inverse, active/full cardinality convolution. No subset expansion, no physical probability, sensing, hardware or costs. Scoped CI pending.
+# R346 A original W196
+
+Host source bdc51bacf4e6451a5b43250821859d44cec9c2f4 run53324115397 job165139385859, 525 accepted, 840 stipulated units, 369 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w196-r346-next-lineage-scope.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
