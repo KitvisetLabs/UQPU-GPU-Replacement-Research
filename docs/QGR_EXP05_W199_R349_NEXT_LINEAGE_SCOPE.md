@@ -1,1 +1,3 @@
-R349 separate A W199 stipulated CPU and B SCM nonnegative two-unit balanced owner transfer, fixed total and first incidence, donor multiplicity and unchanging exclusion. Exact full enumeration and convex endpoint certificate. No graph realizability, actual sensing, probability, hardware or cost. Scoped CI pending.
+# R349 A original W199
+
+Host source 765dfc6c0f91cb68f2a78826c29b3322fa3d6068 run53327680438 job165150720399, 525 accepted, 840 stipulated units, 375 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w199-r349-next-lineage-scope.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
