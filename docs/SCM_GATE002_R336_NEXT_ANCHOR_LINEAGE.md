@@ -1,0 +1,1 @@
+R336 separate A original W186 stipulated CPU and B SCM exact first/second binomial extension moments per cardinality. R335/R334 immutable bands. Independent support-size and pair-intersection counts plus inert36 convolution, exact conditional means/variances. No actual probability, sensing, device, resilience or cost. Scoped CI pending.
