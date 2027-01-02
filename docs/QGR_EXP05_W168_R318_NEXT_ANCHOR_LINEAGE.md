@@ -1,0 +1,1 @@
+R318 distinct B SCM rational scalarization of joint floor/overlap thresholds across all targets. Separate original A W168 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
