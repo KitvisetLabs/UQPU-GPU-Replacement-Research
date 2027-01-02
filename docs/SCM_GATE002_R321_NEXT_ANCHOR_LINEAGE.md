@@ -1,0 +1,1 @@
+R321 distinct B SCM exact uniform nearest-grid minima and sufficient bounds, geometric scores only. Separate original A W171 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
