@@ -1,0 +1,32 @@
+name: R306 scoped host evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r306-host-evidence.yml"
+      - "benchmarks/experiments/scm_gate002_group_count_r306_next_anchor_lineage.py"
+      - "benchmarks/experiments/qgr_exp05_w156_count_r306_next_anchor_lineage.py"
+      - "benchmarks/experiments/scm_r306_compact_evidence.py"
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r306_compact_evidence.py controls
+  bands:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/scm_r306_compact_evidence.py bands
+  w156:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python benchmarks/experiments/qgr_exp05_w156_count_r306_next_anchor_lineage.py
