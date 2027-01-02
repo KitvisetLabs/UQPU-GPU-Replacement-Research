@@ -1,0 +1,8 @@
+{
+  "initial_source": "4c2608cee28862c60bfcf24d913cc0b0bee99e29",
+  "run": 53292400083,
+  "failed_job": 165039587227,
+  "conclusion": "failure",
+  "error": "RecursionError: maximum recursion depth exceeded during nested immutable historical fixture module imports",
+  "correction": "raise host Python recursion limit to10000 before prior module import; fixture, gate, expected outputs unchanged; rerun exact scoped source"
+}
