@@ -5,6 +5,12 @@
 **Status:** open research taxonomy and contributor program; no new chip has been taped out or measured by this document  
 **Scope:** processor architecture, semiconductor devices, memory technologies, interconnects, packaging, fabrication, design automation, compilers, systems and economics for affordable AI and general-purpose computing.
 
+> [!IMPORTANT]
+> **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ชิปและระบบ AI**  
+> [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
+> ให้วัดอุณหภูมิรอยต่อและกำลังไฟที่ภาระงาน AI เดียวกัน ทดสอบการรั่วไฟฟ้าและความคงทนหลังรอบอุณหภูมิ เทียบชุดประกอบมาตรฐานก่อนเลือกวัสดุแพ็กเกจ  
+> **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
+
 ## 1. Mission
 
 Explore every credible processor and chip-design direction that could improve one or more of: useful work per joule, useful work per second, memory capacity/bandwidth per cost, latency, area, yield, reliability, manufacturability, programmability, upgradeability and total cost per accepted AI task.
