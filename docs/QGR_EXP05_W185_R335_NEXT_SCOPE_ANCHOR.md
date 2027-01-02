@@ -1,0 +1,1 @@
+R335 | Separate A original W185 stipulated CPU and B SCM exact extension multiplicity across 160 maximal supports, R334 and R333 immutable pins. Active20 superset zeta transform, inert36 binomial convolution, independent hyperedge and single/pair membership controls. No sensing, device, physical resilience, inference or actual cost. Scoped CI pending.

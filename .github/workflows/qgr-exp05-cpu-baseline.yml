@@ -1740,6 +1740,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r334_next_lineage_scope.py
       - name: R334 W184 original
         run: python benchmarks/experiments/qgr_exp05_w184_count_r334_next_lineage_scope.py
+      - name: R335 SCM exact extension multiplicity
+        run: python benchmarks/experiments/scm_gate002_group_count_r335_next_scope_anchor.py
+      - name: R335 W185 original
+        run: python benchmarks/experiments/qgr_exp05_w185_count_r335_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
