@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > **ทองคำจากตะกั่วควบคู่กับไฟฟ้าฟิวชัน** เป็นเป้าหมายศึกษาใน[ยุทธศาสตร์พลังงาน](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/021467f462965099b0b125295169e6927d17340d/03_FUSION_ELECTRICITY_COST_STRATEGY.md) ตรวจหลักฐานการเกิด การเก็บคืน และการจ่ายไฟสุทธิแยกกัน [อ่านข้อจำกัดจากต้นฉบับ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md) คำว่า “ไอเสียเป็นทองคำ” เป็นภาพอนาคตของการเดินทาง ไม่ใช่ผลทดสอบหรือรายรับในงบเมือง
 
+**[Fusion Jet · ฟิวชั่นเจ็ทและทองคำในอารยธรรมใหม่](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/d54511cf3d2fcb787383a82a6bca92e3f90a72fc/FUSION_JET_GOLD_AND_CIVIL_TRANSPORT_2027-01-02.md)** — ใช้หน้ารวมนี้ตามรอยโจทย์จากถ่านเกษตรถึงการเดินทางพลเรือน โดยแยกงานที่เริ่มจากล็อตวัสดุได้ทันที ออกจากสมมติฐานการเก็บทองคำจากตะกั่วพร้อมผลิตพลังงานบนยาน
+
 ## การตัดสินใจร่วมกัน
 
 | คำถาม | เอกสารทำงาน | ข้อมูลที่ควรมีเมื่อส่งต่องาน |
