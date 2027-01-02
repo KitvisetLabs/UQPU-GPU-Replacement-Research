@@ -1,1 +1,3 @@
-R345 separate A original W195 stipulated CPU and B SCM exact four-support removal aggregate by sparse owner sets, fixed20/36 and160 supports; pinned R334/335/342/343/344, no materializing all quartets. No actual sensing, probability, hardware or cost. Scoped CI pending.
+# R345 A original W195
+
+Host source 2d1953864bced6719138888137b3efa931049354 run53322907954 job165135564870, 525 accepted, 840 stipulated units, 367 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w195-r345-next-anchor-lineage.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
