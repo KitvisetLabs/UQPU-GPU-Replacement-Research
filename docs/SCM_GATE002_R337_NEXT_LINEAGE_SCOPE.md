@@ -1,0 +1,1 @@
+R337 separate A original W187 stipulated CPU and B SCM exact third binomial incidence per cardinality, via all669920 support triples and inert36 convolution from R334/335/336 immutable bands, exact conditional third central moment. No actual probability, sensing, device, physical resilience or cost. Scoped CI pending.
