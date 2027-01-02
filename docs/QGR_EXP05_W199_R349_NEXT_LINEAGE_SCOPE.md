@@ -1,0 +1,1 @@
+R349 separate A W199 stipulated CPU and B SCM nonnegative two-unit balanced owner transfer, fixed total and first incidence, donor multiplicity and unchanging exclusion. Exact full enumeration and convex endpoint certificate. No graph realizability, actual sensing, probability, hardware or cost. Scoped CI pending.
