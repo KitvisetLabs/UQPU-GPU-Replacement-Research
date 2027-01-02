@@ -1,1 +1,3 @@
-R313 distinct B SCM simultaneous coupled path union/intersection and geometric fraction bands. Separate original A W163 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R313 B SCM – simultaneous coupled path sets
+
+Source pinned R312 feasible sets. 648 paired opposite-direction paths, 1296 derived union/intersection rows, 270 undefined normalized profiles held, 11016 exact set checks. Union full193 positive179 isolated52 empty224; intersection full136 positive172 isolated44 empty296. 8096 group controls, 64 accepted; 96 source margins. Inner and outer certified interval union/intersection agree with exact midpoint split; geometric fractions only, not probability or real cost, sensing, entity, communication. Next exclusive differences/symmetric-difference length and boundary topology.

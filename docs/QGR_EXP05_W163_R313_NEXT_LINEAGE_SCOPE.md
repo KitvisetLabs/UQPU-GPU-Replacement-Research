@@ -1,1 +1,3 @@
-R313 distinct B SCM simultaneous coupled path union/intersection and geometric fraction bands. Separate original A W163 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R313 A W163
+
+Independent original toy scalar CPU fixture: 525 accepted tasks, 840 stipulated units, 303 negative controls; no native GPU/QPU, actual energy, actual model or comparison. Source and raw result archived; separate B SCM not credited. Next independently declared lineage and workload.
