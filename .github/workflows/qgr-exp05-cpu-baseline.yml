@@ -1720,6 +1720,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r329_next_scope_anchor.py
       - name: R329 W179 original
         run: python benchmarks/experiments/qgr_exp05_w179_count_r329_next_scope_anchor.py
+      - name: R330 SCM triple obstruction
+        run: python benchmarks/experiments/scm_gate002_group_count_r330_next_anchor_lineage.py
+      - name: R330 W180 original
+        run: python benchmarks/experiments/qgr_exp05_w180_count_r330_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
