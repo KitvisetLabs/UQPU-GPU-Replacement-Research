@@ -1,0 +1,1 @@
+R342 separate A original W192 stipulated CPU and B SCM exact single maximal support removal, fixed160 support masks; sole-owner XOR zeta and independent direct submask count, cardinality convolution inert36. Source R334/335/341 pinned. No real probability, sensing, device, resilience or cost. Scoped CI pending.
