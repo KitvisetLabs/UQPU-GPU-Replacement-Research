@@ -1,1 +1,3 @@
-R339 separate A original W189 stipulated CPU and B SCM exact fifth binomial incidence and central moments, compressed intersection DP over fixed160 maximal support masks and inert36 convolution. Prior pinned R334/335/336/337/338. No actual probability, sensing, device, physical resilience or cost. Scoped CI pending.
+# R339 A original W189
+
+Host source 5b1a7b27913f240ddbed85a21d8f838772a686a5 run53315618775 job165112396823, 525 accepted, 840 stipulated units, 355 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w189-r339-next-anchor-lineage.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.

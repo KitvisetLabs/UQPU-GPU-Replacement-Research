@@ -1,0 +1,33 @@
+{
+  "round": 339,
+  "source": "5b1a7b27913f240ddbed85a21d8f838772a686a5",
+  "run": 53315618775,
+  "jobs": [
+    {
+      "job": 165112397053,
+      "source": "benchmarks/experiments/scm_r339_compact_evidence.py",
+      "command": "controls",
+      "result": "benchmarks/results/scm-gate002-r339-next-anchor-lineage-controls.json"
+    },
+    {
+      "job": 165112397186,
+      "source": "benchmarks/experiments/scm_r339_compact_evidence.py",
+      "command": "bands",
+      "result": "benchmarks/results/scm-gate002-r339-next-anchor-lineage-bands.json"
+    },
+    {
+      "job": 165112396823,
+      "source": "benchmarks/experiments/qgr_exp05_w189_count_r339_next_anchor_lineage.py",
+      "result": "benchmarks/results/qgr-exp05-w189-r339-next-anchor-lineage.json"
+    }
+  ],
+  "scope": "actual successful scoped CPU logs; no physical or model claims",
+  "prior_broad": {
+    "R338": 53314864942,
+    "conclusion": "cancelled"
+  },
+  "broad": {
+    "run": 53315618659,
+    "conclusion": "pending at archive"
+  }
+}
