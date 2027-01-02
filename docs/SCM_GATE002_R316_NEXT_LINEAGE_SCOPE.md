@@ -1,1 +1,3 @@
-R316 distinct B SCM positive denominator floor and inclusive overlap threshold class matrix, zero denominators held. Separate original A W166 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R316 B SCM – denominator floor and overlap threshold classes
+
+Pinned R315 ratio archive. 648 pairs, 372 positive union lengths ×5 floors×5 thresholds =9300 cells; 276 zero-union denominator holds (224 empty/52 isolated), 270 zero-baseline profiles separate. 3720 independent margin checks; 6162 pass,1453 fail,1685 floor below,0 unresolved. Floor met counts368,367,327,268,193 for 1/64,1/16,1/4,1/2,1. 8288 group controls,64 accepted;96 source margins. Formal geometric thresholds only, not probability or actual cost/sensing/entity/communication. Next exact joint threshold/floor breakpoints and coverage Pareto frontier.
