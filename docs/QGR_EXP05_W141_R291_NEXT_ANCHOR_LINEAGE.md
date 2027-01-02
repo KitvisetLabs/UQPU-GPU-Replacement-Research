@@ -1,1 +1,3 @@
-R291: separate W141 original and SCM special exact continuous normalized formal gap across 24 λ cells, 48 prior sample checks; no actual cost, efficacy or hardware. Source CI pending.
+# R291 original W141
+
+Actual scoped CPU synthetic evidence: 525 accepted,840 stipulated units,259 adverse. No GPU/QPU comparison, native hardware or actual costs. Independent special B SCM. Next W142 independent lineage.
