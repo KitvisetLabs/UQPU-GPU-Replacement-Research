@@ -1,1 +1,3 @@
-R329 | Separate A original W179 stipulated CPU and B SCM exact paired-node loss resilience of optimal unions. Sources R327 cc4cf4cf86fef721db4387b820fecf754f653a98 and R328 9aeb52797c8531707e845903cc6b9cbbe9b2f0f3; fixed 74 nodes, exclude endpoints and individually infeasible, 1540 pairs. Exact bitset index, minimum replacement cardinality and surviving prior sets. No sensing, device, physical resilience, inference or actual cost. Scoped CI pending.
+# R329 A original W179
+
+Host source 1b5a3c556b01dba502c06ecdc0547ca4f08e8961 run53304743314 job165078300216, 525 accepted, 840 stipulated units, 335 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w179-r329-next-scope-anchor.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
