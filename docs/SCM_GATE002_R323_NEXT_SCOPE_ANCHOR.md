@@ -1,0 +1,1 @@
+R323 distinct B SCM bounded candidate nonuniform nearest-grid edge graph minimax, geometric scores only. Separate original A W173 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
