@@ -5,6 +5,12 @@
 >
 > This document preserves the strategic intent supplied by Kanusanan Pongpanna. Scientific, technical, economic, legal and market claims are strategic context and must be independently verified before being treated as evidence.
 
+> [!IMPORTANT]
+> **ทองคำจากตะกั่วและไฟฟ้าฟิวชัน • เป้าหมายร่วมจากชุมชนสู่เมืองใหม่**  
+> ใช้รายได้จากผู้ซื้อซ้ำพัฒนาทักษะ เมือง และขีดความสามารถผลิตวัสดุ ส่งต่อสู่ชิป AI ควอนตัมโฟโตนิกส์ ฟิวชันและการเดินทางอวกาศ ประเมินการลงทุนต่อขั้นโดยแยกเงินที่ได้รับจริงจากมูลค่าอนาคต  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)  
+> **“ไอเสียเป็นทองคำ”** เป็นวิสัยทัศน์ระยะไกล ต้องพิสูจน์การเก็บทองคำจากตะกั่วในระบบปิดพร้อมไฟฟ้าสุทธิ แยกจากสารที่ปล่อยออก ยังไม่มีผลยืนยันบนยานหรือรายได้ที่นำมาค้ำแผนเมืองได้
+
 ## HIGHEST TECHNICAL NORTH STAR
 
 The highest long-term computing objective is the project's **Data-Center-to-One-Phone** mission: investigate whether extreme conventional data-center-scale useful capability can ultimately be compressed into one affordable phone-class physical device. See `00_ULTIMATE_NORTH_STAR_DATA_CENTER_TO_PHONE.md` and INV-029.
