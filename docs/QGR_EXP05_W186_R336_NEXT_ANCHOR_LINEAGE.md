@@ -1,1 +1,3 @@
-R336 separate A original W186 stipulated CPU and B SCM exact first/second binomial extension moments per cardinality. R335/R334 immutable bands. Independent support-size and pair-intersection counts plus inert36 convolution, exact conditional means/variances. No actual probability, sensing, device, resilience or cost. Scoped CI pending.
+# R336 A original W186
+
+Host source 2f7a2fe963b9cc192091d6cdca66792735925a94 run53312269330 job165101894360, 525 accepted, 840 stipulated units, 349 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w186-r336-next-anchor-lineage.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
