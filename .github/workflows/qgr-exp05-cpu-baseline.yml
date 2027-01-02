@@ -1712,6 +1712,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r327_next_anchor_lineage.py
       - name: R327 W177 original
         run: python benchmarks/experiments/qgr_exp05_w177_count_r327_next_anchor_lineage.py
+      - name: R328 SCM single node loss
+        run: python benchmarks/experiments/scm_gate002_group_count_r328_next_lineage_scope.py
+      - name: R328 W178 original
+        run: python benchmarks/experiments/qgr_exp05_w178_count_r328_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
