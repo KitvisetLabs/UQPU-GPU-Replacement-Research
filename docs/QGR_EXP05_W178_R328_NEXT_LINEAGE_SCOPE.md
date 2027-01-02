@@ -1,1 +1,3 @@
-R328 | Separate A original W178 stipulated CPU and B SCM exact single-node loss resilience of all optimal path unions on fixed 74-node graph. Source R327 immutable bands cc4cf4cf86fef721db4387b820fecf754f653a98. All 72 interior losses, endpoints held, exact feasible replacement cardinality and prior minimum set survival. No sensing, device, person, physical resilience, inference or actual cost. Actual scoped CI pending.
+# R328 A original W178
+
+Host source 8c36d5b1fd2d01444039bd82c737d0926dbf0905 run53303325493 job165073853796, 525 accepted, 840 stipulated units, 333 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w178-r328-next-lineage-scope.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
