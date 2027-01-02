@@ -17,6 +17,8 @@ Research how fusion energy could ultimately deliver **electricity as cheaply as 
 
 The target is not merely plasma ignition, fusion gain or a reactor physics milestone. The project-level target is **reliable delivered electricity at the lowest defensible lifecycle cost**.
 
+**[Fusion Jet · ฟิวชั่นเจ็ทและทองคำในอารยธรรมใหม่](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/d54511cf3d2fcb787383a82a6bca92e3f90a72fc/FUSION_JET_GOLD_AND_CIVIL_TRANSPORT_2027-01-02.md)** — เทียบต้นทุนไฟฟ้าสุทธิต่อกิโลวัตต์ชั่วโมงในกรณีผลิตไฟฟ้าอย่างเดียวกับกรณีศึกษาผลผลิตร่วม แยกค่าเก็บคืน ตรวจรับ และจัดการของเสียไว้ให้ตรวจได้ หากยังไม่มีมวลทองคำที่ผ่านการตรวจรับ ให้เว้นต้นทุนต่อกรัมไว้เป็น “ไม่ทราบ”
+
 ## What must be measured
 
 A fusion-electricity claim must eventually account for:
