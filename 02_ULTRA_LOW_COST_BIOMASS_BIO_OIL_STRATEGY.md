@@ -5,6 +5,12 @@
 **Evidence status:** ACTIVE RESEARCH / NOT_YET_DEMONSTRATED_AT_TARGET_COST  
 **Date:** 2026-09-10
 
+> [!IMPORTANT]
+> **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ชิปและระบบ AI**  
+> [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
+> พิจารณารายได้วัสดุควบคู่กับต้นทุนเชื้อเพลิง ทวนปริมาณถ่านที่เคยใช้ให้พลังงานก่อนจัดสรรไปขาย ห้ามหักเครดิตถ่านเดียวกันซ้ำในการคิดต้นทุนรวม  
+> **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
+
 # Highest-priority objective
 
 Research how to make useful liquid fuels and refinery-compatible biomass intermediates **as inexpensive as scientifically, energetically and economically possible**, using Pangola grass and other abundant agricultural residues as candidate feedstocks.
