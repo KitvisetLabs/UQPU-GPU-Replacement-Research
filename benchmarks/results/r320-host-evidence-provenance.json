@@ -1,0 +1,26 @@
+{
+  "source_commit": "64346d5347c3a396c175a2bcda381db790f79b66",
+  "run": 53294908542,
+  "jobs": {
+    "controls": 165047398821,
+    "bands": 165047398585,
+    "w170": 165047398875
+  },
+  "conclusion": "success",
+  "initial_failure": {
+    "source": "b0898d03e66358828bbe93ea17595c6de6fb95ac",
+    "run": 53294781835,
+    "job": 165047010403,
+    "error": "str callable while constructing self_redeclared fixture; missing new focus labels corrected"
+  },
+  "prior_broad": {
+    "run": 53293441853,
+    "conclusion": "cancelled"
+  },
+  "broad": {
+    "source": "b0898d03e66358828bbe93ea17595c6de6fb95ac",
+    "run": 53294781931,
+    "status": "not yet confirmed"
+  },
+  "scope": "ordinary synthetic controls and independent original CPU fixture only; no real hardware or sensing"
+}
