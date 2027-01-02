@@ -1,1 +1,3 @@
-R318 distinct B SCM rational scalarization of joint floor/overlap thresholds across all targets. Separate original A W168 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R318 A W168
+
+Independent original toy scalar CPU fixture:525 accepted tasks,840 stipulated units,313 negative controls. Initial immutable history import exceeded Python default recursion depth; recorded separately, corrected host import limit before prior import only, actual corrected scoped success. No native GPU/QPU, actual energy, actual model or comparison. Separate SCM not credited. Next independently declared lineage and workload.

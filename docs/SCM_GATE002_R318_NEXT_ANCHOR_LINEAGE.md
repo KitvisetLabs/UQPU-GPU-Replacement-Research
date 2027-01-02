@@ -1,1 +1,3 @@
-R318 distinct B SCM rational scalarization of joint floor/overlap thresholds across all targets. Separate original A W168 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R318 B SCM – rational scalarization of joint threshold frontiers
+
+Pinned R315 and R317 archives. 372 positive pairs,276 zero-union and270 zero-baseline held. 11 exact weights ×372 targets×2 envelopes=8184 scores,414590 independently reversed threshold evaluations and4092 cross checks. Each envelope25454 frontier evaluations,878 selected and1436 not selected on finite weight grid,1 tie; outer scores strictly higher523 cells, same optimal indices. 8416 group controls,64 accepted;96 source margins. Formal score only, not actual cost/probability/sensing/device. Next exact continuous weights and support intervals, distinguish grid-unselected from never-supported.
