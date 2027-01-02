@@ -1,0 +1,1 @@
+R320 distinct B SCM exact finite-grid regret versus continuous optimum, geometric scores only. Separate original A W170 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
