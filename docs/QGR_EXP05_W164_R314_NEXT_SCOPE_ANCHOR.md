@@ -1,1 +1,3 @@
-R314 distinct B SCM exclusive path sets and normalized geometric fraction bands, open endpoints explicit. Separate original A W164 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R314 A W164
+
+Independent original toy scalar CPU fixture: 525 accepted tasks, 840 stipulated units, 305 negative controls; no native GPU/QPU, actual energy, actual model or comparison. Source and raw result archived; separate B SCM not credited. Next independently declared lineage and workload.

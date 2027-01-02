@@ -1,1 +1,3 @@
-R314 distinct B SCM exclusive path sets and normalized geometric fraction bands, open endpoints explicit. Separate original A W164 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R314 B SCM – exclusive coupled path sets
+
+Pinned R312 and R313 archives. 648 paired paths, 1944 exclusive set rows, 270 undefined normalized profiles held, 16200 exact set checks; 432 inner open endpoints. Increasing-only empty492 positive104 isolated52, decreasing-only empty480 positive132 isolated36, symmetric difference empty360 positive236 isolated52. 8160 group controls, 64 accepted; 96 source margins. Certified open/closed endpoint geometry only, not probability or actual cost/sensing/entity/communication. Next endpoint perturbation or overlap ratio sensitivity while keeping zero-denominator cases held.
