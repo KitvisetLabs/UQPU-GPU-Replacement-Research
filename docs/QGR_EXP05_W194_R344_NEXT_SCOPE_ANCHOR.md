@@ -1,0 +1,1 @@
+R344 separate A original W194 stipulated CPU and B SCM exact triple-support removal, all669920 triples compressed by singleton, pair, exact3 owner sets. R334/335/342/343 immutable source pins, fixed160 supports. No actual probability, sensing, hardware or costs. Scoped CI pending.

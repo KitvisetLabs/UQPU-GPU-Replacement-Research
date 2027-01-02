@@ -1776,6 +1776,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r343_next_lineage_scope.py
       - name: R343 W193 original
         run: python benchmarks/experiments/qgr_exp05_w193_count_r343_next_lineage_scope.py
+      - name: R344 SCM exact triple support ablation
+        run: python benchmarks/experiments/scm_gate002_group_count_r344_next_scope_anchor.py
+      - name: R344 W194 original
+        run: python benchmarks/experiments/qgr_exp05_w194_count_r344_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
