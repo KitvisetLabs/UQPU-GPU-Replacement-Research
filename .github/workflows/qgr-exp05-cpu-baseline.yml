@@ -1564,6 +1564,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r290_next_scope_anchor.py
       - name: R290 W140 original
         run: python benchmarks/experiments/qgr_exp05_w140_count_r290_next_scope_anchor.py
+      - name: R291 SCM continuous normalized gap
+        run: python benchmarks/experiments/scm_gate002_group_count_r291_next_anchor_lineage.py
+      - name: R291 W141 original
+        run: python benchmarks/experiments/qgr_exp05_w141_count_r291_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
