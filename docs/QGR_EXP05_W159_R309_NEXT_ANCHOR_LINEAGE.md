@@ -1,1 +1,3 @@
-R309 distinct B SCM inverse inclusive retained area thresholds on positive baseline synthetic R308 profiles; undefined normalization held at zero baseline. Separate original A W159 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R309 A W159
+
+Independent original toy scalar CPU fixture: 525 accepted tasks, 840 stipulated units, 295 negative controls; no native GPU/QPU, actual energy, actual model or comparison. Source and raw result archived in same round; separate B SCM not credited. Next independently declared lineage and workload.

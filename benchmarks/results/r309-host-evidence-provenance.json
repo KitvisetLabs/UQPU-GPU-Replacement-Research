@@ -1,0 +1,29 @@
+{
+  "source_commit": "aef89d48e8b1e624ce4970675c4a312f9af56d9a",
+  "run": 53283180289,
+  "jobs": {
+    "controls": 165010376482,
+    "bands": 165010376713,
+    "w159": 165010376767
+  },
+  "conclusion": "success",
+  "initial_failures": [
+    {
+      "source": "6f48beb4af4b29bc3306ca671f3e46e359f1cd01",
+      "run": 53282956108,
+      "job": 165009643526
+    },
+    {
+      "source": "368debe587928bddcbd7080669d03a95ad16ace0",
+      "run": 53283093201,
+      "job": 165010095904
+    }
+  ],
+  "correction": "canonical composite key serialization in distinct-profile assertion only; no numeric or gate changes",
+  "broad": {
+    "source": "6f48beb4af4b29bc3306ca671f3e46e359f1cd01",
+    "run": 53282956005,
+    "status": "not yet confirmed; initial source includes bands assertion failure"
+  },
+  "scope": "ordinary synthetic controls and original independent CPU fixture only; no real hardware or sensing"
+}
