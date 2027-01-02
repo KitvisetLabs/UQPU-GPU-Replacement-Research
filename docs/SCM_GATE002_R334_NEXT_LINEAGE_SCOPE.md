@@ -1,0 +1,1 @@
+R334 | Separate A original W184 stipulated CPU and B SCM exact inclusion-maximal feasible losses, R333 pin 6bbe6e6ab73d7678c8948582d3820388302b50f3, dual minimal hitting antichain and independent active-mask enumeration, all36 inert lost in each maximal set. No sensing, device, actual resilience, inference or cost. Scoped CI pending.
