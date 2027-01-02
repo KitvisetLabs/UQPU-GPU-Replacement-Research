@@ -1,0 +1,1 @@
+R347 separate A original W197 stipulated CPU and B SCM inverse signed unit-box sensitivity of fixed ablation aggregate, exact row norms and extremal witnesses, distinguishes unconstrained signed errors from feasible nonnegative count vectors. R346 pin. No actual probability, sensing, hardware or cost. Scoped CI pending.

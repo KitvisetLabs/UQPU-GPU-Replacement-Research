@@ -1788,6 +1788,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r346_next_lineage_scope.py
       - name: R346 W196 original
         run: python benchmarks/experiments/qgr_exp05_w196_count_r346_next_lineage_scope.py
+      - name: R347 SCM exact inverse sensitivity
+        run: python benchmarks/experiments/scm_gate002_group_count_r347_next_scope_anchor.py
+      - name: R347 W197 original
+        run: python benchmarks/experiments/qgr_exp05_w197_count_r347_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
