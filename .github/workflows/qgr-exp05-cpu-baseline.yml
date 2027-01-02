@@ -1608,6 +1608,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r301_next_lineage_scope.py
       - name: R301 W151 original
         run: python benchmarks/experiments/qgr_exp05_w151_count_r301_next_lineage_scope.py
+      - name: R302 SCM joint cap threshold regions
+        run: python benchmarks/experiments/scm_gate002_group_count_r302_next_scope_anchor.py
+      - name: R302 W152 original
+        run: python benchmarks/experiments/qgr_exp05_w152_count_r302_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
