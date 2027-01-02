@@ -1632,6 +1632,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r307_next_lineage_scope.py
       - name: R307 W157 original
         run: python benchmarks/experiments/qgr_exp05_w157_count_r307_next_lineage_scope.py
+      - name: R308 SCM continuous budget phases
+        run: python benchmarks/experiments/scm_gate002_group_count_r308_next_scope_anchor.py
+      - name: R308 W158 original
+        run: python benchmarks/experiments/qgr_exp05_w158_count_r308_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
