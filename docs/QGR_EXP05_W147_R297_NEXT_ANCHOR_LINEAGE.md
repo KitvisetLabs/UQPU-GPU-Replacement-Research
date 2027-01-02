@@ -1,0 +1,1 @@
+R297: separate original W147 and SCM special normalized ratio polygon and shared denominator witness. Grand strategy handoff: reproducible computing and rights-scoped evidence, not deployed equipment. No actual cost, efficacy or hardware. Source CI pending.
