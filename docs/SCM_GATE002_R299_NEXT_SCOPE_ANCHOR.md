@@ -1,0 +1,1 @@
+R299: separate original W149 and SCM special independent analytic fixed-ratio envelopes. Grand strategy handoff: reproducible computing and rights-scoped evidence, not deployed equipment. No actual cost, efficacy or hardware. Source CI pending.
