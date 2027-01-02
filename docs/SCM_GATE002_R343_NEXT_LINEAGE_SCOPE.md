@@ -1,0 +1,1 @@
+R343 separate A original W193 stipulated CPU and B SCM exact paired support ablation via owner bitset union zeta/direct submask enumeration. Fixed160 supports, additive singleton and exact-two owner interactions; all12720 pairs. R334/335/342 pins. No actual probability, sensing, hardware or costs. Scoped CI pending.
