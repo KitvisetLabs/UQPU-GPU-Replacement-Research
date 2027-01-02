@@ -1696,6 +1696,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r323_next_scope_anchor.py
       - name: R323 W173 original
         run: python benchmarks/experiments/qgr_exp05_w173_count_r323_next_scope_anchor.py
+      - name: R324 SCM nested candidate grid
+        run: python benchmarks/experiments/scm_gate002_group_count_r324_next_anchor_lineage.py
+      - name: R324 W174 original
+        run: python benchmarks/experiments/qgr_exp05_w174_count_r324_next_anchor_lineage.py
       - name: Check clean checkout
         run: |
           git diff --exit-code

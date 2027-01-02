@@ -1,0 +1,1 @@
+R324 distinct B SCM nested rational candidate grid densification and subset preservation, geometric scores only. Separate original A W174 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
