@@ -1,0 +1,1 @@
+R341 separate A original W191 stipulated CPU and B SCM exact superset zeta/Mobius inverse and full factorial inverse for fixed160 supports, plus generic order6 truncation counterexample. Immutable R334/335. No physical probability, sensing, device, resilience or cost. Scoped CI pending.
