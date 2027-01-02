@@ -1,1 +1,3 @@
-R330 | Separate A original W180 stipulated CPU and B SCM exact minimal triple obstruction on fixed74-node graph. Sources R327 cc4cf4cf86fef721db4387b820fecf754f653a98 and R329 42f52527a52fd9f1b6b5156a300e92cb77279d37; exclude endpoints and individually infeasible, exclude pair supersets, exact bitset family counts and pair witness. No sensing, device, physical resilience, inference or actual cost. Scoped CI pending.
+# R330 A original W180
+
+Host source 37baa73cd7487313ad9fd6f8f6e072a456e0a07f run53305481429 job165080638598, 525 accepted, 840 stipulated units, 337 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w180-r330-next-anchor-lineage.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.

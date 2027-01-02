@@ -1,0 +1,1718 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXP05_W180_R330_NEXT_ANCHOR_LINEAGE",
+  "frame": {
+    "protocol": "W180",
+    "revision": 180,
+    "prior": "ce00b6953c561009a38b95bf71eb4404cdce976c4c9041fe3b818e4243122e87",
+    "source": "toy-fixture-v180",
+    "count": 5,
+    "task_pin": "40556ef10c09d5c42909f8e4e1f459fe57f3adb271aaa8a55a64360da4c9adb7",
+    "cost_pin": "1dde47f084b1a9eb29d1dc17447f2a342a330bba1a718d63669c19e0961ff19e",
+    "domain_cap_pin": "c3432048b7c12bbb5a05c3e366c61659551a9d5fb14d9c1a994c6d3f4b53fd0c",
+    "residual_pin": "823e80c2f4ebec06599ceddb89e68f56ad8bceda81fe632f303def7e6135195d",
+    "identity_pin": "af3a47788c1cbf3a62256dcf244bdd4dfa061ff336d50937204657dd790626f1",
+    "route_pin": "c0af01d9caeeca6fed01973fc0a6675d68cdf1c6578546a3fe005a1a4642cbeb",
+    "source_route_pin": "e73bdd8dd6bee1f586ea8cc321b8ad9c63aad5c80e139f49eff1b2a868bb3f5a",
+    "source_task_pin": "2b2ba14beb8bb845d31b0868d2e6c81fe6151a14fe0fc5be03c505dee807c528",
+    "domain_task_pin": "54b2670d42acdc9875d98a0e5047627cd96a1689afda964fe927a24aad0f7d08",
+    "residual_route_pin": "af1b638508ba29a4b64b75b4fde91ba9d9085b4d1cb13649dffd9a000b9281c5",
+    "revision_residual_pin": "0173b951696987dbe4580340dd5481366cef60d139f07e2bdeae72fab90d6af9",
+    "context_route_pin": "1826349aa97c92e7f05e0a7474e162afe90b0e46b0014c5f423b2a8227cd838a",
+    "context": "toy-local",
+    "context_declaration_pin": "471ae7972582a828913c68465efb4467588ff5f633386b3af567d209063929ac",
+    "context_chain_pin": "95f7b765b5d7574d14d7e7ea0ff7a3e9ef95992e96a688610b5746d8a07414de",
+    "source_context_frame_pin": "61ee88f8871b53fa2bad43db0fa54bc85a9e5c28aaf78e73684dd83141dea311",
+    "lineage_frame_pin": "003a995ea0f4abe0940a30ff5b4e7fa26b5a6306f280de203549b97eb4c9e890",
+    "frame_declaration_pin": "32b9bc3140f2c5109448d93a27b1e09f0eb298973660ff650ad332fd0d0a3da5",
+    "frame_manifest_pin": "8c99c5c14e1001ea41773a188a89c725dc4880ffc41bdd9b8bb7493a42a8a26b",
+    "typed_count_pin": "edd2fb79d7c4c7a7b93fc031d965e6e434e8ececf3371f19b51a32fc1277c587",
+    "count_manifest_pin": "ece17d6815603f1b899dee3b3271c3c33cdc8d8ed08d2fc2a91d5ea648d1c124",
+    "count_lineage_pin": "2b484ed82873332ce881fa738525f69f3944d87779821a1213c3f6550a957c6d",
+    "count_expected_pin": "5464d921487ebbd9e97b2df1cd71e5b94a9f066ce4140b00cdef2b218d5c2a84",
+    "expected_lineage_pin": "75625972e2d6c2ca4977feba0cbc668b16d2aa608657c29307b3f10c29c7f5ef",
+    "expected_scope_pin": "486645599fbd55fcd0664c007ddae48b3f827357f750a19659747688c2007882",
+    "expected_ancestry_pin": "f6293c1ec99221b0684e289f718c23c3146ad9112cae85d4ca9281d795d4b7d9",
+    "ancestry_scope_pin": "6d6cbededffc695c12b0a8028af1e263a14812b3e51b3c9edca46abda89a3975",
+    "ancestry_chain_pin": "3d0cd19f5a52224ba2864d085b17683fedd0b42228f2dc37917fe9104b6f8c44",
+    "chain_scope_pin": "c805c5f775cd0f3a96d40dc88b187276096e36b6a2cacd8b369704f20531faf0",
+    "chain_lineage_pin": "ac9b4d24ac4955e207fca5157dcfc8a9038346b2642a345856616a27ca6686a5",
+    "lineage_scope_pin": "79b2df8a4145c1cfcb52af579a20de9447fbe1c7b369b3fe856f141acaf22de1",
+    "lineage_ancestry_pin": "16d08c731ff158335243ef77e7afb53ae5b9a070a6dad70807c95873e7fc80e0",
+    "ancestry_declaration_pin": "f0cff2e7f18a41839690d1d3eb38b3bf65ef6e3778a31ddf36e720a6520b92fe",
+    "declaration_scope_pin": "3cc734f0c7105d897675c576804577cd380936012a43689413c79a7fc95a12ac",
+    "declaration_lineage_pin": "bcd5baa7188a60e249334af3962abc3d785b155c85a1a8dd8564b972f3e5f7f0",
+    "declaration_anchor_pin": "8753202ccde04465dbc2be354b6ed3f4a7e372a27871ea05069d57eed6c729dc",
+    "anchor_scope_pin": "872c509d9ea96a3d43ce8bf99af3206decf109148b78b83031bc4c5ac27cd1a3",
+    "anchor_lineage_pin": "8d18413c76222f88cce5b6186754673eac59893802e91b2933a8d4d9c80852ba",
+    "anchor_lineage_scope_pin": "6fa5fe817982c19c5594e1183076b2e69a50137d797119fad46120809ba82c95",
+    "anchor_ancestry_pin": "58fa3eb86f4761fcc6f71578a11741695b5dd6b08efea62aafc7c57962ddefc1",
+    "anchor_ancestry_scope_pin": "53e60b9f8352207e5f74040778764fa74c87daffa17229a364d6c6f0d60d5ebf",
+    "anchor_ancestry_lineage_pin": "debc0d4a2ea355509d1c654b49bd82bc4911c71b9a1bf9f10e2cbd8bacd3245f",
+    "ancestry_lineage_scope_pin": "d7e17a8b7e0a254fb836f2d81eb233c64c51ecbf46483523e08d3a278dcc29f3",
+    "next_ancestry_chain_pin": "715a6521bc838d22d0ea15bfa608a93f77ce7fe1f73de3799457b10456732573",
+    "next_ancestry_scope_pin": "915e7af0573b456899d27ef0f644c569f50adc162c3c21fe89d81744067e147e",
+    "next_ancestry_scope_lineage_pin": "8dd8def6e74128d7ffd0e44dfb5a6966ec7b4dcebd2546e74b10f8d7cfe211a9",
+    "next_lineage_declaration_pin": "96cdd241dba09e678e8eff0284fc0e3b27c92bee082150c9cc4ab1ad4078a6ac",
+    "next_declaration_scope_pin": "01bf8d18a25ad75cd94e5651ea4092f745d308e9ce53a3de1674f7e44022890f",
+    "next_declaration_lineage_pin": "8cee191c0444fa389390ec32d9e491a8b319f2980657f05f1b291e5d5d8d9c8a",
+    "next_lineage_scope_pin": "f5581593e5f89461075d8ca03c67c1df77d8be09374020d23a8a3a01e3c8e24f",
+    "next_scope_ancestry_pin": "c15f23582cd9a3336055d6e4aa8c7f84ed7445b6ae864297ed5b06cda28c3ec4",
+    "next_ancestry_declaration_pin": "1a39cb1d6c79298f0af6db3a0f9fc32eafc6fbbde8c6625956f2a80e44833388",
+    "r210_declaration_scope_pin": "15317f5378490e9a9f54980c999db18041ac01014bd0819389f6b16f8d991610",
+    "r211_scope_lineage_pin": "3e733c78ee77d8036c0aa844af94900e9e68d13832613fe2cb9f3f4ac0282961",
+    "r212_lineage_anchor_pin": "e805c1a6ca61733eac9848e3d11bf5577c295911f947df5f1be8b4f890c09cdb",
+    "r213_anchor_scope_pin": "6419efcdbb0a251df974cdb051e747b94fe8db16093bc93b2b92dfed0bf9e3cb",
+    "r214_anchor_lineage_pin": "1f441ebe22d61e5a4663a2ef9f333df0fdd8406c096922dc09003445b431461d",
+    "r215_lineage_scope_pin": "0b5036c6fc8d147441a3bff41b181d4bb1bf4724671d94288700408d5110e129",
+    "r216_scope_chain_pin": "f57de572b074c4d1dd2d3c833dca64d686cb2a6b253a947cdc38c4381f1d681c",
+    "r217_chain_lineage_pin": "2848ccd10c6f55737341141d2d2dc4de309cefc68bfe347672a9a26983b1e1e8",
+    "r218_lineage_scope_pin": "b7466ad6e261d2d6a5bd663ddde643fe296a49525c8f2b0db54d7108ecbf8628",
+    "r219_scope_anchor_pin": "88f9ca2901fc4934e43760669967392673ea127cae59d4877855ef43e1b682ad",
+    "r220_anchor_lineage_pin": "c5719cd4a85f57ccf3948cba19d784ddb343c57549b28cfd0733a831114e2135",
+    "r221_lineage_scope_pin": "a9c34e2bd0fa23500ec45120cd3b296dd8710017aa940b438bfecefb818e5022",
+    "r222_scope_declaration_pin": "2aff21d05fbdeb10d0b1945bf612ff845453163ed1ce42ad8eddd98124cec99d",
+    "r223_declaration_lineage_pin": "0dee8a4f4db5fd687c8a2a0f72aaf77d17fe22985e0acdbf107dc743b8358e0e",
+    "r224_lineage_scope_pin": "2847f716a9f12aa0c86fefb3de13705498bb810139ca76d95bea6955c242cab3",
+    "r225_scope_ancestry_pin": "94a55702ee6cd5cfb03059b5d3affd16d3dcb06ab02ae3887c2b65274ac3b302",
+    "r226_ancestry_declaration_pin": "a7697b342eb7b85a73e580e7e8d23709ca2514c6af7114b4c7d55c65a147ec8d",
+    "r227_declaration_scope_pin": "44096b75612a87a262fbdd9b940914117d4c516657b39e34368a18d94bebeb58",
+    "r228_scope_lineage_pin": "ddf28b2516cfb898e2da1555a9d0b90696ff38d5078560a4aa77505a4a1b86c3",
+    "r229_lineage_anchor_pin": "bf5967d43e79230638b150219654c40c2f73d0b668b5a2b64644def47a11d68e",
+    "r230_anchor_scope_pin": "6ca193817c2b9e2d93383a1b97bca0ccf2bf75212099bad32ad98414395d7051",
+    "r231_scope_chain_pin": "1152009afa810256a16528cdc1b5d89a00208cf0527906645969dad936a24767",
+    "r232_chain_lineage_pin": "5ba0fa5205d9e1f4ad2bad3167b0e56792cee32345c6a8949073f35aa40cfe8a",
+    "r233_lineage_scope_pin": "c714c300d5de09621c11860e2d2774aa79349da265f264c3b06894cda01bebdf",
+    "r234_scope_anchor_pin": "e6c24eca57e87e2bc7f068cf8fea1857527dcd3001210761800b2e67ebda395f",
+    "r235_anchor_lineage_pin": "84dc73198d96072dc0e3f32b356e6f7af1753c3995df6fb498a7b6cf9f6aec44",
+    "r236_lineage_anchor_pin": "2455b8c569d5941c38e8d9a057d0323a8e6fbe06de83e9bb2bdb1f53a27e3af3",
+    "r237_anchor_scope_pin": "404eea9d0c0d2fc63c2b929a05441ba12693b88dddd21f29b8073472f22e817d",
+    "r238_scope_lineage_pin": "83ecb0617543e902db3b212c04cf1436a77a031a839c918e0bc6db24ce5cdd08",
+    "r239_lineage_scope_pin": "81b33c0fc9caf9851810735261db853f6edbd10a283a12255789e4e6dadfad99",
+    "r240_scope_anchor_pin": "6599511e08fdadef521a212b26180fcd8437b2702a54ae2e8bcd2ac3e917eb9e",
+    "r241_anchor_lineage_pin": "e992f091761a7d1d40a802ff37e9d3e684fdc2e542e8755bdcdbb37b9f83608a",
+    "r242_lineage_scope_pin": "45fe34f8eabe49c82472e0c5adbd50360319c3d21edce4e0ae68f0bdee0b95ca",
+    "r243_scope_chain_pin": "c638283c77419653644e977af784fb4a5dbe8c42d59f4f8dabbe72fcf32f4da8",
+    "r244_chain_lineage_pin": "3a93d4791c33c9478df8aecfb358b1a1aa95803badc784d21b612665301514bf",
+    "r245_lineage_scope_pin": "3b57c0ed43faed3dabeeaec74af668f256bd7b95b2d2111219b68619b8446b69",
+    "r246_scope_ancestry_pin": "ef4203619b8aec62c58300dee9e3d5ce574da277d194c71a15c5a7a3272bfeda",
+    "r247_ancestry_chain_pin": "d0f92a6c32bda5f3aeee221e2252d07857f5380b9388cf6996d7f08de45f3edb",
+    "r248_chain_scope_pin": "8305369e3660923f023f8b0ccf0735c93986bba892b6d834190dff0985fdf376",
+    "r249_scope_lineage_pin": "f4cae3af85926433f7c6c6627bd4fdeb3af3bd1da4b44f4f59cc5931a727009f",
+    "r250_lineage_scope_pin": "c74cf4d21da3bbab671f01a4a6aca6e3f0e7b7be17b8638d3d1766386a9cb864",
+    "r251_scope_anchor_pin": "746758a17e5c48d060cef041e8bffdb8cb30be4d1ccfddb9b04fb6adc0072bc1",
+    "r252_anchor_scope_pin": "a0190badb7e358e5f25f62717231dbf55de2b8045dd0f3c4fb7f56d986a3d7be",
+    "r253_scope_chain_pin": "6a58f2e618df8a5832d27c3d27c7fe68238317d81f06c6c0ecc885c638e48649",
+    "r254_chain_lineage_pin": "5bf95a63e89d0e03f942f2d6229dbc8021a878f1738325bc7c0d7335abf5b264",
+    "r255_lineage_scope_pin": "a02aad2a6da98d9a4a88a8d25f6748725ff4a8d42bc585de9827520c7508752f",
+    "r256_scope_anchor_pin": "55e9bb5e1f26e38fa5ddaad832ff579050b38fdc89e3d402347268e0462e9d73",
+    "r257_anchor_lineage_pin": "d6522e089d1b8ef873a3e5fe9c90d316ce2146b6237fd4434b76a0c10796bf4b",
+    "r258_lineage_scope_pin": "cb54ada23205224558a6bb113e8e8349fdd4066b82e475ca1b87f837dfad4dbc",
+    "r259_scope_chain_pin": "61412c9fa51616b1307294f6ba1730c406e1bd1c1779061220686b8ff5a124a4",
+    "r260_chain_scope_pin": "c2299f2d71977f9d35c9fa093908949783795c2ef3d2b75c1647d59d1dfaf941",
+    "r261_scope_lineage_pin": "c41fd167aa6cedf14bb943af2a21ba330c57dd88ff97dac0909d85f17bf749b0",
+    "r262_lineage_scope_pin": "1d4208062cc6fe80c88ece0d2cd5abac10396ebe455548b78873625cc9f9de96",
+    "r263_scope_anchor_pin": "a9feb7d86e7916df536558e481cbc268351744272f53ad5b292b1fed4dea27eb",
+    "r264_anchor_lineage_pin": "d340b1805576c4857a714e3552bbd66cd05e70cc63e9ff3151c262ac43afe79c",
+    "r265_lineage_scope_pin": "f727e4f21734af4be9f296e28a50ed922042501df8c2c417a2105562ea736dc8",
+    "r266_scope_chain_pin": "5509fd7254d020b691bdfc8b46be394fc2fc9aa26030df919c392253962d03e5",
+    "r267_chain_lineage_pin": "e1b2853b5158d51530433160b29ed829da6b3ee070717fe8d1db306a709969f5",
+    "r268_lineage_scope_pin": "7fd131b45a823d61d72d7f0b1819a409200b46ef13a67e8f3d5903935959538e",
+    "r269_scope_anchor_pin": "2b6549c39848d4f3236f493051ad1fccacff730434a9320bf86d94ab4b45305a",
+    "r270_anchor_lineage_pin": "deb43385adfaca3e705115f95f07672f60b416724d3b6722abf2f6a22ac4e765",
+    "r271_lineage_scope_pin": "2c7adb51ebe7961c64dcc11670d5acb3f784f0642ba707555f5f91856dc8a73c",
+    "r272_scope_anchor_pin": "30fa79d68869e094c730941ac132f6d5ad0d261ba3bccf5a4706ccf7a58041bf",
+    "r273_anchor_lineage_pin": "ef36e074c3bc766a3388517f8980d2f34b5a8035f196de0e2ec6765dde26dbb9",
+    "r274_lineage_scope_pin": "2f952a15c44ace4d0b0fb674f0f8cd527dee83ddf7cc594266a1551dbf898734",
+    "r275_scope_anchor_pin": "83eaa99f610b3e41b09ff06d3c6fb14e132c7e18fac46410d93f976dbe084a99",
+    "r276_anchor_lineage_pin": "f18226c698a8efdd132cfeacb572c4c2fe05ad7440d8a2ae45d8fc3b4b2359cb",
+    "r277_lineage_scope_pin": "a070a549510c32627f6cc38cf381bf5423930a585e789c793a3096e8d985c474",
+    "r278_scope_anchor_pin": "2adf222c5e96ddbe0b99566c81ecd33f30128a5b4edfc115e53984ce5d3c766a",
+    "r279_anchor_lineage_pin": "1fee16211857d2e720bcca01b12e661a03ba49bf730fd08761b922ad8b13bb10",
+    "r280_lineage_scope_pin": "281cb0b589236bf591ab48f303f4c5430d7b11dfddb93deeaea7d431f58d76a5",
+    "r281_scope_chain_pin": "044e9baa99465ae581b6a6f7c7d1e904d77be3a7415f5aaa09189a9ec73f4649",
+    "r282_chain_lineage_pin": "39026c424a66d26bd89135204c23321619189e93fbb79bb360387d126a1d2e53",
+    "r283_lineage_scope_pin": "0cc1c9a8629fb017160a60e316e94bd870e1145316a21366e00d4ed5e4806154",
+    "r284_scope_anchor_pin": "b2c001af18d35e91f274bb8689eeac63496b2aca83b19041ab2997fc2aaffb59",
+    "r285_anchor_lineage_pin": "2796ec2d92668923b92f205f1cdc98f4de893d6fef0f80c5c46046be3c6294bb",
+    "r286_lineage_scope_pin": "8ec6d7cf9c7ffc7e7c1fbb873525b6769beb5c206d80da1f69d2d2bb80652f9c",
+    "r287_scope_anchor_pin": "7d40958348f1bf6c05fd7685f9917398711ff064f75b22071b712a7e53742ab8",
+    "r288_anchor_lineage_pin": "73d504805e37103cc47d320dc925f7599254d17c34b19d2adb757ae46b58c75c",
+    "r289_lineage_scope_pin": "8126a7a1d88d2c5fa1f1d386306555c857e7a2eb5a06e8244f70415cc0bdc2f1",
+    "r290_scope_anchor_pin": "992f0a051eba677449a310f5a28f60bf7094d61f706054a8b91d6e654e600b0d",
+    "r291_anchor_lineage_pin": "c68c1273cbdde8e76132ab73a9190095c3afc73b6499f3de1aca98b24ab6c9d8",
+    "r292_lineage_scope_pin": "56771bc58bb545594883ec8963057808579784636276783404b5b076f8c7c17d",
+    "r293_scope_anchor_pin": "4a38edc611c224456075aa69c182e940c676bc4745c010e67c0abea214ea14fc",
+    "r294_anchor_lineage_pin": "5660b67abce6380df99e6ed25f32561a1cf880126d5453f9a02bd7ec46c77f9b",
+    "r295_lineage_scope_pin": "1ac5b421d48bb2d84b2147f0bfaae24dd3c117c991602f3109a59be891e2a6af",
+    "r296_scope_anchor_pin": "e8ac3a03f69d83099ab45bbf7fdc0121ca1af8272f9424c9f07bf061a901bd26",
+    "r297_anchor_lineage_pin": "b969e38ba166f0ff3dc5bc84410f5c70be9a42b62728e6ff30652bd32ab646c0",
+    "r298_lineage_scope_pin": "249bfed59077e9d09e723c42111b435da60ba60d1a1c9ae9ba96fa8c11ef837f",
+    "r299_scope_anchor_pin": "3e7c1ebd70af1578b53eceea79ad1998e26c822fa410922353d36f8a5183d9aa",
+    "r300_anchor_lineage_pin": "1f54ce4bba07bbd39300526f29feb2c2a8305207ead9dccb42ee1bd6a0dc4f32",
+    "r301_lineage_scope_pin": "aac5ad5a51513d4a83ad2cbfcb39e2afeefa1c0229c151ed274d17a8a5969097",
+    "r302_scope_anchor_pin": "f21e1fdd55e9209841617771e6a2720e7b7756cb425637d20c237258708fc98a",
+    "r303_anchor_lineage_pin": "f5e190a06136936dede358a306f0e2a2412758a2edbbd8622aa969845d14ddf4",
+    "r304_lineage_scope_pin": "8b1d29e39e402bb87211f05452ddbcc81ad3390c8c52cd8034bba6b0dd5327ae",
+    "r305_scope_anchor_pin": "ff92196bb798eceac57310da23f519e3e43a5812953dcc8493c41ba2539fcb86",
+    "r306_anchor_lineage_pin": "1c1a1e5b21a0bdc50ee4b26c5a774fa4a46c1be3ec846e63824d7b59e8c4a5e9",
+    "r307_lineage_scope_pin": "9e7093605f7e9c2bbdc8e616a93d12317889888691fc99d07d8da97a0a652751",
+    "r308_scope_anchor_pin": "5a2fbb5fbf59c56aabd78867112c8b5ba548e57567668da7152b22e6897b2733",
+    "r309_anchor_lineage_pin": "2009a85c9933d9f0b366472cc6d3937d33af5f63154d3a65b85b0158b96d4146",
+    "r310_lineage_scope_pin": "356f177e2474f31f000036fce23a51cbb5221d689ccbc83e4fac9d9769ad9d4c",
+    "r311_scope_anchor_pin": "9c2ebb9d6ad8f0d64a78d7f49cf253d93200cd252e075c52cab3e806486c87ec",
+    "r312_anchor_lineage_pin": "add687dad594c5d6a4deea95e666087423a2c70277712431d43eac0c996a1d7f",
+    "r313_lineage_scope_pin": "1ecdd899a0984e838c88cadc59e24c8ecd13c429ebf33bc79bcb7410fbac2175",
+    "r314_scope_anchor_pin": "3a411afceac1b3cf5e3688df81a0be4379aebe41cffdccac1be1218d27c9f002",
+    "r315_anchor_lineage_pin": "898bd58d0921b7f033a9ae7c50a989bcb38578b92e9fbc3a4ded7005183c91d8",
+    "r316_lineage_scope_pin": "17ea8a85a9ab427445b5e286d63fb889a68c6d75c54de0e9e812f3056983e020",
+    "r317_scope_anchor_pin": "c2e2d4adc3092f6ef7ee0030517e5684cdeb0abde5486f0c6d4e1cd22e7991c8",
+    "r318_anchor_lineage_pin": "e2f775862a8cc082687a7342bb1a5e70e2d6fd9794bbb3b50ec27c32622af04f",
+    "r319_lineage_scope_pin": "e600c09796ce1e07065ffb85f39bdb4d20ab1681714cc6618adc88de8379335c",
+    "r320_scope_anchor_pin": "7f6abdaf558f8b777e0137270493f6168009508aefd96fb217044be100f51adb",
+    "r321_anchor_lineage_pin": "c9a857e6ac462ee77e17d469d23fa9ad239fa9909c46037fc79a6bea20f9887f",
+    "r322_lineage_scope_pin": "bea17198e22cd43da59d9ec4f249280ac10d57282d3279b04e926049d8b786b3",
+    "r323_scope_anchor_pin": "c407f960159b35a3bc7e48e51080626bcf8c151ad4c99db9a70481e96fb038ba",
+    "r324_anchor_lineage_pin": "7ca14ee989d1cc30107ac21cfbd37d1d75fd539e8e4b3d48f20d73a171d67485",
+    "r325_lineage_scope_pin": "7623c76588f877e3435dcd5140ca35ea3b141fac7ebc09adc24081ab4a1e2af3",
+    "r326_scope_anchor_pin": "3aca77808dd30a5d3e578756cb47dd12c6c69eccd993299d61c7300335c3193d",
+    "r327_anchor_lineage_pin": "075e935445fed01e36fdda2be80dcc4e249affc54bd6104be308f4c551ea1122",
+    "r328_lineage_scope_pin": "0b4e0a5b74cdabff30cc6013595cedb024823ec23f5d1566635e839b1098b24a",
+    "r329_scope_anchor_pin": "3f7a9fc9069b69799a037448bcefaf6738be63decffd10c1b0ac2d69c23d2e92",
+    "r330_anchor_lineage_pin": "fa7cabbd9351d2b1e0c8a13b39b16998c2b71d7f5f159369f09b6992071ef984",
+    "unit_budget": 9
+  },
+  "domain_caps": {
+    "math": 4,
+    "text": 1,
+    "json": 2,
+    "unit": 2
+  },
+  "domain_residual": {
+    "math": 1,
+    "text": 0,
+    "json": 0,
+    "unit": 0
+  },
+  "expected_frame_pin": "f0cd31c04e6bf45847a70e4c657b7b5d087e1daaf214d621b592520b92ea6752",
+  "frame_bytes": 15891,
+  "manifest_bytes": 696,
+  "expected_outputs": [
+    "133/170",
+    "-1207/1213",
+    "lineage180",
+    "159",
+    "6"
+  ],
+  "negative_controls": [
+    [
+      "wrong_next_ancestry_scope",
+      "next-ancestry-scope-hold"
+    ],
+    [
+      "missing_next_ancestry_scope",
+      "next-ancestry-scope-hold"
+    ],
+    [
+      "wrong_next_ancestry_scope_lineage",
+      "next-ancestry-scope-lineage-hold"
+    ],
+    [
+      "missing_next_ancestry_scope_lineage",
+      "next-ancestry-scope-lineage-hold"
+    ],
+    [
+      "wrong_next_lineage_declaration",
+      "next-lineage-declaration-hold"
+    ],
+    [
+      "missing_next_lineage_declaration",
+      "next-lineage-declaration-hold"
+    ],
+    [
+      "wrong_next_declaration_scope",
+      "next-declaration-scope-hold"
+    ],
+    [
+      "missing_next_declaration_scope",
+      "next-declaration-scope-hold"
+    ],
+    [
+      "wrong_next_declaration_lineage",
+      "next-declaration-lineage-hold"
+    ],
+    [
+      "missing_next_declaration_lineage",
+      "next-declaration-lineage-hold"
+    ],
+    [
+      "wrong_next_lineage_scope",
+      "next-lineage-scope-hold"
+    ],
+    [
+      "missing_next_lineage_scope",
+      "next-lineage-scope-hold"
+    ],
+    [
+      "wrong_next_scope_ancestry",
+      "next-scope-ancestry-hold"
+    ],
+    [
+      "missing_next_scope_ancestry",
+      "next-scope-ancestry-hold"
+    ],
+    [
+      "wrong_next_ancestry_declaration",
+      "next-ancestry-declaration-hold"
+    ],
+    [
+      "missing_next_ancestry_declaration",
+      "next-ancestry-declaration-hold"
+    ],
+    [
+      "wrong_r210_declaration_scope",
+      "r210-declaration-scope-hold"
+    ],
+    [
+      "missing_r210_declaration_scope",
+      "r210-declaration-scope-hold"
+    ],
+    [
+      "wrong_r211_scope_lineage",
+      "r211-scope-lineage-hold"
+    ],
+    [
+      "missing_r211_scope_lineage",
+      "r211-scope-lineage-hold"
+    ],
+    [
+      "wrong_r212_lineage_anchor",
+      "r212-lineage-anchor-hold"
+    ],
+    [
+      "missing_r212_lineage_anchor",
+      "r212-lineage-anchor-hold"
+    ],
+    [
+      "wrong_r213_anchor_scope",
+      "r213-anchor-scope-hold"
+    ],
+    [
+      "missing_r213_anchor_scope",
+      "r213-anchor-scope-hold"
+    ],
+    [
+      "wrong_r214_anchor_lineage",
+      "r214-anchor-lineage-hold"
+    ],
+    [
+      "missing_r214_anchor_lineage",
+      "r214-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r215_lineage_scope",
+      "r215-lineage-scope-hold"
+    ],
+    [
+      "missing_r215_lineage_scope",
+      "r215-lineage-scope-hold"
+    ],
+    [
+      "wrong_r216_scope_chain",
+      "r216-scope-chain-hold"
+    ],
+    [
+      "missing_r216_scope_chain",
+      "r216-scope-chain-hold"
+    ],
+    [
+      "wrong_r217_chain_lineage",
+      "r217-chain-lineage-hold"
+    ],
+    [
+      "missing_r217_chain_lineage",
+      "r217-chain-lineage-hold"
+    ],
+    [
+      "wrong_r218_lineage_scope",
+      "r218-lineage-scope-hold"
+    ],
+    [
+      "missing_r218_lineage_scope",
+      "r218-lineage-scope-hold"
+    ],
+    [
+      "wrong_r219_scope_anchor",
+      "r219-scope-anchor-hold"
+    ],
+    [
+      "missing_r219_scope_anchor",
+      "r219-scope-anchor-hold"
+    ],
+    [
+      "wrong_r220_anchor_lineage",
+      "r220-anchor-lineage-hold"
+    ],
+    [
+      "missing_r220_anchor_lineage",
+      "r220-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r221_lineage_scope",
+      "r221-lineage-scope-hold"
+    ],
+    [
+      "missing_r221_lineage_scope",
+      "r221-lineage-scope-hold"
+    ],
+    [
+      "wrong_r222_scope_declaration",
+      "r222-scope-declaration-hold"
+    ],
+    [
+      "missing_r222_scope_declaration",
+      "r222-scope-declaration-hold"
+    ],
+    [
+      "wrong_r223_declaration_lineage",
+      "r223-declaration-lineage-hold"
+    ],
+    [
+      "missing_r223_declaration_lineage",
+      "r223-declaration-lineage-hold"
+    ],
+    [
+      "wrong_r224_lineage_scope",
+      "r224-lineage-scope-hold"
+    ],
+    [
+      "missing_r224_lineage_scope",
+      "r224-lineage-scope-hold"
+    ],
+    [
+      "wrong_r225_scope_ancestry",
+      "r225-scope-ancestry-hold"
+    ],
+    [
+      "missing_r225_scope_ancestry",
+      "r225-scope-ancestry-hold"
+    ],
+    [
+      "wrong_r226_ancestry_declaration",
+      "r226-ancestry-declaration-hold"
+    ],
+    [
+      "missing_r226_ancestry_declaration",
+      "r226-ancestry-declaration-hold"
+    ],
+    [
+      "wrong_r227_declaration_scope",
+      "r227-declaration-scope-hold"
+    ],
+    [
+      "missing_r227_declaration_scope",
+      "r227-declaration-scope-hold"
+    ],
+    [
+      "wrong_r228_scope_lineage",
+      "r228-scope-lineage-hold"
+    ],
+    [
+      "missing_r228_scope_lineage",
+      "r228-scope-lineage-hold"
+    ],
+    [
+      "wrong_r229_lineage_anchor",
+      "r229-lineage-anchor-hold"
+    ],
+    [
+      "missing_r229_lineage_anchor",
+      "r229-lineage-anchor-hold"
+    ],
+    [
+      "wrong_r230_anchor_scope",
+      "r230-anchor-scope-hold"
+    ],
+    [
+      "missing_r230_anchor_scope",
+      "r230-anchor-scope-hold"
+    ],
+    [
+      "wrong_r231_scope_chain",
+      "r231-scope-chain-hold"
+    ],
+    [
+      "missing_r231_scope_chain",
+      "r231-scope-chain-hold"
+    ],
+    [
+      "wrong_r232_chain_lineage",
+      "r232-chain-lineage-hold"
+    ],
+    [
+      "missing_r232_chain_lineage",
+      "r232-chain-lineage-hold"
+    ],
+    [
+      "wrong_r233_lineage_scope",
+      "r233-lineage-scope-hold"
+    ],
+    [
+      "missing_r233_lineage_scope",
+      "r233-lineage-scope-hold"
+    ],
+    [
+      "wrong_r234_scope_anchor",
+      "r234-scope-anchor-hold"
+    ],
+    [
+      "missing_r234_scope_anchor",
+      "r234-scope-anchor-hold"
+    ],
+    [
+      "wrong_r235_anchor_lineage",
+      "r235-anchor-lineage-hold"
+    ],
+    [
+      "missing_r235_anchor_lineage",
+      "r235-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r236_lineage_anchor",
+      "r236-lineage-anchor-hold"
+    ],
+    [
+      "missing_r236_lineage_anchor",
+      "r236-lineage-anchor-hold"
+    ],
+    [
+      "wrong_r237_anchor_scope",
+      "r237-anchor-scope-hold"
+    ],
+    [
+      "missing_r237_anchor_scope",
+      "r237-anchor-scope-hold"
+    ],
+    [
+      "wrong_r238_scope_lineage",
+      "r238-scope-lineage-hold"
+    ],
+    [
+      "missing_r238_scope_lineage",
+      "r238-scope-lineage-hold"
+    ],
+    [
+      "wrong_r239_lineage_scope",
+      "r239-lineage-scope-hold"
+    ],
+    [
+      "missing_r239_lineage_scope",
+      "r239-lineage-scope-hold"
+    ],
+    [
+      "wrong_r240_scope_anchor",
+      "r240-scope-anchor-hold"
+    ],
+    [
+      "missing_r240_scope_anchor",
+      "r240-scope-anchor-hold"
+    ],
+    [
+      "wrong_r241_anchor_lineage",
+      "r241-anchor-lineage-hold"
+    ],
+    [
+      "missing_r241_anchor_lineage",
+      "r241-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r242_lineage_scope",
+      "r242-lineage-scope-hold"
+    ],
+    [
+      "missing_r242_lineage_scope",
+      "r242-lineage-scope-hold"
+    ],
+    [
+      "wrong_r243_scope_chain",
+      "r243-scope-chain-hold"
+    ],
+    [
+      "missing_r243_scope_chain",
+      "r243-scope-chain-hold"
+    ],
+    [
+      "wrong_r244_chain_lineage",
+      "r244-chain-lineage-hold"
+    ],
+    [
+      "missing_r244_chain_lineage",
+      "r244-chain-lineage-hold"
+    ],
+    [
+      "wrong_r245_lineage_scope",
+      "r245-lineage-scope-hold"
+    ],
+    [
+      "missing_r245_lineage_scope",
+      "r245-lineage-scope-hold"
+    ],
+    [
+      "wrong_r246_scope_ancestry",
+      "r246-scope-ancestry-hold"
+    ],
+    [
+      "missing_r246_scope_ancestry",
+      "r246-scope-ancestry-hold"
+    ],
+    [
+      "wrong_r247_ancestry_chain",
+      "r247-ancestry-chain-hold"
+    ],
+    [
+      "missing_r247_ancestry_chain",
+      "r247-ancestry-chain-hold"
+    ],
+    [
+      "wrong_r248_chain_scope",
+      "r248-chain-scope-hold"
+    ],
+    [
+      "missing_r248_chain_scope",
+      "r248-chain-scope-hold"
+    ],
+    [
+      "wrong_r249_scope_lineage",
+      "r249-scope-lineage-hold"
+    ],
+    [
+      "missing_r249_scope_lineage",
+      "r249-scope-lineage-hold"
+    ],
+    [
+      "wrong_r250_lineage_scope",
+      "r250-lineage-scope-hold"
+    ],
+    [
+      "missing_r250_lineage_scope",
+      "r250-lineage-scope-hold"
+    ],
+    [
+      "wrong_r251_scope_anchor",
+      "r251-scope-anchor-hold"
+    ],
+    [
+      "missing_r251_scope_anchor",
+      "r251-scope-anchor-hold"
+    ],
+    [
+      "wrong_r252_anchor_scope",
+      "r252-anchor-scope-hold"
+    ],
+    [
+      "missing_r252_anchor_scope",
+      "r252-anchor-scope-hold"
+    ],
+    [
+      "wrong_r253_scope_chain",
+      "r253-scope-chain-hold"
+    ],
+    [
+      "missing_r253_scope_chain",
+      "r253-scope-chain-hold"
+    ],
+    [
+      "wrong_r254_chain_lineage",
+      "r254-chain-lineage-hold"
+    ],
+    [
+      "missing_r254_chain_lineage",
+      "r254-chain-lineage-hold"
+    ],
+    [
+      "wrong_r255_lineage_scope",
+      "r255-lineage-scope-hold"
+    ],
+    [
+      "missing_r255_lineage_scope",
+      "r255-lineage-scope-hold"
+    ],
+    [
+      "wrong_r256_scope_anchor",
+      "r256-scope-anchor-hold"
+    ],
+    [
+      "missing_r256_scope_anchor",
+      "r256-scope-anchor-hold"
+    ],
+    [
+      "wrong_r257_anchor_lineage",
+      "r257-anchor-lineage-hold"
+    ],
+    [
+      "missing_r257_anchor_lineage",
+      "r257-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r258_lineage_scope",
+      "r258-lineage-scope-hold"
+    ],
+    [
+      "missing_r258_lineage_scope",
+      "r258-lineage-scope-hold"
+    ],
+    [
+      "wrong_r259_scope_chain",
+      "r259-scope-chain-hold"
+    ],
+    [
+      "missing_r259_scope_chain",
+      "r259-scope-chain-hold"
+    ],
+    [
+      "wrong_r260_chain_scope",
+      "r260-chain-scope-hold"
+    ],
+    [
+      "missing_r260_chain_scope",
+      "r260-chain-scope-hold"
+    ],
+    [
+      "wrong_r261_scope_lineage",
+      "r261-scope-lineage-hold"
+    ],
+    [
+      "missing_r261_scope_lineage",
+      "r261-scope-lineage-hold"
+    ],
+    [
+      "wrong_r262_lineage_scope",
+      "r262-lineage-scope-hold"
+    ],
+    [
+      "missing_r262_lineage_scope",
+      "r262-lineage-scope-hold"
+    ],
+    [
+      "wrong_r263_scope_anchor",
+      "r263-scope-anchor-hold"
+    ],
+    [
+      "missing_r263_scope_anchor",
+      "r263-scope-anchor-hold"
+    ],
+    [
+      "wrong_r264_anchor_lineage",
+      "r264-anchor-lineage-hold"
+    ],
+    [
+      "missing_r264_anchor_lineage",
+      "r264-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r265_lineage_scope",
+      "r265-lineage-scope-hold"
+    ],
+    [
+      "missing_r265_lineage_scope",
+      "r265-lineage-scope-hold"
+    ],
+    [
+      "wrong_r266_scope_chain",
+      "r266-scope-chain-hold"
+    ],
+    [
+      "missing_r266_scope_chain",
+      "r266-scope-chain-hold"
+    ],
+    [
+      "wrong_r267_chain_lineage",
+      "r267-chain-lineage-hold"
+    ],
+    [
+      "missing_r267_chain_lineage",
+      "r267-chain-lineage-hold"
+    ],
+    [
+      "wrong_r268_lineage_scope",
+      "r268-lineage-scope-hold"
+    ],
+    [
+      "missing_r268_lineage_scope",
+      "r268-lineage-scope-hold"
+    ],
+    [
+      "wrong_r269_scope_anchor",
+      "r269-scope-anchor-hold"
+    ],
+    [
+      "missing_r269_scope_anchor",
+      "r269-scope-anchor-hold"
+    ],
+    [
+      "wrong_r270_anchor_lineage",
+      "r270-anchor-lineage-hold"
+    ],
+    [
+      "missing_r270_anchor_lineage",
+      "r270-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r271_lineage_scope",
+      "r271-lineage-scope-hold"
+    ],
+    [
+      "missing_r271_lineage_scope",
+      "r271-lineage-scope-hold"
+    ],
+    [
+      "wrong_r272_scope_anchor",
+      "r272-scope-anchor-hold"
+    ],
+    [
+      "missing_r272_scope_anchor",
+      "r272-scope-anchor-hold"
+    ],
+    [
+      "wrong_r273_anchor_lineage",
+      "r273-anchor-lineage-hold"
+    ],
+    [
+      "missing_r273_anchor_lineage",
+      "r273-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r274_lineage_scope",
+      "r274-lineage-scope-hold"
+    ],
+    [
+      "missing_r274_lineage_scope",
+      "r274-lineage-scope-hold"
+    ],
+    [
+      "wrong_r275_scope_anchor",
+      "r275-scope-anchor-hold"
+    ],
+    [
+      "missing_r275_scope_anchor",
+      "r275-scope-anchor-hold"
+    ],
+    [
+      "wrong_r276_anchor_lineage",
+      "r276-anchor-lineage-hold"
+    ],
+    [
+      "missing_r276_anchor_lineage",
+      "r276-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r277_lineage_scope",
+      "r277-lineage-scope-hold"
+    ],
+    [
+      "missing_r277_lineage_scope",
+      "r277-lineage-scope-hold"
+    ],
+    [
+      "wrong_r278_scope_anchor",
+      "r278-scope-anchor-hold"
+    ],
+    [
+      "missing_r278_scope_anchor",
+      "r278-scope-anchor-hold"
+    ],
+    [
+      "wrong_r279_anchor_lineage",
+      "r279-anchor-lineage-hold"
+    ],
+    [
+      "missing_r279_anchor_lineage",
+      "r279-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r280_lineage_scope",
+      "r280-lineage-scope-hold"
+    ],
+    [
+      "missing_r280_lineage_scope",
+      "r280-lineage-scope-hold"
+    ],
+    [
+      "wrong_r281_scope_chain",
+      "r281-scope-chain-hold"
+    ],
+    [
+      "missing_r281_scope_chain",
+      "r281-scope-chain-hold"
+    ],
+    [
+      "wrong_r282_chain_lineage",
+      "r282-chain-lineage-hold"
+    ],
+    [
+      "missing_r282_chain_lineage",
+      "r282-chain-lineage-hold"
+    ],
+    [
+      "wrong_r283_lineage_scope",
+      "r283-lineage-scope-hold"
+    ],
+    [
+      "missing_r283_lineage_scope",
+      "r283-lineage-scope-hold"
+    ],
+    [
+      "wrong_r284_scope_anchor",
+      "r284-scope-anchor-hold"
+    ],
+    [
+      "missing_r284_scope_anchor",
+      "r284-scope-anchor-hold"
+    ],
+    [
+      "wrong_r285_anchor_lineage",
+      "r285-anchor-lineage-hold"
+    ],
+    [
+      "missing_r285_anchor_lineage",
+      "r285-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r286_lineage_scope",
+      "r286-lineage-scope-hold"
+    ],
+    [
+      "missing_r286_lineage_scope",
+      "r286-lineage-scope-hold"
+    ],
+    [
+      "wrong_r287_scope_anchor",
+      "r287-scope-anchor-hold"
+    ],
+    [
+      "missing_r287_scope_anchor",
+      "r287-scope-anchor-hold"
+    ],
+    [
+      "wrong_r288_anchor_lineage",
+      "r288-anchor-lineage-hold"
+    ],
+    [
+      "missing_r288_anchor_lineage",
+      "r288-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r289_lineage_scope",
+      "r289-lineage-scope-hold"
+    ],
+    [
+      "missing_r289_lineage_scope",
+      "r289-lineage-scope-hold"
+    ],
+    [
+      "wrong_r290_scope_anchor",
+      "r290-scope-anchor-hold"
+    ],
+    [
+      "missing_r290_scope_anchor",
+      "r290-scope-anchor-hold"
+    ],
+    [
+      "wrong_r291_anchor_lineage",
+      "r291-anchor-lineage-hold"
+    ],
+    [
+      "missing_r291_anchor_lineage",
+      "r291-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r292_lineage_scope",
+      "r292-lineage-scope-hold"
+    ],
+    [
+      "missing_r292_lineage_scope",
+      "r292-lineage-scope-hold"
+    ],
+    [
+      "wrong_r293_scope_anchor",
+      "r293-scope-anchor-hold"
+    ],
+    [
+      "missing_r293_scope_anchor",
+      "r293-scope-anchor-hold"
+    ],
+    [
+      "wrong_r294_anchor_lineage",
+      "r294-anchor-lineage-hold"
+    ],
+    [
+      "missing_r294_anchor_lineage",
+      "r294-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r295_lineage_scope",
+      "r295-lineage-scope-hold"
+    ],
+    [
+      "missing_r295_lineage_scope",
+      "r295-lineage-scope-hold"
+    ],
+    [
+      "wrong_r296_scope_anchor",
+      "r296-scope-anchor-hold"
+    ],
+    [
+      "missing_r296_scope_anchor",
+      "r296-scope-anchor-hold"
+    ],
+    [
+      "wrong_r297_anchor_lineage",
+      "r297-anchor-lineage-hold"
+    ],
+    [
+      "missing_r297_anchor_lineage",
+      "r297-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r298_lineage_scope",
+      "r298-lineage-scope-hold"
+    ],
+    [
+      "missing_r298_lineage_scope",
+      "r298-lineage-scope-hold"
+    ],
+    [
+      "wrong_r299_scope_anchor",
+      "r299-scope-anchor-hold"
+    ],
+    [
+      "missing_r299_scope_anchor",
+      "r299-scope-anchor-hold"
+    ],
+    [
+      "wrong_r300_anchor_lineage",
+      "r300-anchor-lineage-hold"
+    ],
+    [
+      "missing_r300_anchor_lineage",
+      "r300-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r301_lineage_scope",
+      "r301-lineage-scope-hold"
+    ],
+    [
+      "missing_r301_lineage_scope",
+      "r301-lineage-scope-hold"
+    ],
+    [
+      "wrong_r302_scope_anchor",
+      "r302-scope-anchor-hold"
+    ],
+    [
+      "missing_r302_scope_anchor",
+      "r302-scope-anchor-hold"
+    ],
+    [
+      "wrong_r303_anchor_lineage",
+      "r303-anchor-lineage-hold"
+    ],
+    [
+      "missing_r303_anchor_lineage",
+      "r303-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r304_lineage_scope",
+      "r304-lineage-scope-hold"
+    ],
+    [
+      "missing_r304_lineage_scope",
+      "r304-lineage-scope-hold"
+    ],
+    [
+      "wrong_r305_scope_anchor",
+      "r305-scope-anchor-hold"
+    ],
+    [
+      "missing_r305_scope_anchor",
+      "r305-scope-anchor-hold"
+    ],
+    [
+      "wrong_r306_anchor_lineage",
+      "r306-anchor-lineage-hold"
+    ],
+    [
+      "missing_r306_anchor_lineage",
+      "r306-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r307_lineage_scope",
+      "r307-lineage-scope-hold"
+    ],
+    [
+      "missing_r307_lineage_scope",
+      "r307-lineage-scope-hold"
+    ],
+    [
+      "wrong_r308_scope_anchor",
+      "r308-scope-anchor-hold"
+    ],
+    [
+      "missing_r308_scope_anchor",
+      "r308-scope-anchor-hold"
+    ],
+    [
+      "wrong_r309_anchor_lineage",
+      "r309-anchor-lineage-hold"
+    ],
+    [
+      "missing_r309_anchor_lineage",
+      "r309-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r310_lineage_scope",
+      "r310-lineage-scope-hold"
+    ],
+    [
+      "missing_r310_lineage_scope",
+      "r310-lineage-scope-hold"
+    ],
+    [
+      "wrong_r311_scope_anchor",
+      "r311-scope-anchor-hold"
+    ],
+    [
+      "missing_r311_scope_anchor",
+      "r311-scope-anchor-hold"
+    ],
+    [
+      "wrong_r312_anchor_lineage",
+      "r312-anchor-lineage-hold"
+    ],
+    [
+      "missing_r312_anchor_lineage",
+      "r312-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r313_lineage_scope",
+      "r313-lineage-scope-hold"
+    ],
+    [
+      "missing_r313_lineage_scope",
+      "r313-lineage-scope-hold"
+    ],
+    [
+      "wrong_r314_scope_anchor",
+      "r314-scope-anchor-hold"
+    ],
+    [
+      "missing_r314_scope_anchor",
+      "r314-scope-anchor-hold"
+    ],
+    [
+      "wrong_r315_anchor_lineage",
+      "r315-anchor-lineage-hold"
+    ],
+    [
+      "missing_r315_anchor_lineage",
+      "r315-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r316_lineage_scope",
+      "r316-lineage-scope-hold"
+    ],
+    [
+      "missing_r316_lineage_scope",
+      "r316-lineage-scope-hold"
+    ],
+    [
+      "wrong_r317_scope_anchor",
+      "r317-scope-anchor-hold"
+    ],
+    [
+      "missing_r317_scope_anchor",
+      "r317-scope-anchor-hold"
+    ],
+    [
+      "wrong_r318_anchor_lineage",
+      "r318-anchor-lineage-hold"
+    ],
+    [
+      "missing_r318_anchor_lineage",
+      "r318-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r319_lineage_scope",
+      "r319-lineage-scope-hold"
+    ],
+    [
+      "missing_r319_lineage_scope",
+      "r319-lineage-scope-hold"
+    ],
+    [
+      "wrong_r320_scope_anchor",
+      "r320-scope-anchor-hold"
+    ],
+    [
+      "missing_r320_scope_anchor",
+      "r320-scope-anchor-hold"
+    ],
+    [
+      "wrong_r321_anchor_lineage",
+      "r321-anchor-lineage-hold"
+    ],
+    [
+      "missing_r321_anchor_lineage",
+      "r321-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r322_lineage_scope",
+      "r322-lineage-scope-hold"
+    ],
+    [
+      "missing_r322_lineage_scope",
+      "r322-lineage-scope-hold"
+    ],
+    [
+      "wrong_r323_scope_anchor",
+      "r323-scope-anchor-hold"
+    ],
+    [
+      "missing_r323_scope_anchor",
+      "r323-scope-anchor-hold"
+    ],
+    [
+      "wrong_r324_anchor_lineage",
+      "r324-anchor-lineage-hold"
+    ],
+    [
+      "missing_r324_anchor_lineage",
+      "r324-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r325_lineage_scope",
+      "r325-lineage-scope-hold"
+    ],
+    [
+      "missing_r325_lineage_scope",
+      "r325-lineage-scope-hold"
+    ],
+    [
+      "wrong_r326_scope_anchor",
+      "r326-scope-anchor-hold"
+    ],
+    [
+      "missing_r326_scope_anchor",
+      "r326-scope-anchor-hold"
+    ],
+    [
+      "wrong_r327_anchor_lineage",
+      "r327-anchor-lineage-hold"
+    ],
+    [
+      "missing_r327_anchor_lineage",
+      "r327-anchor-lineage-hold"
+    ],
+    [
+      "wrong_r328_lineage_scope",
+      "r328-lineage-scope-hold"
+    ],
+    [
+      "missing_r328_lineage_scope",
+      "r328-lineage-scope-hold"
+    ],
+    [
+      "wrong_r329_scope_anchor",
+      "r329-scope-anchor-hold"
+    ],
+    [
+      "missing_r329_scope_anchor",
+      "r329-scope-anchor-hold"
+    ],
+    [
+      "wrong_r330_anchor_lineage",
+      "r330-anchor-lineage-hold"
+    ],
+    [
+      "missing_r330_anchor_lineage",
+      "r330-anchor-lineage-hold"
+    ],
+    [
+      "stale",
+      "version-hold"
+    ],
+    [
+      "wrong_prior",
+      "lineage-hold"
+    ],
+    [
+      "wrong_source",
+      "source-hold"
+    ],
+    [
+      "self_residual",
+      "frame-hold"
+    ],
+    [
+      "self_source_route",
+      "frame-hold"
+    ],
+    [
+      "short",
+      "count-hold"
+    ],
+    [
+      "duplicate",
+      "duplicate-hold"
+    ],
+    [
+      "wrong_domain",
+      "cost-domain-hold"
+    ],
+    [
+      "domain_over",
+      "domain-budget-hold"
+    ],
+    [
+      "residual_shift",
+      "residual-hold"
+    ],
+    [
+      "changed_value",
+      "source-task-hold"
+    ],
+    [
+      "self_source_task",
+      "frame-hold"
+    ],
+    [
+      "self_domain_task",
+      "frame-hold"
+    ],
+    [
+      "self_residual_route",
+      "frame-hold"
+    ],
+    [
+      "self_revision_residual",
+      "frame-hold"
+    ],
+    [
+      "wrong_context",
+      "context-hold"
+    ],
+    [
+      "self_context_route",
+      "frame-hold"
+    ],
+    [
+      "wrong_context_lineage",
+      "context-lineage-hold"
+    ],
+    [
+      "wrong_context_chain",
+      "context-chain-hold"
+    ],
+    [
+      "wrong_source_context_frame",
+      "source-context-frame-hold"
+    ],
+    [
+      "wrong_lineage_frame",
+      "lineage-frame-hold"
+    ],
+    [
+      "wrong_frame_declaration",
+      "frame-declaration-hold"
+    ],
+    [
+      "wrong_frame_manifest",
+      "frame-manifest-hold"
+    ],
+    [
+      "bool_count",
+      "count-type-hold"
+    ],
+    [
+      "float_count",
+      "count-type-hold"
+    ],
+    [
+      "missing_count",
+      "count-type-hold"
+    ],
+    [
+      "wrong_count_pin",
+      "count-pin-hold"
+    ],
+    [
+      "wrong_count",
+      "count-value-hold"
+    ],
+    [
+      "wrong_count_manifest",
+      "count-manifest-hold"
+    ],
+    [
+      "missing_count_manifest",
+      "count-manifest-hold"
+    ],
+    [
+      "wrong_count_lineage",
+      "count-lineage-hold"
+    ],
+    [
+      "missing_count_lineage",
+      "count-lineage-hold"
+    ],
+    [
+      "wrong_count_expected",
+      "count-expected-hold"
+    ],
+    [
+      "missing_count_expected",
+      "count-expected-hold"
+    ],
+    [
+      "wrong_expected_lineage",
+      "expected-lineage-hold"
+    ],
+    [
+      "missing_expected_lineage",
+      "expected-lineage-hold"
+    ],
+    [
+      "wrong_expected_scope",
+      "expected-scope-hold"
+    ],
+    [
+      "missing_expected_scope",
+      "expected-scope-hold"
+    ],
+    [
+      "wrong_expected_ancestry",
+      "expected-ancestry-hold"
+    ],
+    [
+      "missing_expected_ancestry",
+      "expected-ancestry-hold"
+    ],
+    [
+      "wrong_ancestry_scope",
+      "ancestry-scope-hold"
+    ],
+    [
+      "missing_ancestry_scope",
+      "ancestry-scope-hold"
+    ],
+    [
+      "wrong_ancestry_chain",
+      "ancestry-chain-hold"
+    ],
+    [
+      "missing_ancestry_chain",
+      "ancestry-chain-hold"
+    ],
+    [
+      "wrong_chain_scope",
+      "chain-scope-hold"
+    ],
+    [
+      "missing_chain_scope",
+      "chain-scope-hold"
+    ],
+    [
+      "wrong_chain_lineage",
+      "chain-lineage-hold"
+    ],
+    [
+      "missing_chain_lineage",
+      "chain-lineage-hold"
+    ],
+    [
+      "wrong_lineage_scope",
+      "lineage-scope-hold"
+    ],
+    [
+      "missing_lineage_scope",
+      "lineage-scope-hold"
+    ],
+    [
+      "wrong_lineage_ancestry",
+      "lineage-ancestry-hold"
+    ],
+    [
+      "missing_lineage_ancestry",
+      "lineage-ancestry-hold"
+    ],
+    [
+      "wrong_ancestry_declaration",
+      "ancestry-declaration-hold"
+    ],
+    [
+      "missing_ancestry_declaration",
+      "ancestry-declaration-hold"
+    ],
+    [
+      "wrong_declaration_scope",
+      "declaration-scope-hold"
+    ],
+    [
+      "missing_declaration_scope",
+      "declaration-scope-hold"
+    ],
+    [
+      "wrong_declaration_lineage",
+      "declaration-lineage-hold"
+    ],
+    [
+      "missing_declaration_lineage",
+      "declaration-lineage-hold"
+    ],
+    [
+      "wrong_declaration_anchor",
+      "declaration-anchor-hold"
+    ],
+    [
+      "missing_declaration_anchor",
+      "declaration-anchor-hold"
+    ],
+    [
+      "wrong_anchor_scope",
+      "anchor-scope-hold"
+    ],
+    [
+      "missing_anchor_scope",
+      "anchor-scope-hold"
+    ],
+    [
+      "wrong_anchor_lineage",
+      "anchor-lineage-hold"
+    ],
+    [
+      "missing_anchor_lineage",
+      "anchor-lineage-hold"
+    ],
+    [
+      "wrong_anchor_lineage_scope",
+      "anchor-lineage-scope-hold"
+    ],
+    [
+      "missing_anchor_lineage_scope",
+      "anchor-lineage-scope-hold"
+    ],
+    [
+      "wrong_anchor_ancestry",
+      "anchor-ancestry-hold"
+    ],
+    [
+      "missing_anchor_ancestry",
+      "anchor-ancestry-hold"
+    ],
+    [
+      "wrong_anchor_ancestry_scope",
+      "anchor-ancestry-scope-hold"
+    ],
+    [
+      "missing_anchor_ancestry_scope",
+      "anchor-ancestry-scope-hold"
+    ],
+    [
+      "wrong_anchor_ancestry_lineage",
+      "anchor-ancestry-lineage-hold"
+    ],
+    [
+      "missing_anchor_ancestry_lineage",
+      "anchor-ancestry-lineage-hold"
+    ],
+    [
+      "wrong_ancestry_lineage_scope",
+      "ancestry-lineage-scope-hold"
+    ],
+    [
+      "missing_ancestry_lineage_scope",
+      "ancestry-lineage-scope-hold"
+    ],
+    [
+      "wrong_next_ancestry_chain",
+      "next-ancestry-chain-hold"
+    ],
+    [
+      "missing_next_ancestry_chain",
+      "next-ancestry-chain-hold"
+    ],
+    [
+      "reordered",
+      "identity-hold"
+    ],
+    [
+      "route_swap",
+      "route-hold"
+    ],
+    [
+      "wrong_identity",
+      "identity-hold"
+    ]
+  ],
+  "runs": [
+    {
+      "batch_size": 1,
+      "rep": 1,
+      "admission_wall_ns": 932672,
+      "execution_wall_ns": 104425,
+      "verification_wall_ns": 10370,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "313bc078602a07fe74a255b21833937cb2eb4e080a50a9f3cb7ebf1d28a44cd0"
+    },
+    {
+      "batch_size": 1,
+      "rep": 2,
+      "admission_wall_ns": 931590,
+      "execution_wall_ns": 43932,
+      "verification_wall_ns": 8035,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "313bc078602a07fe74a255b21833937cb2eb4e080a50a9f3cb7ebf1d28a44cd0"
+    },
+    {
+      "batch_size": 1,
+      "rep": 3,
+      "admission_wall_ns": 921091,
+      "execution_wall_ns": 36178,
+      "verification_wall_ns": 6672,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "313bc078602a07fe74a255b21833937cb2eb4e080a50a9f3cb7ebf1d28a44cd0"
+    },
+    {
+      "batch_size": 1,
+      "rep": 4,
+      "admission_wall_ns": 913847,
+      "execution_wall_ns": 32841,
+      "verification_wall_ns": 6432,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "313bc078602a07fe74a255b21833937cb2eb4e080a50a9f3cb7ebf1d28a44cd0"
+    },
+    {
+      "batch_size": 1,
+      "rep": 5,
+      "admission_wall_ns": 909950,
+      "execution_wall_ns": 33252,
+      "verification_wall_ns": 6262,
+      "accepted": 5,
+      "stipulated_units": 8,
+      "output_digest": "313bc078602a07fe74a255b21833937cb2eb4e080a50a9f3cb7ebf1d28a44cd0"
+    },
+    {
+      "batch_size": 4,
+      "rep": 1,
+      "admission_wall_ns": 3600515,
+      "execution_wall_ns": 101991,
+      "verification_wall_ns": 8977,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "dff0f3d8a954cfae32b95552b73b72263613842da435fa4e6acac25defe4715d"
+    },
+    {
+      "batch_size": 4,
+      "rep": 2,
+      "admission_wall_ns": 3633045,
+      "execution_wall_ns": 102903,
+      "verification_wall_ns": 9007,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "dff0f3d8a954cfae32b95552b73b72263613842da435fa4e6acac25defe4715d"
+    },
+    {
+      "batch_size": 4,
+      "rep": 3,
+      "admission_wall_ns": 3649777,
+      "execution_wall_ns": 102721,
+      "verification_wall_ns": 9257,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "dff0f3d8a954cfae32b95552b73b72263613842da435fa4e6acac25defe4715d"
+    },
+    {
+      "batch_size": 4,
+      "rep": 4,
+      "admission_wall_ns": 3599462,
+      "execution_wall_ns": 97993,
+      "verification_wall_ns": 8797,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "dff0f3d8a954cfae32b95552b73b72263613842da435fa4e6acac25defe4715d"
+    },
+    {
+      "batch_size": 4,
+      "rep": 5,
+      "admission_wall_ns": 3602559,
+      "execution_wall_ns": 96320,
+      "verification_wall_ns": 8737,
+      "accepted": 20,
+      "stipulated_units": 32,
+      "output_digest": "dff0f3d8a954cfae32b95552b73b72263613842da435fa4e6acac25defe4715d"
+    },
+    {
+      "batch_size": 16,
+      "rep": 1,
+      "admission_wall_ns": 14327499,
+      "execution_wall_ns": 340576,
+      "verification_wall_ns": 17413,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "591e6d3b624230fcc09015a29b8bdca90cd52f09c6c193dbd762234639d41c90"
+    },
+    {
+      "batch_size": 16,
+      "rep": 2,
+      "admission_wall_ns": 14408980,
+      "execution_wall_ns": 365933,
+      "verification_wall_ns": 19877,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "591e6d3b624230fcc09015a29b8bdca90cd52f09c6c193dbd762234639d41c90"
+    },
+    {
+      "batch_size": 16,
+      "rep": 3,
+      "admission_wall_ns": 14361582,
+      "execution_wall_ns": 358820,
+      "verification_wall_ns": 18584,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "591e6d3b624230fcc09015a29b8bdca90cd52f09c6c193dbd762234639d41c90"
+    },
+    {
+      "batch_size": 16,
+      "rep": 4,
+      "admission_wall_ns": 14318571,
+      "execution_wall_ns": 338612,
+      "verification_wall_ns": 17402,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "591e6d3b624230fcc09015a29b8bdca90cd52f09c6c193dbd762234639d41c90"
+    },
+    {
+      "batch_size": 16,
+      "rep": 5,
+      "admission_wall_ns": 14314965,
+      "execution_wall_ns": 339044,
+      "verification_wall_ns": 17292,
+      "accepted": 80,
+      "stipulated_units": 128,
+      "output_digest": "591e6d3b624230fcc09015a29b8bdca90cd52f09c6c193dbd762234639d41c90"
+    }
+  ],
+  "total_accepted": 525,
+  "stipulated_total_units": 840,
+  "scope": "warm Python CPU only; synthetic units residual and independent typed frame count binding, not energy/currency",
+  "actual_gpu_runs": 0,
+  "actual_qpu_runs": 0,
+  "actual_model_runs": 0,
+  "comparison_validated": false,
+  "energy_j": null,
+  "memory_bytes": null,
+  "cost": null
+}
