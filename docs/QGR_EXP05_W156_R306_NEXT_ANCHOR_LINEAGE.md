@@ -1,1 +1,3 @@
-R306: separate original W156 and SCM special exact anisotropic erosion margins and dimension transitions. No actual cost, uncertainty, efficacy or hardware. Source CI pending.
+# R306 original W156
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,289 adverse. No hardware or costs. Separate B SCM. Next W157 independent lineage.
