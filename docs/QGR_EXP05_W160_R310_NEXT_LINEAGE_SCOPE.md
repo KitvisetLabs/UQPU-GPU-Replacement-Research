@@ -1,1 +1,3 @@
-R310 distinct B SCM joint threshold and formal-budget independent uncertainty bands; undefined normalization held at zero baseline. Separate original A W160 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R310 A W160
+
+Independent original toy scalar CPU fixture: 525 accepted tasks, 840 stipulated units, 297 negative controls; no native GPU/QPU, actual energy, actual model or comparison. Source and raw result archived; separate B SCM not credited. Next independently declared lineage and workload.
