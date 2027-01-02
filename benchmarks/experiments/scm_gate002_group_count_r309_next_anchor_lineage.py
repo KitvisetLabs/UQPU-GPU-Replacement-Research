@@ -3780,7 +3780,7 @@ def exact_inverse_retained_area_thresholds():
             if lo<hi:assert area(lo)[0]>target>area(hi)[0]
             counts[kind]=counts.get(kind,0)+1
             rows.append(dict(**ident,p=str(p),target_area=str(target),switch_fraction=str(m/H),kind=kind,possible_lower=str(lo),possible_upper=str(hi),possible_exact=str(lo) if lo==hi else None,surd_radicand=str(rad) if rad is not None else None,guaranteed_limit=str(worst),max_lower=str(area(lo)[0]),max_upper=str(area(hi)[0]),min_guaranteed=str(area(worst)[1])))
-    assert len(held)==270 and len({(tuple(r["profile"]),r["mode"],r["weight"]) for r in rows})==18 and checks==3*len(rows)
+    assert len(held)==270 and len({json.dumps([r["profile"],r["mode"],r["weight"]],sort_keys=True) for r in rows})==18 and checks==3*len(rows)
     return dict(rows=rows,held=held,prior_checks=checks,kind_counts=counts,scope="ordinary synthetic inverse inclusive retained-area fractions; normalized denominator zero held; formal coordinate budget only, not actual cost or sensing")
 
 def packet(include_methods=True):

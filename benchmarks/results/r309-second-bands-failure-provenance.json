@@ -1,0 +1,9 @@
+{
+  "initial_source": "368debe587928bddcbd7080669d03a95ad16ace0",
+  "run": 53283093201,
+  "failed_job": 165010095904,
+  "conclusion": "failure",
+  "error": "TypeError: int object is not iterable in final distinct-profile assertion",
+  "first_failure_source": "6f48beb4af4b29bc3306ca671f3e46e359f1cd01",
+  "correction": "canonical JSON encode composite profile/mode/weight key; rerun scoped exact source"
+}
