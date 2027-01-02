@@ -1,0 +1,1 @@
+R340 separate A original W190 stipulated CPU and B SCM exact sixth binomial incidence and central moments, compressed intersection DP over fixed160 maximal support masks and inert36 convolution; generic Stirling recurrence. Prior pinned R334–R339. No actual probability, sensing, device, physical resilience or cost. Scoped CI pending.
