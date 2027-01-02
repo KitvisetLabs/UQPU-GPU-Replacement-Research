@@ -1,1 +1,3 @@
-R311 distinct B SCM coupled threshold and formal-budget linear uncertainty paths; undefined normalization held at zero baseline. Separate original A W161 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R311 B SCM – coupled threshold and budget paths
+
+Source pinned R308 phases and R310 independent rectangles. 648 coupled linear paths, 270 undefined normalized profiles held. 3888 direct exact margin checks, 97 interior stationary points. Four path true counts 502,286,307,43 (exists/exists; all path/exists; exists/all; all/all), strict rectangle refinements 36,36,3,21. 7968 group controls, 64 accepted; 96 source margins. Formal budget only, no actual cost, sensing, entity, communication. Next exact root sets and path measure of feasible margins, distinguishing fractions from physical probability.
