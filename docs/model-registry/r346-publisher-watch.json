@@ -1,0 +1,79 @@
+{
+  "round": 346,
+  "catalogs": [
+    {
+      "url": "https://huggingface.co/Qwen/models",
+      "response_obtained": true
+    },
+    {
+      "url": "https://huggingface.co/deepseek-ai/models",
+      "response_obtained": true
+    },
+    {
+      "url": "https://huggingface.co/nvidia/models",
+      "response_obtained": true
+    },
+    {
+      "url": "https://huggingface.co/Wan-AI/models",
+      "response_obtained": true
+    },
+    {
+      "url": "https://huggingface.co/Alibaba-NLP/models",
+      "response_obtained": true
+    }
+  ],
+  "metadata": [
+    {
+      "requested": "Qwen/Qwen4-35B-A3B",
+      "id": "Qwen/Qwen4-35B-A3B",
+      "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "license": "apache-2.0",
+      "tag": "apache-2.0",
+      "match": true,
+      "prior": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "prior_license": "apache-2.0",
+      "error": false
+    },
+    {
+      "requested": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "tag": "mit",
+      "match": true,
+      "prior": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "prior_license": "mit",
+      "error": false
+    },
+    {
+      "requested": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "sha": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+      "license": "other",
+      "name": "openmdw-1.1",
+      "tag": "other",
+      "match": true,
+      "prior": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+      "prior_license": "openmdw-1.1",
+      "error": false
+    },
+    {
+      "requested": "Wan-AI/Wan2.2-TI2V-5B",
+      "id": "Wan-AI/Wan2.2-TI2V-5B",
+      "sha": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+      "license": "apache-2.0",
+      "tag": "apache-2.0",
+      "match": true,
+      "prior": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+      "prior_license": "apache-2.0",
+      "error": false
+    },
+    {
+      "requested": "Alibaba-NLP/core-emb-2b",
+      "match": false,
+      "error": true
+    }
+  ],
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "model_refs": 364,
+  "scope": "reference metadata only; no weights, inference, deployment or rights enlargement; uncertain changes held"
+}

@@ -1,0 +1,1 @@
+R346 separate A original W196 stipulated CPU and B SCM exact all support-removal aggregate order0..160, independent owner multiplicity enumeration, triangular forward/inverse, active/full cardinality convolution. No subset expansion, no physical probability, sensing, hardware or costs. Scoped CI pending.
