@@ -1,0 +1,1 @@
+R311 distinct B SCM coupled threshold and formal-budget linear uncertainty paths; undefined normalization held at zero baseline. Separate original A W161 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
