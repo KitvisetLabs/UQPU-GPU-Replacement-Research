@@ -1560,6 +1560,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r289_next_lineage_scope.py
       - name: R289 W139 original
         run: python benchmarks/experiments/qgr_exp05_w139_count_r289_next_lineage_scope.py
+      - name: R290 SCM normalized formal weighting
+        run: python benchmarks/experiments/scm_gate002_group_count_r290_next_scope_anchor.py
+      - name: R290 W140 original
+        run: python benchmarks/experiments/qgr_exp05_w140_count_r290_next_scope_anchor.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
