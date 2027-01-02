@@ -1,0 +1,1 @@
+R317 distinct B SCM joint denominator-floor/overlap threshold breakpoint frontiers, positive union only. Separate original A W167 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
