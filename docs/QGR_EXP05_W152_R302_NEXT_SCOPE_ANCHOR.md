@@ -1,1 +1,3 @@
-R302: separate original W152 and SCM special simultaneous cap-pair analytical feasibility and retention; exact formal sensitivity, no actual cost, efficacy or hardware. Source CI pending.
+# R302 original W152
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,281 adverse. No hardware or costs. Separate B SCM. Next W153 independent lineage.
