@@ -1,0 +1,9 @@
+{
+  "source": "dc9dbb9106b8522f3f8a09a3cdfceca95439b9c5",
+  "run": 53265638857,
+  "job": 164954330888,
+  "status": "failure",
+  "reason": "changed_value negative fixture equaled new positive input",
+  "actual_failure_log": "2027-01-02T07:22:20.5779585Z Traceback (most recent call last):\n2027-01-02T07:22:20.5781358Z   File \"/home/runner/work/UQPU-GPU-Replacement-Research/UQPU-GPU-Replacement-Research/benchmarks/experiments/qgr_exp05_w142_count_r292_next_lineage_scope.py\", line 183, in <module>\n2027-01-02T07:22:20.5783884Z   File \"/home/runner/work/UQPU-GPU-Replacement-Research/UQPU-GPU-Replacement-Research/benchmarks/experiments/qgr_exp05_w142_count_r292_next_lineage_scope.py\", line 172, in packet\n2027-01-02T07:22:20.5784900Z     r=admit(fr,rs,exp);assert r==w,(n,r,w);neg.append([n,r])\n2027-01-02T07:22:20.5785694Z AssertionError: ('changed_value', 'accepted', 'source-task-hold')\n2027-01-02T07:22:20.6009493Z ##[error]Process completed with exit code 1.",
+  "correction": "change only adverse value to 2/7, preserve original source and successful SCM scopes"
+}
