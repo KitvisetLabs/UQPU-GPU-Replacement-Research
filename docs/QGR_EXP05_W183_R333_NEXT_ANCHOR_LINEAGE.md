@@ -1,1 +1,3 @@
-R333 | Separate A original W183 stipulated CPU and B SCM exact feasible loss subset cardinality from ten complete obstruction edges on fixed56 eligible nodes. R332 immutable bands pin 7c0d91e22992ac151c85757d25aeb7b7bc49ee3d. Inclusion-exclusion 1024 edge subsets and independent active-support enumeration plus inert binomial convolution. No real probability, sensing, device, physical resilience, inference or actual cost. Scoped CI pending.
+# R333 A original W183
+
+Host source 17f78d7f8b5bbbbbb5eeb0d87a246c3eacc26b9b run53308871525 job165091271125, 525 accepted, 840 stipulated units, 343 adverse controls, [actual packet](../benchmarks/results/qgr-exp05-w183-r333-next-anchor-lineage.json). CPU toy only; no GPU/QPU comparison, energy or cost. Independent from B SCM.
