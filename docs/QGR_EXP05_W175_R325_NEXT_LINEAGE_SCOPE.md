@@ -1,1 +1,3 @@
-R325 distinct B SCM targeted finite rational candidate grid refinement around bottleneck witnesses, geometric scores only. Separate original A W175 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R325 A W175
+
+Independent original toy scalar CPU fixture:525 accepted tasks,840 stipulated units,327 negative controls. Historical import-depth and adverse fixture corrections retained, no native GPU/QPU, actual energy, actual model or comparison. Separate SCM not credited. Next independently declared lineage and workload.
