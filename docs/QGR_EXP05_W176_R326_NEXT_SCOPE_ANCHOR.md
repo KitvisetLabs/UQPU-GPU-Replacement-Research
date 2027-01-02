@@ -1,1 +1,3 @@
-R326 distinct B SCM fixed candidate grid node ablation and subset pruning, geometric scores only. Separate original A W176 toy CPU and Kit independent quant/mobile. No actual cost, efficacy, sensing, device, hardware, finance or model claims. Source CI pending.
+# R326 A W176
+
+Independent original toy scalar CPU fixture:525 accepted tasks,840 stipulated units,329 negative controls. Historical import-depth and adverse fixture corrections retained, no native GPU/QPU, actual energy, actual model or comparison. Separate SCM not credited. Next independently declared lineage and workload.
