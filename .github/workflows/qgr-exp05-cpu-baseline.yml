@@ -1664,6 +1664,10 @@ jobs:
         run: python benchmarks/experiments/scm_gate002_group_count_r315_next_anchor_lineage.py
       - name: R315 W165 original
         run: python benchmarks/experiments/qgr_exp05_w165_count_r315_next_anchor_lineage.py
+      - name: R316 SCM overlap floor threshold classes
+        run: python benchmarks/experiments/scm_gate002_group_count_r316_next_lineage_scope.py
+      - name: R316 W166 original
+        run: python benchmarks/experiments/qgr_exp05_w166_count_r316_next_lineage_scope.py
       - name: Check clean checkout
         run: |
           git diff --exit-code
