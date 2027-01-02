@@ -1,6 +1,11 @@
 # PERMANENT STRATEGIC PILLAR — Pangola & Biomass Carbon for Critical-Material Substitution
 
 > [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> ตั้งโจทย์จากข้อกำหนดผู้รับซื้อคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์และวัสดุขั้วแบตเตอรี่ ตรวจว่าส่วนใดชุมชนผลิตเองได้และส่วนใดควรส่งต่อ  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
+> [!IMPORTANT]
 > **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ชิปและระบบ AI**  
 > [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
 > ให้ความสำคัญกับการแยกทางเลือกก่อนและหลังผลิตน้ำมัน ติดตามสิ่งเจือปน ต้นทุนการทำให้บริสุทธิ์และคาร์บอนจากสารเติมก่อนตัดสินใจแทนที่วัสดุเดิม  
