@@ -1,1 +1,3 @@
-R290: separate original W140 and special SCM normalized formal weighting of feasible 572 bands by target membership vs equal bands, 48 λ probes, no actual cost or efficacy. Source CI pending.
+# R290 original W140
+
+Actual scoped CPU synthetic evidence: 525 accepted,840 stipulated units,257 adverse. No GPU/QPU comparison, native hardware or actual costs. Separate B special SCM. Next W141 independent lineage.
