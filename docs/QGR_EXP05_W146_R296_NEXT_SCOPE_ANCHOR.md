@@ -1,1 +1,3 @@
-R296: separate original W146 and SCM special coupled positive coefficient scaling versus independent boxes. Grand strategy crosswalk: reproducible computing evidence, retained adverse tests and permission-scoped metadata support accessible evaluation, not deployed equipment. No actual cost, efficacy or hardware. Source CI pending.
+# R296 original W146
+
+Actual scoped CPU synthetic evidence:525 accepted,840 stipulated units,269 adverse. Grand strategy contribution is reproducible computing assessment and qualification gates, not deployed hardware, energy or cost findings. Separate B SCM. Next W147 independent lineage.
